@@ -1,0 +1,1479 @@
+﻿mur_part_08:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 6-2
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+scene 学院_教室休憩A TIME:1000 MASK:rule_3
+bgm0 bgm05
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 レナB/制服>0,0+レナB/表情/慌てる>-80,1282+レナB/髪かぶせ>-78,1287.5 Z:126.82799 Y:2360 X:62 TIME:500
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)2>153,1487 Z:126.82799 Y:2614 X:-797 TIME:500
+.bustshot2 小春A/制服>0,0+小春A/表情/焦る>-23.5,1210 Z:126.82799 Y:2348 X:762 TIME:500
+execute
+voice1 ０５・小春/koh308_001
+voice2 ０８・廉太郎/ren308_001
+voice3 ０４・レナ/len308_001
+␂【Lena, Koharu, Rentarou】：Murasame-chan has returned to being human!?\nMurasame-sama's human again!?\nMurasame-sama's human again!?␂【レナ・小春・廉太郎】：「ムラサメちゃんが人に戻ったでありますか？！」\n「ムラサメ様が人に戻ったの？！」\n「ムラサメ様が人に戻った？！」␂【蕾娜・小春・廉太郎】：「小雨变回人了？！」\n「丛雨大人变回人了啊？！」\n「丛雨大人变回人了？！」␂【蕾娜・小春・廉太郎】：「小雨變回人了？！」\n「叢雨大人變回人了啊？！」\n「叢雨大人變回人了？！」
+␂It's lunch break.␂昼休み。␂午休时刻。␂午休時刻。
+␂I've just finished telling the other members of the revitalization committee about what happened yesterday.␂町おこしメンバーで昼食を摂りつつ、昨日あったことを報告した。␂我一边和振兴小镇筹备委员会的各位成员吃午餐，一边跟她们讲了昨天的事情。␂我一邊和振興小鎮籌備委員會的各位成員吃午餐，一邊跟她們講了昨天的事情。
+.bustshot0 erase TIME:500
+.bustshot2 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/感嘆>151.5,1488 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5
+voice0 ０８・廉太郎/ren308_002
+␂【Rentarou】：Wait, Masaomi!␂【廉太郎】：「てことはさ、将臣っ！」␂【廉太郎】：「我明白了，将臣！」␂【廉太郎】：「我明白了，將臣！」
+␂Rentarou's so excited he's spitting rice grains everywhere.␂何故か一番興奮している廉太郎が、飯粒を飛ばしつつ話しかけてくる。␂不知为何廉太郎是最兴奋的那个，跟我讲话的时候连米粒都喷出来了。␂不知為何廉太郎是最興奮的那個，跟我講話的時候連飯粒都噴出來了。
+␂【Masaomi】：Dude, gross! Swallow your goddamn food first!␂【将臣】：「何だよ、きたねーよ！」␂【将臣】：「干啥啊，脏死了！」␂【將臣】：「幹什麼啊，髒死了！」
+␂I wave my hands in a panic at him.␂しっしと右手であっち行けのジェスチャーをする。␂我摆着右手让他快滚。␂我擺著右手叫他快滾。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+voice0 ０８・廉太郎/ren308_003
+␂【Rentarou】：That means we can all see Murasame-sama too, right!?␂【廉太郎】：「ムラサメ様を俺達でも見られるんだろう？」␂【廉太郎】：「也就是说我们也能看见丛雨大人了吧？」␂【廉太郎】：「也就是說我們也能看見叢雨大人了吧？」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5
+voice0 ０８・廉太郎/ren308_004
+␂【Rentarou】：I can finally gaze upon her beautiful visage!?␂【廉太郎】：「和風美少女のお姿を、俺も拝めるんだろう？！」␂【廉太郎】：「我也能瞻仰和风美少女的模样了吧？！」␂【廉太郎】：「我也能瞻仰和風美少女的模樣了吧？！」
+␂Rentarou's eyes are sparkling, and his hands are balled into fists.␂廉太郎は目を輝かせて、両手の拳を握って叫んでいた。␂廉太郎两眼放光，双手握拳喊叫着。␂廉太郎兩眼閃閃發光，雙手握拳喊叫著。
+␂That's what you're after?␂それが目当てかよ。␂敢情他的目的是这个啊。␂原來他的目的是這個啊。
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情（追加）/わたわたb不満げ2e不満げm>-28,1202.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/はぁbはぁe追加口>-24,1200.5
+voice0 ０５・小春/koh308_002
+␂【Koharu】：Sheesh, Ren-nii. Keep it in your pants.␂【小春】：「ったく、廉兄、動機不純すぎだよ……」␂【小春】：「真是的，廉哥，你的动机太邪恶了……」␂【小春】：「真是的，廉哥，你的動機太邪惡了……」
+␂Koharu glares at her brother.␂その隣で、妹は兄をジト目で見ている。␂妹妹则在一旁用看垃圾的眼神看着她的哥哥。␂妹妹則在一旁用看垃圾的眼神看著她的哥哥。
+␂Her respect for him seems to go down with every single thing he does.␂また小春の中で、廉太郎の株価が下落した。␂廉太郎在小春心中的形象又崩塌了一些。␂廉太郎在小春心中的形象又崩塌了一些。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/恥ずかしい>-97.5,1295+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_002
+␂【Lena】：Masaomi, can we go visit her?␂【レナ】：「マサオミ、お見舞いに行ってもいいですか？」␂【蕾娜】：「将臣，我们能去探病吗？」␂【蕾娜】：「將臣，我們能去探病嗎？」
+␂【Masaomi】：Hmm, well, her treatment has only just started.␂【将臣】：「う～ん、まだ治療を始めたばかりなんだよ」␂【将臣】：「唔，才刚刚开始治疗呢」␂【將臣】：「唔，才剛剛開始治療呢」
+␂【Masaomi】：Could you wait a few days?␂【将臣】：「一応、もうニ三日、様子を見てからにしてくれないか？」␂【将臣】：「先等两三天看看情况再来探病吧？」␂【將臣】：「先等兩三天看看情況再來探病吧？」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+voice0 ０４・レナ/len308_003
+␂【Lena】：Roger.␂【レナ】：「りょーかいであります」␂【蕾娜】：「好的」␂【蕾娜】：「好的」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_004
+␂【Lena】：Give Murasame-chan my well wishes.␂【レナ】：「ムラサメちゃんに、お大事にとお伝えください」␂【蕾娜】：「代我向小雨问好，让她保重身体」␂【蕾娜】：「代我向小雨問好，請她保重身體」
+␂Lena-san grins and holds a few candies out to me.␂レナさんがにっこりと笑って、俺に三つアメを差し出した。␂蕾娜笑着向我递来三颗糖。␂蕾娜笑著向我遞來三顆糖。
+bustshot0 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+voice0 ０４・レナ/len308_005
+␂【Lena】：They're cough drops.␂【レナ】：「カリンののどアメです」␂【蕾娜】：「这是木瓜味的润喉糖」␂【蕾娜】：「這是光皮木瓜的潤喉糖」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+voice0 ０４・レナ/len308_006
+␂【Lena】：Please give them to Murasame-chan for me.␂【レナ】：「ムラサメちゃんに、あげてくださいませ」␂【蕾娜】：「请拿去给小雨吃吧」␂【蕾娜】：「請拿去給小雨吃吧」
+␂【Masaomi】：Sure. I bet she'll like them.␂【将臣】：「ありがとう、きっと喜ぶよ」␂【将臣】：「谢谢，她肯定会很开心的」␂【將臣】：「謝謝，她一定會很開心的」
+␂Lena's so nice.␂優しい心遣い。␂这份温柔的关怀。␂這份溫柔的關懷。
+␂Unlike Rentarou.␂廉太郎とは大違いだ。␂跟廉太郎完全不一样。␂跟廉太郎完全不一樣。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春B/制服>0,0+小春B/差分表情/ベース表情>-52.5,1199 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春B/制服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-49.5,1192
+voice0 ０５・小春/koh308_003
+␂【Koharu】：Onii-chan, can I come visit when Lena-san does?␂【小春】：「お兄ちゃん、私もレナさんとお見舞い行くね」␂【小春】：「哥哥，我也会跟蕾娜学姐一起去探病的」␂【小春】：「哥哥，我也會跟蕾娜學姐一起去探病的」
+␂【Masaomi】：Sure. Everyone but Rentarou's welcome to come.␂【将臣】：「ああ、廉太郎以外は是非来てくれ」␂【将臣】：「嗯，除了廉太郎，其他人我都欢迎」␂【將臣】：「嗯，除了廉太郎，其他人我都歡迎」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)>151,1487
+voice0 ０８・廉太郎/ren308_005
+␂【Rentarou】：Why just me!? I wanna see her too!␂【廉太郎】：「何でだよ！　俺にも会わせてくれよ！」␂【廉太郎】：「为什么啊！也让我见见啊！」␂【廉太郎】：「為什麼啊！也讓我見見啊！」
+␂【Masaomi】：Because you'll just hit on her.␂【将臣】：「お前はムラサメちゃんをナンパするから、ダメっ」␂【将臣】：「你去了也只会和她搭讪，不行」␂【將臣】：「你去了也只會搭訕她，不行」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいbベースe寂しい_悲しいm>154,1494.5 Z:0 Y:2594 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren308_006
+␂【Rentarou】：Ngh... You're acting like her boyfriend!␂【廉太郎】：「くっ……、まるで彼氏気取りだな！」␂【廉太郎】：「唔……你这口气就像你是她男朋友一样！」␂【廉太郎】：「唔……你這口氣就像你是她男朋友一樣！」
+␂【Masaomi】：That's because I AM her boyfriend.␂【将臣】：「気取りじゃなくて、彼氏だ」␂【将臣】：「不是像，我就是她的男朋友」␂【將臣】：「不是像，我就是她的男朋友」
+␂If there's no need to hide it, might as well make a show of it.␂もう隠す気もないので、堂々と言ってやった。␂我也不打算隐瞒了，于是就这样堂堂正正地宣布出来。␂我也不打算隱瞞了，於是就這樣堂堂正正地宣布出來。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/感嘆>151.5,1488 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492
+voice0 ０８・廉太郎/ren308_007
+␂【Rentarou】：Wh-What!?␂【廉太郎】：「な、何っ？！」␂【廉太郎】：「什、什么？！」␂【廉太郎】：「什、什麼？！」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)>151,1487
+voice0 ０８・廉太郎/ren308_008
+␂【Rentarou】：Seriously!? You've got a girlfriend!?␂【廉太郎】：「マジかよ？！　お前、彼女出来ちゃったのかよ？！」␂【廉太郎】：「真的假的？！你竟然交到女朋友了？！」␂【廉太郎】：「真的假的？！你竟然交到女朋友了？！」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb考えるe考えるm>150.5,1489.5
+voice0 ０８・廉太郎/ren308_009
+␂【Rentarou】：But you've only been in Hoori for a few months!␂【廉太郎】：「穂織に来て、そんなに経ってないのに！」␂【廉太郎】：「你来穗织才几天啊！」␂【廉太郎】：「你來穗織才幾天啊！」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb考える2e寂しい_悲しいm>150.5,1493 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493
+voice0 ０８・廉太郎/ren308_011
+␂【Rentarou】：Dammit, now there's one less potential girlfriend out there for me!␂【廉太郎】：「くそっ、俺の彼女候補がまた一人消えた……！」␂【廉太郎】：「见鬼，我的女友候补又少了一个！」␂【廉太郎】：「可惡，我的女友候補又少了一個！」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:0 Y:2594 X:-77 TIME:500
+execute
+␂Rentarou starts fake-sobbing.␂むせび泣く廉太郎。␂廉太郎啜泣起来。␂廉太郎啜泣起來。
+␂Was he seriously considering Murasame-chan a potential girlfriend candidate this whole time?␂こいつムラサメちゃん、候補に入れてたのかよ。␂这家伙竟然把小雨算进了候补。␂這傢伙竟然把小雨算進了候補。
+␂That's honestly kind of impressive, considering he never even knew what she looked like.␂姿も見えなかったのに、ある意味すごいな。␂他连小雨的样子都没见过啊，某种角度来说他也是挺厉害的。␂他連小雨的樣子都沒見過啊，某種角度來說他也是蠻厲害的。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>-77.5,1248.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:764 TIME:500
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:500
+execute
+bustshot0 change 茉子A/制服>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak308_001
+␂【Mako】：Once Murasame-sama recovers, she'll be able to come to the town revitalization meetings.␂【茉子】：「ムラサメ様が回復したら、町おこしの会議にも人のお姿で出られますよ」␂【茉子】：「等丛雨大人恢复之后，她也能以人类的模样来参加振兴小镇的会议了」␂【茉子】：「等叢雨大人恢復之後，她也能以人類的模樣來參加振興小鎮的會議了」
+bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:300
+voice0 ０１・芳乃/yos308_001
+␂【Yoshino】：You'll be able to see her then.␂【芳乃】：「その時を楽しみにしてください」␂【芳乃】：「好好期待吧」␂【芳乃】：「好好期待吧」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/呆れ顔>149.5,1494 廉太郎A/制服>0,0+廉太郎A/表情/困った>150.5,1489.5 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)>151,1487
+voice0 ０８・廉太郎/ren308_012
+␂【Rentarou】：Aren't you two basically implying I'm not welcome to visit her!?␂【廉太郎】：「二人とも、それって遠まわしに俺には見舞いに来るなって、言ってるんだよね？！」␂【廉太郎】：「你们俩这是在绕着弯子叫我别去探病吧？！」␂【廉太郎】：「你們這是在拐個彎叫我別去探病吧？！」
+␂【Masaomi】：How perceptive of you.␂【将臣】：「お前にしては察しがいいな」␂【将臣】：「这回你倒是听懂了」␂【將臣】：「這回你倒是聽懂了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいbベースe寂しい_悲しいm>154,1494.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb考える2e寂しい_悲しいm>150.5,1493
+voice0 ０８・廉太郎/ren308_013
+␂【Rentarou】：What the hell? When will everyone stop ganging up on me?␂【廉太郎】：「くそっ、このアウェー感はいつまで続くんだよ……？」␂【廉太郎】：「可恶，我到底要被排挤到什么时候啊？」␂【廉太郎】：「可惡，我到底要被排擠到什麼時候啊？」
+␂When you stop being such a playboy.␂お前の女癖の悪さが改善されるまでだ。␂当然要等到你把你对待女孩子的态度改了的时候。␂當然要等到你把你對待女孩子的態度改掉之後。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-27.5,1216.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服腕差分>0,0+小春A/表情/笑顔1>-23,1199.5
+voice0 ０５・小春/koh308_004
+␂【Koharu】：I can't wait to meet her! I'm sure it'll be so much fun!␂【小春】：「楽しみだな～、早く会いたいな～」␂【小春】：「好期待呀，好想快点见到她」␂【小春】：「好期待呀，好想快點見到她」
+␂Unlike her brother, Koharu seems perfectly happy.␂頭を抱えて悩む兄を余所に、妹は明るくそう言って笑った。␂妹妹没理会抱着脑袋发愁的哥哥，开心地笑了起来。␂妹妹沒理會抱頭煩惱的哥哥，開心地笑了起來。
+bgm0 fadeout TIME:3000
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+wait 250 CLICK:True
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 学院_教室授業A TIME:1500 MASK:rule_16
+bgm0 bgm37
+se0 ♪学院チャイム（古風）
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 比奈実A/私服>0,0+比奈実A/表情（追加）/笑顔2b笑顔1e笑顔2m>11,1313.5+比奈実A/髪かぶせ>25,1339.5 Z:0 Y:2347 X:-37 TIME:500
+execute
+bustshot0 change 比奈実A/私服>0,0+比奈実A/表情/笑顔1>14,1317+比奈実A/髪かぶせ>25,1339.5
+voice0 モブ女/hin308_001
+␂【Hinami】：Alright, that's all for today.␂【比奈実】：「では、今日はここまで」␂【比奈实】：「那么今天的课到此为止」␂【比奈實】：「那麼今天的課到此為止」
+bustshot0 比奈実A/私服>0,0+比奈実A/表情（追加）/笑顔2b笑顔1e笑顔2m>11,1313.5+比奈実A/髪かぶせ>25,1339.5 Z:0 Y:2347 X:-37 TIME:300
+bustshot0 change 比奈実A/私服>0,0+比奈実A/表情（追加）/笑顔1b笑顔2e笑顔1m>14,1317+比奈実A/髪かぶせ>25,1339.5
+voice0 モブ女/hin308_002
+␂【Hinami】：Those on cleaning duty, please be sure to lock up.␂【比奈実】：「掃除当番の人は、よろしくお願いしますね」␂【比奈实】：「值日生别忘了打扫」␂【比奈實】：「值日生別忘了打掃」
+.bustshot0 erase TIME:500
+.scene 学院_教室休憩A TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+se0 ★立ち上がる２
+␂I get up the moment the bell rings.␂俺はすぐに席を立つ。␂我立刻站起身来。␂我立刻站起身來。
+␂【Masaomi】：Tomotake-san, Hitachi-san!␂【将臣】：「朝武さん、常陸さん！」␂【将臣】：「朝武，常陆！」␂【將臣】：「朝武，常陸！」
+␂The two of them look up from packing their bags.␂帰り支度を始めている二人の背に、声を投げかける。␂我叫住了正准备收拾东西回家的两人。␂我叫住了正準備收拾東西回家的兩人。
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 茉子A/制服>0,0+茉子A/表情/きょとん>-76,1252+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:584 TIME:500
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情/表情>163.5,1249.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-654 TIME:500
+execute
+␂【Masaomi】：Sorry, but I'm going to have to skip today's meeting.␂【将臣】：「ごめん、今日は俺、町おこしの会議休む」␂【将臣】：「抱歉，今天的会议我要请假」␂【將臣】：「抱歉，今天的會議我要請假」
+␂【Masaomi】：Actually, I probably won't be able to go to any of them until Murasame-chan is better. I'm really sorry!␂【将臣】：「ムラサメちゃんが元気になるまで、悪いけどしばらく出られない。ホントごめん！」␂【将臣】：「在小雨恢复之前我暂时不能出席，真的很抱歉！」␂【將臣】：「在小雨恢復之前我暫時不能出席，真的很抱歉！」
+␂I bring my hands together and bow to the two of them.␂二人に手を合わす。␂我捧着她们的手恳求道。␂我捧著她們的手懇求道。
+.bustshot0 茉子A/制服>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:584 TIME:300
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-654 TIME:300
+execute
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak308_002
+␂【Mako】：It's fine. We knew that would be the case.␂【茉子】：「いえ、それはもうわかってましたから」␂【茉子】：「没事，我们都理解的」␂【茉子】：「沒事，我們能理解的」
+bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-654 TIME:300
+bustshot1 change 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos308_002
+␂【Yoshino】：Don't worry. We'll do as much as we can on our own.␂【芳乃】：「大丈夫です。私達だけでやれるだけやってみますから」␂【芳乃】：「没关系的，我们自己会好好组织会议的」␂【芳乃】：「沒關係的，我們自己會好好主持會議的」
+␂The two of them smile at me.␂二人は笑って快諾してくれた。␂她们俩笑着答应了我。␂她們笑著答應了我。
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_007
+␂【Lena】：You should hurry back, Masaomi.␂【レナ】：「マサオミは、早く帰ってあげてください」␂【蕾娜】：「将臣，你就快点回去照顾她吧」␂【蕾娜】：「將臣，你就快點回去照顧她吧」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 Z:0 Y:2594 X:-77 TIME:500
+execute
+voice0 ０８・廉太郎/ren308_014
+␂【Rentarou】：Yeah, just go.␂【廉太郎】：「いいから、行けよ」␂【廉太郎】：「行了行了，快走吧」␂【廉太郎】：「好了好了，你快走吧」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Lena-san and Rentarou also see me off with a smile.␂レナさんと廉太郎も笑顔で、そう言ってくれた。␂蕾娜和廉太郎也笑着对我说道。␂蕾娜和廉太郎也笑著對我說道。
+␂【Masaomi】：Thanks, guys! I owe you one!␂【将臣】：「恩に着る！　じゃあな！」␂【将臣】：「非常感谢！再见！」␂【將臣】：「非常感謝！再見！」
+se0 →→走る／木床／ブーツ【速い】
+se0 fadeout TIME:3000
+␂I wave goodbye to everyone and then dash out of the classroom.␂俺は４人に大きく手を振り、教室から駆け出した。␂我向他们四人用力挥了挥手，转头就跑出了教室。␂我向他們四人用力揮了揮手，轉頭就跑出了教室。
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5 Z:229.12201 Y:2356 X:782 IZ:229.12201 IY:2356 IX:1082 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len308_008
+␂【Lena】：Wow, Masaomi's going at full speed.␂【レナ】：「わぉっ、マサオミ全力疾走ですね」␂【蕾娜】：「哇噢，将臣在全力狂奔耶」␂【蕾娜】：「哇喔，將臣在全力狂奔耶」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 Z:229.12201 Y:2632 X:-797 IZ:229.12201 IY:2632 IX:-1097 TIME:300
+voice0 ０８・廉太郎/ren308_015
+␂【Rentarou】：Walking would only take him an extra ten minutes.␂【廉太郎】：「歩いて帰っても１０分も違わないだろうに」␂【廉太郎】：「就算正常走回去，也只会晚个十分钟吧」␂【廉太郎】：「就算正常走回去，也只會晚個十分鐘吧」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:500
+execute
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>-79,1241.5+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak308_003
+␂【Mako】：That's just how worried he is about Murasame-sama.␂【茉子】：「それだけ心配してるんですよ、ムラサメ様のこと」␂【茉子】：「这也说明了他有多担心丛雨大人」␂【茉子】：「這也說明了他有多擔心叢雨大人」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+voice0 ０１・芳乃/yos308_003
+␂【Yoshino】：That's right.␂【芳乃】：「そうね」␂【芳乃】：「是啊」␂【芳乃】：「是啊」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/笑顔2>169,1239+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos308_004
+␂【Yoshino】：Hehehe. It's kind of cute.␂【芳乃】：「ふふっ、何だか微笑ましい」␂【芳乃】：「嘻嘻，有种令人欣慰的感觉」␂【芳乃】：「嘻嘻，有種令人欣慰的感覺」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 茉子A/制服>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_009
+␂【Lena】：Yes, it makes me want to fall in love too.␂【レナ】：「はい、わたしも恋したくなりますよ」␂【蕾娜】：「是的，我也想恋爱了」␂【蕾娜】：「是的，我也想戀愛了」
+bustshot1 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>-39,1251+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:-675 TIME:300
+bustshot1 change 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いb照れるe困り笑いm>-37,1251+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak308_004
+␂【Mako】：Tell me about it. I wonder if there are any nice single men out there?␂【茉子】：「ですね、どこかに素敵な殿方はいないでしょうか？」␂【茉子】：「是啊，也不知道在哪里能找到出色的男生呢？」␂【茉子】：「是啊，也不知道在哪裡能找到出色的男生呢？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/笑顔1>156,1485.5 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren308_016
+␂【Rentarou】：You called?␂【廉太郎】：「はいはいはい！」␂【廉太郎】：「这里这里这里！」␂【廉太郎】：「這裡這裡這裡！」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>-38,1255+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:764 TIME:500
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-797 TIME:500
+execute
+@SetSpeakerThumbnail 300,False,茉子B/制服>0:0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>-38:1255+茉子B/髪かぶせ>-49:1265.5
+voice0 ０２・茉子/mak308_005
+␂【Mako】：I wonder if there are any nice single men out there?␂【茉子】：「……どこかに素敵な殿方はいないでしょうか？」␂【茉子】：「……在哪里能找到出色的男生呢？」␂【茉子】：「……在哪裡能找到出色的男生呢？」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/感嘆>151.5,1488 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)2>153,1487
+voice0 ０８・廉太郎/ren308_017
+␂【Rentarou】：Hey, don't just ignore me, Hitachi-san!␂【廉太郎】：「ちょっ、スルーはやめてよ、常陸さん！」␂【廉太郎】：「喂，别无视我啊，常陆！」␂【廉太郎】：「喂，別無視我啊，常陸！」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+execute
+bgm0 fadeout TIME:5000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+streamse0 →→走る／道／靴（男） TIME:1000
+scene 街_通学路A TIME:1000 MASK:rule_3
+␂【Masaomi】：Haah, haah, haah!␂【将臣】：「はぁ、はぁ、はぁ」␂【将臣】：「呼，呼，呼」␂【將臣】：「呼，呼，呼」
+␂I sprint out of the school gates and run down the path home as fast as possible.␂俺は校門を全速で駆け抜けると、そのまま通学路を駆けていく。␂我全速冲出校门，跑上了回去的路。␂我全速衝出校門，在回家的路上奔跑著。
+␂My brain keeps yelling at me to speed up.␂早く、早くと気が焦る。␂我急急忙忙的，非常焦急。␂我急急忙忙的，非常焦急。
+␂I want to hurry up and see Murasame-chan.␂早く、ムラサメちゃんに会いたい。␂好想快点见到小雨。␂好想快點見到小雨。
+␂Of course, I know me being there won't make her pneumonia go away any faster.␂俺が居たからと言って、病状が早く改善するわけではないけれど。␂虽说就算有我陪着，她的病情也不会更快好转。␂雖說就算有我陪著，她的病情也不會更快好轉。
+␂【Masaomi】：Ah.␂【将臣】：「あ」␂【将臣】：「啊」␂【將臣】：「啊」
+streamse0 fadeout TIME:100
+␂I come to a halt.␂途中で足を止める。␂半路上我停下了脚步。␂半路上我停下了腳步。
+␂I may not be able to cure her any faster, but―␂俺には病気は治せないけど――␂虽然我治不好病……␂雖然我治不好病……
+␂【Masaomi】：Change of plans!␂【将臣】：「目的地変更！」␂【将臣】：「改变目的地！」␂【將臣】：「改變目的地！」
+␂I do a one-eighty.␂くるりと身体を反転させる。␂我立刻转身。␂我立刻轉身。
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 街_目抜き通りモブA TIME:1000 MASK:rule_3
+streamse0 →→走る／道／靴（男） TIME:0
+␂And then I start running again.␂そして、再び全力で道を急ぐ。␂接着再度全力奔跑起来。␂接著再度全力奔跑起來。
+streamse0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 街_お店モブA TIME:1000 MASK:rule_3
+wait 1000 CLICK:True
+scene 街_甘味処A TIME:2000
+bgm0 bgm11
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 IZ:229.12201 IY:2391 IX:-334 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok308_001
+␂【Roka】：Welco―Ma-bou!␂【芦花】：「いらっしゃいま――、まー坊」␂【芦花】：「欢迎光临，阿将」␂【蘆花】：「歡迎光臨，阿將」
+␂【Masaomi】：Haah, haah! H-Hey...␂【将臣】：「はぁ、はぁ、こ、こんちは……」␂【将臣】：「呼、呼，你、你好……」␂【將臣】：「呼、呼，你、你好……」
+␂I greet Roka-nee in between wheezes.␂息を切らしながら、芦花姉に挨拶をする。␂我喘着气跟芦花姐打了个招呼。␂我喘著氣跟蘆花姊打了個招呼。
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/驚き>32,1376.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/困り笑いbベースe困り笑いm>32,1373+芦花B/髪かぶせ>39.5,1383 芦花B/甘味処服>0,0+芦花B/表情（追加）/困り笑いb困り笑いeベースm>32,1379.5+芦花B/髪かぶせ>39.5,1383
+voice0 ０６・芦花/rok308_002
+␂【Roka】：You're drenched in sweat. Here, let me wipe you off.␂【芦花】：「すっごい汗だよ、ほら、拭かないと」␂【芦花】：「你出了好多汗啊，来，快擦擦」␂【蘆花】：「你流了好多汗啊，來，快擦擦」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/困り笑いb困り笑いeベースm>32,1379.5+芦花B/髪かぶせ>39.5,1383 Z:0 Y:2399 X:-34 TIME:500
+execute
+␂Roka-nee pulls out a handkerchief and wipes my forehead.␂ハンカチを取り出して芦花姉が、俺の額を拭いてくれる。␂芦花姐拿出手帕，给我擦了擦汗。␂蘆花姊拿出手帕，幫我擦了擦汗。
+␂It smells like soap.␂石鹸の匂いがした。␂有股肥皂的味道。␂有股肥皂的香味。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/驚きbベースe真面目m>33,1381.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-34 TIME:500
+execute
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok308_003
+␂【Roka】：So, what do you need?␂【芦花】：「で、どうしたの？」␂【芦花】：「所以，你有什么事？」␂【蘆花】：「所以，你有什麼事？」
+␂【Masaomi】：Can I get a parfait, on the double?␂【将臣】：「緊急オーダーで、パフェをひとつほしい」␂【将臣】：「急单，给我来个芭菲」␂【將臣】：「急單，我要點個芭菲」
+␂【Masaomi】：To go.␂【将臣】：「お持ち帰りで」␂【将臣】：「要打包」␂【將臣】：「要外帶」
+␂【Masaomi】：Oh, I'll probably be dropping by every day for a while.␂【将臣】：「あ、これからしばらくは毎日買いに来るから」␂【将臣】：「啊，之后的一段时间我每天都会来买的」␂【將臣】：「啊，之後這幾天我都會過來買」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>59.5,1382.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok308_004
+␂【Roka】：I-I see.␂【芦花】：「そ、そうなんだ」␂【芦花】：「是、是吗」␂【蘆花】：「是、是嗎」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok308_005
+␂【Roka】：Alright, I'll get it out ASAP. In the meantime, take a seat and rest.␂【芦花】：「わかった、すぐ用意するから。まー坊はそこで座って休んでて」␂【芦花】：「好的，我这就去做，你坐着休息休息」␂【蘆花】：「好的，我現在就去做，你坐著休息休息」
+bustshot0 erase X:<@300 TIME:300
+␂Blinking in surprise, Roka-nee nevertheless heads back to the kitchen.␂目をぱちくりさせながら、芦花姉はすぐ奥に引っ込んだ。␂芦花姐眨了眨眼，但她还是立刻跑进里面去了。␂蘆花姊眨了眨眼，但她還是立刻進去後場裡了。
+␂【Masaomi】：Pheewww...␂【将臣】：「ふ～～っ～～……」␂【将臣】：「呼……」␂【將臣】：「呼……」
+␂I sit down and let out a deep breath.␂俺は椅子に腰掛けて、ようやく呼吸を整える。␂我坐在椅子上，终于理顺了呼吸。␂我坐在椅子上，終於調整好呼吸了。
+␂Now then.␂さて。␂好了。␂好了。
+␂Hopefully my girlfriend likes the gift.␂俺の彼女が喜んでくれればいいけど。␂希望她能开心吧。␂希望她能開心吧。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_自室A TIME:1000 MASK:rule_3
+bgm0 bgm05
+␂【Masaomi】：I'm home, Murasame-chan.␂【将臣】：「ムラサメちゃん、ただいま」␂【将臣】：「小雨，我回来了」␂【將臣】：「小雨，我回來了」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1088.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_001
+␂【Murasame】：Oh, Master.␂【ムラサメ】：「おお、ご主人」␂【丛雨】：「噢，主人」␂【叢雨】：「喔，主人」
+␂Murasame-chan looks up from the magazine she's reading.␂布団の上に座って雑誌を読んでいたムラサメちゃんが顔をあげる。␂小雨正坐在被子上看杂志，她抬起头来。␂小雨正坐在被子上看雜誌，她抬起頭來。
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情/驚き>-1.5,1097.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_002
+␂【Murasame】：You came back quite quickly. What happened to the town revitalization meeting?␂【ムラサメ】：「ヤケに早いな、町おこし会議はどうしたのだ？」␂【丛雨】：「怎么这么早？振兴小镇会议呢？」␂【叢雨】：「怎麼這麼早？振興小鎮會議呢？」
+␂【Masaomi】：I'm taking a break from the committee for a bit.␂【将臣】：「それはしばらく休むよ」␂【将臣】：「那个我暂时请假了」␂【將臣】：「那個我暫時請假了」
+␂I sit down next to Murasame-chan.␂俺はムラサメちゃんの横に腰掛けながら、言った。␂我在小雨身边坐下后说道。␂我在小雨身邊坐下後說道。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/真剣>-22,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:126.82799 Y:2134 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_003
+␂【Murasame】：Hm? Are you sure that's wise?␂【ムラサメ】：「む、いいのか、ご主人」␂【丛雨】：「唔，真的可以吗，主人」␂【叢雨】：「唔，真的可以嗎，主人」
+␂【Masaomi】：It's fine.␂【将臣】：「いいよ」␂【将臣】：「没事的」␂【將臣】：「沒事的」
+␂【Masaomi】：Even if I went, I'd be too worried about you to come up with any good ideas.␂【将臣】：「どうせ、ムラサメちゃんが回復するまでは心配で町おこしどころじゃない」␂【将臣】：「反正在你痊愈之前，我也只会一直担心，根本顾不上振兴小镇的事」␂【將臣】：「反正在你痊癒之前，我也只會一直擔心，根本顧不了振興小鎮的事」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1099+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:126.82799 Y:2134 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_004
+␂【Murasame】：Oh...␂【ムラサメ】：「……っ！？」␂【丛雨】：「……！？」␂【叢雨】：「……！？」
+␂Murasame-chan's face reddens.␂ムラサメちゃんの顔が目に見えて、赤くなっていく。␂小雨的脸以肉眼可见的速度变红了。␂小雨的臉以肉眼可見的速度變紅了。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1099+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:500
+execute
+␂【Masaomi】：Hey, do you have a fever?␂【将臣】：「ちょっとムラサメちゃん、熱出てない？」␂【将臣】：「我说小雨，你是不是发烧了？」␂【將臣】：「我說小雨，你是不是發燒了？」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_005
+␂【Murasame】：Hawah!␂【ムラサメ】：「――はうっ？！」␂【丛雨】：「……哇？！」␂【叢雨】：「……哇？！」
+␂I place my hand on her forehead.␂俺は手のひらを、彼女の額にぴたっとくっつける。␂我将手掌搭在她额头上。␂我將手掌放在她額頭上。
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情/恥ずかしい>-4,1094.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_006
+␂【Murasame】：Awawawaah...␂【ムラサメ】：「あ、あうあうあう……」␂【丛雨】：「啊，啊呜啊呜啊呜……」␂【叢雨】：「啊，啊嗚啊嗚啊嗚……」
+␂Murasame-chan's shoulders tremble.␂ぴくんぴくんとムラサメちゃんが肩を揺らす。␂小雨的肩膀耸动着。␂小雨的肩膀聳動著。
+␂【Masaomi】：Sorry, stay still for a sec.␂【将臣】：「ごめん、ちょっと今は動かないで」␂【将臣】：「抱歉，你暂时别乱动」␂【將臣】：「抱歉，你暫時別亂動」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_007
+␂【Murasame】：M-Master, I-I'm fine!␂【ムラサメ】：「ご、ご主人、だ、大丈夫じゃ……！」␂【丛雨】：「主、主人，没、没事的！」␂【叢雨】：「主、主人，沒、沒事的！」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/焦る>-23.5,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/緊張>-21,1090+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_008
+␂【Murasame】：I do not have a fever! I'm perfectly fine!␂【ムラサメ】：「熱はない！　吾輩は全然平気なのだ！」␂【丛雨】：「没发烧！本座一点事都没有！」␂【叢雨】：「沒發燒！本座一點事都沒有！」
+␂【Masaomi】：But your forehead's hot.␂【将臣】：「でも、ちょっと熱くない？」␂【将臣】：「可是，额头好像有点热吧？」␂【將臣】：「可是，額頭好像有點熱吧？」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/緊張>-21,1090+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_009
+␂【Murasame】：That is because of you!␂【ムラサメ】：「それはご主人のせいであろう！」␂【丛雨】：「那还不是怪你！」␂【叢雨】：「那還不是怪你！」
+␂Huh?␂えー？␂哎？␂咦？
+␂What's she getting mad at me for? I'm just worried about her.␂何で心配してるのに、キレられるんだよ。␂我在担心她呢，她怎么就生气了？␂我還擔心她呢，她怎麼就生氣了？
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/怒りb困ったe困ったm>-29,1092.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_010
+␂【Murasame】：At any rate, I have no fever.␂【ムラサメ】：「とにかく熱はない」␂【丛雨】：「总之本座没发烧」␂【叢雨】：「總之本座沒發燒」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_011
+␂【Murasame】：So stop worrying, Master.␂【ムラサメ】：「案ずるでない、ご主人」␂【丛雨】：「别担心，主人」␂【叢雨】：「別擔心，主人」
+␂【Masaomi】：If you say so.␂【将臣】：「ならいいけど」␂【将臣】：「那就好」␂【將臣】：「那就好」
+␂I take my hand off her forehead.␂ムラサメちゃんに言われて、手をどかせる。␂听小雨这么说，我才挪开手。␂聽小雨這麼說，我才挪開手。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5 Z:126.82799 Y:2134 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_012
+␂【Murasame】：<size=72%>Good grief, Master...<size=100%>␂【ムラサメ】：<size=72%>「まったく、吾輩のご主人は……」<size=100%>␂【丛雨】：「本座的主人还真是的……」␂【叢雨】：「本座的主人還真是的……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/真剣b寂しいe考えるm>-28,1096+ムラサメA/髪かぶせ>-27.5,1104.5 Z:126.82799 Y:2134 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_013
+␂【Murasame】：<size=72%>You have no understanding of a maiden's heart.<size=100%>␂【ムラサメ】：<size=72%>「乙女心というものが、わかっておらん……」<size=100%>␂【丛雨】：「根本就不懂少女心……」␂【叢雨】：「根本就不懂少女心……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:126.82799 Y:2134 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_014
+␂【Murasame】：<size=72%>You should know how I feel by now!<size=100%>␂【ムラサメ】：<size=72%>「吾輩の気持ちは知っておろうに……！」<size=100%>␂【丛雨】：「明明知道本座的心意！」␂【叢雨】：「明明知道本座的心意！」
+␂Murasame-chan mutters something too softly for me to hear.␂ぶつぶつと何かつぶやく。␂小雨嘀嘀咕咕的，不知道在说什么。␂小雨嘀嘀咕咕的，不知道在說什麼。
+␂Well, in any case, it looks like she's in a bad mood.␂何でご機嫌ナナメなのか。␂为什么突然就心情不好了啊。␂為什麼突然間心情就不好了。
+␂Man, I don't understand girls.␂女の子って難しいな。␂女孩子真难懂。␂女孩子真難懂。
+␂Oh yeah.␂あ、そうだ。␂啊，对了。␂啊，對了。
+␂【Masaomi】：Here you go, Murasame-chan.␂【将臣】：「ムラサメちゃん、はい、これ」␂【将臣】：「小雨，来，这个」␂【將臣】：「小雨，來，這個」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:126.82799 Y:2134 X:2 TIME:300
+␂I hand her the parfait I bought from Roka-nee.␂俺は芦花姉のところで買ってきたものを、差し出した。␂我将从芦花姐那里买来的东西递给她。␂我將從蘆花姊那裡買來的東西遞給她。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1088.5+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情/笑顔2>-5,1080+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_015
+␂【Murasame】：Oooh! You didn't...␂【ムラサメ】：「おおっ！　もしかして、それは……！」␂【丛雨】：「噢！这难道是……」␂【叢雨】：「喔！這難道是……」
+␂Murasame-chan's eyes sparkle with excitement.␂ムラサメちゃんの瞳が突然キラキラと輝く。␂小雨的眼睛突然闪闪发光。␂小雨的眼睛突然閃閃發光。
+␂【Masaomi】：If you're not feeling sick, you can have it.␂【将臣】：「気分がいいなら、食べて」␂【将臣】：「如果没有不舒服的话，那就吃吧」␂【將臣】：「如果沒有不舒服的話，那就吃吧」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/笑顔1>-32.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_016
+␂【Murasame】：I feel perfect! If I didn't before, I definitely do now!␂【ムラサメ】：「気分はサイコーだ！　今、サイコーになったぞ、ご主人！」␂【丛雨】：「舒服极了！现在本座舒服极了，主人！」␂【叢雨】：「舒服極了！現在本座舒服極了，主人！」
+␂【Masaomi】：That's good. Alright, here.␂【将臣】：「良かった。じゃあ、はい」␂【将臣】：「那就好，来，吃吧」␂【將臣】：「那就好，來，吃吧」
+␂I hand the parfait to Murasame-chan.␂俺はムラサメちゃんにパフェを手渡した。␂我将芭菲交给小雨。␂我將芭菲交給小雨。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/えへへ>-26.5,1087.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_017
+␂【Murasame】：Thank you, Master!␂【ムラサメ】：「いただくぞ、ご主人！」␂【丛雨】：「本座不客气了，主人！」␂【叢雨】：「本座不客氣了，主人！」
+␂【Masaomi】：Your welcome.␂【将臣】：「どうぞどうぞ」␂【将臣】：「吃吧吃吧」␂【將臣】：「吃吧吃吧」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_018
+␂【Murasame】：Omnomnom...␂【ムラサメ】：「パクパク、はぐっ、もぐもぐっ」␂【丛雨】：「（狼吞虎咽）」␂【叢雨】：「（狼吞虎嚥）」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_019
+␂【Murasame】：*gulp*!␂【ムラサメ】：「――っくん」␂【丛雨】：「……咕嘟」␂【叢雨】：「……咕嘟」
+␂【Masaomi】：Is it good?␂【将臣】：「美味しい？」␂【将臣】：「好吃吗？」␂【將臣】：「好吃嗎？」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情/笑顔2>-5,1080+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_020
+␂【Murasame】：It is! There is nothing more delicious in this world than a parfait, Master!␂【ムラサメ】：「うむ、やっぱりぱふぇはサイコーに美味じゃな、ご主人！」␂【丛雨】：「嗯，芭菲的味道真是太棒了，主人！」␂【叢雨】：「嗯，芭菲的味道真是太棒了，主人！」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_021
+␂【Murasame】：Omnomnom... Mmm!␂【ムラサメ】：「パクパク、はぐっ、もぐもぐっ」␂【丛雨】：「（狼吞虎咽）」␂【叢雨】：「（狼吞虎嚥）」
+␂Murasame-chan gobbles down the parfait, getting whipped cream on her cheek in the process.␂頬にクリームをつけたまま、夢中でパフェを頬張るムラサメちゃん。␂小雨不管脸上沾着的奶油，依旧埋头吃着芭菲。␂小雨不管臉上沾著奶油，依舊埋頭吃著百匯。
+␂Even the way she eats is cute.␂可愛い。␂真可爱。␂真可愛。
+␂I reflexively pat her on the head.␂俺はつい彼女の頭を撫でてしまう。␂我不由自主地就抚摸起她的脑袋。␂我不由自主地就撫摸起她的腦袋。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_022
+␂【Murasame】：Hm? Why are you patting my head, Master?␂【ムラサメ】：「……ん？　どうしていきなり吾輩の頭を撫でるのだ、ご主人」␂【丛雨】：「……嗯？怎么突然抚摸本座的头，主人？」␂【叢雨】：「……嗯？怎麼突然撫摸本座的頭，主人？」
+␂【Masaomi】：'Cause you're cute.␂【将臣】：「ムラサメちゃんが、可愛いからだけど」␂【将臣】：「是因为你太可爱了」␂【將臣】：「是因為你太可愛了」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/焦る2>-24,1086.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_023
+␂【Murasame】：Huh!?␂【ムラサメ】：「――っ？！」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/緊張>-21,1090+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情/拗ねる>-1,1089.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/怒り叫びb悲しいe真剣m>-1,1096.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_024
+␂【Murasame】：Gah... Must you always surprise me like this, Master?␂【ムラサメ】：「……くっ、また不意打ちか、ご主人……」␂【丛雨】：「……哼，又搞突然袭击啊，主人……」␂【叢雨】：「……哼，又突然襲擊啊，主人……」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/拗ねるb怒り叫びeジト目m>0.5,1091+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/怒り叫びb真剣e驚きm>-1,1048.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_025
+␂【Murasame】：Are you doing this on purpose!?␂【ムラサメ】：「もしかして、わざとなのか？！」␂【丛雨】：「莫非你是故意的？！」␂【叢雨】：「難不成你是故意的？！」
+␂Murasame-chan glares at me, her cheeks bright red.␂朱色の頬を膨らませて、ムラサメちゃんが俺を睨む。␂小雨鼓着红红的脸瞪着我。␂小雨鼓著紅紅的臉瞪著我。
+␂【Masaomi】：Huh? Doing what on purpose?␂【将臣】：「え？　何が？」␂【将臣】：「哎？什么？」␂【將臣】：「咦？什麼？」
+␂I grab a tissue and dab at the cream on Murasame-chan's cheeks.␂俺はティッシュでムラサメちゃんの頬を拭いてやりつつ、尋ね返した。␂我一边用纸巾给小雨擦脸，一边问道。␂我一邊用衛生紙幫小雨擦臉，一邊問道。
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change _27,noret,500_27,500
+voice0 ０３・ムラサメ/mur308_026
+␂【Murasame】：Haah...␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/寂しい>-29,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_027
+␂【Murasame】：It would appear not.␂【ムラサメ】：「……やはり、天然か」␂【丛雨】：「……看来你只是单纯的傻」␂【叢雨】：「……看來你只是太單純而已」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1099+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_028
+␂【Murasame】：No matter. You are fine the way you are, Master.␂【ムラサメ】：「もう良い。ご主人はそのままで良い」␂【丛雨】：「算了，主人就保持这样吧」␂【叢雨】：「算了，主人就保持這樣吧」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_029
+␂【Murasame】：I give up. I suppose I shall simply have to accept this is what your personality is.␂【ムラサメ】：「吾輩はもう諦める。そのままのご主人を受け入れるしかない」␂【丛雨】：「本座放弃了，也只能接受这样的主人了」␂【叢雨】：「本座放棄了，也只能接受這樣的主人了」
+␂【Masaomi】：Are you insulting me?␂【将臣】：「何か引っかかる言い方だなぁ」␂【将臣】：「你这说法让我很在意啊」␂【將臣】：「你這說法讓我很在意啊」
+␂I honestly can't tell.␂さっぱりわからない。␂完全搞不懂。␂完全搞不懂。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1107.5+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-5.5,1102+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_030
+␂【Murasame】：That aside, eating has made me sleepy.␂【ムラサメ】：「それより、物を食べたせいか少し眠くなった」␂【丛雨】：「话说，本座吃完之后好像有些困了」␂【叢雨】：「話說，本座吃完之後好像有些睏了」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_031
+␂【Murasame】：May I rest for a while?␂【ムラサメ】：「横になって良いか？」␂【丛雨】：「本座可以躺下吗？」␂【叢雨】：「本座可以躺下嗎？」
+␂【Masaomi】：Yeah, I'll go and chill in the living room.␂【将臣】：「うん、じゃあ俺はリビングにいる」␂【将臣】：「嗯，那我去客厅待着」␂【將臣】：「嗯，那我去起居室待著」
+␂【Masaomi】：If you need anything, just call.␂【将臣】：「何かあったら、呼んで」␂【将臣】：「有什么事的话，就叫我吧」␂【將臣】：「有什麼事的話，就叫我吧」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_032
+␂【Murasame】：I will.␂【ムラサメ】：「わかった」␂【丛雨】：「好的」␂【叢雨】：「好的」
+␂【Masaomi】：Sleep well, Murasame-chan.␂【将臣】：「ゆっくり休んで、ムラサメちゃん」␂【将臣】：「好好休息吧，小雨」␂【將臣】：「好好休息吧，小雨」
+bgm0 fadeout TIME:5000
+se0 ▽ドア開ける／客間
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I get up and leave the room.␂俺は立ち上がると、部屋を出た。␂我站起身来走出房间。␂我站起身來走出房間。
+se0 ▽ドア閉める／客間
+wait 1000 CLICK:True
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+bgm0 bgm53
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_033
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/寂しい>-29,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_034
+␂【Murasame】：He left...␂【ムラサメ】：「……行ったか」␂【丛雨】：「……走掉了啊」␂【叢雨】：「……走掉了啊」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change _27,noret,500_27,500
+voice0 ０３・ムラサメ/mur308_035
+␂【Murasame】：Haah...␂【ムラサメ】：「はぁ～～っ……」␂【丛雨】：「呼……」␂【叢雨】：「呼……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_036
+␂【Murasame】：Nnn... How can he say such embarrassing things so casually?␂【ムラサメ】：「ううっ、まったくご主人はさらっとああいうことを言う……」␂【丛雨】：「呜呜，主人老是若无其事地说出那种话……」␂【叢雨】：「嗚嗚，主人老是若無其事地說出那種話……」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_037
+␂【Murasame】：Now my heart's pounding and I cannot calm down.␂【ムラサメ】：「さっきから胸がどきどきして、止まらんではないか……」␂【丛雨】：「害得本座从刚才到现在心里一直在小鹿乱撞……」␂【叢雨】：「害得本座從剛才到現在心裡一直在小鹿亂撞……」
+bustshot0 ムラサメA/寝間着腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着腕差分>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_038
+␂【Murasame】：Is it because I returned to being human that I can hear my heartbeat that much more clearly?␂【ムラサメ】：「人の身体に戻ったせいか、前よりはっきりと鼓動がわかる……」␂【丛雨】：「回归人身之后，心跳比之前更明显了……」␂【叢雨】：「回歸人身之後，心跳比之前更明顯了……」
+bustshot0 ムラサメA/寝間着腕差分>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:2116 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_039
+␂【Murasame】：Nnn...␂【ムラサメ】：「ううっ……」␂【丛雨】：「呜呜……」␂【叢雨】：「嗚嗚……」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_040
+␂【Murasame】：Pneumonia is not nearly as bad as lovesickness.␂【ムラサメ】：「肺炎より、恋わずらいの方がよっぽど重症だ……」␂【丛雨】：「相比肺炎，恋爱真是个更加沉重的疾病啊……」␂【叢雨】：「相比肺炎，戀愛真是個更加沉重的疾病啊……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_041
+␂【Murasame】：What am I meant to do with these feelings, Master?␂【ムラサメ】：「どうしてくれるのじゃ、ご主人……」␂【丛雨】：「你这叫本座怎么办啊，主人……」␂【叢雨】：「你這叫本座怎麼辦啊，主人……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_042
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_043
+␂【Murasame】：This is your fault...␂【ムラサメ】：「責任を取れ、ご主人……」␂【丛雨】：「你得好好负责，主人……」␂【叢雨】：「你得好好負責，主人……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチムラサメ1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチムラサメ2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/3/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+chapter63mur:
+@SetChapterName 6-3
+scene 画面_黒 TIME:0
+scene 学院_教室休憩A TIME:1000 MASK:rule_3
+bgm0 bgm37
+se0 ★立ち上がる２
+␂【Masaomi】：Alright, see you tomorrow, everyone!␂【将臣】：「じゃあ、皆また明日！」␂【将臣】：「那各位明天见！」␂【將臣】：「那各位明天見！」
+␂It's been three days since Murasame-chan has returned to being human.␂ムラサメちゃんが、人に戻って３日後。␂小雨恢复人身已经过去了三天。␂小雨恢復人身已經經過了三天。
+se0 →→走る／木床／靴♂【速い】
+se0 fadeout TIME:3000
+␂As always, I run out of the classroom the moment school ends.␂今日も俺は、放課後になるとすぐ教室を駆け出す。␂今天我依然在放学后立刻冲出了教室。␂今天我依然在放學後立刻衝出了教室。
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/困った2>157,1498 Z:229.12201 Y:2632 X:-77 IZ:229.12201 IY:2632 IX:-377 TIME:300
+voice0 ０８・廉太郎/ren308_018
+␂【Rentarou】：Dude didn't even wait for a reply.␂【廉太郎】：「……こっちが挨拶するヒマもなしかよ」␂【廉太郎】：「……我连个招呼都没来得及跟他打」␂【廉太郎】：「……我連個招呼都沒來得及跟他打」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/しょんぼり>-100,1293+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_010
+␂【Lena】：Masaomi's always in such a hurry.␂【レナ】：「マサオミ、今日も忙しそうですね」␂【蕾娜】：「将臣今天似乎也很忙啊」␂【蕾娜】：「將臣今天似乎也很忙啊」
+bustshot0 レナA/制服>0,0+レナA/表情/恥ずかしい>-97.5,1295+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/悲しいb困ったe悲しいm>-81,1278.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/困り笑いb通常2e訝しむm>-82,1289+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len308_011
+␂【Lena】：Is Murasame-chan's disease that serious?␂【レナ】：「ムラサメちゃんの看病、そんなに大変なのですか？」␂【蕾娜】：「照顾小雨有那么累人吗？」␂【蕾娜】：「照顧小雨有那麼辛苦嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>-77.5,1248.5+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:500
+execute
+bustshot0 change 茉子A/制服>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak308_006
+␂【Mako】：Not really, no.␂【茉子】：「いえ、特には」␂【茉子】：「不，并不累」␂【茉子】：「不，並沒有」
+bustshot0 茉子B/制服>0,0+茉子B/表情（追加）/笑顔2bベースe困り笑いm>-46,1252+茉子B/髪かぶせ>-49,1265.5 Z:0 Y:2386 X:44 TIME:300
+bustshot0 change 茉子B/制服>0,0+茉子B/表情（追加）/笑顔2b考えるe微笑みm>-48.5,1254+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak308_007
+␂【Mako】：In fact, she's almost made a full recovery.␂【茉子】：「もうほとんど健康と言っても良いほど、快方に向かっています」␂【茉子】：「她恢复得很好，差不多该痊愈了，甚至可以说身体已经很健康了」␂【茉子】：「她恢復得很良好，差不多該痊癒了，甚至可以說身體已經很健康了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:500
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>-75.5,1244.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:764 TIME:500
+execute
+bustshot1 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb考える2e困ったm>167,1245.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos308_005
+␂【Yoshino】：Yes. If anything, Arichi-san is too much of a worrywart.␂【芳乃】：「はい、有地さんが思ってたより心配症というか」␂【芳乃】：「是的，有地有些担心过头了」␂【芳乃】：「是的，是有地自己擔心過頭了」
+bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>-75,1247.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:764 TIME:300
+voice0 ０２・茉子/mak308_008
+␂【Mako】：He just cares about Murasame-sama.␂【茉子】：「甲斐甲斐しいというか」␂【茉子】：「也可以说是太勤快了」␂【茉子】：「也可以說是太勤快了」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-98,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/考える>-105,1298.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_012
+␂【Lena】：I never knew Masaomi was so devoted.␂【レナ】：「マサオミ、そんなに尽くすタイプの男性でしたか」␂【蕾娜】：「将臣是那么尽心尽力的男生啊」␂【蕾娜】：「將臣是那麼盡心盡力的男生啊」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/照れる1b笑顔e通常2m>-85.5,1295.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+voice0 ０４・レナ/len308_013
+␂【Lena】：I'm kinda of jealous of Murasame-chan.␂【レナ】：「ムラサメちゃんが、ちょっとうらやましいです」␂【蕾娜】：「突然有点羡慕小雨」␂【蕾娜】：「突然有點羨慕小雨」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-98,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 Z:229.12201 Y:2632 X:-797 IZ:229.12201 IY:2632 IX:-1097 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5
+voice0 ０８・廉太郎/ren308_019
+␂【Rentarou】：Just so you know, Lena-chan, I'm a devoted guy too. What do you say to a date?␂【廉太郎】：「レナちゃん、こう見えても俺も尽くす男だよ！　どう？」␂【廉太郎】：「蕾娜，别看我这样，我也是会尽心尽力的！怎么样？」␂【廉太郎】：「蕾娜，別看我這樣，我也是會盡心盡力的！怎麼樣？」
+bustshot0 レナA/制服>0,0+レナA/表情/考える>-105,1298.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len308_014
+␂【Lena】：Hmm... Thanks, but I'll pass!␂【レナ】：「う～ん、遠慮しときますです」␂【蕾娜】：「唔，算了吧」␂【蕾娜】：「唔，算了吧」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)>151,1487 Z:0 Y:2594 X:-77 TIME:500
+execute
+voice0 ０８・廉太郎/ren308_020
+␂【Rentarou】：Why!?␂【廉太郎】：「何で？！」␂【廉太郎】：「为什么？」␂【廉太郎】：「為什麼？」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5 Z:229.12201 Y:2350 X:762 TIME:500
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 Z:229.12201 Y:2632 X:-797 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/はぁbはぁe追加口>-24,1200.5
+voice0 ０５・小春/koh308_005
+␂【Koharu】：Because it's obvious what you're really after, Ren-nii.␂【小春】：「廉兄の場合、計算してるからだよ」␂【小春】：「因为廉哥尽心尽力是出于不可告人的目的」␂【小春】：「因為廉哥盡心盡力是出於不可告人的目的」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/喧嘩2>150.5,1487 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/感嘆>151.5,1488 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5
+voice0 ０８・廉太郎/ren308_021
+␂【Rentarou】：Shut up! When did you even get here!?␂【廉太郎】：「五月蠅い！　ていうかお前いつから居たんだよ？！」␂【廉太郎】：「闭嘴！不对，你什么时候来的？！」␂【廉太郎】：「閉嘴！不對，你什麼時候來的？！」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+execute
+bgm0 fadeout TIME:3000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_自室A TIME:1000 MASK:rule_3
+bgm0 bgm05
+␂【Masaomi】：I'm back, Murasame-chan!␂【将臣】：「ムラサメちゃん、ただいま！」␂【将臣】：「小雨，我回来了！」␂【將臣】：「小雨，我回來了！」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:2116 X:2 IZ:229.12201 IY:2116 IX:302 TIME:300
+voice0 ０３・ムラサメ/mur308_044
+␂【Murasame】：Welcome home, Master.␂【ムラサメ】：「ご主人、お帰り」␂【丛雨】：「主人，欢迎回来」␂【叢雨】：「主人，歡迎回來」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_045
+␂【Murasame】：You're rather early today as well.␂【ムラサメ】：「というか、今日も早いな」␂【丛雨】：「你今天回来得也好早啊」␂【叢雨】：「你今天回來得也好早啊」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_046
+␂【Murasame】：Is it just me, or have you been reaching home a little earlier every day?␂【ムラサメ】：「日増しに早くなるではないか」␂【丛雨】：「感觉一天比一天早啊」␂【叢雨】：「感覺一天比一天早啊」
+␂【Masaomi】：Yeah, I'm getting more used to running home.␂【将臣】：「慣れてきたからじゃないかな、はい」␂【将臣】：「应该是因为习惯了吧，来」␂【將臣】：「應該是因為習慣了吧，來」
+␂I give Murasame-chan her dessert.␂俺はいつものお土産をムラサメちゃんに差し出す。␂我拿出每日的见面礼送给小雨。␂我拿出每日的見面禮送給小雨。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/笑顔1>-32.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_047
+␂【Murasame】：Ooh! It's matcha pudding today!␂【ムラサメ】：「おお、今日は抹茶ぷりんではないか！」␂【丛雨】：「噢，今天是抹茶布丁啊！」␂【叢雨】：「噢，今天是抹茶布丁啊！」
+␂Her smile's so radiant.␂ムラサメちゃん、超いい笑顔。␂小雨笑得特别灿烂。␂小雨笑得格外燦爛。
+␂It's blinding.␂キラキラである。␂她的笑脸在闪闪发光。␂她的笑臉在閃閃發光。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+scene 画面_黒 TIME:1500 MASK:rule_16
+@SetLight eca48bff,-20,264
+scene 朝武_自室B TIME:1500 MASK:rule_16
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:500
+execute
+␂【Masaomi】：So yeah, you get free toast and eggs if you order coffee before 10 a.m.␂【将臣】：「だから、朝１０時までにコーヒーを頼むとトーストとゆで卵がついてくるんだよ」␂【将臣】：「所以只要在早上１０点之前点一杯咖啡，就会送吐司面包和煮蛋」␂【將臣】：「所以只要在早上１０點之前點一杯咖啡，就會送吐司麵包和水煮蛋」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_048
+␂【Murasame】：Oho... Big city teahouses offer some interesting services.␂【ムラサメ】：「ほう、都会の茶店では、そんなさーびすがあるのか」␂【丛雨】：「哦？城里的咖啡厅还有这种服务啊」␂【叢雨】：「哦？城裡的咖啡廳還有這種服務啊」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_049
+␂【Murasame】：I would like to visit one someday.␂【ムラサメ】：「いつかは行ってみたいものだな」␂【丛雨】：「好想找机会去一次看看」␂【叢雨】：「好想找機會去一次看看」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂We make small talk for a while.␂ムラサメちゃんと雑談をしまくる。␂我跟小雨天南地北一阵聊。␂我跟小雨天南地北隨便聊著。
+␂I tell Murasame-chan what life's like in the city I used to live in while she tells me what life was like 500 years ago.␂俺は都会での暮らしを話し、ムラサメちゃんは５００年前の生活のことを話す。␂我跟她聊城市生活，她跟我聊五百年前的生活。␂我跟她聊都市生活，她跟我聊五百年前的生活。
+␂She's as interested in my stories as I am in hers.␂お互いがお互いの話に興味津々だ。␂我们对彼此的话题都很感兴趣。␂我們對彼此的話題都很感興趣。
+␂We can talk for hours without getting bored.␂いくら話しても話題はつきない。␂不管怎么聊都聊不完。␂不管怎麼聊都聊不完。
+se0 ▽ドア開ける／客間
+wait 500 CLICK:True
+bustshot0 茉子A/私服1>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 IZ:229.12201 IY:2373 IX:-338 TIME:300
+voice0 ０２・茉子/mak308_009
+␂【Mako】：Excuse me.␂【茉子】：「失礼します」␂【茉子】：「打扰了」␂【茉子】：「打擾了」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/きょとん>34.5,1249+茉子A/髪かぶせ>32,1261.5 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe困り笑いm>64.5,1249+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_010
+␂【Mako】：Murasame-sama, do you feel up to taking a bath today? I've filled the tub.␂【茉子】：「ムラサメ様、お風呂が沸きましたが、今日はお入りになりますか？」␂【茉子】：「丛雨大人，洗澡水烧好了，今天您要洗澡吗？」␂【茉子】：「叢雨大人，洗澡水燒好了，今天您要洗澡嗎？」
+␂【Masaomi】：Wait, is it that late?␂【将臣】：「え？　もうそんな時間？」␂【将臣】：「哎？都这么晚了？」␂【將臣】：「咦？已經這麼晚了？」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb微笑みｅベースm>72.5,1254.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_011
+␂【Mako】：It's already evening, Arichi-san.␂【茉子】：「有地さん、もう夕方ですよ」␂【茉子】：「有地，已经是傍晚了」␂【茉子】：「有地，已經是傍晚了」
+␂I look out the window.␂常陸さんの言葉に、俺は改めて気付く。␂听常陆这么说，我才注意到时间。␂聽常陸這麼說，我才注意到時間。
+␂The sun is halfway below the horizon, bathing the landscape in orange.␂もう部屋に射しこむ陽の光は、すっかりオレンジ色に染まっていた。␂照进房间里的阳光已经彻底染上了橘色。␂照進房間裡的陽光已經徹底染上了橘色。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_050
+␂【Murasame】：Yes, I think I do.␂【ムラサメ】：「うむ、もう入っても平気だと思う」␂【丛雨】：「嗯，洗澡应该已经没问题了」␂【叢雨】：「嗯，洗澡應該已經沒問題了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:722 TIME:500
+.bustshot1 茉子A/私服1>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+execute
+bustshot0 change <0 ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_051
+␂【Murasame】：May I go first, Mako?␂【ムラサメ】：「一番風呂をもらってもいいのか？　茉子」␂【丛雨】：「让本座第一个洗没问题吗？茉子」␂【叢雨】：「讓本座第一個洗沒問題嗎？茉子」
+bustshot1 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:300
+voice0 ０２・茉子/mak308_012
+␂【Mako】：Of course.␂【茉子】：「もちろんですよ」␂【茉子】：「当然没问题」␂【茉子】：「當然沒問題」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe困り笑いm>64.5,1249+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情/ベース>61.5,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_013
+␂【Mako】：Would you like me to wash your back for you?␂【茉子】：「何なら、ワタシがお背中でも流しましょうか？」␂【茉子】：「既然要洗的话，要不要我来帮您搓背？」␂【茉子】：「既然要洗的話，要不要我來幫您搓背？」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur308_052
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_053
+␂【Murasame】：Glance.␂【ムラサメ】：「チラッ」␂【丛雨】：「（瞟）」␂【叢雨】：「（瞄）」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+␂Hm?␂ん？␂嗯？␂嗯？
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1107.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/寝間着>0,0+ムラサメA/表情/照れる>-24.5,1089+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_054
+␂【Murasame】：Glance, glance, glance.␂【ムラサメ】：「チラチラチラッ」␂【丛雨】：「（瞟瞟瞟）」␂【叢雨】：「（瞄瞄瞄）」
+␂Blushing, Murasame-chan looks over at me.␂ムラサメちゃんが赤い顔をして、俺を見つめてくる。␂小雨红着脸看着我。␂小雨紅著臉看著我。
+␂What? What do you want?␂何だ？　俺が何か？␂怎么？我怎么了？␂怎麼？我怎麼了？
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情/驚き>67,1256+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>67,1257+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_014
+␂【Mako】：Ah, so that's how it is.␂【茉子】：「ああ、そういうことですか」␂【茉子】：「哦，是这样啊」␂【茉子】：「哦，是這樣啊」
+␂On the other hand, Hitachi-san seems to understand right away.␂一方、常陸さんは妙に納得した顔をして――␂而常陆突然露出一副懂了的表情……␂而常陸突然露出一副懂了的表情……
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子B/私服1>0,0+茉子B/表情/ニタリ>62.5,1258.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_015
+␂【Mako】：Oh my. How presumptuous of me.␂【茉子】：「これはこれは、ワタシとしたことが」␂【茉子】：「哎唷唷，我可真是的」␂【茉子】：「唉呀呀，我可真是的」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>35,1241.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/はにかみ笑い2>36,1253.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak308_016
+␂【Mako】：I shouldn't have offered without asking whether Arichi-san would like to instead first.␂【茉子】：「恋人の有地さんを差し置いて、差し出がましいことを」␂【茉子】：「竟然扔下丛雨大人的男友有地，想做这种僭越的事情」␂【茉子】：「竟然扔下叢雨大人的男友有地，想做這種僭越的事情」
+␂【Masaomi】：Huh?␂【将臣】：「は？」␂【将臣】：「啊？」␂【將臣】：「啊？」
+␂I still don't follow.␂意味がわからず、ぽかんと口を開いたままの俺。␂我没听懂她的意思，只得张着嘴露出疑惑的神情。␂我沒聽懂她的意思，只能張著嘴露出疑惑的神情。
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak308_017
+␂【Mako】：I'll leave it to you then, Arichi-san.␂【茉子】：「有地さん、では頼みましたよ」␂【茉子】：「有地，交给你了」␂【茉子】：「有地，交給你了」
+bustshot0 茉子B/私服1>0,0+茉子B/表情/笑顔2>62,1243+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+voice0 ０２・茉子/mak308_018
+␂【Mako】：Take your time, you two.␂【茉子】：「では、ごゆっくり♪」␂【茉子】：「那么请二位慢慢享受♪」␂【茉子】：「那麼請兩位慢慢享受♪」
+bgm0 fadeout TIME:5000
+bustshot0 erase X:<@300 TIME:300
+se0 ▽ドア閉める／客間
+␂Grinning, Hitachi-san leaves and closes the door behind her.␂にこやかに微笑んだ後、常陸さんは襖を閉めて行ってしまった。␂常陆微笑之后便关上隔扇走掉了。␂常陸微笑之後便關上隔扇走掉了。
+␂【Masaomi】：Wait, what is she leaving to me?␂【将臣】：「何を頼まれたんだ？　俺は……」␂【将臣】：「她是要我做什么……」␂【將臣】：「她是要我做什麼……」
+␂That exchange made no freaking sense.␂俺は未だ置いてきぼり状態のままだ。␂迷茫的我就这样被留在了原地。␂迷茫的我就這樣被留在了原地。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+bgm0 bgm25
+voice0 ０３・ムラサメ/mur308_055
+␂【Murasame】：Shall we go then, Master?␂【ムラサメ】：「では行くぞ、ご主人」␂【丛雨】：「来吧，主人」␂【叢雨】：「來吧，主人」
+␂Murasame-chan gets to her feet and pulls on my hand.␂ムラサメちゃんは、すっくと立ち上がり俺の手を引く。␂小雨立刻起身拉住我的手。␂小雨立刻起身拉住我的手。
+␂【Masaomi】：Huh? Go where?␂【将臣】：「え？　どこに？」␂【将臣】：「哎？去哪？」␂【將臣】：「咦？去哪？」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1099+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/寂しい>-29,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_056
+␂【Murasame】：I-Is it not obvious?␂【ムラサメ】：「き、決まっておるではないか」␂【丛雨】：「这、这还用问吗」␂【叢雨】：「這、這還用問嗎」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_057
+␂【Murasame】：The bath.␂【ムラサメ】：「湯殿だっ」␂【丛雨】：「去浴室啦」␂【叢雨】：「去浴室啦」
+␂Still blushing, Murasame-chan flatly states our destination.␂上気した顔のまま、ムラサメちゃんがきっぱりと言う。␂小雨红着脸，坚决地说道。␂小雨紅著臉，堅決地說道。
+␂Whaaaaaat!?␂ええーっ？！␂哎？！␂咦？！
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+␂【Masaomi】：Wh-Why me!?␂【将臣】：「な、何で？！」␂【将臣】：「为、为什么？！␂【將臣】：「為、為什麼？！」
+␂Flustered, I trip over my words.␂いきなり、こんなことを言われて、俺はうろたえる。␂被她忽然这么一说，我被吓得慌张了起来。␂被她忽然這麼一說，我被嚇得慌張了起來。
+␂I'm definitely blushing too now.␂同時に顔がかぁっと熱くなってきた。␂同时我的脸也变得滚烫。␂同時我的臉也變得滾燙。
+bustshot0 ムラサメA/寝間着腕差分>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_058
+␂【Murasame】：So that you can wash my back.␂【ムラサメ】：「吾輩の背中を流すのだ」␂【丛雨】：「来帮本座搓背」␂【叢雨】：「來幫本座搓背」
+bustshot0 ムラサメA/寝間着腕差分>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着腕差分>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1088.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/寝間着>0,0+ムラサメB/表情/笑顔2>-5,1080+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_059
+␂【Murasame】：Is it not the boyfriend's duty to take care of his sick girlfriend, Master?␂【ムラサメ】：「重病人で、介護が必要な吾輩を、彼氏のご主人が面倒を見るのは当然ではないかっ」␂【丛雨】：「本座是病人，需要护理，由主人这个男友来照顾不是很正常吗」␂【叢雨】：「本座是病人，需要護理，由主人這個男友來照顧不是很正常嗎」
+␂【Masaomi】：Didn't you just say you were feeling better!? You sure look like you're fine!␂【将臣】：「ついさっきまで、めっちゃ談笑してたよね？　ムラサメちゃんかなり元気だよね？！」␂【将臣】：「刚才咱们还有说有笑啊？你很有精神才对啊？！」␂【將臣】：「剛才我們還有說有笑啊？你很有精神才對啊？！」
+␂She can definitely manage a bath by herself.␂どう考えても一人で風呂に入れそうだ。␂不管怎么看都已经能一个人洗澡了。␂不管怎麼看她都已經能一個人洗澡了。
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_060
+␂【Murasame】：Ugh, Master, I feel sluggish all of a sudden...␂【ムラサメ】：「うっ、急に身体が重くなったぞ、ご主人……」␂【丛雨】：「呃，身体突然变得好重，主人……」␂【叢雨】：「呃，身體突然變得好重，主人……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/寂しい>-29,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_061
+␂【Murasame】：I wish to clean myself, but I fear I will get lightheaded in the bath.␂【ムラサメ】：「汗を流したいが、一人では湯当たりしないか不安だ……」␂【丛雨】：「虽然本座很想洗净汗水，但怕的是一个人泡澡会泡晕……」␂【叢雨】：「雖然本座很想洗淨汗水，但怕的是一個人泡澡會泡暈……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_062
+␂【Murasame】：Aaahh! Won't someone help this pitiful girl take a bath?␂【ムラサメ】：「ああっ！　誰かこんな不憫な吾輩といっしょに湯浴みをしてくれないだろうか……？！」␂【丛雨】：「啊！谁来可怜可怜本座，带本座一起去洗澡呢？！」␂【叢雨】：「啊！誰來可憐可憐本座，帶本座一起去洗澡呢？！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Murasame-chan breaks down in tears.␂よよ、と泣き伏すムラサメちゃん。␂小雨作出哭泣状趴倒在地。␂小雨作出哭泣狀趴倒在地。
+␂Fake tears, obviously.␂めっちゃウソ泣きだけど。␂一看就能看出来是假哭。␂一看就能看出來是假哭。
+␂【Masaomi】：Haah... Fine.␂【将臣】：「はぁ……わかったよ」␂【将臣】：「唉……行吧」␂【將臣】：「唉……好吧」
+␂【Masaomi】：I'll go with you and wash your back.␂【将臣】：「俺がいっしょに入って、ムラサメちゃんの背中流してあげるよ」␂【将臣】：「我跟你一起洗，帮你搓背吧」␂【將臣】：「我跟你一起洗，幫你搓背吧」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:2116 X:2 IZ:229.12201 IY:2116 IX:-297 TIME:300
+bustshot0 change ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1088.5+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_063
+␂【Murasame】：Thank you, Master.␂【ムラサメ】：「うむ、そうしてくれご主人」␂【丛雨】：「嗯，就该这么做，主人」␂【叢雨】：「嗯，就該這麼做，主人」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/寝間着>0,0+ムラサメA/表情/笑顔1>-32.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_064
+␂【Murasame】：Let us be off.␂【ムラサメ】：「では、湯殿へ行くぞ」␂【丛雨】：「走，去浴室吧」␂【叢雨】：「走，去浴室吧」
+bustshot0 erase X:<@300 TIME:300
+␂Murasame-chan goes right back to smiling and walks out of the room.␂急に、ご機嫌になるとムラサメちゃんはちゃっちゃっと歩き出す。␂小雨忽然开心起来，她蹦蹦跳跳地朝着浴室跑了过去。␂小雨忽然開心起來，她蹦蹦跳跳地朝著浴室跑了過去。
+␂She's definitely cured if she's energetic enough to tease people.␂元気だった。そして現金だった。␂很有精神啊。而且好现实。␂很有精神啊。而且好現實。
+␂【Masaomi】：I'm gonna be taking a bath together with Murasame-chan...␂【将臣】：「……ムラサメちゃんと、風呂に入る……」␂【将臣】：「……跟小雨一起洗澡……」␂【將臣】：「……跟小雨一起洗澡……」
+␂I gulp.␂ごくり、と唾を飲み込む。␂我咽了一口口水。␂我吞了一口口水。
+␂We had sex for the first time three days ago.␂つい、３日前の初体験のことを思い出してしまう。␂我回想起了三天前的第一次体验。␂我回想起了三天前的第一次體驗。
+␂I can't stop thinking about that.␂ムラサメちゃんと、結ばれた日のことを。␂那天，我与小雨合为一体。␂那天，我與小雨合為一體。
+␂【Masaomi】：I hope I can control myself...␂【将臣】：「俺、自制できるかな……」␂【将臣】：「我能控制住自己吗……」␂【將臣】：「我能控制住自己嗎……」
+␂We can't do it again until Murasame-chan's 100% better.␂さすがに療養中のムラサメちゃんと、エッチなことはできないしな。␂我又不能跟在养病的小雨做那种事情。␂我又不能跟在養病的小雨做那種事情。
+␂But even if I know that in my head, I'm still a healthy young guy.␂とはいえ、俺も健康な男の子であるわけで。␂可与此同时我也是个健全的男性。␂但與此同時我也是個健全的男性。
+␂【Masaomi】：Man...␂【将臣】：「まいったな……」␂【将臣】：「这下难办了……」␂【將臣】：「這下麻煩了……」
+␂I wish I could forget about my lust for just, like, 30 minutes.␂今だけでいいから、消えてくれ俺の煩悩。␂拜托，暂时消失吧，我的杂念。␂拜託，暫時消失吧，我的雜念。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1095+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 IZ:229.12201 IY:2116 IX:-297 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情/真剣>-22,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_065
+␂【Murasame】：Master, what are you doing?␂【ムラサメ】：「ご主人、何をしておる」␂【丛雨】：「主人，你在干什么呢」␂【叢雨】：「主人，你在幹什麼呢」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_066
+␂【Murasame】：Hurry up.␂【ムラサメ】：「早く、行くぞ」␂【丛雨】：「快走吧」␂【叢雨】：「快走吧」
+␂【Masaomi】：I-I'm coming!␂【将臣】：「う、うっす！」␂【将臣】：「啊，是！」␂【將臣】：「啊，是！」
+bustshot0 erase X:<@300 TIME:300
+␂I slap my cheeks.␂ぱんぱんと自分の頬を叩く。␂我拍了拍自己的脸颊。␂我拍了拍自己的臉頰。
+␂Doing my best to clear my mind, I follow Murasame-chan to the bath.␂気合いを入れて、俺はムラサメちゃんと風呂に向かう。␂我鼓起干劲，和小雨一起向浴室走去。␂我鼓起幹勁，和小雨一起向浴室走去。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+@SetLight eca48bff,-20,264
+streamse0 ■風呂 VOL:96 TIME:1000
+scene 朝武_風呂場B TIME:1000 MASK:rule_3
+bgm0 bgm43
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1088.5+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 ORDER:405
+execute
+se0 水／足でバシャ（風呂）
+voice0 ０３・ムラサメ/mur308_067
+␂【Murasame】：Ooh...␂【ムラサメ】：「おお……」␂【丛雨】：「噢……」␂【叢雨】：「喔喔……」
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情/笑顔2>-5,1080+ムラサメB/かぶせ>-10.5,1121.5 Z:0 Y:2154 X:2 ORDER:405 TIME:300
+voice0 ０３・ムラサメ/mur308_068
+␂【Murasame】：Oooooh!␂【ムラサメ】：「おおおっ……！」␂【丛雨】：「噢！」␂【叢雨】：「喔喔喔！」
+␂Murasame-chan exclaims in joy as she dips her hand into the water.␂全裸になったムラサメちゃんは、湯船に腕をつっこみ歓声を上げていた。␂小雨一丝不挂，将手插进浴缸，发出惊叹声。␂小雨一絲不掛，將手放進浴缸，發出驚嘆聲。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Her tiny ass wiggles as she scoots closer.␂小さなお尻が、ふりふりと揺れている。␂那小小的屁股摇来晃去的。␂那小小的屁股搖來晃去的。
+␂I'm having a hard time not looking at it.␂目のやり場に困る。␂这叫我往哪看啊。␂這要我往哪看啊。
+␂In an attempt to keep myself from getting a boner, I start mentally reciting prime numbers.␂俺は腰に巻いたタオルの下が、暴れださないように必死に素数を数えていた。␂为了不让我裹在腰部的毛巾下的家伙竖起来，我开始拼命数质数。␂為了不讓我裹在腰部的毛巾下的傢伙豎起來，我開始拚命數質數。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/笑顔1>-32.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 ORDER:405
+execute
+voice0 ０３・ムラサメ/mur308_069
+␂【Murasame】：It feels like a bath!␂【ムラサメ】：「お湯の感覚じゃ……」␂【丛雨】：「是热水的感觉……」␂【叢雨】：「是熱水的感覺……」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 ORDER:405 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_070
+␂【Murasame】：It's hot... but refreshing!␂【ムラサメ】：「熱いのう……でも、いい気持ちじゃ！」␂【丛雨】：「好烫……但是好舒服！」␂【叢雨】：「好燙……但是好舒服！」
+␂She's like an excited little kid.␂小さな子供のようにはしゃいでいる。␂她嬉闹的模样就像个小孩。␂她嬉鬧的模樣就像個小孩。
+␂It's amazing how innocent she is.␂無邪気だ。␂天真无邪。␂天真無邪。
+␂It's like she doesn't even realize there's a naked guy next to her.␂年頃の男女が裸でいるというのに。␂明明现在是少男少女赤裸相对的香艳场景啊。␂明明現在是少男少女赤裸相對的香艷場景啊。
+␂I guess her perception of stuff like that is a bit different from other people.␂やっぱりその辺の感覚は、普通の子とはズレてるのかもしれないな。␂看来她在这方面的感觉跟普通的女孩子还是不一样的。␂看來她在這方面的感覺跟普通的女孩子還是不一樣的。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Thankfully, her absolute lack of shame helps me calm down.␂そんな天真爛漫なムラサメちゃんの様子を見て、俺も何とか落ち着いてきた。␂看着天真烂漫的小雨，我也勉强冷静下来了。␂看著天真爛漫的小雨，我也勉強冷靜下來了。
+␂I can focus purely on washing her back while avoiding any naughty thoughts.␂今は彼女を温めて綺麗にしてあげることだけを考えるのだ。␂现在我要专心思考怎样温暖她、帮她洗净身体。␂現在我要專心思考怎樣溫暖她、幫她洗淨身體。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 ORDER:405
+execute
+␂【Masaomi】：Murasame-chan, let's go in.␂【将臣】：「ムラサメちゃん、早く湯船につかって」␂【将臣】：「小雨，快泡进去吧」␂【將臣】：「小雨，快泡進去吧」
+␂【Masaomi】：I'll wash your back after.␂【将臣】：「その後、背中流してあげるから」␂【将臣】：「之后我再给你搓背」␂【將臣】：「之後我再幫你搓背」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 ORDER:405 TIME:300
+voice0 ０３・ムラサメ/mur308_071
+␂【Murasame】：Very well!␂【ムラサメ】：「うむ！」␂【丛雨】：「嗯！」␂【叢雨】：「嗯！」
+se0 水／落ちる２（風呂）
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Murasame-chan jumps into the bath.␂ムラサメちゃんは一気に全身を湯船に沈めた。␂小雨立刻将全身泡了进去。␂小雨立刻將全身泡了進去。
+␂Water splashes all around her.␂お湯が飛び散りまくる。␂水花四溅。␂水花四濺。
+␂【Masaomi】：Don't just jump in like that!␂【将臣】：「もっと静かに入って！」␂【将臣】：「进去的时候动作小一点！」␂【將臣】：「進去的時候動作小一點！」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/えへへ>-26.5,1087.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情/笑顔1>-32.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_072
+␂【Murasame】：Ahahaha! It's warm! So warm!␂【ムラサメ】：「あはははは！　温い！　温いのう！」␂【丛雨】：「哈哈哈！好暖和，暖和！」␂【叢雨】：「哈哈哈！好暖和，暖和！」
+␂She's not even listening.␂聞いちゃいねぇ。␂根本没听我说话。␂根本沒聽我說話。
+␂Well, I guess this is her first real bath in 500 years.␂まあ、彼女にとっては５００年ぶりの風呂だ。␂也难怪，她有五百年没洗过澡了。␂也難怪，她有五百年沒洗過澡了。
+␂Might as well let her enjoy it.␂堪能させてやろう。␂就让她享受享受吧。␂就讓她享受享受吧。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 朝武_風呂場B TIME:1500 MASK:rule_16
+wait 1000 CLICK:True
+@OpenArchive ev307a
+@DisableWindow
+sprite0 ev307a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bgm0 bgm53
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_073
+␂【Murasame】：Go ahead, Master!␂【ムラサメ】：「では、頼んだぞ、ご主人！」␂【丛雨】：「那就麻烦你了，主人！」␂【叢雨】：「那就麻煩你了，主人！」
+␂【Masaomi】：O-Okay...␂【将臣】：「お、おう……」␂【将臣】：「啊，嗯……」␂【將臣】：「啊，嗯……」
+␂After soaking in the bath for a bit, it's time for the main event.␂ムラサメちゃんと一緒に湯につかった後、ついにメインイベントがやってくる。␂跟小雨一起泡完之后，终于该进入正题了。␂跟小雨一起泡完之後，終於該進入正題了。
+␂Murasame-chan's small back enters my view.␂細い少女の身体の線と、きめの細かい肌を目の当たりにする。␂眼前是少女纤细的曲线和柔嫩的肌肤。␂眼前是少女纖細的曲線和柔嫩的肌膚。
+␂Technically, I've already seen her naked before.␂一度は抱き合った少女の身体。␂我曾经与眼前的这个少女共度良宵。␂我曾經與眼前的這個少女共度良宵。
+␂Except that was in a much more dimly lit room.␂でも、前はこんな明るい場所では、見ていなかった。␂但上次我并没有在这么明亮的地方观察她的身体。␂但上次我並沒有在這麼明亮的地方觀察她的身體。
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂No, I can't start thinking impure thoughts!␂いかん、邪な考えが！␂不好，脑子里正在生成邪恶的念头！␂不好，腦子裡正在產生邪惡的念頭！
+␂Start counting the prime numbers again, Masaomi!␂素数だ！　素数を数えるんだ将臣！␂质数！去数质数啊，将臣！␂質數！去數質數啊，將臣！
+sprite0 ev307a/Aa+ev307a/Ac>-428,342.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_074
+␂【Murasame】：Hm? Master?␂【ムラサメ】：「？　ご主人……？」␂【丛雨】：「嗯？主人？」␂【叢雨】：「嗯？主人？」
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_075
+␂【Murasame】：Is something wrong?␂【ムラサメ】：「どうしたのだ？」␂【丛雨】：「你怎么了？」␂【叢雨】：「你怎麼了？」
+␂Murasame-chan turns innocently back to me.␂ムラサメちゃんが、タオルを持ったまま突っ立っている俺を振り返る。␂小雨回头看着手持毛巾呆站着的我。␂小雨回頭看著手持毛巾呆站著的我。
+␂I'm just standing there like a deer in headlights with a towel in my hand.␂無垢な瞳をしていた。␂那双眸子一尘不染。␂那雙眼眸天真無邪。
+␂【Masaomi】：I-It's nothing!␂【将臣】：「な、なんでもないよ！」␂【将臣】：「没、没什么！」␂【將臣】：「沒、沒什麼！」
+␂【Masaomi】：I just forgot what prime number comes after 317.␂【将臣】：「ちょっと３１７の次の素数を思い出していただけ」␂【将臣】：「我只是在回想３１７之后的质数是什么」␂【將臣】：「我只是在回想３１７之後的質數是什麼」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1095+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_076
+␂【Murasame】：331. But why do you ask?␂【ムラサメ】：「３３１だ。でも、何ゆえ、今素数なのだ」␂【丛雨】：「是３３１。可是，你怎么在数质数？」␂【叢雨】：「是３３１。可是，你怎麼在數質數？」
+␂【Masaomi】：No reason. Alright, I'm washing your back now, Murasame-chan.␂【将臣】：「いいから、洗うね、ムラサメちゃん」␂【将臣】：「行了，我开始洗了，小雨」␂【將臣】：「行了，我開始洗了，小雨」
+␂While desperately repressing my urges, I start scrubbing Murasame-chan's back.␂俺は理性で必死に自分を抑えつつ、ムラサメちゃんの小さな背中を流す。␂我拼命用理性控制自己，开始搓洗小雨娇小的后背。␂我拚命用理性控制自己，開始搓洗小雨嬌小的後背。
+sprite0 ev307a/Aa+ev307a/Ab>-431.5,367.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_077
+␂【Murasame】：Ahh, that feels nice.␂【ムラサメ】：「おおっ、これは気持ち良い……」␂【丛雨】：「噢，真舒服……」␂【叢雨】：「喔，真舒服……」
+sprite0 ev307a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_078
+␂【Murasame】：Come to think of it, while I used to wash my parents' backs when I was young, they never washed mine.␂【ムラサメ】：「思えば、親の背中を流すことはあっても、流されたことはなかった」␂【丛雨】：「想来本座曾经给父母搓背，但从没人给本座搓过」␂【叢雨】：「想起本座曾經幫父母搓背，但從沒人幫本座搓過」
+sprite0 ev307a/Aa+ev307a/Ab>-431.5,367.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_079
+␂【Murasame】：This is my first time experiencing this.␂【ムラサメ】：「初体験じゃ」␂【丛雨】：「这是第一次的体验啊」␂【叢雨】：「這是第一次的體驗啊」
+␂【Masaomi】：Murasame-chan, can you please refrain from using words like "my first time" right now?␂【将臣】：「ムラサメちゃん、今だけは初体験とかその手の言葉はやめてほしい」␂【将臣】：「小雨，现在别说什么第一次体验之类的话」␂【將臣】：「小雨，現在別說什麼第一次體驗之類的話」
+␂Is she doing this on purpose?␂わざと？　わざとやってるの？␂故意的吧？她肯定是故意的吧？␂故意的吧？她一定是故意的吧？
+␂Is this all an elaborate ploy to tease me?␂もしかして、俺、今弄ばれているのか。␂莫非她现在正在戏弄我？␂莫非她現在正在戲弄我？
+sprite0 ev307a/Aa+ev307a/Ac>-428,342.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/ベース>-25.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+sprite0 change ev307a/Aa
+execute WAIT:False
+voice0 ０３・ムラサメ/mur308_080
+␂【Murasame】：Master, you can put a little more force into it, you know.␂【ムラサメ】：「ご主人、もっと力を入れてもいいぞ」␂【丛雨】：「主人，加大点力气吧」␂【叢雨】：「主人，再用力一點吧」
+␂【Masaomi】：L-Like this?␂【将臣】：「こ、こう？」␂【将臣】：「这、这样吗？」␂【將臣】：「這、這樣嗎？」
+␂I rub her back a bit harder.␂ちょっとだけ強めに擦ってみる。␂我稍稍加大了力道。␂我稍稍加大了力道。
+␂I can feel her warm skin through the towel.␂タオルを通してもわかる少女の肌の感覚に、どきどきする。␂少女肌肤的触感隔着毛巾传达到我手上，让我的心情难以平静。␂少女肌膚的觸感隔著毛巾傳達到我手上，讓我的心情難以平靜。
+␂Shit, back to prime numbers!␂いかん、素数、素数！␂不好，质数，质数！␂糟糕，數質數，數質數！
+sprite0 ev307a/Aa+ev307a/Ad>-433,385.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_081
+␂【Murasame】：Nn...␂【ムラサメ】：「……んっ」␂【丛雨】：「……嗯」␂【叢雨】：「……嗯」
+sprite0 ev307a/Aa+ev307a/Ae>-426,342.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1107.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-5.5,1102+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_082
+␂【Murasame】：Ah, nngh... Th-That's perfect, Master...␂【ムラサメ】：「……あっ、んっ、いい、いいぞ、ご主人……」␂【丛雨】：「……啊、嗯，舒服，好舒服啊，主人……」␂【叢雨】：「……啊、嗯，舒服，好舒服啊，主人……」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/裸>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_083
+␂【Murasame】：It feels great... Nngh!␂【ムラサメ】：「……気持ちいい……んっ！」␂【丛雨】：「……太舒服了……嗯！」␂【叢雨】：「……太舒服了……嗯！」
+␂Murasame-chan starts to moan a little.␂ムラサメちゃんの声がだんだん艶っぽくなってくる。␂小雨的声音越来越诱人。␂小雨的聲音越來越誘人。
+␂My heart's pounding like a drum.␂俺の心臓がばくばく言い出す。␂我的心脏狂跳起来。␂我的心臟狂跳起來。
+␂And my dick's so hard it's pushing against the towel wrapped around my waist.␂もう腰に巻いたタオルの下は、とてもお見せできない状態だ。␂卷在腰上的毛巾底下已经涨得没法见人了。␂卷在腰上的毛巾底下已經漲得沒辦法見人了。
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1107.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_084
+␂【Murasame】：Haah, haah... Master...␂【ムラサメ】：「はぁ、はぁ、ご主人……」␂【丛雨】：「呼、呼，主人……」␂【叢雨】：「呼、呼，主人……」
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/裸>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_085
+␂【Murasame】：Ah! Nn, ahh...␂【ムラサメ】：「あっ、ん、あ……」␂【丛雨】：「啊、嗯、啊……」␂【叢雨】：「啊、嗯、啊……」
+sprite0 ev307a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1107.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_086
+␂【Murasame】：Even harder would be nice...␂【ムラサメ】：「もっと強くして欲しいぞ……」␂【丛雨】：「能再加大点力气吗……」␂【叢雨】：「能再用力一點嗎……」
+␂【Masaomi】：I-Is this good?␂【将臣】：「こ、これくらい？」␂【将臣】：「这、这样吗？」␂【將臣】：「這、這樣嗎？」
+␂I do what she asks without thinking.␂もう俺は言われるがままだ。␂我已经任她指挥了。␂我已經任她指揮了。
+␂Keeping my lust under control is taking all of my concentration right now.␂性欲に抗うために、理性は精一杯。␂为了抵抗性欲，我的理性已经到达了极限。␂為了抵抗性慾，我的理性已經到達了極限。
+␂I can't afford to―␂他のことを考える余裕が――␂完全没工夫思考其他事情……␂完全沒工夫思考其他事情……
+␂【Masaomi】：Ah.␂【将臣】：「あ」␂【将臣】：「啊」␂【將臣】：「啊」
+sprite0 ev307a/Aa+ev307a/Af>-424.5,374.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1099+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_087
+␂【Murasame】：Ah!␂【ムラサメ】：「あ……！」␂【丛雨】：「啊！」␂【叢雨】：「啊！」
+␂The soap causes my hand to slip, and I accidentally grab Murasame-chan's boob.␂石鹸で滑った俺の手が、ムラサメちゃんの胸に触れてしまう。␂我沾满肥皂的手滑了一下，碰到了小雨的胸部。␂我沾滿肥皂的手滑了一下，碰到了小雨的胸部。
+␂The tip of my finger touches her nipple.␂指の先端に、感じた。␂我的指尖，感觉到了……␂我的指尖，感覺到了……
+␂It's hard.␂小さいけど、確かに勃起した乳首を。␂小小的、但肯定已经硬起来的乳头。␂小小的、但鐵定已經硬起來的乳頭。
+sprite0 ev307a/Aa+ev307a/Ae>-426,342.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1099+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/裸>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_088
+␂【Murasame】：Ah, ahnn, ahh!␂【ムラサメ】：「あっ、んっ、あっ！」␂【丛雨】：「啊、嗯、啊！」␂【叢雨】：「啊、嗯、啊！」
+sprite0 ev307a/Aa+ev307a/Af>-424.5,374.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_089
+␂【Murasame】：M-Master!␂【ムラサメ】：「ご、ご主人……」␂【丛雨】：「主、主人……」␂【叢雨】：「主、主人……」
+␂【Masaomi】：S-Sorry!␂【将臣】：「ご、ごめん！」␂【将臣】：「对、对不起！」␂【將臣】：「對、對不起！」
+␂I panic.␂慌てふためく。␂一阵手忙脚乱。␂一陣手忙腳亂。
+␂【Masaomi】：I-It wasn't on purpose!␂【将臣】：「わ、わざとじゃないんだ」␂【将臣】：「我、我不是故意的」␂【將臣】：「我、我不是故意的」
+sprite0 ev307a/Aa+ev307a/Ad>-433,385.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_090
+␂【Murasame】：I-I know...␂【ムラサメ】：「わ、わかっておる……」␂【丛雨】：「本、本座知道……」␂【叢雨】：「本、本座知道……」
+sprite0 ev307a/Aa+ev307a/Ac>-428,342.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメB/裸>0,0+ムラサメB/表情/恥ずかしい>-4,1094.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5
+voice0 ０３・ムラサメ/mur308_091
+␂【Murasame】：Besides, I did not mind...␂【ムラサメ】：「それに、吾輩は別に――」␂【丛雨】：「而且本座又不……」␂【叢雨】：「而且本座又不……」
+␂Huh?␂――え？␂……哎？␂……咦？
+@DisableWindow
+sprite0 erase ORDER:100 TIME:300 TP:0
+@CloseArchive ev307a
+bgm0 fadeout TIME:2000
+se0 ▽ドアノック／風呂
+wait 1000 CLICK:True
+bustshot1 茉子B/私服1>0,0+茉子B/表情/驚き>67,1256+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:5000 X:-38 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_019
+␂【Mako】：Umm, are you two alright?␂【茉子】：「あの、お二人とも大丈夫ですか？」␂【茉子】：「我说，两位没事吧？」␂【茉子】：「我說，兩位沒事吧？」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:5000 X:-38 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_020
+␂【Mako】：You've spent an awfully long time in there. You didn't get dizzy and collapse, did you?␂【茉子】：「随分、長湯のようですが、のぼせたり……」␂【茉子】：「洗了那么久，不会是泡晕了吧……」␂【茉子】：「洗了那麼久，該不會是泡暈了吧……」
+␂Hitachi-san's interruption brings me back to my senses.␂急に思考に割り込んできた声に我に返る。␂突然传来的声音打断了我的想法，让我恢复了冷静。␂突然傳來的聲音打斷了我的想法，讓我恢復了冷靜。
+␂Turning around, I see her silhouette through the glass door.␂見ると、曇りガラスの向こうに常陸さんのシルエットがあった。␂回头一看，隔着毛玻璃可以看见常陆的影子。␂回頭一看，隔著毛玻璃可以看見常陸的影子。
+␂【Masaomi】：W-We're just about to get out!␂【将臣】：「い、今すぐ出るよ！」␂【将臣】：「马、马上出来！」␂【將臣】：「馬、馬上出來！」
+␂【Masaomi】：Y-You don't have to worry about us, Hitachi-san! We're fine!␂【将臣】：「ふ、二人とも何ともないから、き、気にしないで常陸さん！」␂【将臣】：「我、我们俩没事，你、你不必在意，常陆！」␂【將臣】：「我、我們沒事，你、你不必在意，常陸！」
+␂I try to sound as normal as possible.␂俺は努めて明るく健全な声をシルエットにぶつけた。␂我尽量用开朗而健全的声音回答那个人影。␂我儘量用開朗而健全的聲音回答那個人影。
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:5000 X:-38 TIME:300
+voice0 ０２・茉子/mak308_021
+␂【Mako】：Alright.␂【茉子】：「わかりました」␂【茉子】：「好的」␂【茉子】：「好的」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2b考えるeベースm>62,1253+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:5000 X:-38 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe困り笑いm>64.5,1249+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_022
+␂【Mako】：Dinner's ready, so we're just waiting on you.␂【茉子】：「ご夕食の準備、もう出来てますから」␂【茉子】：「晚餐已经准备好了」␂【茉子】：「晚餐已經準備好了」
+␂Hitachi-san leaves the changing room.␂常陸さんはそう言い残して、脱衣所を出たようだった。␂话毕，常陆就离开了更衣间。␂話畢，常陸就離開了更衣間。
+␂Phew.␂ホッとする。␂我松了口气。␂我鬆了口氣。
+␂【Masaomi】：Let's get out, Murasame-chan.␂【将臣】：「もう出ようか、ムラサメちゃん」␂【将臣】：「出去吧，小雨」␂【將臣】：「出去吧，小雨」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/照れる2>-24.5,1089.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur308_092
+␂【Murasame】：V-Very well.␂【ムラサメ】：「う、うむ」␂【丛雨】：「啊，嗯」␂【叢雨】：「啊，嗯」
+␂【Masaomi】：I'll go change first. Don't take too long getting out!␂【将臣】：「俺、先出てるから、なるべく早く上がって！」␂【将臣】：「我先出去了，你尽快洗完吧！」␂【將臣】：「我先出去了，你儘快洗完吧！」
+se0 ▽ドア開ける／風呂（内側／勢いよく）
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Not wanting Murasame-chan to see my boner, I run out of the bathroom.␂俺は元気になりすぎた股間を見られたくなくて、速攻で風呂を後にした。␂我不想让小雨看见我双腿之间的那玩意儿有多精神，所以立刻离开了浴室。␂我不想讓小雨看見我雙腿之間的那東西有多精神，所以立刻離開了浴室。
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+bgm0 bgm53 START:p1
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:2116 X:2 IZ:229.12201 IY:2116 IX:302 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_093
+␂【Murasame】：Master...␂【ムラサメ】：「……ご主人」␂【丛雨】：「……主人」␂【叢雨】：「……主人」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/真剣b寂しいe考えるm>-28,1096+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_094
+␂【Murasame】：I'm being so aggressive, and still, you do nothing...␂【ムラサメ】：「……吾輩が、こんなに積極的にあぷろーちしてるというのに……」␂【丛雨】：「……本座都这么积极地暗示了……」␂【叢雨】：「……本座都這麼積極地暗示了……」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/寂しい>-29,1088.5+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_095
+␂【Murasame】：Well, I suppose he is trying to be careful about my health...␂【ムラサメ】：「まあ、吾輩の身体を気遣ってくれてたとは思うが……」␂【丛雨】：「不过，他应该只是因为顾虑着本座的身体吧……」␂【叢雨】：「不過，他應該只是因為顧慮著本座的身體吧……」
+bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1101.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change _27,noret,500_27,500
+voice0 ０３・ムラサメ/mur308_096
+␂【Murasame】：Haah...␂【ムラサメ】：「……はぁ～～っ……」␂【丛雨】：「……唉……」␂【叢雨】：「……唉……」
+bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/きょとん>-24.5,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情/恥ずかしい>-4,1094.5+ムラサメB/かぶせ>-10.5,1121.5 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5
+voice0 ０３・ムラサメ/mur308_097
+␂【Murasame】：Will he even want to do it again once I'm cured?␂【ムラサメ】：「……元気になったら、また抱いてくれるかのう……」␂【丛雨】：「……恢复健康之后，他还愿意再跟本座同床共枕吗……」␂【叢雨】：「……恢復健康之後，他還願意再跟本座同床共枕嗎……」
+bustshot0 ムラサメA/裸腕差分>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+bustshot0 change ムラサメA/裸腕差分>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_098
+␂【Murasame】：I would like it if he took the lead next time...␂【ムラサメ】：「次はご主人から、抱いて欲しいものだ……」␂【丛雨】：「希望下次是主人主动来找本座……」␂【叢雨】：「希望下次是主人主動來找本座……」
+bustshot0 erase X:>@300 TIME:300
+streamse0 fadeout TIME:3000
+bgm0 fadeout TIME:3000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 空_夕空 TIME:2000
+wait 1000 CLICK:True
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+scene 朝武_リビングB TIME:2000
+wait 1000 CLICK:True
+bgm0 bgm05
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 茉子A/私服1>0,0+茉子A/表情（追加）/悲しいb笑顔1eベースm>34,1246.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_023
+␂【Mako】：Snrk, hehehe...␂【茉子】：「く、くく……」␂【茉子】：「嘻嘻，嘻嘻……」␂【茉子】：「嘻嘻，嘻嘻……」
+bustshot1 茉子A/私服1>0,0+茉子A/表情（追加）/悲しいb笑顔1eベースm>34,1246.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:300
+voice0 ０２・茉子/mak308_024
+␂【Mako】：Pfft, ahahahah...␂【茉子】：「ぷっ、くすくす、くっ……」␂【茉子】：「噗，呵呵，嘻嘻……」␂【茉子】：「噗，呵呵，嘻嘻……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>50.5,1259.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+.bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:229.12201 Y:2761 X:773 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos308_006
+␂【Yoshino】：What's so funny, Mako?␂【芳乃】：「どうしたの？　茉子」␂【芳乃】：「怎么了，茉子？」␂【芳乃】：「怎麼了，茉子？」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/1通常b1通常e10呆れ顔m>-73,1573.5 Z:229.12201 Y:2761 X:773 TIME:300
+voice0 １０・安晴/yas308_001
+␂【Yasuharu】：Care to let us in on the joke?␂【安晴】：「何か楽しいことがあったのかい？」␂【安晴】：「发生了什么有趣的事情吗？」␂【安晴】：「發生了什麼有趣的事情嗎？」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_025
+␂【Mako】：Hehehe! S-Sure.␂【茉子】：「くすくす、えっ、ええ……」␂【茉子】：「嘻嘻，啊，嗯……」␂【茉子】：「嘻嘻，啊，嗯……」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>35.5,1244.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>35,1241.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/悲しいb笑顔1eベースm>34,1246.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak308_026
+␂【Mako】：I just went to check up on Murasame-sama and Arichi-san, and...␂【茉子】：「今、お風呂場でムラサメ様と有地さんに声をかけたのですが」␂【茉子】：「我刚跟在洗澡的丛雨大人和有地搭了话」␂【茉子】：「我剛跟在洗澡的叢雨大人和有地搭了話」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+bustshot0 change <0 <0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_027
+␂【Mako】：Arichi-san's flustered voice was just so hilarious... Ahahah!␂【茉子】：「有地さんの狼狽ぶりがおかしくて……ぷっ、くく……」␂【茉子】：「有地那狼狈模样真是太搞笑了……噗，嘻嘻……」␂【茉子】：「有地狼狽的模樣真是太搞笑了……噗，嘻嘻……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5 Z:229.12201 Y:2761 X:53 TIME:500
+execute
+voice0 １０・安晴/yas308_002
+␂【Yasuharu】：Come on, now...␂【安晴】：「おいおい……」␂【安晴】：「喂……」␂【安晴】：「喂……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>50.5,1259.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/焦る2>50,1260+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos308_007
+␂【Yoshino】：Huh? D-Don't tell me Arichi-san and Murasame-sama...␂【芳乃】：「え？　ま、まさか有地さんとムラサメ様が――」␂【芳乃】：「哎？难、难道有地和丛雨大人……」␂【芳乃】：「咦？難、難道有地和叢雨大人……」
+bustshot0 芳乃B/私服>0,0+芳乃B/表情/目を見開く>-11,1268+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197 芳乃B/私服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>-22,1262.5+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197 芳乃B/私服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>-4,1258.5+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197
+voice0 ０１・芳乃/yos308_008
+␂【Yoshino】：A-Are doing something unspeakable in the bathroom right now!?␂【芳乃】：「く、口では言えないような淫らな行為をお風呂場で？！」␂【芳乃】：「在、在浴室做了说不出口的淫乱行为？！」␂【芳乃】：「在、在浴室做了說不出口的淫亂行為？！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb困り笑いeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情/困り笑い>72.5,1248+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_028
+␂【Mako】：Oh, no. Arichi-san would never force himself onto an ill girl.␂【茉子】：「いえいえ、有地さんは間違っても、病気の女性にそういうことはしませんよ」␂【茉子】：「不是的不是的，不管怎么说有地也不会对生病的女孩子做那种事情的」␂【茉子】：「不是的不是的，不管怎麼說有地也不會對生病的女孩子做那種事情的」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_029
+␂【Mako】：But he's still a man, you know～␂【茉子】：「でも、やっぱり殿方ですからね～」␂【茉子】：「但他毕竟是个男孩子嘛」␂【茉子】：「但他畢竟是個男孩子嘛」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>35,1241.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/恥ずかしい2b呆れeはにかみ笑いm>35.5,1244.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak308_030
+␂【Mako】：He was probably listing off prime numbers to keep his mind off of what he was seeing♪␂【茉子】：「きっと、素数でも数えながら耐えていたんじゃないでしょうか♪」␂【茉子】：「肯定是在一边数质数一边忍耐吧♪」␂【茉子】：「一定是在一邊數質數一邊忍耐吧♪」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:773 TIME:500
+.bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>35,1241.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+execute
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas308_003
+␂【Yasuharu】：Mako-kun, don't tease Masaomi-kun too much.␂【安晴】：「茉子君、あんまり将臣君をイジメないでやってくれよ」␂【安晴】：「茉子，你别太欺负将臣了」␂【安晴】：「茉子，你別太欺負將臣了」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 Z:229.12201 Y:2761 X:773 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5
+voice0 １０・安晴/yas308_004
+␂【Yasuharu】：Boys his age are really innocent!␂【安晴】：「あの年頃の男の子はね、すごくナイーブなんだ」␂【安晴】：「那个年龄的男孩子特别单纯」␂【安晴】：「那個年齡的男孩子很單純的」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>35.5,1244.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak308_031
+␂【Mako】：I was doing this for his sake.␂【茉子】：「これでも気を利かせたつもりなんですよ」␂【茉子】：「我倒觉得我已经很照顾他了」␂【茉子】：「我倒覺得我已經很照顧他了」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:300
+voice0 ０２・茉子/mak308_032
+␂【Mako】：Maybe by taking a bath together, they've gotten closer.␂【茉子】：「お二人がより仲良くなれるように」␂【茉子】：「我还想让他们的关系更进一步呢」␂【茉子】：「我還想讓他們的關係更進一步呢」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2b考えるeベースm>62,1253+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak308_033
+␂【Mako】：I'm sure Murasame-sama will be more open to remaining human if her relationship with Arichi-san develops further.␂【茉子】：「有地さんとの恋が成就すれば、ムラサメ様も人に戻ってくれるじゃないですか」␂【茉子】：「只要丛雨大人和有地成了，那她肯定就愿意恢复人身了」␂【茉子】：「只要叢雨大人和有地成了，那她想必就願意恢復人身了」
+bustshot1 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:773 TIME:300
+voice0 １０・安晴/yas308_005
+␂【Yasuharu】：You've got a point there, but...␂【安晴】：「それはそうだけどね」␂【安晴】：「话是这么说」␂【安晴】：「話是這麼說」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos308_009
+␂【Yoshino】：I feel like your methods might be too forceful, Mako...␂【芳乃】：「茉子のやり方はちょっと過激かも……」␂【芳乃】：「我觉得茉子的做法有些激进了」␂【芳乃】：「我覺得茉子的做法有些激進了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:5000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+wait 1000 CLICK:True
+@SetLight 265283ff,-32,226
+scene 朝武_自室C TIME:1000 MASK:rule_3
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1099+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_099
+␂【Murasame】：Zzz... Zzz...␂【ムラサメ】：「すー、すー」␂【丛雨】：「呼……呼……」␂【叢雨】：「呼……呼……」
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂I take a peek at Murasame-chan's sleeping face.␂俺は安らかな寝息を立てているムラサメちゃんの顔を覗き込む。␂我看着睡得香甜的小雨的脸。␂我看著睡得香甜的小雨的臉。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1099+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_100
+␂【Murasame】：Zzz... Zzz...␂【ムラサメ】：「すー、すー」␂【丛雨】：「呼……呼……」␂【叢雨】：「呼……呼……」
+␂She looks like she's having some pleasant dreams.␂とても気持ち良さそうに眠っている。␂她睡得很安心。␂她睡得很安心。
+␂The fact that she's sleeping soundly puts me at ease.␂その寝顔を見てるだけで、俺まで安らかな気持ちになっていく。␂光是看着她的这张睡脸，连我都觉得安心起来了。␂光是看著她的這張睡臉，連我都覺得安心起來了。
+@SetLight 265283ff,-32,226
+.scene 画面_黒 TIME:750 STYLE:8
+@OpenArchive ev304a
+.sprite0 ev304a/Aa+ev304a/Ac>-185,175.5 X:0 Y:0 Z:0 ORDER:100 TIME:750 TP:0
+.film TYPE:3 TIME:750
+@DisableWindow
+execute
+bgm0 bgm08
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/113>-27,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 回想/mur303_061_ref
+␂【Murasame】：*sniffle*␂【ムラサメ】：「うっ、ぐすっ……」␂【丛雨】：「呜……」␂【叢雨】：「嗚……」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（涙）/306>-1.5,1114.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 回想/mur303_062_ref
+␂【Murasame】：Nn... *sniffle*␂【ムラサメ】：「ぐすっ、うっ、ううっ……」␂【丛雨】：「呜，呜……」␂【叢雨】：「嗚，嗚……」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（涙）/306>-1.5,1114.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 回想/mur303_076_ref
+␂【Murasame】：*sob*␂【ムラサメ】：「ぐすっ……」␂【丛雨】：「呜……」␂【叢雨】：「嗚……」
+sprite0 ev304a/Aa+ev304a/Ab>-189.5,187 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+film TYPE:3 TIME:300
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（涙）/325>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（涙）/330>-1.5,1114.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/136>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 回想/mur303_077_ref
+␂【Murasame】：Father, Mother...␂【ムラサメ】：「父上、母上……」␂【丛雨】：「父亲，母亲……」␂【叢雨】：「父親，母親……」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/135>-29,1103.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情(涙)/113>-27,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/110>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（涙）/325>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5
+sprite0 change <0 <0 ev304a/Aa+ev304a/Ac>-185,175.5
+execute WAIT:False
+voice0 回想/mur303_078_ref
+␂【Murasame】：I, Aya, would...␂【ムラサメ】：「吾輩を、綾を、どうか……」␂【丛雨】：「请你们保佑本座，保佑绫……」␂【叢雨】：「請你們保佑本座，保佑綾……」
+␂That night, she'd been crying alone.␂あの夜、一人でこの子は泣いていた。␂那天晚上，她一个人哭泣着。␂那天晚上，她一個人哭泣著。
+␂I still can't get that scene out of my mind.␂今でも忘れることが出来ない。␂现在我也无法忘记。␂現在我也無法忘記。
+␂The scene of Murasame-chan softly sobbing under the light of the moon.␂月明かりの中で、肩を落としただ泣いていたムラサメちゃん。␂那一晚，在月光下耷拉着肩膀哭泣的小雨。␂那一晚，在月光下垂著肩膀哭泣的小雨。
+␂Back then, I...␂いや、俺は、あの時――␂不，我那时……␂不，我那時……
+@SetLight 265283ff,-32,226
+.sprite0 erase ORDER:100 TIME:750 TP:0
+@CloseArchive ev304a
+.scene 朝武_自室C TIME:750 STYLE:8
+.film erase TIME:750
+@DisableWindow
+execute
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：I don't want you to cry anymore.␂【将臣】：「……もう泣かないで」␂【将臣】：「……别再哭了」␂【將臣】：「……別再哭了」
+␂If it's to keep you happy...␂そのためなら。␂为此……␂為此……
+␂...I'll do anything.␂俺はきっと何でもできるから。␂我什么都愿意做。␂我什麼都願意做。
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1099+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_101
+␂【Murasame】：Zzz... Zzz...␂【ムラサメ】：「すー、すー」␂【丛雨】：「呼……呼……」␂【叢雨】：「呼……呼……」
+␂【Masaomi】：I'll always be by your side.␂【将臣】：「俺がずっとそばにいるから」␂【将臣】：「我会永远陪在你的身边的」␂【將臣】：「我會永遠陪在你的身邊的」
+␂【Masaomi】：You don't have to bear everything on your own anymore, Murasame-chan.␂【将臣】：「……ムラサメちゃん、一人で全部背負わなくていいからさ」␂【将臣】：「……小雨，你不必独自背负一切」␂【將臣】：「……小雨，你不必獨自背負一切」
+␂I brush aside her bangs.␂俺はそっと彼女の顔にかかった前髪を避けてやった。␂我轻轻掀开她的刘海。␂我輕輕掀開她的瀏海。
+␂Then I plant a gentle kiss on her forehead.␂そして、額に微かに唇を触れさせた。␂然后在她的额头上轻轻吻了一口。␂然後在她的額頭上輕輕吻了一口。
+␂I'm allowed this much, right?␂これくらいなら、いいよね？␂只是这样的话应该没问题吧？␂只是這樣的話應該沒問題吧？
+␂【Masaomi】：Sweet dreams.␂【将臣】：「いい夢を見て」␂【将臣】：「做个好梦」␂【將臣】：「做個好夢」
+␂【Masaomi】：Good night, Murasame-chan.␂【将臣】：「お休み、ムラサメちゃん」␂【将臣】：「晚安，小雨」␂【將臣】：「晚安，小雨」
+se0 布団／めくれる
+scene 画面_黒 TIME:1500 MASK:rule_6
+␂I settle into my futon.␂俺は自分の布団にもぐりこむ。␂我躺进了自己的被窝。␂我躺進了自己的被窩。
+␂Sleep takes me almost immediately.␂すぐに睡魔はやってきた。␂很快我就睡着了。␂很快我就睡著了。
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_102
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+voice0 ０３・ムラサメ/mur308_103
+␂【Murasame】：Master... You truly are kind...␂【ムラサメ】：「ご主人は……本当に優しいのう……」␂【丛雨】：「主人……真是太温柔了……」␂【叢雨】：「主人……真是太溫柔了……」
+bustshot0 ムラサメB/寝間着>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1100.5+ムラサメB/かぶせ>-10.5,1121.5 Z:229.12201 Y:5000 X:2 TIME:300
+voice0 ０３・ムラサメ/mur308_104
+␂【Murasame】：*kiss*␂【ムラサメ】：「ちゅっ……」␂【丛雨】：「啾……」␂【叢雨】：「啾……」
+␂Just before I lose consciousness, I feel something touch my lips.␂微かに俺の唇に何かが触れた。␂我的嘴唇似乎轻轻碰到了什么。␂我的嘴唇似乎輕輕碰到了什麼。
+␂Something sweet and soft.␂甘くて柔らかい何かが――␂某个又甜又软的……␂某個又甜又軟的……
+bgm0 fadeout TIME:3000
+@DisableWindow
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチムラサメ1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチムラサメ2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/3/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+jump 309・ムラサメちゃんルート０９ver1.3.ks

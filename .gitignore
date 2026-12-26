@@ -1,0 +1,14 @@
+# 工作产物与临时文件
+work/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地工具目录（DAT 工具从 GitHub Releases 下载）
+tools/DAT解打包/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db

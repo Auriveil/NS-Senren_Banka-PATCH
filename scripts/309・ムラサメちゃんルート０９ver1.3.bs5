@@ -1,0 +1,2030 @@
+﻿mur_part_09:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 6-4
+scene 画面_黒 TIME:0
+@SetLight eca48bff,-20,264
+scene 街_診療所B TIME:1000 MASK:rule_3
+bgm0 bgm39
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:-706 TIME:500
+.bustshot1 ムラサメA/私服>0,0+ムラサメA/表情/ベース>-103.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_001
+␂【Mizuha】：Okay, it's time for another x-ray, Murasame-sama.␂【みづは】：「では、レントゲンを撮らせてもらえますか、ムラサメ様」␂【美津叶】：「那能请您来拍个X光吗，丛雨大人」␂【美津葉】：「那能請您來拍個X光嗎，叢雨大人」
+bustshot1 ムラサメA/私服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 TIME:300
+voice0 ０３・ムラサメ/mur309_001
+␂【Murasame】：Very well.␂【ムラサメ】：「わかった」␂【丛雨】：「好的」␂【叢雨】：「好的」
+.bustshot0 erase TIME:300
+.bustshot1 erase TIME:300
+execute
+␂It's a few days later.␂数日後。␂几天后。␂幾天後。
+␂I've taken Murasame-chan to Komakawa-san's clinic for another checkup.␂俺は再びムラサメちゃんを伴い、駒川さんの診療所に訪れた。␂我再次陪着小雨来到驹川大夫的诊所。␂我再次陪著小雨來到駒川大夫的診所。
+␂Komakawa-san heads into the examination room with Murasame-chan in tow.␂ムラサメちゃんの経過を見てもらうためだ。␂请大夫看看小雨好转的情况。␂請大夫看看小雨好轉的情況。
+␂All I can do now is sit on a nearby stool and wait.␂俺は一人、丸椅子に座って二人が出てくるのを待つ。␂我一个人坐在圆凳上等她们俩出来。␂我一個人坐在圓凳上等她們倆出來。
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂And wait.␂待つ。␂我等待着。␂我等待著。
+␂【Masaomi】：.........␂【将臣】：「…………」␂【将臣】：「……」␂【將臣】：「……」
+␂And wait some more.␂とても待つ。␂我继续等待着。␂我繼續等待著。
+␂【Masaomi】：............␂【将臣】：「………………」␂【将臣】：「……」␂【將臣】：「……」
+␂And then wait even more.␂超待つ。␂我依然等待着。␂我依然等待著。
+␂【Masaomi】：...Aren't they taking a bit too long?␂【将臣】：「…………ちょっと遅くない？」␂【将臣】：「……太慢了吧？」␂【將臣】：「……太久了吧？」
+␂Does this mean she hasn't gotten any better?␂もしかしたら、全然治ってないとか……。␂该不会完全没有好转吧……␂該不會完全沒有好轉吧……
+␂No, if that were the case, her symptoms wouldn't have gone away...␂いや、でもだったらムラサメちゃんはもっとツラそうなはずだし……。␂不会啊，真要那样小雨应该会更加难受才对……␂不會啊，真要是那樣小雨應該會更加難受才對……
+␂Oh, but what if Komakawa-san found a new complication or something!?␂いやいや、だけどもし新たな問題が見つかったとか……！？␂不不不，也有可能是发现了什么新的问题……␂不不不，也有可能是發現了什麼新的問題……
+␂【Masaomi】：Argh, this is so nerve-wracking!␂【将臣】：「ううっ、ツライ……！」␂【将臣】：「唔，真是坐不住！」␂【將臣】：「唔，真是坐不住！」
+␂It's painful knowing all you can do is wait.␂一人で待っていることに耐え切れない。␂我无法忍耐自己一个人继续等下去了。␂我無法忍耐自己一個人繼續等下去了。
+␂I'm pretty sure a simple x-ray shouldn't take this long, though.␂レントゲン写真を撮るのに、こんなに時間がかかるわけがないぞ。␂拍个X光怎么可能要等那么久。␂拍個X光怎麼可能要等那麼久。
+␂Oh no, what if Komakawa-san's telling Murasame-chan her disease is terminal!?␂いかん、何かショッキングな事実が、ムラサメちゃんに直接告知されてたら……！␂糟糕，要是小雨亲口告诉我什么可怕的事实……␂糟糕，要是小雨親口告訴我什麼可怕的事實……
+␂Dammit, now I'm worried!␂いてもたってもいられなくなる。␂我坐立不安起来。␂我坐立不安起來。
+␂【Masaomi】：M-Maybe I should go check in on them.␂【将臣】：「お、俺も中で話を――」␂【将臣】：「我、我也进去听听吧……」␂【將臣】：「我、我也進去聽聽吧……」
+␂Just as I get to my feet, the door opens.␂聞かねば、と思って立ち上がった時。␂就当我站起来的时候……␂就當我站起來的時候……
+bgm0 fadeout TIME:3000
+se0 ▽ドア開ける／部屋
+wait 500 CLICK:True
+bustshot0 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:-706 IZ:229.12201 IY:2464 IX:-1006 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/感嘆>-47.5,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_002
+␂【Mizuha】：Hm? Arichi-kun, why...␂【みづは】：「ん？　有地君、君……」␂【美津叶】：「嗯？有地，你……」␂【美津葉】：「嗯？有地，你……」
+bustshot1 ムラサメA/私服>0,0+ムラサメA/表情/驚き>-107,1099+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 IZ:229.12201 IY:2136 IX:480 TIME:300
+bustshot1 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_002
+␂【Murasame】：What's wrong, Master? Your face is awfully pallid.␂【ムラサメ】：「どうした、ご主人顔色が悪いぞ」␂【丛雨】：「怎么了，主人，你脸色很差」␂【叢雨】：「怎麼了，主人，你臉色很差」
+␂The two of them finally return.␂ようやく二人が出てきた。␂她们俩终于出来了。␂她們終於出來了。
+.bustshot1 erase TIME:500
+.bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+␂【Masaomi】：Komakawa-san!␂【将臣】：「駒川さん！」␂【将臣】：「驹川大夫！」␂【將臣】：「駒川大夫！」
+bustshot0 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+voice0 ０７・みづは/miz309_003
+␂【Mizuha】：Yes?␂【みづは】：「何だい？」␂【美津叶】：「怎么了？」␂【美津葉】：「怎麼了？」
+␂【Masaomi】：Can Murasame-chan still be saved!?␂【将臣】：「ムラサメちゃんは助かるんですか？」␂【将臣】：「小雨有救吗？」␂【將臣】：「小雨有救嗎？」
+bustshot0 みづはA/私服>0,0+みづはA/表情/感嘆>-47.5,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+voice0 ０７・みづは/miz309_004
+␂【Mizuha】：Huh?␂【みづは】：「はっ？」␂【美津叶】：「啊？」␂【美津葉】：「啊？」
+␂【Masaomi】：If she needs surgery or something, I can donate my―␂【将臣】：「もし移植手術とかが必要なら、俺の――」␂【将臣】：「如果需要做器官移植，我可以……」␂【將臣】：「如果需要做器官移植，我可以……」
+.bustshot0 erase TIME:500
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/驚き>-107,1099+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_003
+␂【Murasame】：Hold on. What are you panicking for, Master?␂【ムラサメ】：「待て待て、何を慌てているご主人」␂【丛雨】：「慢着慢着，你慌什么呢，主人」␂【叢雨】：「慢著慢著，你慌什麼呢，主人」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/訝しむ>-109,1093+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_004
+␂【Murasame】：For what reason would I need surgery!?␂【ムラサメ】：「吾輩がどうして、手術をするのだ！」␂【丛雨】：「本座为什么要做手术！」␂【叢雨】：「本座為什麼要動手術！」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/困った>-107.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/拗ねるb怒り叫びeジト目m>-77.5,1091+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情/拗ねる>-79,1089.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_005
+␂【Murasame】：I am perfectly healthy now. Please don't jinx it.␂【ムラサメ】：「もう病は完治したのに、縁起でもないことを言うな」␂【丛雨】：「病都彻底好了，别说这么不吉利的话」␂【叢雨】：「病都徹底好了，別說這麼不吉利的話」
+␂【Masaomi】：Wait, you are?␂【将臣】：「へ？　完治したの？」␂【将臣】：「啊？完全治好了？」␂【將臣】：「啊？完全治好了？」
+.bustshot0 erase TIME:500
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/笑顔1b笑顔1e微笑みm>-45,1426.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/笑顔1>-45,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/笑顔1b困る3e笑顔1m>-53,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+bgm0 bgm40
+voice0 ０７・みづは/miz309_005
+␂【Mizuha】：Yep. Murasame-sama's made a full recovery.␂【みづは】：「ああ、もう完全にムラサメ様は健康体だ」␂【美津叶】：「是啊，丛雨大人已经彻底恢复健康了」␂【美津葉】：「是啊，叢雨大人已經徹底恢復健康了」
+bustshot0 みづはA/私服>0,0+みづはA/表情/笑顔1>-45,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/笑顔1b困る3e笑顔1m>-53,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_006
+␂【Mizuha】：Her lungs are clean and there's nothing wrong with her heart or blood pressure.␂【みづは】：「肺も綺麗だし、心音も血圧もまったく問題なし」␂【美津叶】：「肺干干净净，心跳血压也完全正常」␂【美津葉】：「肺乾乾淨淨，心跳血壓也完全正常」
+bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/笑顔1b困る3e笑顔1m>-53,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_007
+␂【Mizuha】：I took a blood sample just in case, but she should be fine.␂【みづは】：「一応、血液検査のために血は採らせてもらったが、まず大丈夫だろう」␂【美津叶】：「保险起见，我采了点血准备验血，应该不会有事的」␂【美津葉】：「保險起見，我抽了點血準備驗血，應該不會有事的」
+bustshot0 みづはA/私服>0,0+みづはA/表情/説明顔>-58,1413.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいbベースe困るm>-44,1422+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_008
+␂【Mizuha】：Why did you even think there was anything wrong in the first place, considering how healthy she looks?␂【みづは】：「というか、ムラサメ様の顔色を見れば、君にもわかるだろう？」␂【美津叶】：「我说，你看着丛雨大人的脸色应该也能看出来吧？」␂【美津葉】：「我說，你看叢雨大人的臉色應該也能看出來吧？」
+␂Komakawa-san shakes her head in exasperation.␂駒川さんが呆れ顔になる。␂驹川大夫无奈地看着我。␂駒川大夫無奈地看著我。
+␂【Masaomi】：B-But you two took so long in there.␂【将臣】：「い、いえ、だって二人があんまり奥から出て来ないから」␂【将臣】：「不、不是的，因为你们俩一直不出来」␂【將臣】：「不、不是的，因為你們倆一直不出來」
+␂【Masaomi】：I was getting worried.␂【将臣】：「俺、心配で心配で」␂【将臣】：「我真的担心得不行」␂【將臣】：「我真的擔心到不行」
+.bustshot0 erase TIME:500
+.bustshot0 ムラサメA/私服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-103.5,1095+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服腕差分>0,0+ムラサメA/表情/呆れ>-112.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_006
+␂【Murasame】：Master, it hasn't even been ten minutes.␂【ムラサメ】：「ご主人、まだ十分も経っておらんぞ……」␂【丛雨】：「主人，这才十分钟都不到呢……」␂【叢雨】：「主人，我進去還不到十分鐘呢……」
+␂Murasame-chan sighs at me.␂ムラサメちゃんまで呆れ顔に。␂连小雨也露出了无奈的神情。␂連小雨也露出了無奈的神情。
+␂【Masaomi】：Huh?␂【将臣】：「え？」␂【将臣】：「啊？」␂【將臣】：「啊？」
+.bustshot0 erase TIME:500
+execute
+␂I look at my wristwatch.␂思わず腕時計を見る。␂我低头看了看手表。␂我低頭看了看手錶。
+␂It's true. It's only been seven minutes.␂確かに、ここに着いてからまだ七分ほどしか経過してなかった。␂还真是，我到这里才只过了七分钟的样子。␂還真的是，我抵達這裡後才過了七分鐘的樣子。
+␂【Masaomi】：Well, I'll be...␂【将臣】：「……本当だ」␂【将臣】：「……确实」␂【將臣】：「……真的耶」
+␂I guess time slows to a crawl when you're worried.␂心配してると時間は長く感じられるんだな。␂人担心的时候，时间的流逝也会变得缓慢啊。␂人擔心的時候，時間的流逝也會變得緩慢啊。
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 IZ:229.12201 IY:2464 IX:-286 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3e微笑みm>-49.5,1421+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_009
+␂【Mizuha】：If you're this much of a worrywart, I'd hate to see you when your wife's giving birth.␂【みづは】：「そんなことじゃ、将来奥さんの出産に立ち会う時困るよ」␂【美津叶】：「你这样以后妻子生娃的时候可怎么办？」␂【美津葉】：「你這樣以後老婆生孩子的時候該怎麼辦？」
+bustshot0 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_010
+␂【Mizuha】：You should learn from your grandfather and be more stoic.␂【みづは】：「少しは祖父の玄十郎さんを見習って、どんと構えて欲しいものだね」␂【美津叶】：「倒是学学你外公玄十郎先生，站如松坐如钟吧」␂【美津葉】：「倒是學學你外公玄十郎先生，站如松坐如鐘吧」
+␂【Masaomi】：There's no way I could ever be like Grandpa.␂【将臣】：「俺に祖父ちゃんの真似なんてさすがにまだ無理ですよ」␂【将臣】：「我怎么可能学得来外公那样的做派呢」␂【將臣】：「我怎麼可能學得到外公那種模樣呢」
+␂He's got years of experience on me, for one.␂年季が違いすぎる。␂年龄差距摆在这里呢。␂年齡差距擺在眼前呢。
+␂Besides, I was just a normal city kid until recently.␂俺はついこの間まで、都会暮らしの普通の学生だったのだから。␂前不久我还是住在都市里的普通学生呢。␂前不久我還是住在都市裡的普通學生呢。
+.bustshot0 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいb笑顔2e微笑みm>-48,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_011
+␂【Mizuha】：I'll have to send her blood sample to a larger facility for testing. That should take about a week.␂【みづは】：「血液検査は、外部に頼みますから、一週間ほど待ってください」␂【美津叶】：「验血要送去其他机构检查，要等一周左右吧」␂【美津葉】：「驗血要送去其他機構檢查，要等一週左右吧」
+.bustshot0 erase TIME:500
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/真面目な顔>-100,1091.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_007
+␂【Murasame】：Does it really take that long?␂【ムラサメ】：「そんなにかかるものなのか？」␂【丛雨】：「要那么久吗？」␂【叢雨】：「要那麼久嗎？」
+.bustshot1 みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:-706 TIME:500
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 TIME:500
+execute
+bustshot1 change みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいb笑顔2e微笑みm>-48,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3e微笑みm>-49.5,1421+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/困る3>-49.5,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_012
+␂【Mizuha】：It'd be quicker if I could do it myself here, but we don't have the equipment. Sorry.␂【みづは】：「ここでできればいいんですけど、設備がなくて。すみません」␂【美津叶】：「我也想当场验血，但是没有设备，不好意思」␂【美津葉】：「我也想當場驗血，但是沒有設備，不好意思」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_008
+␂【Murasame】：It's fine. I'm no longer aching anywhere, so I'm sure I'll be okay.␂【ムラサメ】：「良い。どこも苦しくも痛くもない。どこも悪かろうはずもない」␂【丛雨】：「没事，本座不痛不痒的，根本没什么部位不舒服」␂【叢雨】：「沒事，本座不痛不癢的，根本沒什麼部位不舒服」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:780 TIME:300
+bustshot0 change _90,sin,2000
+voice0 ０３・ムラサメ/mur309_009
+␂【Murasame】：Thank you for everything.␂【ムラサメ】：「世話になったのう」␂【丛雨】：「受你照顾了」␂【叢雨】：「受你照顧了」
+␂Murasame-chan bows to Komakawa-san.␂ムラサメちゃんが、駒川さんにペコリと頭を下げる。␂小雨向驹川大夫鞠了一躬。␂小雨向駒川大夫鞠了一躬。
+.bustshot0 erase TIME:500
+.bustshot1 みづはA/私服>0,0+みづはA/表情/感嘆>-47.5,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+voice0 ０７・みづは/miz309_013
+␂【Mizuha】：Don't mention it.␂【みづは】：「とんでもありません」␂【美津叶】：「不敢当不敢当」␂【美津葉】：「不敢當不敢當」
+bustshot1 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+bustshot1 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔e説明顔m>-44,1413+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る2b笑顔1e寂しい_悲しいm>-46,1415+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz309_014
+␂【Mizuha】：If anything, we should be the ones thanking you for protecting Hoori, Murasame-sama.␂【みづは】：「ムラサメ様に世話になったのは、むしろ私達、穂織の人間、皆ですから」␂【美津叶】：「是我们穗织的所有人受丛雨大人照顾了」␂【美津葉】：「是我們穗織的所有人受叢雨大人照顧了」
+bustshot1 みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+bustshot1 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 _90,sin,2000
+voice0 ０７・みづは/miz309_015
+␂【Mizuha】：Thank you very much.␂【みづは】：「本当にありがとうございました」␂【美津叶】：「真是太谢谢您了」␂【美津葉】：「真是太謝謝您了」
+␂Komakawa-san then bows back to Murasame-chan.␂駒川さんも、ムラサメちゃんに負けないくらい深く頭を下げた。␂驹川大夫也以不输于小雨的角度深深地鞠了一躬。␂駒川大夫也以不輸於小雨的角度深深地鞠了一躬。
+.bustshot1 erase TIME:500
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:500
+execute
+voice0 ０３・ムラサメ/mur309_010
+␂【Murasame】：That is all in the past now.␂【ムラサメ】：「それはもういいのだ」␂【丛雨】：「这件事不必提了」␂【叢雨】：「這件事不必提了」
+␂Murasame-chan smiles gently.␂ムラサメちゃんの眉が八の字を描く。␂小雨皱起了眉。␂小雨皺起了眉。
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-83.5,1102+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_011
+␂【Murasame】：You've all thanked me enough for that already.␂【ムラサメ】：「礼ならさんざん皆から言ってもらった」␂【丛雨】：「本座已经从大家那里得到足够多的感谢了」␂【叢雨】：「本座已經從大家那裡得到足夠多的感謝了」
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5
+bgm0 volume VOL:0 TIME:5000
+voice0 ０３・ムラサメ/mur309_012
+␂【Murasame】：Besides, in truth, I...␂【ムラサメ】：「それに、吾輩は本当は――」␂【丛雨】：「而且，本座其实……」␂【叢雨】：「而且，本座其實……」
+␂Huh?␂え？␂哎？␂咦？
+␂Murasame-chan's expression has clouded over.␂ムラサメちゃんの表情が微かに陰る。␂小雨的表情变得有些不高兴。␂小雨的表情變得有些不高興。
+␂【Masaomi】：Murasame-chan, what's―␂【将臣】：「ムラサメちゃん、どうした――」␂【将臣】：「小雨，你怎么了……」␂【將臣】：「小雨，你怎麼了……」
+se0 ▽ドア開ける／汎用（勢いよく）
+bgm0 volume VOL:128 TIME:3000
+.bustshot0 erase TIME:500
+execute
+bustshot0 玄十郎A/私服>0,0+玄十郎A/表情/困る>-130,1612+玄十郎A/髪かぶせ>-146,1703.5 Z:229.12201 Y:2734 X:-644 IZ:229.12201 IY:2734 IX:-944 TIME:300
+bustshot0 change 玄十郎A/私服>0,0+玄十郎A/表情/驚き>-130.5,1612+玄十郎A/髪かぶせ>-146,1703.5
+voice0 ０９・玄十郎/gen309_001
+␂【Genjuurou】：M-Murasame-sama!␂【玄十郎】：「ム、ムラサメ様っ！」␂【玄十郎】：「丛、丛雨大人！」␂【玄十郎】：「叢、叢雨大人！」
+␂Before I can finish my question, Grandpa bursts into the clinic, panting.␂俺が問いかけた瞬間、息を切らした祖父ちゃんが駆け込んできた。␂不待我问完，外公就气喘吁吁地冲了进来。␂不待我問完，外公就氣喘吁吁地衝了進來。
+bustshot1 ムラサメA/私服>0,0+ムラサメA/表情/驚き>-107,1099+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 IZ:229.12201 IY:2136 IX:1080 TIME:300
+bustshot1 change ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_013
+␂【Murasame】：Oh, Genjuurou.␂【ムラサメ】：「おおっ、玄十郎」␂【丛雨】：「噢，玄十郎」␂【叢雨】：「喔，玄十郎」
+bustshot1 ムラサメA/私服>0,0+ムラサメA/表情/ベース>-103.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:780 TIME:300
+bustshot1 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_014
+␂【Murasame】：This will be my first time having the pleasure of speaking to you directly.␂【ムラサメ】：「お主と直接、会話するのは初めてじゃな」␂【丛雨】：「本座还是第一次与你直接对话啊」␂【叢雨】：「本座還是第一次與你直接對話啊」
+bustshot0 玄十郎A/私服>0,0+玄十郎A/表情/説明がお>-130.5,1612+玄十郎A/髪かぶせ>-146,1703.5 Z:229.12201 Y:2734 X:-644 TIME:300
+bustshot0 change 玄十郎A/私服>0,0+玄十郎A/表情/真面目>-130.5,1612+玄十郎A/髪かぶせ>-146,1703.5
+voice0 ０９・玄十郎/gen309_002
+␂【Genjuurou】：Yes! I ran over the moment I heard you were well!␂【玄十郎】：「はいっ！　御身体はもう大丈夫だと聞き、飛んで参りました……！」␂【玄十郎】：「是的！听说您身体已无大碍，我赶紧跑来见您！」␂【玄十郎】：「是的！聽說您身體已無大礙，我趕緊跑來見您！」
+.bustshot1 erase TIME:500
+.bustshot0 玄十郎A/私服>0,0+玄十郎A/表情/驚き>-130.5,1612+玄十郎A/髪かぶせ>-146,1703.5 Z:0 Y:2674 X:75 TIME:500
+execute
+bustshot0 change 玄十郎A/私服>0,0+玄十郎A/表情/困る>-130,1612+玄十郎A/髪かぶせ>-146,1703.5 玄十郎A/私服>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-126,1604.5+玄十郎A/髪かぶせ>-146,1703.5
+voice0 ０９・玄十郎/gen309_003
+␂【Genjuurou】：I am Kurama Genjuurou! It is an honor to formally make your acquaintance!␂【玄十郎】：「鞍馬玄十郎でございます！　お目にかかれて光栄です！」␂【玄十郎】：「我是鞍马玄十郎！很荣幸见到您！」␂【玄十郎】：「我是鞍馬玄十郎！很榮幸見到您！」
+␂Grandpa's super worked up.␂あの祖父ちゃんが、すごく興奮していた。␂平时那么严肃的外公，现在特别兴奋。␂平時那麼嚴肅的外公，現在非常興奮。
+␂And he's acting really formal.␂それ以上に緊張している。␂而且还很紧张。␂而且還很緊張。
+␂I guess the people of Hoori really do see Murasame-chan as a god.␂やはり穂織の人にとって、ムラサメちゃんは神様みたいな存在なんだ。␂看来对穗织的人来说，小雨真的就像神灵一样啊。␂看來對穗織的人來說，小雨真的就像神靈一樣啊。
+.bustshot0 erase TIME:500
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:500
+execute
+voice0 ０３・ムラサメ/mur309_015
+␂【Murasame】：No need to stand on formality.␂【ムラサメ】：「堅苦しい挨拶はよい」␂【丛雨】：「无趣的礼节就不必再重复了」␂【叢雨】：「無趣的禮節就不必再重複了」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/ベース>-103.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_016
+␂【Murasame】：Besides, you have worked harder than anyone for the sake of Hoori, Genjuurou.␂【ムラサメ】：「それより、玄十郎、お主も色々と穂織のために骨を折ってくれておるな」␂【丛雨】：「玄十郎，你也为穗织付出了不少」␂【叢雨】：「玄十郎，你也為穗織付出了不少」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_017
+␂【Murasame】：I am glad the town has had someone like you. I'll be counting on your continued assistance from here on out.␂【ムラサメ】：「吾輩は嬉しいぞ。これからもよろしく頼む」␂【丛雨】：「本座很高兴，以后也要辛苦你了」␂【叢雨】：「本座很高興，以後也要辛苦你了」
+.bustshot0 erase TIME:500
+.bustshot0 玄十郎A/私服>0,0+玄十郎A/表情/驚き>-130.5,1612+玄十郎A/髪かぶせ>-146,1703.5 Z:0 Y:2674 X:75 TIME:500
+execute
+bustshot0 change 玄十郎A/私服>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-126,1604.5+玄十郎A/髪かぶせ>-146,1703.5
+voice0 ０９・玄十郎/gen309_004
+␂【Genjuurou】：I-I am unworthy of such praise!␂【玄十郎】：「もっ、もったいないお言葉……！」␂【玄十郎】：「不、不敢不敢！」␂【玄十郎】：「不、不敢不敢！」
+␂Grandpa's voice is shaking.␂祖父ちゃんの声が震えていた。␂外公的声音在发抖。␂外公的聲音在發抖。
+␂I can't believe he's this nervous.␂まさかこんな祖父ちゃんの姿が見られるとは。␂没想到竟然能看见外公的这副模样。␂沒想到竟然能看見外公這副模樣。
+.bustshot0 erase TIME:500
+execute
+␂I'm once again reminded of how big a deal Murasame-chan is here.␂俺はムラサメちゃんのすごさを再認識するのだった。␂我重新认识到了小雨有多厉害。␂我重新認識到了小雨有多厲害。
+bgm0 fadeout TIME:5000
+scene 画面_黒 TIME:1000 MASK:rule_3
+streamse0 ■環境音（夕） VOL:64 TIME:1000
+scene 街_雰囲気B TIME:1000 MASK:rule_3
+␂Murasame-chan and I head for home while Grandpa stays behind at the clinic to talk to Komakawa-san.␂駒川さんと話があるという祖父ちゃんを置いて、俺とムラサメちゃんは家路を辿る。␂外公说有话要和驹川大夫说，我和小雨扔下了他，踏上了回去的路。␂外公說有話要和駒川大夫說，我和小雨扔下了他，踏上了回去的路。
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-86,1101.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 IZ:229.12201 IY:2136 IX:360 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_018
+␂【Murasame】：Phew. Genjuurou sure loves to exaggerate.␂【ムラサメ】：「ふぅ、玄十郎はおおげさじゃな……」␂【丛雨】：「呼，玄十郎真是太夸张了……」␂【叢雨】：「呼，玄十郎真是太誇張了……」
+␂【Masaomi】：Yeah, he was even tearing up a little.␂【将臣】：「ちょっと涙目になってたよね、祖父ちゃん」␂【将臣】：「外公都快哭出来了」␂【將臣】：「外公都快哭出來了」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bジト目eベースm>-79,1094+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服腕差分>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服腕差分>0,0+ムラサメA/表情/にやにや2>-104.5,1091+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_019
+␂【Murasame】：He is more sentimental than you'd think, Master.␂【ムラサメ】：「あやつは、実は涙もろいところもあるのだぞ、ご主人」␂【丛雨】：「他其实挺容易掉眼泪的，主人」␂【叢雨】：「他其實滿容易掉眼淚的唷，主人」
+␂【Masaomi】：Grandpa is? Seriously?␂【将臣】：「え？　あの祖父ちゃんが？」␂【将臣】：「哎？真的吗？」␂【將臣】：「咦？真的嗎？」
+bustshot0 ムラサメA/私服腕差分>0,0+ムラサメA/表情/ベース>-103.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服腕差分>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服腕差分>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_020
+␂【Murasame】：In the past, he often used to cry when watching some of the popular animated movies back then.␂【ムラサメ】：「昔はあにめーしょんの名作劇場を観ては、隠れて泣いておった」␂【丛雨】：「以前他曾经在看什么什么动画名作剧场的时候一个人悄悄哭了起来」␂【叢雨】：「以前他曾經在看什麼什麼動畫名作劇場的時候一個人悄悄哭了起來」
+␂【Masaomi】：No way!␂【将臣】：「マジで？！」␂【将臣】：「真的假的？！」␂【將臣】：「真的假的？！」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-79,1104+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-86,1101.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_021
+␂【Murasame】：Patr*sche, I'm tired. So very, very tired...␂【ムラサメ】：「パ○○ッシュ、疲れたろう、僕も疲れたんだ、何だかとても眠いんだ……」␂【丛雨】：「帕○○修，你累了吧，我也累了，感觉好困啊……」␂【叢雨】：「帕○○修，你累了吧，我也累了，感覺好睏啊……」
+␂【Masaomi】：Oh, I cried when I watched that movie, too...␂【将臣】：「ああ、それは俺でも泣くかな……」␂【将臣】：「噢，看到那一段我也会哭的……」␂【將臣】：「喔，看到那一段我也會哭的……」
+␂It's a pretty touching flick.␂心に突き刺さる名作だからな。␂那可是感动人心的一代名作啊。␂那可是感動人心的一代名作啊。
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情/笑顔2>-83,1080+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_022
+␂【Murasame】：Hahaha! I suppose it runs in the family.␂【ムラサメ】：「ははは！　そうか、やはり血は争えぬな」␂【丛雨】：「哈哈哈，果然是爷孙啊」␂【叢雨】：「哈哈哈，果然是祖孫啊」
+␂Murasame-chan chuckles.␂明るく笑うムラサメちゃん。␂小雨笑得很开朗。␂小雨笑得很開朗。
+␂But then...␂でも。␂但是……␂但是……
+streamse0 fadeout TIME:3000
+.bustshot0 erase TIME:750
+.scene 街_診療所B TIME:750 STYLE:8
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:750
+.film TYPE:3 TIME:750
+@DisableWindow
+execute
+bgm0 bgm08
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-83.5,1102+ムラサメB/かぶせ>-88.5,1121.5
+voice0 回想/mur309_011_ref
+␂【Murasame】：You've all thanked me enough for that already.␂【ムラサメ】：「礼ならさんざん皆から言ってもらった」␂【丛雨】：「本座已经从大家那里得到足够多的感谢了」␂【叢雨】：「本座已經從大家那裡得到足夠多的感謝了」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 回想/mur309_012_ref
+␂【Murasame】：Besides, in truth, I...␂【ムラサメ】：「それに、吾輩は本当は――」␂【丛雨】：「而且，本座其实……」␂【叢雨】：「而且，本座其實……」
+.bustshot0 erase TIME:750
+.scene 街_雰囲気B TIME:750 STYLE:8
+.film erase TIME:750
+@DisableWindow
+execute
+␂Murasame-chan's face back then...␂あの時の、ムラサメちゃんの表情。␂回想起小雨那时的神色……␂回想起小雨那時的神色……
+␂I can't get it out of my mind.␂あれが俺の頭から離れない。␂我满脑袋都是她的那副表情。␂我滿腦袋都是她的那副表情。
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+@DisableWindow
+execute
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情/驚き>-79.5,1097.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_023
+␂【Murasame】：Hm? What's wrong, Master?␂【ムラサメ】：「ん？　どうしたのだ、ご主人」␂【丛雨】：「嗯？怎么了，主人」␂【叢雨】：「嗯？怎麼了，主人」
+␂Ah.␂あ。␂啊。␂啊。
+␂Murasame-chan's tugging on my sleeve.␂ムラサメちゃんが、くいっと俺の上着の袖口を引っ張っていた。␂小雨用力抓住了我上衣的袖口。␂小雨用力抓住了我上衣的袖口。
+␂I must have gotten lost in thought.␂俺は思考を現実に切り替える。␂我让自己的思绪回归现实。␂我讓自己的思緒回歸現實。
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/驚き>-107,1099+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_024
+␂【Murasame】：Is something worrying you?␂【ムラサメ】：「何か心配事でもあるのか、ご主人」␂【丛雨】：「你有什么担心事吗，主人？」␂【叢雨】：「你有什麼擔心的事嗎，主人？」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/真面目な顔>-100,1091.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_025
+␂【Murasame】：If so, you can always talk to me.␂【ムラサメ】：「あるなら、彼女の吾輩に相談せい」␂【丛雨】：「如果有担心事的话，就跟身为你女友的本座谈谈吧」␂【叢雨】：「如果有擔心的事，就跟身為你女友的本座談談吧」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-104.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/笑顔1>-110.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_026
+␂【Murasame】：I'll cut down anything that's weighing on your mind.␂【ムラサメ】：「たちどころにずばっと斬ってやるぞ」␂【丛雨】：「本座帮你把烦恼斩立决」␂【叢雨】：「本座幫你把煩惱斬立決」
+␂【Masaomi】：You're going to cut down my worries, not solve them!?␂【将臣】：「解決じゃなくて、斬っちゃうのか？！」␂【将臣】：「不是解决，而是斩立决？！」␂【將臣】：「不是解決，而是斬立決？！」
+␂You can take the spirit out of the blade, but you can't take the blade out of the spirit.␂やはり未だに幼刀か。␂幼刀还是幼刀啊。␂幼刀還是幼刀啊。
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_027
+␂【Murasame】：If it's the town revitalization committee you're worried about, then we still have time.␂【ムラサメ】：「町おこしのことなら、これから頑張れば良いではないか」␂【丛雨】：「振兴小镇的事情，以后再去努力就是了」␂【叢雨】：「振興小鎮的事情，以後再去努力就是了」
+␂【Masaomi】：Y-Yeah, I know.␂【将臣】：「あ、ああ、うん」␂【将臣】：「啊，嗯，是」␂【將臣】：「啊，嗯，是」
+.bustshot0 erase TIME:500
+execute
+␂That's important too, of course.␂そっちも気にはしてるけど。␂那边的事我确实也很在意。␂那邊的事我的確也很在意。
+␂But right now, I'm more worried about Murasame-chan.␂今はずっと、ムラサメちゃんのあの表情が気になる。␂但现在我更在意的是小雨的那副表情。␂但現在我更在意的是小雨的那副表情。
+␂Most of the time she acts like a normal, cheerful girl.␂ムラサメちゃんは普段はとても明るい女の子だけど。␂小雨平时都是个开朗的女孩子。␂小雨平時都是個開朗的女孩子。
+␂But the truth is she's borne a heavy responsibility for centuries.␂実際には、とんでもなく重い責任を背負い込んできたのだ。␂但其实她一直背负着非常沉重的责任。␂但其實她一直背負著非常沉重的責任。
+␂All by herself.␂こんな小さな身体で、ずっと何百年も。␂就用这么娇小的一副身体担着，一担就是几百年。␂就用這麼嬌小的一副身體擔著，一擔就是幾百年。
+␂There's no way it could have been easy.␂ツラくなかったはずがない。␂她不可能不难受。␂她不可能不難受。
+@OpenArchive ev304a
+@DisableWindow
+execute
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:-2000 X:2 TIME:300
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:-2000 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1120.5+ムラサメB/かぶせ>-10.5,1134.5
+.sprite0 ev304a/Aa>0,0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 回想/mur303_072_ref
+␂【Murasame】：Just as I decided I would only cry when I was alone with you.␂【ムラサメ】：「泣くのは、お主と二人きりの時だけ。そう決めておる」␂【丛雨】：「本座已经决定了，只在与你独处的时候才会哭」␂【叢雨】：「本座已經決定了，只在與你獨處的時候才會哭」
+film TYPE:3 TIME:300
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/131>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:-2000 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情(涙)/133>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+sprite0 change ev304a/Aa+ev304a/Ab>-189.5,187.0 TIME:300
+execute
+voice0 回想/mur303_073_ref
+␂【Murasame】：Even after that banquet, it was only under your comforting rays that I could cry.␂【ムラサメ】：「あの宴の後も、お主の前でしか泣かなかったであろう？」␂【丛雨】：「那场宴会之后，本座也同样只在你面前哭泣过」␂【叢雨】：「那場宴會之後，本座也同樣只在你面前哭泣過」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/136>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:-2000 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情(涙)/135>-29,1103.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情(涙)/113>-27,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（涙）/306>-1.5,1114.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 回想/mur303_074_ref
+␂【Murasame】：So please, forgive me for... *sniffle*␂【ムラサメ】：「だから、今だけは許してくれ……ぐすっ……」␂【丛雨】：「所以，原谅本座的一时失态吧……呜呜……」␂【叢雨】：「所以，原諒本座的一時失態吧……嗚嗚……」
+␂That night, I felt like I got a glimpse into her true feelings as she spoke to the moon.␂あの時、月に向かって彼女は心情の一端を吐露していた。␂那时，她对月亮吐露了自己的真心。␂那時，她對月亮吐露了自己的真心。
+␂I wonder if she'll ever trust me enough to confide in me as well.␂いつか、俺にも話してくれるだろうか。␂以后她是否也会愿意对我说真心话呢？␂以後她是否也會願意對我說真心話呢？
+.sprite0 erase ORDER:100 TIME:750 TP:0
+@CloseArchive ev304a
+.film erase TIME:750
+@DisableWindow
+execute
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：Hey, Murasame-chan.␂【将臣】：「あのさ、ムラサメちゃん」␂【将臣】：「我说，小雨」␂【將臣】：「我說，小雨」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 IZ:229.12201 IY:2136 IX:360 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_028
+␂【Murasame】：What is it, Master?␂【ムラサメ】：「何だ、ご主人」␂【丛雨】：「什么，主人」␂【叢雨】：「什麼，主人」
+␂【Masaomi】：Have you decided to remain human?␂【将臣】：「ムラサメちゃんは、もう人に戻る決心はついた？」␂【将臣】：「你……下定决心恢复人身了吗？」␂【將臣】：「你……下定決心恢復人身了嗎？」
+␂If she stays human permanently, she won't have to bear her burdens anymore.␂それなら、もう彼女はもう何も背負わない。␂如果是的话，她就不会再背负任何东西了。␂如果是的話，她就不會再背負任何東西了。
+␂She'll be able to live a normal life.␂俺達と同じ、この時代に生きて――␂她要与我们共同在这个时代中生活……␂她要與我們共同在這個時代中生活……
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-86,1101.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_029
+␂【Murasame】：...I do not know.␂【ムラサメ】：「……わからん」␂【丛雨】：「……不知道」␂【叢雨】：「……不知道」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_030
+␂【Murasame】：In all honesty, part of me thinks I shouldn't stay this way.␂【ムラサメ】：「正直、戻るべきではないのではないかと思っておる」␂【丛雨】：「说实话，本座在思考自己是不是不应该恢复人身」␂【叢雨】：「說實話，本座在思考自己是不是不應該恢復人身」
+␂To my surprise, though, she doesn't seem keen on the idea.␂だが、彼女の口から漏れた言葉は意外なモノだった。␂可是她却说出了很让我意外的话。␂可是她卻說出了很讓我意外的話。
+␂【Masaomi】：Wh-Why not?␂【将臣】：「ど、どうして？」␂【将臣】：「为、为什么？」␂【將臣】：「為、為什麼？」
+␂【Masaomi】：Hoori doesn't need Murasamemaru anymore, right?␂【将臣】：「もう神社の結界も、叢雨丸の力も無くてもよくなったじゃないか」␂【将臣】：「这里不是已经不再需要神社的结界和丛雨丸的力量了吗？」␂【將臣】：「這裡不是已經不再需要神社的結界和叢雨丸的力量了嗎？」
+␂【Masaomi】：So you don't have to be its caretaker anymore.␂【将臣】：「だったら、もう叢雨丸の管理者をやめてもいいんだろう？」␂【将臣】：「那你也可以不做丛雨丸的管理者了吧？」␂【將臣】：「那你也可以不當叢雨丸的管理者了吧？」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_031
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_032
+␂【Murasame】：It certainly is true that there is no further need for my role.␂【ムラサメ】：「……確かに、役割としてはそうじゃな」␂【丛雨】：「……道理上来说，本座的使命已经结束了」␂【叢雨】：「……的確，照道理而言本座的使命已經結束了」
+␂Murasame-chan smiles faintly.␂ムラサメちゃんは口の端をふっと緩める。␂小雨翘起了嘴角。␂小雨翹起了嘴角。
+␂It's a different smile than usual.␂いつもとは違う笑み。␂她的微笑与平时有些不一样。␂她的微笑與平時有些不一樣。
+␂There's something terribly sad about it.␂どこか寂しげな微笑をする。␂似乎带有些许寂寞的味道。␂似乎帶有些許寂寞的味道。
+␂【Masaomi】：So, if it's not necessary, then...␂【将臣】：「役割が終わったのなら、もう……」␂【将臣】：「既然使命已经结束了，那你……」␂【將臣】：「既然使命已經結束了，那你……」
+␂It's fine to just quit, right?␂やめたっていいんじゃないのか？␂可以不用继续履职了啊。␂可以不用繼續履行職責了啊。
+␂There's nothing wrong with you finding happiness as a human now, right?␂たとえ今からでも、ムラサメちゃんが人としての幸せを取り戻したって。␂现在小雨完全可以重新去追求身为人的幸福。␂現在小雨完全可以重新去追求身為人的幸福。
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-110.5,1084+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_033
+␂【Murasame】：My apologies. I have only just returned to being human.␂【ムラサメ】：「……すまん、吾輩はまだ人の身体が見つかったばかりだ」␂【丛雨】：「……抱歉，本座才刚刚找回肉身」␂【叢雨】：「……抱歉，本座才剛剛找回肉身」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-100,1087+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-110.5,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_034
+␂【Murasame】：To be honest, I had never expected an opportunity like this to come.␂【ムラサメ】：「まさか、こんな機会が訪れるとは夢にも思うてなかった」␂【丛雨】：「本座做梦也没想过竟然会遇上这样的机会」␂【叢雨】：「本座做夢也沒想過竟然會遇上這樣的機會」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-83.5,1102+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_035
+␂【Murasame】：Master, could you give me some more time to think about my answer?␂【ムラサメ】：「ご主人、一時、吾輩に考える時間をくれ」␂【丛雨】：「主人，让本座稍稍考虑一下吧」␂【叢雨】：「主人，讓本座稍稍考慮一下吧」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_036
+␂【Murasame】：Please.␂【ムラサメ】：「頼む」␂【丛雨】：「拜托了」␂【叢雨】：「拜託了」
+␂Murasame-chan meets my gaze.␂じっと見つめられる。␂小雨盯着我。␂小雨盯著我。
+␂Her eyes are tinged with sorrow.␂憂いを帯びた瞳をしていた。␂她的眼神中带着一丝忧伤。␂她的眼神中帶著一絲憂傷。
+␂【Masaomi】：...Alright.␂【将臣】：「……わかったよ」␂【将臣】：「……好吧」␂【將臣】：「……好吧」
+.bustshot0 erase TIME:500
+execute
+␂I can't think of anything else to say.␂俺はもうそれ以上は何も言えなかった。␂我也没法再说些什么了。␂我也沒辦法再說些什麼了。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_自室B TIME:1000 MASK:rule_3
+bgm0 bgm35
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:500
+execute
+voice0 ０３・ムラサメ/mur309_037
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂Murasame-chan and I return my room.␂ムラサメちゃんと俺の部屋に戻ってきた。␂我们返回了自己的房间。␂我們返回了自己的房間。
+.bustshot0 erase TIME:500
+execute
+␂Neither of us is saying anything.␂でも、会話がない。␂但我们并没有对话。␂但我們並沒有對話。
+␂The conversation we had on the way back made things awkward.␂帰り道で、ちょっと気まずくなった空気をまだ引きずっている。␂回来的路上，我们之间的气氛依然有些尴尬。␂回來的路上，我們之間的氣氛依然有些尷尬。
+␂Ugh, not good.␂ああ、ダメだ。␂嗨，不行。␂唉，這樣不行。
+␂In times like these, it's the boyfriend's job to take the lead and patch things up.␂こんな時は彼氏の俺が、いいかんじにリードして明るい雰囲気に――␂这种时候作为男友的我应该好好地创造出个开朗的氛围……␂這種時候作為男友的我應該好好地創造出個開朗的氛圍……
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-79,1104+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:500
+execute
+voice0 ０３・ムラサメ/mur309_038
+␂【Murasame】：Master.␂【ムラサメ】：「ご主人」␂【丛雨】：「主人」␂【叢雨】：「主人」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_039
+␂【Murasame】：Could you tell me about what your life was like before coming to Hoori?␂【ムラサメ】：「穂織の来る前のご主人のことを、教えてくれぬか？」␂【丛雨】：「能告诉本座，你来穗织之前都在做些什么吗？」␂【叢雨】：「能告訴本座，你來穗織之前都在做些什麼嗎？」
+␂Murasame-chan brings up a new topic instead.␂ムラサメちゃんがそんな話題を振ってきてくれた。␂小雨忽然甩了个话题给我。␂小雨忽然甩了個話題給我。
+␂In the end, she's taken the lead again.␂先にリードされてしまった。␂被她给抢先了。␂被她給搶先了。
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:500
+execute
+␂【Masaomi】：My life? I feel like I told you everything already.␂【将臣】：「俺のこと？　今までも結構話したと思うけど」␂【将臣】：「我的事情？之前我也说过不少吧」␂【將臣】：「我的事情？之前我也說過不少了吧」
+␂【Masaomi】：Besides, I had a pretty normal life before coming here.␂【将臣】：「ていうか、ここに来る前の俺って超フツーだよ？」␂【将臣】：「而且，在来这里之前，我的生活真的很平淡无奇」␂【將臣】：「而且，在來這裡之前，我的生活真的很平淡無奇」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_040
+␂【Murasame】：I want to hear about something normal right now.␂【ムラサメ】：「そのフツーの話が聞きたいのじゃ」␂【丛雨】：「本座就是想知道你平淡无奇的生活是什么样的」␂【叢雨】：「本座就是想知道你平淡無奇的生活是什麼樣的」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5 Z:229.12201 Y:2136 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情/ベース>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_041
+␂【Murasame】：What did you do every day? What was your house like?␂【ムラサメ】：「毎日、何をしておった？　どんな生活をしていた？」␂【丛雨】：「你每天都在做什么？日子是怎么过的？」␂【叢雨】：「你每天都在做什麼？日子是怎麼過的？」
+␂Murasame-chan leans closer to me.␂ムラサメちゃんはずいっと顔を近づけて、俺に尋ねる。␂小雨将脸靠过来问道。␂小雨將臉靠過來問道。
+␂【Masaomi】：Umm, I woke up stupidly early, went to school, the usual.␂【将臣】：「えっと、朝、無理矢理起きて、あっちの学園行って、授業受けて」␂【将臣】：「呃，早上逼着自己起床，去那边的学校上课」␂【將臣】：「呃，早上逼著自己起床，去那邊的學校上課」
+␂【Masaomi】：After school ended, I'd just hang out at arcades and convenience stores and stuff with my friends.␂【将臣】：「その後、あっちの友達とゲーセン行ったり、コンビ二行ったり」␂【将臣】：「然后跟那边的朋友去游戏厅或者便利店」␂【將臣】：「然後跟那邊的朋友去遊戲廳或者便利商店」
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情/驚き>-79.5,1097.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/驚き>-107,1099+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_042
+␂【Murasame】：I have heard of convenience stores, but what is an arcade, Master?␂【ムラサメ】：「こんびには知っておるが、げぇせんとはなんじゃ、ご主人」␂【丛雨】：「本座知道便利店是什么，但游戏厅又是什么啊，主人」␂【叢雨】：「本座知道便利商店是什麼，但遊戲廳又是什麼啊，主人」
+␂【Masaomi】：Oh yeah, I guess Hoori doesn't have any.␂【将臣】：「あー、穂織にはないからな」␂【将臣】：「哦，毕竟穗织没有啊」␂【將臣】：「哦，畢竟穗織沒有啊」
+.bustshot0 erase TIME:500
+execute
+␂I explain what an arcade is to Murasame-chan.␂俺は簡単にゲーセンについて説明した。␂我简单地解释了一下什么是游戏厅。␂我簡單地解釋了一下什麼是遊戲廳。
+␂How there's regular video games, and then also crane games and the like.␂アーケードゲームとか、ぬいぐるみキャッチャーとか。␂向她介绍了街机游戏还有抓娃娃机。␂向她介紹了街機遊戲還有抓娃娃機。
+␂She listens with rapt attention.␂ムラサメちゃんは、ふんふんと熱心に聞いていた。␂小雨听得专心致志的。␂小雨聽得專心致志的。
+␂It looks like she's still curious about the outside world.␂外の世界に、とても興味があるらしい。␂她似乎对外面世界很感兴趣。␂她似乎對外面世界很感興趣。
+␂【Masaomi】：But yeah, I mostly killed time with my friends.␂【将臣】：「そうやって、友達とダベってる間に時間が過ぎて」␂【将臣】：「基本上时间就在我和朋友的闲聊中度过了」␂【將臣】：「基本上時間就在我和朋友的閒聊中度過了」
+␂【Masaomi】：Then I'd go home, eat dinner with my mom, take a bath, and mess around on my phone until I got sleepy.␂【将臣】：「あとは家で、親と夕食食べて、風呂入って、眠くなるまでスマホをイジってたかな」␂【将臣】：「然后就是回家和爸妈吃晚饭，洗澡，一直玩手机玩到困吧」␂【將臣】：「然後就是回家和爸媽吃晚餐，洗澡，一直玩手機玩到愛睏吧」
+␂【Masaomi】：Usually I'd text my friends and stuff.␂【将臣】：「たいてい友達の誰かからメッセが来てたし」␂【将臣】：「一般都会有朋友给我一直发消息的」␂【將臣】：「一般都會有朋友一直傳訊息給我」
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+voice0 ０３・ムラサメ/mur309_043
+␂【Murasame】：I see...␂【ムラサメ】：「……そうか」␂【丛雨】：「……是吗」␂【叢雨】：「……是嗎」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情/ベース>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_044
+␂【Murasame】：So that's the kind of life you had before coming to Hoori.␂【ムラサメ】：「ご主人は、穂織に来る前はそういう生活を送っていたのか」␂【丛雨】：「主人来穗织之前过的是这样的生活啊」␂【叢雨】：「主人來穗織之前過的是這樣的生活啊」
+␂【Masaomi】：Yeah, I was basically a lazy bum.␂【将臣】：「ああ、今とは比べ物にならないくらい怠惰な生活を満喫してたよ」␂【将臣】：「是啊，我一直在享受比现在懒惰不知道多少倍的生活」␂【將臣】：「是啊，我一直在享受比現在懶惰不知道多少倍的生活」
+␂【Masaomi】：After seeing how hard Tomotake-san and Hitachi-san have been working, I feel kinda ashamed of myself.␂【将臣】：「朝武さんや常陸さんから見たら、めちゃくちゃ呆れたろうな」␂【将臣】：「要是让朝武和常陆见了那样的我，她们肯定会非常吃惊，非常失望的」␂【將臣】：「要是讓朝武和常陸看見了那樣的我，她們一定會非常吃驚，非常失望的」
+␂I was about as unproductive a member of society as it got.␂非生産的なことこの上なかった。␂这种生活真的太缺乏生产性了。␂這種生活真的太缺乏生產性了。
+␂Though I have to admit it was fun.␂でも、あれはあれで楽しくはあった。␂虽然现在回想起来似乎已经是很久以前的事情了。␂雖然現在回想起來似乎已經是很久以前的事情了。
+␂It feels like those days are in the distant past now.␂もうとても遠い昔のことのように感じられるが。␂但其实那段生活也挺开心的。␂但其實那段生活也蠻開心的。
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-83.5,1102+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_045
+␂【Murasame】：There is nothing wrong with a little laziness.␂【ムラサメ】：「……怠惰でも良いではないか」␂【丛雨】：「……懒惰也没有什么不好嘛」␂【叢雨】：「……懶惰也沒有什麼不好嘛」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/ベース>-103.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_046
+␂【Murasame】：It's proof that your life was peaceful.␂【ムラサメ】：「それは、何より平和であったことの証だ」␂【丛雨】：「说明生活非常祥和」␂【叢雨】：「說明生活非常祥和」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情/ベース>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>-77,1100.5+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_047
+␂【Murasame】：You had caring friends and parents... What could there be to complain about?␂【ムラサメ】：「友が居て、両親がいて……何もいう事はないではないか」␂【丛雨】：「朋友和父母都在身边……这就已经足够了」␂【叢雨】：「朋友和父母都在身邊……這就已經足夠了」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_048
+␂【Murasame】：I see...␂【ムラサメ】：「そうか……」␂【丛雨】：「是这样啊……」␂【叢雨】：「是這樣啊……」
+␂Murasame-chan looks down and lapses into thought.␂ムラサメちゃんは目を伏せて何かを思案していた。␂小雨低下头开始思索些什么。␂小雨低下頭開始思索些什麼。
+␂Is something wrong?␂どうしたんだろう？␂她这是怎么了？␂她這是怎麼了？
+␂Before I can ask...␂すると。␂然后……␂然後……
+se0 ▽ドア開ける／客間
+.bustshot0 erase TIME:500
+execute
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 IZ:229.12201 IY:2373 IX:-338 TIME:300
+voice0 ０２・茉子/mak309_001
+␂【Mako】：Excuse me.␂【茉子】：「失礼します」␂【茉子】：「打扰了」␂【茉子】：「打擾了」
+bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak309_002
+␂【Mako】：Murasame-sama, Arichi-san, the bath is ready.␂【茉子】：「ムラサメ様、有地さん、お風呂が沸きました」␂【茉子】：「丛雨大人，有地，洗澡水烧好了」␂【茉子】：「叢雨大人，有地，洗澡水燒好了」
+␂Hitachi-san walks into our room.␂常陸さんがひょこっと顔を覗かせる。␂常陆探出个脑袋说道。␂常陸探出個腦袋說道。
+␂【Masaomi】：Oh, thanks for filling it for us.␂【将臣】：「ああ、わざわざありがとう」␂【将臣】：「嗯，谢谢」␂【將臣】：「嗯，謝謝」
+.bustshot0 erase TIME:500
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-79,1088.5+ムラサメB/かぶせ>-88.5,1121.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-79,1107.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-83.5,1102+ムラサメB/かぶせ>-88.5,1121.5
+voice0 ０３・ムラサメ/mur309_049
+␂【Murasame】：We'll be right there. Sorry for making you do this, Mako.␂【ムラサメ】：「すぐ入る。茉子、すまんな」␂【丛雨】：「这就去。谢了，茉子」␂【叢雨】：「我現在就去洗。謝了，茉子」
+.bustshot0 erase TIME:500
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2b考えるeベースm>62,1253+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe困り笑いm>64.5,1249+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak309_003
+␂【Mako】：I'm just doing my job. Now then, if you'll excuse me.␂【茉子】：「とんでもありません。では」␂【茉子】：「不客气不客气，再见」␂【茉子】：「不客氣不客氣，再見」
+bgm0 fadeout TIME:5000
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+wait 250 CLICK:True
+bustshot0 erase X:<@300 TIME:300
+se0 ▽ドア閉める／客間
+␂Hitachi-san quietly closes the door behind her as she leaves.␂そして、すっと襖を閉めて常陸さんは静かに去っていく。␂常陆轻轻关上隔扇，静悄悄地走了。␂常陸輕輕關上隔扇，靜悄悄地走了。
+␂It's freaky how little noise she makes.␂足音もしない。␂连脚步声都没有。␂連腳步聲都沒有。
+␂I guess that's part of her ninja training.␂さすがくノ一さんだ。␂不愧是女忍者。␂不愧是女忍者。
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-104.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 IZ:229.12201 IY:2136 IX:360 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-114,1094+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-109.5,1098+ムラサメA/髪かぶせ>-105.5,1104.5
+bgm0 bgm25
+voice0 ０３・ムラサメ/mur309_050
+␂【Murasame】：Shall we head to the bath then, Master?␂【ムラサメ】：「では、湯殿へ行くか、ご主人」␂【丛雨】：「那就去浴室吧，主人」␂【叢雨】：「那就去浴室吧，主人」
+␂Murasame-chan gets to her feet and smiles.␂すっくとムラサメちゃんが立ち上がり、微笑んだ。␂小雨站起身微笑道。␂小雨站起身微笑道。
+␂【Masaomi】：Yeah, let me just grab a change of―Wait, what!?␂【将臣】：「うん、俺下着出すからちょっと待って――って、おおい！」␂【将臣】：「嗯，我去拿内裤，你等一下……喂！」␂【將臣】：「嗯，我去拿內褲，你等一下……喂！」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:229.12201 Y:2136 X:60 TIME:300
+␂Halfway to my drawer, I stop and turn back to Murasame-chan.␂俺はタンスの方に一瞬、向かいかけて、ムラサメちゃんを振り返る。␂我回头看了看五斗柜，忽然反应过来，立刻回头看向小雨。␂我回頭看了看五斗櫃，忽然反應過來，立刻回頭看向小雨。
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:500
+execute
+␂【Masaomi】：I'm coming with you again!?␂【将臣】：「また俺も一緒？！」␂【将臣】：「又要跟我一起？！」␂【將臣】：「又要跟我一起？！」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/困った>-107.5,1086+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5 ムラサメA/私服>0,0+ムラサメA/表情/照れる2>-102.5,1089.5+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5
+voice0 ０３・ムラサメ/mur309_051
+␂【Murasame】：O-Of course you are.␂【ムラサメ】：「う、うむ、そうだっ」␂【丛雨】：「啊、嗯，是的」␂【叢雨】：「啊、嗯，是的」
+␂【Masaomi】：But you're not sick anymore, right? Can't you wash yourself!?␂【将臣】：「ムラサメちゃん、もう元気だろ？　一人で洗えるだろ？！」␂【将臣】：「小雨，你已经没事了吧？已经可以一个人洗了吧？！」␂【將臣】：「小雨，你已經沒事了吧？已經可以一個人洗了吧？！」
+.bustshot0 erase TIME:500
+execute
+␂I think back to when we bathed together before.␂以前、一緒に入った時のことを思い出す。␂我回想起以前我们一起洗的时候发生的事情。␂我回想起以前我們一起洗的時候發生的事情。
+␂I could barely control myself.␂あの時は、必死に理性で自分を制御していた。␂那时我拼命用理性控制住了自己。␂那時我拚命用理性控制住了自己。
+␂If I keep taking baths with Murasame-chan, I'll be blueballed like crazy.␂こんな可愛い子と入浴しつつ、エッチなことはなしなんて、ヘビの生殺し状態だ。␂要我跟这么可爱的女孩子洗澡还不能做色色的事情，简直是生不如死的体验。␂要我跟這麼可愛的女孩子洗澡還不能做色色的事情，簡直是生不如死的體驗。
+␂I have to get out of this.␂何とか避けねば。␂得想办法避免这样的情况。␂得想辦法避免這樣的情況。
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-79,1104+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:500
+execute
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情/拗ねる>-79,1089.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5
+voice0 ０３・ムラサメ/mur309_052
+␂【Murasame】：Why do you appear so reluctant?␂【ムラサメ】：「何故、そんなに嫌がるのだっ」␂【丛雨】：「为什么这么不高兴？」␂【叢雨】：「為什麼這麼不高興？」
+␂Murasame-chan pouts at me.␂でも、ムラサメちゃんはぷくっと頬を膨らませる。␂可小雨却鼓起个脸颊。␂但小雨卻鼓起臉頰。
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-79,1104+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5
+voice0 ０３・ムラサメ/mur309_053
+␂【Murasame】：A-Are you not my boyfriend!?␂【ムラサメ】：「ご、ご主人は吾輩の恋人ではなかったのか？！」␂【丛雨】：「主、主人不是本座的男友吗？！」␂【叢雨】：「主、主人不是本座的男友嗎？！」
+␂【Masaomi】：I mean, I am, but...␂【将臣】：「それはそうだけど」␂【将臣】：「话是这么说」␂【將臣】：「話是這麼說」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/怒り叫びb真剣e驚きm>-79,1048.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/焦る>-101.5,1088.5+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5
+voice0 ０３・ムラサメ/mur309_054
+␂【Murasame】：You had sex with me, did you not!? Did that mean nothing to you!?␂【ムラサメ】：「吾輩に夜這いをしたではないか！　アレは遊びだったのかっ？！」␂【丛雨】：「主人不是夜袭了本座吗！难道那只是玩玩而已吗？！」␂【叢雨】：「主人不是夜襲了本座嗎！難道那只是玩玩而已嗎？！」
+␂【Masaomi】：That's not it! And you're the one who initiated things, Murasame-chan!␂【将臣】：「遊びじゃないよ！　ていうか、夜這いしてきたのムラサメちゃんの方からだよ！」␂【将臣】：「才不是玩玩而已！而且是你来夜袭我的吧！」␂【將臣】：「才不是玩玩而已！而且是你來夜襲我的吧！」
+␂I need to set the record straight.␂色々と訂正する。␂我不得不修正她陈述当中的些许错误。␂我不得不修正她陳述當中的些許錯誤。
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-107,1090.5+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5
+voice0 ０３・ムラサメ/mur309_055
+␂【Murasame】：Then what's the problem?␂【ムラサメ】：「だったら、良いではないか」␂【丛雨】：「那不就行了」␂【叢雨】：「那不就好了」
+bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/照れる2>-102.5,1089.5+ムラサメA/髪かぶせ>-105.5,1104.5+ムラサメA/頬>-107,1036.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-79,1104+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-82,1106.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5
+voice0 ０３・ムラサメ/mur309_056
+␂【Murasame】：I... would like to deepen my bond with you.␂【ムラサメ】：「吾輩は……もう一度、ご主人に直接触れられたい」␂【丛雨】：「本座……想再一次被主人触碰」␂【叢雨】：「本座……想再一次被主人觸碰」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情/拗ねる>-79,1089.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_057
+␂【Murasame】：I want you to warm me up!␂【ムラサメ】：「温めて欲しいのだ……！」␂【丛雨】：「想感受主人的温暖！」␂【叢雨】：「想感受主人的溫暖！」
+␂【Masaomi】：The bath is more than warm enough without me.␂【将臣】：「お風呂に入れば、一人でも温かいよ？」␂【将臣】：「泡进浴缸，就算只有一个人也能暖和起来哦」␂【將臣】：「泡進浴缸，就算只有一個人也能暖和起來哦」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情/怒り叫び>-77.5,1075.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/怒り叫びb真剣e驚きm>-79,1048.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5
+voice0 ０３・ムラサメ/mur309_058
+␂【Murasame】：Hmph! Don't think you can escape from me so easily!␂【ムラサメ】：「ええい！　そんなわざとらしいボケで逃げられると思うな！」␂【丛雨】：「哼！别以为能靠这么明显的装傻就能逃过去！」␂【叢雨】：「哼！別以為能靠這麼明顯的裝傻就能逃過去！」
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情/真面目な顔2>-79,1047.5+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:2174 X:60 TIME:300
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/拗ねるb怒り叫びeジト目m>-77.5,1091+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5
+voice0 ０３・ムラサメ/mur309_059
+␂【Murasame】：Hurry up and get ready!␂【ムラサメ】：「ほれ、キリキリと準備せい！」␂【丛雨】：「少废话，快去做准备！」␂【叢雨】：「少廢話，快去做準備！」
+se0 ▽引き出し／開ける
+.bustshot0 erase TIME:500
+execute
+␂Murasame-chan opens my drawer and starts pulling out underwear.␂ムラサメちゃんは勝手に俺のタンスを開けると、俺の下着を取り出し始めた。␂小雨擅自打开我的五斗柜，开始取出我的内裤。␂小雨擅自打開我的五斗櫃，開始拿出我的內褲。
+␂【Masaomi】：Hey! Stop that, you pervert!␂【将臣】：「ちょっ！　ムラサメちゃんのエッチ！　やめて！」␂【将臣】：「喂！小雨这个色鬼！住手！」␂【將臣】：「喂！小雨這個色鬼！住手！」
+.sprite0 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:400
+@ShowCutin 10,cut_y_cen,0,0,1,Scroll,50,0,300,False
+.bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/怒り叫びb真剣e驚きm>-79,1048.5+ムラサメB/かぶせ>-88.5,1121.5 Z:126.82799 Y:2154 X:60 ORDER:405
+@ShowCutin 0,cut_y_cen,98,-193,0.85,Scroll,148,-193,300,True
+execute
+bustshot0 change ムラサメB/私服>0,0+ムラサメB/表情（追加）/怒り叫びb悲しいe真剣m>-79,1096.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメB/私服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-79,1100.5+ムラサメB/かぶせ>-88.5,1121.5 ムラサメA/私服>0,0+ムラサメA/表情/きょとん>-102.5,1096.5+ムラサメA/髪かぶせ>-105.5,1104.5
+voice0 ０３・ムラサメ/mur309_060
+␂【Murasame】：Stop fussing over every little thing! Will these black boxers do?␂【ムラサメ】：「これぐらいで騒ぐなご主人！　腰履きはこの黒いのが良いか？」␂【丛雨】：「这点小事吵什么吵呢，主人！遮羞布就用这条黑色的怎么样？」␂【叢雨】：「這點小事吵什麼吵呢，主人！遮羞布就用這條黑色的怎麼樣？」
+@HideCutin 10,Scroll,50,0,300
+@HideCutin 0,Scroll,148,-193,300
+execute
+@DeleteCutin 10
+@DeleteCutin 0
+␂Murasame-chan casually grabs a pair of underwear.␂平気で俺のパンツを吟味するムラサメちゃん。␂小雨满不在乎地开始帮我挑选内裤。␂小雨滿不在乎地開始幫我挑選內褲。
+␂I never realized my girlfriend was this manly.␂男前な彼女だった。␂真是个有男子汉气概的女友。␂真是個有男子漢氣概的女友。
+␂Or maybe I'm just too girly...␂ていうか、男女があべこべな気がする……。␂感觉咱们的性别角色似乎互换了……␂感覺我們的性別角色似乎互換了……
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+streamse0 ■風呂 TIME:1000
+scene 朝武_風呂場B TIME:1000 MASK:rule_3
+wait 500 CLICK:True
+bgm0 bgm53
+.sprite0 画面_黒_カットイン X:0 Y:-100 Z:0 TP:106 ORDER:401
+@ShowCutin 10,cut_y_sprite,0,0,1,Fade,0,0,500,False
+.bustshot0 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 ORDER:405
+@ShowCutin 0,cut_y_sprite,20,-51,1,Fade,0,0,500,True
+execute
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1098+ムラサメA/髪かぶせ>-27.5,1104.5
+se0 水／足でバシャ（風呂）
+voice0 ０３・ムラサメ/mur309_061
+␂【Murasame】：Ooh～ This is wonderful!␂【ムラサメ】：「おお～～っ、温い温い！」␂【丛雨】：「噢，好暖和好暖和！」␂【叢雨】：「喔，好暖和好暖和！」
+@DeleteCutin 10
+@DeleteCutin 0
+execute
+␂【Masaomi】：Gah... I let her drag me into this again...␂【将臣】：「くっ、結局押し切られてしまった……」␂【将臣】：「唉，到头来还是被霸王硬上弓了……」␂【將臣】：「唉，到最後還是被霸王硬上弓了……」
+␂I'm desperately attempting to conceal my boner, currently.␂ムラサメちゃんの全裸を目の当たりにして、俺は前かがみにならざるをえない。␂看着小雨全裸的模样，我不得不弯下腰。␂看著小雨全裸的模樣，我不得不彎下腰。
+␂God, I'm so uncool.␂カッコ悪いなあ。␂这样子真丢人。␂這樣子真丟人。
+.sprite0 画面_黒_カットイン X:0 Y:-100 Z:0 TP:106 ORDER:401
+@ShowCutin 10,cut_y_sprite,0,0,1,Fade,0,0,500,False
+.bustshot0 ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1106.5+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 Z:0 Y:2154 X:2 ORDER:405
+@ShowCutin 0,cut_y_sprite,20,-51,1,Fade,0,0,500,True
+execute
+bustshot0 change ムラサメB/裸>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1104+ムラサメB/かぶせ>-10.5,1121.5+ムラサメB/頬>0.5,1026.5 ムラサメA/裸腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1095+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur309_062
+␂【Murasame】：M-Master, why are you fidgeting so?␂【ムラサメ】：「ご、ご主人、何をもじもじしておる」␂【丛雨】：「主、主人，你磨磨蹭蹭的干什么呢」␂【叢雨】：「主、主人，你拖拖拉拉的幹什麼呢」
+bustshot0 ムラサメA/裸腕差分>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1090.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 ORDER:405 TIME:300
+bustshot0 change ムラサメA/裸腕差分>0,0+ムラサメA/表情/困った>-29.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur309_063
+␂【Murasame】：The way you are acting is making me embarrassed!␂【ムラサメ】：「そんな風にされては、吾輩まで恥ずかしくなってくるではないか……！」␂【丛雨】：「你这样本座也会觉得害羞的！」␂【叢雨】：「你這樣本座也會覺得害羞的！」
+␂【Masaomi】：If we went in separately, I wouldn't have to...␂【将臣】：「だったら、別々に入れば……」␂【将臣】：「那咱们还是分别……」␂【將臣】：「那我們還是分別……」
+bustshot0 ムラサメA/裸腕差分>0,0+ムラサメA/表情/呆れ>-34.5,1086+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 Z:0 Y:2154 X:2 ORDER:405 TIME:300
+bustshot0 change ムラサメA/裸腕差分>0,0+ムラサメA/表情（追加）/怒りb困ったe困ったm>-29,1092.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5 ムラサメA/裸腕差分>0,0+ムラサメA/表情/真剣>-22,1096.5+ムラサメA/髪かぶせ>-27.5,1104.5+ムラサメA/頬>-29,1036.5
+voice0 ０３・ムラサメ/mur309_064
+␂【Murasame】：Very well. Then you can wash my back for me, Master.␂【ムラサメ】：「わかった、吾輩の背中を流すのだ、ご主人」␂【丛雨】：「好吧，来给本座搓背，主人」␂【叢雨】：「好吧，來幫本座搓背，主人」
+␂【Masaomi】：That doesn't follow at all!␂【将臣】：「俺の話全然聞いてないし！」␂【将臣】：「你根本没听我说话啊！」␂【將臣】：「你根本沒聽我說話啊！」
+@DeleteCutin 10
+@DeleteCutin 0
+execute
+␂I've got a pretty needy girlfriend.␂わがままな彼女だ。␂真是个任性的女友。␂真是個任性的女友。
+streamse0 volume VOL:64 TIME:1000
+.scene 画面_黒 TIME:1000
+@OpenArchive ev307a
+@DisableWindow
+execute
+.sprite0 ev307a/Aa+ev307a/Ab>-431.5,367.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０３・ムラサメ/mur309_065
+␂【Murasame】：That feels great!␂【ムラサメ】：「気持ちいい！」␂【丛雨】：「好舒服！」␂【叢雨】：「好舒服！」
+␂But she's too damn cute for me to refuse.␂でも、可愛いから逆らえない俺。␂但是她这么可爱，我根本没法抵抗。␂但是她這麼可愛，我根本沒辦法抵抗。
+␂She's got me wrapped around her finger.␂完全にペースを握られていた。␂节奏彻底被她掌握了。␂節奏徹底被她掌握了。
+␂I scrub her back, doing my best not to touch her skin directly.␂俺はなるべく彼女の肌に直接触れないように、背中を流す。␂我尽量不去碰到她的皮肤，开始给她搓背。␂我儘量不去碰到她的皮膚，開始幫她搓背。
+bustshot0 ムラサメB/私服>0,0+ムラサメB/表情（追加）/拗ねるb怒り叫びeジト目m>-77.5,1091+ムラサメB/かぶせ>-88.5,1121.5+ムラサメB/頬>-77.5,1026.5 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ae>-426.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_066
+␂【Murasame】：Ahh... Nn, ahh...␂【ムラサメ】：「あっ、んっ、あっ……」␂【丛雨】：「啊、嗯、啊……」␂【叢雨】：「啊、嗯、啊……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_067
+␂【Murasame】：Haah, haah... Nngh, ahh!␂【ムラサメ】：「はぁ、はぁ、んっ、あ……」␂【丛雨】：「呼、呼、嗯、啊……」␂【叢雨】：「呼、呼、嗯、啊……」
+␂【Masaomi】：Ngh...␂【将臣】：「くっ……」␂【将臣】：「呃……」␂【將臣】：「呃……」
+␂Murasame-chan starts moaning softly.␂ムラサメちゃんの声が甘く、切なげになってくる。␂小雨的声音又甜又急切。␂小雨的聲音又甜又急切。
+␂Dammit, this won't be good if she keeps this up.␂ああ、そんな声を聞かされたら。␂啊，听着这样的声音……␂啊，聽著這樣的聲音……
+␂I won't be able to control myself!␂また、俺の股間が勝手に膨らんで……！␂我的下体又膨胀起来了！␂我的下體又膨脹起來了！
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ac>-433.0,385.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_068
+␂【Murasame】：Wh-What's wrong, Master?␂【ムラサメ】：「ど、どうした、ご主人……」␂【丛雨】：「你、你怎么了，主人……」␂【叢雨】：「你、你怎麼了，主人……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_069
+␂【Murasame】：Your hands have stopped.␂【ムラサメ】：「手が止まっておるぞ……」␂【丛雨】：「手怎么停了……」␂【叢雨】：「手怎麼停了……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_070
+␂【Murasame】：Here, come closer.␂【ムラサメ】：「もっと、吾輩に近づいて――」␂【丛雨】：「再靠近一点吧……」␂【叢雨】：「再靠近一點吧……」
+␂【Masaomi】：Ah, hang on!␂【将臣】：「あっ、ちょっと待っ――」␂【将臣】：「啊，等一下……」␂【將臣】：「啊，等一下……」
+␂Murasame-chan suddenly grabs my arm and pulls me forward.␂突然ムラサメちゃんに腕を取って、引っ張られた。␂小雨忽然抓住我的手，把我拉了过去。␂小雨忽然抓住我的手，把我拉了過去。
+␂Before I can pull back, my erect dick ends up pressed against her back.␂油断した俺は、ついそそり立った性器をタオル越しに、彼女の背中に押し付けてしまう。␂我没料到会发生这样的事情，一不小心就将挺立起来的家伙隔着毛巾顶在了她后背上。␂我沒料到會發生這樣的事情，一不小心就將挺立起來的傢伙隔著毛巾頂在了她後背上。
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ac>-433.0,385.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_071
+␂【Murasame】：M-Master...␂【ムラサメ】：「ご、ご主人……」␂【丛雨】：「主、主人……」␂【叢雨】：「主、主人……」
+␂Murasame-chan's face is flushed.␂ムラサメちゃんの首筋がみるみる真っ赤になる。␂眼看着小雨的脖子就红了起来。␂眼看著小雨的脖子就紅了起來。
+␂And it's not because it's hot in the bath.␂理由は決して風呂に入っているからじゃない。␂这肯定不是出于洗澡水太热的原因。␂這絕不是出於洗澡水太熱的原因。
+␂【Masaomi】：Sorry for not keeping it under control...␂【将臣】：「節操なくてごめん……」␂【将臣】：「对不起我太没定力了……」␂【將臣】：「對不起我太沒定力了……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_072
+␂【Murasame】：Wh-What are you saying, Master?␂【ムラサメ】：「な、何を言っておる、ご主人」␂【丛雨】：「你、你在说什么呢，主人」␂【叢雨】：「你、你在說什麼呢，主人」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_073
+␂【Murasame】：I am relieved.␂【ムラサメ】：「吾輩は安心したぞ」␂【丛雨】：「本座可算是放心了」␂【叢雨】：「本座總算是放心了」
+␂【Masaomi】：Huh?␂【将臣】：「へ？」␂【将臣】：「啊?」␂【將臣】：「啊？」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ac>-433.0,385.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_074
+␂【Murasame】：Last time we took a bath together, I was certain you would take me then and there.␂【ムラサメ】：「前に一緒に湯浴みをした時、てっきりご主人に求められるかと思っておったのに」␂【丛雨】：「上次洗澡的时候，本座还以为主人会向本座索爱呢」␂【叢雨】：「上次洗澡的時候，本座還以為主人會向本座索愛呢」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_075
+␂【Murasame】：But you did nothing!␂【ムラサメ】：「ご主人は何もしてこなかったではないか」␂【丛雨】：「但主人什么都没做」␂【叢雨】：「但主人什麼都沒做」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_076
+␂【Murasame】：I-I was waiting for you to make a move!␂【ムラサメ】：「わ、吾輩は待っておったのにっ！」␂【丛雨】：「害、害本座等了那么久！」␂【叢雨】：「害、害本座等了那麼久！」
+␂Murasame-chan says that last bit angrily.␂肩をちょっとイカらせて怒るマイ彼女。␂我的女友气鼓鼓地说道。␂我的女友氣鼓鼓地說道。
+␂【Masaomi】：B-But you hadn't fully recovered yet!␂【将臣】：「で、でも、あの時は、まだムラサメちゃんは完治してなかったろ？」␂【将臣】：「可、可是那时你的病还没有痊愈啊」␂【將臣】：「可、可是那時你的病還沒有痊癒啊」
+␂【Masaomi】：I know you're my girlfriend, but it wouldn't have been right for me to do it with you then!␂【将臣】：「いくら彼女だからって、あんな時にエッチはできないよ」␂【将臣】：「就算是女友，我也没法在那种时候和你做啊」␂【將臣】：「就算是女友，我也沒辦法在那種時候和你做啊」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_077
+␂【Murasame】：Then let me ask you something. Were you at least aroused by me, Master?␂【ムラサメ】：「……では聞くが、あの時、ご主人は吾輩にムラムラしていたのか？」␂【丛雨】：「……那本座就问了，那时主人是不是对本座心猿意马？」␂【叢雨】：「……那本座就問了，那時主人是不是對本座飢渴難耐？」
+␂【Masaomi】：Err...␂【将臣】：「ムラムラって……」␂【将臣】：「心猿意马？」␂【將臣】：「飢渴難耐？」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_078
+␂【Murasame】：I'm asking if you lusted after me or not!␂【ムラサメ】：「あの時、ご主人は吾輩に欲情していたのか？」␂【丛雨】：「那时主人有对本座发情吗？」␂【叢雨】：「那時主人有對本座發情嗎？」
+␂【Masaomi】：You don't have to rephrase it!␂【将臣】：「言い直さなくてもいい！」␂【将臣】：「不用进一步解释了！」␂【將臣】：「不用進一步解釋了！」
+␂Especially not that bluntly.␂表現がストレートになってしまった。␂讲得越来越露骨了。␂講得越來越露骨了。
+␂【Masaomi】：But yeah, I did.␂【将臣】：「なってたよ。すごいなってた」␂【将臣】：「有啊，而且很强烈」␂【將臣】：「有啊，而且很強烈」
+␂【Masaomi】：I held back because I was worried about you.␂【将臣】：「だけど、ムラサメちゃんの身体を考えて我慢してたんだよ」␂【将臣】：「但是，考虑到你的身体，我忍住了」␂【將臣】：「但是，考慮到你的身體，我忍住了」
+␂【Masaomi】：The most important thing to me isn't satisfying my urges.␂【将臣】：「俺にとって一番大事なのは、俺の欲望を満たすことじゃない」␂【将臣】：「对我来说最重要的并不是满足自己的欲望」␂【將臣】：「對我來說最重要的並不是滿足自己的慾望」
+␂【Masaomi】：It's you, Murasame-chan.␂【将臣】：「ムラサメちゃんの身体と心だよ」␂【将臣】：「而是你的身体和内心」␂【將臣】：「而是你的身體和內心」
+␂I gently grab her shoulder.␂俺は濡れた手で、彼女の肩をそっと撫でた。␂我用湿漉漉的手抚了抚她的肩。␂我用濕漉漉的手輕撫著她的肩膀。
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ad>-428.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_079
+␂【Murasame】：Ah...␂【ムラサメ】：「あ……」␂【丛雨】：「啊……」␂【叢雨】：「啊……」
+␂Murasame-chan starts trembling.␂ムラサメちゃんの身体がぴくっと震えた。␂小雨身体一颤。␂小雨身體一顫。
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_080
+␂【Murasame】：Th-Those words just now, and the way you touched my shoulder...␂【ムラサメ】：「い、今の言葉と肩を撫でられた感触……」␂【丛雨】：「听、听你这么一说，肩膀再被你一模……」␂【叢雨】：「聽、聽你這麼一說，肩膀再被你一模……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_081
+␂【Murasame】：Th-That alone was enough...␂【ムラサメ】：「そ、それだけで、吾輩……」␂【丛雨】：「本、本座好像就已经……」␂【叢雨】：「本、本座好像就已經……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_082
+␂【Murasame】：Ugh... I underestimated you, Master.␂【ムラサメ】：「ううっ……、吾輩はご主人を見くびっておった……」␂【丛雨】：「呜……是本座小看主人了……」␂【叢雨】：「嗚……是本座小看主人了……」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_083
+␂【Murasame】：You're more talented than I thought.␂【ムラサメ】：「てくにしゃんだな、ご主人は……！」␂【丛雨】：「主人可真是，技术高超啊！」␂【叢雨】：「主人可真是，技術高超啊！」
+␂【Masaomi】：I'm not really doing anything special here...␂【将臣】：「そんなの使ってないんだけど……」␂【将臣】：「我哪里用什么技术了……」␂【將臣】：「我哪裡有用什麼技術了……」
+␂After all, I was a virgin with no experience a week ago.␂俺だって、ついこの間まで未経験ボーイだったんですよ。␂前不久我还是个未经人事的小处男呢。␂前不久我還是個未經人事的小處男呢。
+␂Murasame-chan's the first person I've had sex with.␂ムラサメちゃんが、初めての相手なんだから。␂小雨就是我的第一个女朋友。␂小雨就是我的第一個女朋友。
+␂【Masaomi】：Ah.␂【将臣】：「あ」␂【将臣】：「啊」␂【將臣】：「啊」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_084
+␂【Murasame】：Ah!?␂【ムラサメ】：「！？」␂【丛雨】：「！？」␂【叢雨】：「！？」
+␂My dick, which is pressed against Murasame-chan's back, gets even harder.␂ムラサメちゃんの背中に接していた俺の性器が、勝手に硬度を増す。␂我那顶着小雨后背的家伙忽然变得更硬了。␂我那頂著小雨後背的傢伙忽然變得更硬了。
+␂Probably because I'm now thinking about our first time together.␂この間の性交のことを思い出したせいだ。␂肯定是因为我回想起了前些天的交媾。␂鐵定是因為我回想起了前些天的交媾。
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+sprite0 change ev307a/Aa+ev307a/Ac>-433.0,385.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_085
+␂【Murasame】：Master, I am no longer ill...␂【ムラサメ】：「……ご主人、吾輩はもう完治した……」␂【丛雨】：「……主人，本座已经痊愈了……」␂【叢雨】：「……主人，本座已經痊癒了……」
+␂【Masaomi】：Y-Yeah.␂【将臣】：「う、うん」␂【将臣】：「啊，嗯」␂【將臣】：「啊，嗯」
+bustshot0 Z:0 Y:-2000 X:60 TIME:300
+voice0 ０３・ムラサメ/mur309_086
+␂【Murasame】：S-So, there's no reason to stop.␂【ムラサメ】：「だ、だから、もう良いのだぞ……？」␂【丛雨】：「所、所以，已经可以了……」␂【叢雨】：「所、所以，已經可以了……」
+␂Murasame-chan's voice is trembling.␂震える声で、彼女が言った。␂她颤抖着说道。␂她顫抖著說道。
+␂Holy shit, she's cute.␂可愛かった。␂真可爱。␂真可愛。
+␂I want to take her right here, right now.␂今すぐに、この子を抱きしめたい。␂好想立刻抱住她。␂好想立刻抱住她。
+␂I gulp.␂俺は唾を飲み込む。␂我咽了口口水。␂我吞了口口水。
+␂There's no going back now.␂もう、歯止めは効かない。␂现在我可停不下来了。␂現在我可停不下來了。
+␂【Masaomi】：Murasame-chan...␂【将臣】：「……ムラサメちゃん」␂【将臣】：「……小雨」␂【將臣】：「……小雨」
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_087
+␂【Murasame】：Ah!␂【ムラサメ】：「あっ……！」␂【丛雨】：「啊……」␂【叢雨】：「啊……」
+␂I hug her from behind and kiss her back.␂俺は彼女を背中から抱きしめて、首筋に口づけを。␂我从背后抱住她，在她脖子上一吻。␂我從背後抱住她，在她脖子上一吻。
+sprite0 change ev307a/Aa+ev307a/Ae>-426.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_088
+␂【Murasame】：Ahh, ngh... M-Master...␂【ムラサメ】：「あっ、んっ、ご、ご主人……」␂【丛雨】：「啊、嗯，主、主人……」␂【叢雨】：「啊、嗯，主、主人……」
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_089
+␂【Murasame】：I can feel your breath on my back. Ah, nnn!␂【ムラサメ】：「ご主人の息が、かかって……あっ、んっ！」␂【丛雨】：「能、能感觉到主人的呼吸……啊，嗯！」␂【叢雨】：「能、能感覺到主人的呼吸……啊，嗯！」
+␂【Masaomi】：You have such beautiful skin, Murasame-chan.␂【将臣】：「ムラサメちゃんの肌、綺麗だ」␂【将臣】：「你的皮肤真美」␂【將臣】：「你的皮膚真美」
+␂No longer embarrassed, I rub my dick against Murasame-chan's back.␂もう恥ずかしげもなく、俺は勃起したペニスを彼女の身体に押し付けつつ、ぎゅっと抱く。␂我扔掉了羞涩，将勃起的那话儿顶在她身上，把她抱了起来。␂我扔掉了羞恥心，將勃起的陰莖頂在她身上，把她抱了起來。
+␂At the same time, I start kissing her neck and cheeks.␂ちゅっちゅっと首筋や頬にキスをしまくる。␂然后，我在她的脖子和脸上亲来亲去。␂然後，我在她的脖子和臉上親來親去。
+sprite0 change ev307a/Aa+ev307a/Ad>-428.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_090
+␂【Murasame】：Ah, ngh... M-Master...␂【ムラサメ】：「あっ、んっ、ご、ご主人のが……」␂【丛雨】：「啊、嗯，主、主人的……」␂【叢雨】：「啊、嗯，主、主人的……」
+voice0 ０３・ムラサメ/mur309_091
+␂【Murasame】：Your thing is so hard. And it's...␂【ムラサメ】：「固くて、熱いのが吾輩の尻に……」␂【丛雨】：「硬硬的、热热的，正顶在本座的屁股上……」␂【叢雨】：「硬硬的、熱熱的，正頂在本座的屁股上……」
+sprite0 change ev307a/Aa+ev307a/Ae>-426.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_092
+␂【Murasame】：Aah! Don't rub it against me like that, Master.␂【ムラサメ】：「あっ、ダメだ、そんなに擦りつけるな、ご主人……」␂【丛雨】：「啊，不行，不要蹭，主人……」␂【叢雨】：「啊，不行，不要蹭，主人……」
+␂【Masaomi】：Sorry, but I can't stop now.␂【将臣】：「無理だよ、もう止まらない」␂【将臣】：「不行的，已经停不下来了」␂【將臣】：「不行的，已經停不下來了」
+␂【Masaomi】：You're too cute, Murasame-chan.␂【将臣】：「ムラサメちゃんが可愛すぎるから……」␂【将臣】：「都怪你太可爱了……」␂【將臣】：「都怪你太可愛了……」
+voice0 ０３・ムラサメ/mur309_093
+␂【Murasame】：Ahh, ngh, haah! Nngh!␂【ムラサメ】：「あっ、んっ、はぁん、んっ！」␂【丛雨】：「啊、嗯、啊、嗯！」␂【叢雨】：「啊、嗯、啊、嗯！」
+voice0 ０３・ムラサメ/mur309_094
+␂【Murasame】：Nnn! Not my ears! Ah, aahh!␂【ムラサメ】：「んっ、耳はダメじゃ、あんっ、んっ、はぁんっ！」␂【丛雨】：「嗯，别弄耳朵，啊、嗯、啊！」␂【叢雨】：「嗯，別弄耳朵，啊、嗯、啊！」
+voice0 ０３・ムラサメ/mur309_095
+␂【Murasame】：Aahh... Oh no, Master, it's not stopping...␂【ムラサメ】：「ああっ、ダメだ、ご主人、吾輩どんどん溢れて……」␂【丛雨】：「啊，不行，主人，本座那里的水越来越……」␂【叢雨】：「啊，不行，主人，本座那裡的水越來越……」
+se0 ▽ドア閉める／客間
+voice0 ０３・ムラサメ/mur309_096
+␂【Murasame】：Ngh, ahh! I feel as though I'll climax just from being touched by you.␂【ムラサメ】：「んっ、あっ、ご主人に触られているだけで、\nイキそうじゃ……」␂【丛雨】：「嗯、啊，光是被主人这样抚摸着，\n感觉要去了……」␂【叢雨】：「嗯、啊，光是被主人這樣撫摸著，\n感覺都要高潮了……」
+␂Murasame-chan shivers in pleasure, looking absolutely adorable.␂ぴくぴくと小刻みに身体を震わせるムラサメちゃんが、たまらなく愛おしい。␂小雨的身体微微颤抖的样子，实在是可爱得没边。␂小雨的身體微微顫抖的樣子，真的是可愛得無遠弗屆。
+␂My dick's so hard it hurts.␂俺のペニスは痛いくらいに膨らんでいた。␂我的下体已经膨胀得有些疼了。␂我的陰莖已經膨脹得有點痛了。
+␂I need to calm it down somehow.␂暴発してしまいそうだ。␂就像要爆发的火山一样。␂就像要爆發的火山一樣。
+␂【Masaomi】：Murasame-chan, can we do it in this position?␂【将臣】：「ムラサメちゃん、もうこのままエッチしちゃう？」␂【将臣】：「小雨，我们直接做吧？」␂【將臣】：「小雨，我們直接做吧？」
+sprite0 change ev307a/Aa+ev307a/Ac>-433.0,385.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_097
+␂【Murasame】：Haah, haah... I-I do not mind, but...␂【ムラサメ】：「はぁはぁ……、そ、それもいいが……」␂【丛雨】：「呼……也、也可以……」␂【叢雨】：「呼……也、也可以……」
+voice0 ０３・ムラサメ/mur309_098
+␂【Murasame】：I want to see you from up close, Master.␂【ムラサメ】：「吾輩は、ご主人のをもっと近くで見たい」␂【丛雨】：「但是本座想在近处看着主人」␂【叢雨】：「但是本座想在近處看著主人」
+␂【Masaomi】：Huh? Didn't you get to see last time?␂【将臣】：「え？　でも前見たよ？」␂【将臣】：「哎？可上次不是见过吗？」␂【將臣】：「咦？可是上次不是才看過嗎？」
+voice0 ０３・ムラサメ/mur309_099
+␂【Murasame】：It was too dark to see then, and I was too nervous to even try looking.␂【ムラサメ】：「あの時は、暗くて緊張してよく見えなかった」␂【丛雨】：「那时又黑又紧张，根本没看清」␂【叢雨】：「那時又黑又緊張，根本沒看清楚」
+␂【Masaomi】：Oh yeah. That was at night.␂【将臣】：「ああ、夜這いだったしね」␂【将臣】：「哦，毕竟是夜袭嘛」␂【將臣】：「哦，畢竟是夜襲嘛」
+␂【Masaomi】：I didn't really get a good look at you, either, so that sounds good.␂【将臣】：「俺もちゃんとムラサメちゃんの見てないな。俺も見たい」␂【将臣】：「我也没看清楚你，我也想看看你的」␂【將臣】：「我也沒看清楚你，我也想看看你的」
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_100
+␂【Murasame】：Wha!? Do you mean to say you want to see my v-vagina!?␂【ムラサメ】：「――なっ？！　吾輩のせ、性器を見たいだと？！」␂【丛雨】：「……什么？！你想看本座的阴、阴部吗？！」␂【叢雨】：「……什麼？！你想看本座的陰、陰部嗎？！」
+voice0 ０３・ムラサメ/mur309_101
+␂【Murasame】：Master, you pervert!␂【ムラサメ】：「ご主人の変態めっ！」␂【丛雨】：「主人真变态！」␂【叢雨】：「主人真變態！」
+␂【Masaomi】：You just asked for the same thing!␂【将臣】：「自分だって、同じこと言ったくせに？！」␂【将臣】：「你自己不也提出了同样的要求吗？！」␂【將臣】：「你自己不也提出了同樣的要求嗎？！」
+voice0 ０３・ムラサメ/mur309_102
+␂【Murasame】：I-It's fine if girls say it! It's cute!␂【ムラサメ】：「お、女はいいのじゃ！　可愛いではないか！」␂【丛雨】：「女、女孩子家没关系！这样的女孩子更可爱吧！」␂【叢雨】：「女、女孩子沒關係！這樣的女孩子更可愛吧！」
+voice0 ０３・ムラサメ/mur309_103
+␂【Murasame】：But men cannot! It's the mark of a pervert!␂【ムラサメ】：「男が言うのはダメじゃ、変態なのだ」␂【丛雨】：「男人不能这么说，太变态了」␂【叢雨】：「男人不能這麼說，太變態了」
+␂【Masaomi】：This is discrimination!␂【将臣】：「男女差別反対っ！」␂【将臣】：「我反对性别歧视！」␂【將臣】：「我反對性別歧視！」
+␂I push my penis against Murasame-chan's ass.␂俺はわざとぐりぐりとペニスをムラサメちゃんのお尻のワレメに押し付けた。␂我故意将那话儿在小雨的屁股缝上擦来擦去。␂我故意將陰莖在小雨的屁股縫上擦來擦去。
+voice0 ０３・ムラサメ/mur309_104
+␂【Murasame】：Ah! Hey, you cannot just―␂【ムラサメ】：「あ、こら、何て破廉恥なことを……！」␂【丛雨】：「啊，喂，这样太不知羞耻了！」␂【叢雨】：「啊，喂，這樣太不知羞恥了！」
+␂【Masaomi】：I won't stop until you say you'll show me.␂【将臣】：「ムラサメちゃんのも見せるっていうまでやめない」␂【将臣】：「你答应给我看之前我不会停的」␂【將臣】：「你答應給我看之前我不會停的」
+␂I rub my cock against her ass cheeks.␂さらにお尻にペニスをぐりぐりと。␂我用那家伙在小雨屁股上画圈。␂我用那傢伙在小雨屁股上畫圈。
+sprite0 change ev307a/Aa+ev307a/Ae>-426.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_105
+␂【Murasame】：Ah, ahnn, ahh... M-Master!␂【ムラサメ】：「あっ、はぁんっ、あっ、こ、こら、ご主人……」␂【丛雨】：「啊、呼、啊、喂、喂，主人……」␂【叢雨】：「啊、呼、啊、喂、喂，主人……」
+voice0 ０３・ムラサメ/mur309_106
+␂【Murasame】：Nn, ahh, haah! S-Stop! This is not kosher!␂【ムラサメ】：「んっ、あっ、はぁっ、だ、ダメじゃ、それはあぶのーまるだぞっ」␂【丛雨】：「嗯、啊、呼，不、不行，这样太变态了」␂【叢雨】：「嗯、啊、呼，不、不行，這樣太變態了」
+␂【Masaomi】：When it comes to sex, everything's kosher.␂【将臣】：「エッチに偏見はないの」␂【将臣】：「性爱不分变不变态」␂【將臣】：「性愛不分變不變態」
+␂I grind my dick harder against Murasame-chan.␂勃起したペニスで、ムラサメちゃんのワレメを擦る。␂我用勃起的家伙摩擦小雨的缝隙。␂我用勃起的陰莖摩擦小雨的縫隙。
+sprite0 change ev307a/Aa+ev307a/Af>-424.5,374.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_107
+␂【Murasame】：V-Very well! I'll show you as well!␂【ムラサメ】：「わ、わかった！　わ、吾輩も見せる！」␂【丛雨】：「好、好啦！本、本座也给你看！」␂【叢雨】：「好、好啦！本、本座也給你看！」
+voice0 ０３・ムラサメ/mur309_108
+␂【Murasame】：Ahh! S-So please stop! Nnn!␂【ムラサメ】：「んっ、あっ、だ、だから、それは、もう、やめる――んっ！」␂【丛雨】：「嗯、啊，都、都说了，别再做这种……嗯！」␂【叢雨】：「嗯、啊，都、都說了，別再做這種……嗯！」
+␂【Masaomi】：I'm glad I could persuade you.␂【将臣】：「俺の説得が通じて何よりだよ」␂【将臣】：「看来我终于说服你了」␂【將臣】：「看來我終於說服你了」
+voice0 ０３・ムラサメ/mur309_109
+␂【Murasame】：Th-That was not persuasion!␂【ムラサメ】：「あ、あれは説得ではないっ！」␂【丛雨】：「那、那能叫说服吗！」␂【叢雨】：「那、那能叫說服嗎！」
+sprite0 change ev307a/Aa+ev307a/Ad>-428.0,342.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_110
+␂【Murasame】：Ahh... Every time we have sex, you turn into a pervert, Master.␂【ムラサメ】：「ううっ、ご主人はえっちをする時は、変態になってしまうのだな……」␂【丛雨】：「呜，主人在做的时候就会变成变态……」␂【叢雨】：「嗚，主人在做的時候就會變成變態……」
+␂Wow, that's mean.␂ひどい言われようだった。␂这种说法可真过分。␂這種說法可真過分。
+␂Anyway...␂ともあれ。␂不过……␂不過……
+@CloseArchive ev307a
+chapterH2mur:
+bgm0 bgm14
+execute
+.sprite0 ev313a/Aa>0,0 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂We lie down, showing each other our genitals.␂俺達は互いに互いの性器を見せ合う。␂我们彼此观察着对方的器官。␂我們彼此觀察著對方的器官。
+␂We're in the renowned sixty-nine position.␂いわゆるシックスナインの体勢だ。␂做出６９式的体位。␂做出６９式的體位。
+␂Murasame-chan's dripping pussy is right in front of my eyes.␂目の前に広がる、少女の愛液で濡れた膣口。␂眼前是沾满少女爱液的穴口。␂眼前是沾滿少女愛液的穴口。
+␂It's a breathtaking sight.␂生唾モノの光景だった。␂看得我直咽口水。␂看得我直吞口水。
+@OpenArchive ev313a
+voice0 ０３・ムラサメ/mur309_111
+␂【Murasame】：So, this is what a man's nethers look like...␂【ムラサメ】：「……これが男のモノなのか……」␂【丛雨】：「……这就是男人的家伙啊……」␂【叢雨】：「……這就是男人的棒棒啊……」
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev313a/Aa+ev313a/Ab>-596.5,78.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０３・ムラサメ/mur309_112
+␂【Murasame】：This is Master's dick... Gulp...␂【ムラサメ】：「ご主人のオチ●チン……ごくり……」␂【丛雨】：「这就是主人的●●……（吞口水）」␂【叢雨】：「這就是主人的小雞雞……（吞口水）」
+␂Murasame-chan meekly grabs my member and examines it.␂ムラサメちゃんも俺のペニスを軽く握りながら、しげしげと観察していた。␂小雨也握着我的家伙仔细观察着。␂小雨也握著我的陰莖仔細觀察著。
+␂Her fingers run up my shaft and brush my glans.␂細い指がサオや、亀頭に触れる。␂她那纤细的手指碰到了我的茎身和龟头。␂她那纖細的手指碰到了我的莖身和龜頭。
+␂Dull pangs of pleasure run through me.␂そのたびに、軽い快楽が俺の背筋に走った。␂每次触碰，我后背都会传来轻微的快感。␂每次觸碰，我後背都會傳來輕微的快感。
+sprite0 change ev313a/Aa>0,0 TIME:1000
+execute
+voice0 ０３・ムラサメ/mur309_113
+␂【Murasame】：Wah!? I-It just twitched, Master!␂【ムラサメ】：「！？　い、今、ぴくっとなったぞ、ご主人」␂【丛雨】：「嗯？！这东西刚刚跳了一下，主人」␂【叢雨】：「嗯？！這東西剛剛跳了一下，主人」
+sprite0 change ev313a/Aa+ev313a/Ab>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_114
+␂【Murasame】：Did it hurt?␂【ムラサメ】：「痛かったか？」␂【丛雨】：「疼吗？」␂【叢雨】：「會痛嗎？」
+␂【Masaomi】：No, it was the opposite.␂【将臣】：「痛くはないよ。その逆」␂【将臣】：「不疼，刚好相反」␂【將臣】：「不痛，剛好相反」
+␂【Masaomi】：It felt good.␂【将臣】：「気持ち良かったんだ」␂【将臣】：「很舒服」␂【將臣】：「很舒服」
+voice0 ０３・ムラサメ/mur309_115
+␂【Murasame】：I-I see. That is good.␂【ムラサメ】：「そ、そうか、良かった……」␂【丛雨】：「是、是吗，那就好……」␂【叢雨】：「是、是嗎，那就好……」
+␂Murasame-chan sighs in relief.␂ホッと息を吐くムラサメちゃん。␂小雨舒了一口气。␂小雨舒了一口氣。
+␂Her breath tickles my dick, making me even more aroused.␂その吐息がかかっただけでも、俺は反応してしまいそうになる。␂光是她把气呼到我的家伙上，我就忍不住会起反应。␂光是她把氣呼到我的陰莖上，我就忍不住會起反應。
+voice0 ０３・ムラサメ/mur309_116
+␂【Murasame】：May I touch it some more, Master?␂【ムラサメ】：「もっと色々触っても良いかご主人」␂【丛雨】：「本座能再到处摸摸吗，主人」␂【叢雨】：「本座能再到處摸摸嗎，主人」
+␂【Masaomi】：Yeah, go ahead.␂【将臣】：「うん、いいよ」␂【将臣】：「嗯，可以」␂【將臣】：「嗯，可以」
+␂【Masaomi】：But that means I'm gonna start touching you, too.␂【将臣】：「その代わり、俺もムラサメちゃんの触るから」␂【将臣】：「不过，我也要摸你」␂【將臣】：「不過，我也要摸你」
+voice0 ０３・ムラサメ/mur309_117
+␂【Murasame】：Ah... When you put it that way, it's rather embarrassing.␂【ムラサメ】：「うっ、そう言われると恥ずかしいぞ……」␂【丛雨】：「呃，你这么说感觉好羞耻……」␂【叢雨】：「呃，你這麼說感覺好害羞……」
+␂【Masaomi】：Your pussy's really pretty. Especially the way your lower lips open and close.␂【将臣】：「ムラサメちゃんのオマ●コって、ぴったりと閉じてて綺麗だよ。幼い感じ？」␂【将臣】：「你的●闭得紧紧的，很美，感觉很嫩？」␂【將臣】：「你的小穴閉得緊緊的，很美，感覺很嫩？」
+sprite0 change ev313a/Aa+ev313a/Ad>-593.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_118
+␂【Murasame】：Y-You do not have to mention every little detail!␂【ムラサメ】：「そ、そういうことは言わなくても良い！」␂【丛雨】：「别、别特意说出来啊！」␂【叢雨】：「別、別特地說出來啊！」
+voice0 ０３・ムラサメ/mur309_119
+␂【Murasame】：It's embarrassing!␂【ムラサメ】：「恥ずかしいではないかっ」␂【丛雨】：「多羞人啊」␂【叢雨】：「這樣多羞恥啊」
+␂Murasame-chan squeezes my dick harder.␂ぎゅっとペニスを握られる。␂小雨紧紧抓住了我的下体。␂小雨緊緊抓住了我的下體。
+␂She then rubs the tip with her finger.␂亀頭を指の腹でこすこすと。␂她用手指轻轻摩擦起龟头。␂她用手指輕輕摩擦起龜頭。
+␂【Masaomi】：Ah, hey!␂【将臣】：「あっ、ちょっと！」␂【将臣】：「啊，喂！」␂【將臣】：「啊，喂！」
+␂I wasn't expecting that sudden stimulation!␂急に強い刺激が！␂突然跟我来这么强烈的刺激！␂突然跟我來這麼強烈的刺激！
+sprite0 change ev313a/Aa>0,0 TIME:1000
+execute
+voice0 ０３・ムラサメ/mur309_120
+␂【Murasame】：Oh, so this is how you do it.␂【ムラサメ】：「むっ、ここをこうすると良いのだな」␂【丛雨】：「唔，只要在这里这样做就很舒服啊」␂【叢雨】：「唔，只要在這裡這樣做就很舒服啊」
+sprite0 change ev313a/Aa+ev313a/Ab>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_121
+␂【Murasame】：Alright, let us try a few things out.␂【ムラサメ】：「よし、色々試してみよう」␂【丛雨】：「好，那本座多试试」␂【叢雨】：「好，那本座多試試」
+sprite0 change ev313a/Aa+ev313a/Ac>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_122
+␂【Murasame】：I will train your dick, Master... *kiss*␂【ムラサメ】：「吾輩がご主人を開発するのだ……ちゅっ」␂【丛雨】：「本座来开发开发主人……啾」␂【叢雨】：「本座來開發開發主人……啾」
+␂【Masaomi】：Gwah!␂【将臣】：「ぐわっ」␂【将臣】：「哇」␂【將臣】：「哇」
+␂Murasame-chan suddenly kisses my tip.␂亀頭にキスをされた。␂龟头被吻了一下。␂龜頭被吻了一下。
+␂It feels unbelievably good.␂そんなの不意打ちすぎる。␂搞偷袭啊。␂搞偷襲啊。
+voice0 ０３・ムラサメ/mur309_123
+␂【Murasame】：Mmpah... Mm, mmph...␂【ムラサメ】：「んっ、ちゅっ、んっ、ちゅっ、んん……」␂【丛雨】：「嗯、啾、嗯、啾、嗯……」␂【叢雨】：「嗯、啾、嗯、啾、嗯……」
+sprite0 change ev313a/Aa+ev313a/Ah>-593.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_124
+␂【Murasame】：*kiss* *lick* Ahh...␂【ムラサメ】：「ちゅっ、ちゅっ、んっ、ちゅっぱっ、ん……」␂【丛雨】：「啾、啾、嗯、啾、嗯……」␂【叢雨】：「啾、啾、嗯、啾、嗯……」
+sprite0 change ev313a/Aa+ev313a/Ag>-591.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_125
+␂【Murasame】：Mmph... Ahh... *kiss* Mm, mmph!␂【ムラサメ】：「んッ、チュッ、ぺろっ、んっ、んっ、ちゅっ、んん……」␂【丛雨】：「嗯、啾、啾、嗯、嗯、啾、嗯……」␂【叢雨】：「嗯、啾、啾、嗯、嗯、啾、嗯……」
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+␂Without any hesitation, Murasame-chan opens her mouth and swallows my cock.␂ムラサメちゃんは何の躊躇も無く、唇をひらき、俺の性器をくわえこんだ。␂小雨毫不犹豫地用嘴唇含住我的整个家伙。␂小雨毫不猶豫地用嘴唇含住我的整個傢伙。
+␂My dick's wrapped in a warm, soft sensation.␂生温かい感触が、亀頭全体を包む。␂一股湿热的感觉裹住了整个龟头。␂一股濕熱的感覺裹住了整個龜頭。
+␂It feels different from her pussy.␂先日の膣内とはちがった、快感。␂这种快感与前些天探索阴道时不一样。␂這種快感與前幾天探索陰道時不一樣。
+␂Every now and again, she licks my urethra with the tip of her tongue, sending jolts of pleasure up my spine.␂時折、舌が尿道に触れて、俺はのけぞりそうになる。␂舌头偶尔碰到尿道，我一下爽得差点把腰给挺上天。␂舌頭偶爾碰到尿道，我一下爽得差點把腰給挺上天。
+␂【Masaomi】：Ah! Ngh!␂【将臣】：「あっ、くっ……！」␂【将臣】：「啊、呃！」␂【將臣】：「啊、呃！」
+␂【Masaomi】：Murasame-chan!␂【将臣】：「ムラサメちゃん、くぅっ！」␂【将臣】：「小雨，呃……」␂【將臣】：「小雨，呃……」
+voice0 ０３・ムラサメ/mur309_126
+␂【Murasame】：*kiss* Mm, mmph...␂【ムラサメ】：「んっ、ちゅっ、んっ、んん……」␂【丛雨】：「嗯、啾、嗯、嗯……」␂【叢雨】：「嗯、啾、嗯、嗯……」
+sprite0 change ev313a/Ba+ev313a/Bc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_127
+␂【Murasame】：Haah, haah... You seem to be enjoying yourself, Master...␂【ムラサメ】：「はぁはぁ、ご主人、気持ち良さそうじゃな……」␂【丛雨】：「呼，主人，你好像很舒服……」␂【叢雨】：「呼，主人，你好像很舒服……」
+voice0 ０３・ムラサメ/mur309_128
+␂【Murasame】：Does this feel good too?␂【ムラサメ】：「ここはどうだ？」␂【丛雨】：「这里怎么样？」␂【叢雨】：「這裡怎麼樣？」
+␂【Masaomi】：Ah!␂【将臣】：「っ！」␂【将臣】：「呃！」␂【將臣】：「呃！」
+␂Murasame-chan starts massaging my balls.␂彼女は睾丸を優しく撫で回してきた。␂她开始温柔地抚摸我的睾丸。␂她開始溫柔地撫摸我的睪丸。
+␂A completely new kind of pleasure assails me.␂今までに味わったことのない、快感に俺は翻弄される。␂我尝到了至今为止从未品尝过的快感。␂我嚐到了至今為止從未品嚐過的快感。
+␂I can't believe I'm being toyed with by such a young-looking girl.␂幼刀に振り回されている。␂幼刀在把玩我。␂幼刀在把玩我。
+␂Before I know it, I'm panting.␂気がついたら、俺は肩で息をしていた。␂回过神来，我已经开始大口喘气了。␂回過神來，我已經開始大口喘氣了。
+voice0 ０３・ムラサメ/mur309_129
+␂【Murasame】：Hmm, it seems you like this as well.␂【ムラサメ】：「ふむ、ここもいいのだな、ご主人」␂【丛雨】：「唔，看来这里也会很舒服啊，主人」␂【叢雨】：「唔，看來這裡也會很舒服啊，主人」
+voice0 ０３・ムラサメ/mur309_130
+␂【Murasame】：What if I do both at once?␂【ムラサメ】：「触りながら、咥えてやろう」␂【丛雨】：「那就一边摸一边舔吧」␂【叢雨】：「那就一邊摸一邊舔吧」
+␂【Masaomi】：Huh? Wait, no, that'll be way too―␂【将臣】：「え？　それは刺激が強すぎるから、ちょっと……」␂【将臣】：「哎？那样刺激太强烈，我……」␂【將臣】：「咦？那樣刺激太強烈，我……」
+sprite0 change ev313a/Ba+ev313a/Bh>-593.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_131
+␂【Murasame】：*kiss* *lick* ␂【ムラサメ】：「ちゅっ、ぺろっ！」␂【丛雨】：「啾、啾！」␂【叢雨】：「啾、啾！」
+␂Ignoring my protest, Murasame-chan resumes sucking my dick.␂俺の制止をスルーして、ムラサメちゃんは愛撫を再開した。␂小雨无视了我的阻止，开始继续爱抚。␂小雨無視了我的阻止，開始繼續愛撫。
+␂She kisses my tip over and over while massaging my balls.␂玉袋を揉みながら、亀頭を咥えて唇で刺激をどんどん送り込んでくる。␂她抚摸着我的阴囊，含着我的龟头，用唇不断刺激我。␂她撫摸著我的陰囊，含著我的龜頭，用雙唇不斷刺激著我。
+sprite0 change ev313a/Da+ev313a/Dh>-593.5,89.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_132
+␂【Murasame】：Mmph... *slurp* Mm, mmph... *lick* Mm, ahh...␂【ムラサメ】：「んっ、ちゅっ、ぺろっ、んっ、ちゅっ、んっ、ぺろっ、\nん……」␂【丛雨】：「嗯、啾、啾、嗯、啾、嗯、啾、\n嗯……」␂【叢雨】：「嗯、啾、啾、嗯、啾、嗯、啾、\n嗯……」
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_133
+␂【Murasame】：*kiss* Mm, mmph... Mmm!␂【ムラサメ】：「ちゅっ、んっ、ぺろっ、んっ、んんんっ……」␂【丛雨】：「啾、嗯、啾、嗯、嗯……」␂【叢雨】：「啾、嗯、啾、嗯、嗯……」
+voice0 ０３・ムラサメ/mur309_134
+␂【Murasame】：Mmph... Mm, mmph... *kiss* *smack* ␂【ムラサメ】：「んっ、ちゅっ、んっ、ぺろっ、ちゅぱっ、んっ、んっ、\nちゅっ……」␂【丛雨】：「嗯、啾、嗯、啾、啾、嗯、嗯、\n啾……」␂【叢雨】：「嗯、啾、嗯、啾、啾、嗯、嗯、\n啾……」
+sprite0 change ev313a/Da+ev313a/Dh>-593.5,89.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_135
+␂【Murasame】：Haah, haah... *kiss* *lick* How is it, Master?␂【ムラサメ】：「はぁ、はぁ、ちゅっ、ぺろっ、んっ、どうじゃ、ご主人……」␂【丛雨】：「呼、呼、啾、啾、嗯、怎么样，主人……」␂【叢雨】：「呼、呼、啾、啾、嗯、怎麼樣，主人……」
+sprite0 change ev313a/Ba+ev313a/Bc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_136
+␂【Murasame】：Your dick is beginning to leak... Does it feel good?␂【ムラサメ】：「オチ●チンの先っぽから、汁が出てきたぞ……気持ち良いのか？」␂【丛雨】：「●●头冒水了……舒服吗？」␂【叢雨】：「小雞雞的尖端冒汁出來了……舒服嗎？」
+␂Murasame-chan pours some drool onto my dick, lubricating it.␂睾丸を撫で回し、唾液で俺のペニスをベトベトにしたムラサメちゃんが、尋ねてくる。␂小雨抚摸着我的睾丸，在我那话儿上面涂抹着唾液问道。␂小雨撫摸著我的睪丸，在我陰莖上面塗抹著唾液問道。
+␂I couldn't reply even if I wanted to.␂俺は返事を返す余裕すらない。␂我甚至没法回话。␂我甚至沒辦法回話。
+␂It's taking all of my concentration to not cum.␂気を抜いたら、いつ射精してしまうかわからない。␂一个不小心，我就可能会射出来。␂一個不小心，我可能就會射出來。
+voice0 ０３・ムラサメ/mur309_137
+␂【Murasame】：Heh. Is it so good you cannot speak? You're so cute, Master.␂【ムラサメ】：「ふっ、声も出せぬほど良いのだな？　可愛いのう、ご主人は……」␂【丛雨】：「呼，舒服得话都说不出了？主人还真是可爱……」␂【叢雨】：「呼，舒服得連話都說不出了？主人還真是可愛……」
+voice0 ０３・ムラサメ/mur309_138
+␂【Murasame】：I have you in the palm of my hand now.␂【ムラサメ】：「もう、ご主人は吾輩に篭絡されたな」␂【丛雨】：「主人已经被本座笼络啦」␂【叢雨】：「主人已經被本座籠絡啦」
+␂Still stroking my dick as she talks, Murasame-chan smiles.␂俺の性器のサオの部分をしごきながら、ムラサメちゃんが、得意げに笑った。␂小雨一边上下摆弄我的茎身，一边得意地笑了。␂小雨一邊上下擺弄我的莖身，一邊得意地笑了。
+␂【Masaomi】：Ngh! I-I'm not giving up yet!␂【将臣】：「くっ、ま、まだまだ……！」␂【将臣】：「哼，还、还早着呢！」␂【將臣】：「哼，還、還早著呢！」
+␂【Masaomi】：Now it's my turn!␂【将臣】：「今度はこっちの番だ！」␂【将臣】：「轮到我了！」␂【將臣】：「輪到我了！」
+␂I stretch open Murasame-chan's pussy with my fingers.␂俺は目の前のムラサメちゃんの花弁を指先でくぱぁっと開いた。␂我用手指拨开了眼前小雨的花瓣。␂我用手指撥開了眼前小雨的花瓣。
+sprite0 change ev313a/Ba>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_139
+␂【Murasame】：Hyaahn!?␂【ムラサメ】：「ひゃんっ？！」␂【丛雨】：「呀？！」␂【叢雨】：「呀？！」
+␂Murasame-chan bucks her hips.␂ムラサメちゃんの腰が、ぴくっと揺れた。␂小雨的腰晃了一下。␂小雨的腰晃了一下。
+␂A trickle of liquid drips out of her pussy.␂薄いピンク色の膣の中から、愛液がそれだけで垂れる。␂她淡粉色的阴道里淌出了爱液。␂她淡粉色的陰道裡溢出了愛液。
+sprite0 change ev313a/Ba+ev313a/Bd>-593.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_140
+␂【Murasame】：H-Hey, don't spread it open like that, Master!␂【ムラサメ】：「こっ、こらっ、広げるなご主人」␂【丛雨】：「喂、喂，别撑开啊，主人」␂【叢雨】：「喂、喂，別撐開啊，主人」
+voice0 ０３・ムラサメ/mur309_141
+␂【Murasame】：W-Were you not just going to look!?␂【ムラサメ】：「み、見るだけのはずではなかったのか？！」␂【丛雨】：「不、不是看看而已吗？！」␂【叢雨】：「不、不是看看而已嗎？！」
+␂【Masaomi】：Yeah, so I'm getting a good look at the inside.␂【将臣】：「だから、中を見てるんだけど」␂【将臣】：「我这不是在看里面吗？」␂【將臣】：「我現在不就是在看裡面嗎？」
+␂I stare intently at her pussy.␂俺はムラサメちゃんの膣内をじっと見つめる。␂我凝视着小雨的里面。␂我凝視著小雨的裡面。
+␂My face is close enough for her to feel my breath, I'm sure.␂息がかかるほどの距離で凝視した。␂凑到非常近的距离，我呼的气都能吹到穴口了。␂湊到非常近的距離，我呼的氣都能吹到穴口了。
+sprite0 change ev313a/Ba+ev313a/Bb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_142
+␂【Murasame】：Uuu... To think you would be so interested in examining my privates...␂【ムラサメ】：「ううっ、女の性器の中をそんなにじっくり観察するなど……」␂【丛雨】：「呜，怎么能这样仔细观察女孩子的下面呢……」␂【叢雨】：「嗚，怎麼能這樣仔細觀察女孩子的下面呢……」
+voice0 ０３・ムラサメ/mur309_143
+␂【Murasame】：You truly are a pervert, Master.␂【ムラサメ】：「やっぱり、ご主人は変態じゃ……」␂【丛雨】：「主人还真是个变态……」␂【叢雨】：「主人還真是個變態……」
+␂【Masaomi】：Says the girl who keeps teasing me.␂【将臣】：「自分だって、俺のあんなにイジったくせに」␂【将臣】：「……你自己不也把我的家伙把弄了好久吗」␂【將臣】：「……你自己不也把弄我的那裡很久了嗎」
+sprite0 change ev313a/Ba+ev313a/Bd>-593.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_144
+␂【Murasame】：It's fine when girls do it!␂【ムラサメ】：「女はいいのだっ！」␂【丛雨】：「女孩子就是可以这样！」␂【叢雨】：「女孩子就是可以這樣！」
+␂【Masaomi】：It's fine when guys do it too. *kiss*␂【将臣】：「男だって、いいんだよ、ちゅっ」␂【将臣】：「男人也行啊，啾」␂【將臣】：「男人也行啊，啾」
+sprite0 change ev313a/Ba>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_145
+␂【Murasame】：Aahh!?␂【ムラサメ】：「あああっ？！」␂【丛雨】：「啊？！」␂【叢雨】：「啊？！」
+␂Holding Murasame-chan's thighs in place, I kiss her pussy.␂ムラサメちゃんの太ももを押さえながら、膣口にキスをした。␂我推开小雨的屁股，吻了一下入口。␂我推開小雨的屁股，吻了一下入口。
+␂Her scent fills my nostrils.␂むわっと一気に女の匂いが鼻につく。␂鼻子上顿时沾上了女孩子的味道。␂鼻子上頓時沾上了女孩子的味道。
+␂For a second, my mind goes blank.␂頭が一瞬で、理性を失うような刺激だ。␂突如其来的刺激险些让我失去了理性。␂突如其來的刺激險些讓我失去了理性。
+␂But then I stick my tongue inside her and start drinking her juices.␂あふれる愛液を舐め取るように、舌で膣口とその中に、丹念に口づけを。␂我舔舐着漫出来的爱液，用舌头仔细地亲吻着里面。␂我舔舐著溢出來的愛液，用舌頭仔細地親吻著裡面。
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_146
+␂【Murasame】：Ah, haahn, ah, ahh!␂【ムラサメ】：「あっ、はぁっ、んっ、あっ、はぁっ、んっ！」␂【丛雨】：「啊、呼、嗯、啊、啊、嗯！」␂【叢雨】：「啊、呼、嗯、啊、啊、嗯！」
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_147
+␂【Murasame】：Nngh, haah, ahh! S-Stop! My pussy isn't...␂【ムラサメ】：「んっ、あっ、はぁん、んっ、ダ、ダメじゃ、そんなにオマ●コに……」␂【丛雨】：「嗯、啊、啊、嗯，不、不行，这样刺激●……」␂【叢雨】：「嗯、啊、啊、嗯，不、不行，這樣刺激小穴……」
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_148
+␂【Murasame】：Nngh, ahh! Haah, nn, ahh, yahh!␂【ムラサメ】：「んっ、あっ、はぁんっ、んっ、んんっ！　あっ、やっ、\nんんっ！」␂【丛雨】：「嗯、啊、啊、嗯、嗯！啊、呀、\n嗯！」␂【叢雨】：「嗯、啊、啊、嗯、嗯！啊、呀、\n嗯！」
+sprite0 change ev313a/Ca+ev313a/Cf>-593.0,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_149
+␂【Murasame】：M-Master, don't lick my p-pussy so much... Ah, aahhh!␂【ムラサメ】：「ご、ご主人、そんなに、わ、吾輩のオマ●コを舐めるな……あっ、あっ、あああっ……！」␂【丛雨】：「主、主人，别这样光顾着舔本座的●……啊、啊、啊！」␂【叢雨】：「主、主人，別這樣光顧著舔本座的小穴……啊、啊、啊！」
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_150
+␂【Murasame】：Ah, ah, haah! Nn, nngh! Haah, ahh!␂【ムラサメ】：「やっ、あっ、んっ、んんんっ！　はぁはぁ、ああ……」␂【丛雨】：「呀、啊、嗯、嗯！呼、啊……」␂【叢雨】：「呀、啊、嗯、嗯！呼、啊……」
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_151
+␂【Murasame】：You can't just keep doing this...␂【ムラサメ】：「吾輩の性器を、ご主人が……」␂【丛雨】：「主人把本座的下面……」␂【叢雨】：「主人把本座的下面……」
+voice0 ０３・ムラサメ/mur309_152
+␂【Murasame】：Th-This is so embarrassing... You can see everything...␂【ムラサメ】：「は、恥ずかしいっ……オマ●コの中を全部、見られて……」␂【丛雨】：「好、好羞耻……●全都被看见了……」␂【叢雨】：「好、好羞恥……小穴裡全都被看光了……」
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_153
+␂【Murasame】：Ah, haahn! You cannot do something so lewd in such a bright place!␂【ムラサメ】：「あっ、はぁんっ、こんな明るい場所で、そんなイヤらしいことは、ダメなのだ……！」␂【丛雨】：「啊、呼，怎么能在这么亮的地方，做这么下流的事情，不行……」␂【叢雨】：「啊、呼，怎麼能在這麼亮的地方，做這麼下流的事情，不行……」
+sprite0 change ev313a/Ca+ev313a/Cf>-593.0,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_154
+␂【Murasame】：Aaaaahhh!␂【ムラサメ】：「ああああんっ！」␂【丛雨】：「啊！」␂【叢雨】：「啊！」
+␂【Masaomi】：You're so cute when you're turned on, Murasame-chan.␂【将臣】：「感じてるムラサメちゃん、可愛い……」␂【将臣】：「你有感觉的样子真可爱……」␂【將臣】：「你有感覺的樣子真可愛……」
+␂Murasame-chan wiggles her hips back and forth.␂いやいやと腰を振るムラサメちゃん。␂小雨摇晃着腰，想要逃脱。␂小雨搖晃著腰，想要逃脫。
+␂Her sheer cuteness only adds to my arousal.␂その様子が可愛くて、俺はさらに興奮してしまう。␂她的模样太可爱了，我变得越来越兴奋。␂她的模樣太可愛了，我變得越來越興奮。
+␂And as a result, my cock gets even harder.␂勃起したペニスがさらにそり返るほどに。␂那勃起的家伙都快翘得顶到我自己肚子了。␂勃起的陰莖都快翹得頂到我自己肚子了。
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_155
+␂【Murasame】：Ah, your dick twitched again, Master...␂【ムラサメ】：「あっ、ご主人のが動いたぞ……」␂【丛雨】：「啊，主人的东西动了……」␂【叢雨】：「啊，主人的東西動了……」
+voice0 ０３・ムラサメ/mur309_156
+␂【Murasame】：S-So you really are aroused...␂【ムラサメ】：「ほ、本当に興奮しておるのだな……」␂【丛雨】：「真、真的很兴奋啊……」␂【叢雨】：「真、真的很興奮啊……」
+voice0 ０３・ムラサメ/mur309_157
+␂【Murasame】：Th-Then, I still have a chance to strike back!␂【ムラサメ】：「わ、吾輩も反撃だ……」␂【丛雨】：「本、本座可不认输……」␂【叢雨】：「本、本座要開始回擊了……」
+sprite0 change ev313a/Da+ev313a/Df>-593.0,82.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_158
+␂【Murasame】：Omph, mm... Mmph!␂【ムラサメ】：「ちゅっ、んっ、ん……！」␂【丛雨】：「啾、嗯、嗯……」␂【叢雨】：「啾、嗯、嗯……」
+␂【Masaomi】：Ah, nngh!␂【将臣】：「あっ、くっ！」␂【将臣】：「啊、呃！」␂【將臣】：「啊、呃！」
+␂Murasame-chan resumes her blowjob.␂ムラサメちゃんもフェラチオを再開する。␂小雨也开始继续给我口。␂小雨也開始繼續幫我口交。
+␂Using her own drool as lubrication, she strokes my shaft.␂唾液を潤滑油にして、俺のペニスをしごきながら亀頭をくわえる。␂她拿唾液做润滑，一边摆弄着茎身一边含着龟头。␂她用唾液當潤滑，一邊玩弄著莖身一邊含著龜頭。
+␂And at the same time, she sucks on the tip.␂カリの部分に舌先が、何度も当たった。␂她的舌尖几次碰到了冠状沟。␂她的舌尖幾次碰到了冠狀溝。
+␂【Masaomi】：Gah, nngh!␂【将臣】：「くっ、んっ！」␂【将臣】：「呃、嗯！」␂【將臣】：「呃、嗯！」
+␂Doing my best to resist the pleasure, I continue eating Murasame-chan out.␂股間に送り込まれる刺激に、耐えつつ俺もクンニを続ける。␂腿间的刺激越来越强烈，我也开始继续给她口。␂腿間的刺激越來越強烈，我也開始繼續幫她舔舐著。
+␂I bury my face deep into her crotch and kiss her pussy over and over.␂両手の指で押し開いた、ムラサメちゃんの膣に顔を押し付けて、キスしたり舐めたり。␂我用双手撑开她的下面，把脸整个贴上去又是吻又是舔。␂我用雙手撐開她的下面，把臉整個貼上去又是吻又是舔。
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_159
+␂【Murasame】：Ahh! Omm! Mm, mmph, mm... *kiss* *smack* Ahh, mm, mmph!␂【ムラサメ】：「あっ！　んッ、チュッ、くっ、あっ、んんんっ、あっ、ちゅぱっ、ん！」␂【丛雨】：「啊！嗯、啾、呃啊、嗯、啊、啾、嗯！」␂【叢雨】：「啊！嗯、啾、呃啊、嗯、啊、啾、嗯！」
+sprite0 change ev313a/Da+ev313a/Df>-593.0,82.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_160
+␂【Murasame】：Haah, haah... Mmph! *kiss* Mm, mmgh, ahh! *kiss*␂【ムラサメ】：「はぁ、はぁ、んっ、ちゅっ、んっ、くっ、あっ、ちゅっ、んっ、ぺろっ、ちゅっ！」␂【丛雨】：「啊、啊、嗯、啾、嗯、呃、啊、啾、嗯、啾、啾！」␂【叢雨】：「啊、啊、嗯、啾、嗯、呃、啊、啾、嗯、啾、啾！」
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_161
+␂【Murasame】：Mmgh, ahh! Mmm! M-Master! Ah, ah, aahh!␂【ムラサメ】：「んっ、ちゅぱっ、んっ、んんんっ！　あっ、やっ、ご主人、んっ、あっ、ああん！」␂【丛雨】：「嗯、啾、嗯、嗯！啊、呀，主人，嗯、啊、啊！」␂【叢雨】：「嗯、啾、嗯、嗯！啊、呀，主人，嗯、啊、啊！」
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_162
+␂【Murasame】：Haah, Haah... Mmph, ahh... Mmgh, mmph!␂【ムラサメ】：「はぁ、はぁ、んっ、ちゅっ、ぺろっ、あっ、ああっ、くっ、んんっ！」␂【丛雨】：「呼、呼、嗯、啾、啾、啊、啊、呃、嗯！」␂【叢雨】：「呼、呼、嗯、啾、啾、啊、啊、呃、嗯！」
+␂Despite the fact that she's trembling in pleasure, Murasame-chan doesn't let up.␂ムラサメちゃんも時折、快楽に身を震わせながらも、フェラチオを続ける。␂小雨偶尔会快乐得全身颤抖，但她并没有停止口交。␂小雨偶爾會快樂得全身顫抖，但她並沒有停止口交。
+␂The two of us are focused solely on pleasuring each other as much as possible.␂お互いにもう遠慮なしに、快楽をむさぼっていた。␂我们毫无顾忌地开始享受快乐。␂我們毫無顧忌地開始享受快樂。
+␂I watch Murasame-chan's cute butt wiggle in front of me.␂可愛らしいお尻が、ふるふると揺れている。␂她可爱的屁股在我面前摇来晃去。␂她可愛的屁股在我面前搖來晃去。
+␂Enticed by it, I...␂俺はクンニをしながら――␂我一边给她口……␂我一邊幫她舔舐著……
+sprite0 change ev313a/Ca>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_163
+␂【Murasame】：Ah!? Wah!?␂【ムラサメ】：「！？　あっ！？」␂【丛雨】：「嗯！？啊！？」␂【叢雨】：「嗯！？啊！？」
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_164
+␂【Murasame】：Th-That's...␂【ムラサメ】：「そ、そこは……！」␂【丛雨】：「那、那是……」␂【叢雨】：「那、那是……」
+␂I touch her asshole with my finger.␂彼女の菊座に人差し指で、触れた。␂一边用食指摸了摸她的菊花。␂一邊用食指摸了摸她的菊花。
+␂Gently, as if massaging it.␂マッサージするように、優しく擦る。␂我开始温柔地摩擦，就像给她做按摩一样。␂我開始溫柔地摩擦，就像給她做按摩一樣。
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_165
+␂【Murasame】：Ah! Master, that's the wrong hole... Nngh, ahh!␂【ムラサメ】：「あっ、ご主人、そこは違う……んっ、あっ！」␂【丛雨】：「啊，主人，不是那里……嗯，啊！」␂【叢雨】：「啊，主人，不是那裡……嗯，啊！」
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_166
+␂【Murasame】：That is not my vagina... Ah, haah! Ahh! Hey!␂【ムラサメ】：「そこは性器ではな……あっ、はぁ、はぁ、あっ、こ、\nこらっ！」␂【丛雨】：「那里并不是阴道……啊、啊、啊、啊、喂，\n住手！」␂【叢雨】：「那裡並不是陰道……啊、啊、啊、啊、喂，\n住手！」
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_167
+␂【Murasame】：You can't look inside there!␂【ムラサメ】：「そこまで開いて、見るでない、あっ、ダメだっ！」␂【丛雨】：「别撑开那么大再看，啊，不行！」␂【叢雨】：「別撐開那麼大再看，啊，不行！」
+␂【Masaomi】：But even your asshole's cute.␂【将臣】：「でも、ここも可愛いよ」␂【将臣】：「可是，这里也很可爱啊」␂【將臣】：「可是，這裡也很可愛啊」
+␂【Masaomi】：Look, it's twitching.␂【将臣】：「ちっちゃくて、ひくひくしてる」␂【将臣】：「小小的，还在抽动」␂【將臣】：「小小的，還在抽動」
+sprite0 change ev313a/Ca+ev313a/Cf>-593.0,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_168
+␂【Murasame】：Th-There's no need to describe it to me! Just stop! Aaahn!␂【ムラサメ】：「び、描写はせんでいい！　とにかくそこはダメなのだっ！　ああんっ！」␂【丛雨】：「别、别说了！总之那里不行！啊！」␂【叢雨】：「別、別說了！總之那裡不行！啊！」
+␂So she says, but it looks like her ass is pretty sensitive.␂ダメと言っても、アナルでも彼女は感じていた。␂嘴上说不行，她的肛门其实很敏感嘛。␂嘴上說不行，她的肛門其實很敏感嘛。
+␂While still licking her pussy, I push my finger into her asshole.␂俺は膣壁を舌先で刺激しつつ、ムラサメちゃんのアナルに人差し指の第一関節を沈める。␂我一边用舌头刺激阴道，一边将食指的第一个关节沉进了她的肛门。␂我一邊用舌頭刺激陰道，一邊將食指的第一個關節沉進了她的肛門。
+sprite0 change ev313a/Ca+ev313a/Ce>-595.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_169
+␂【Murasame】：Ah, haahn! Ah, aaahh!␂【ムラサメ】：「あっ、はぁっ、んっ、ああああっ！」␂【丛雨】：「啊、啊、嗯、啊！」␂【叢雨】：「啊、啊、嗯、啊！」
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_170
+␂【Murasame】：Yahh, ahh... Not my butt!␂【ムラサメ】：「やっ、あっ、ダメっ、そんなっ、肛門は……」␂【丛雨】：「别、啊，不行，怎么，肛门……」␂【叢雨】：「別、啊，不行，怎麼，肛門……」
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_171
+␂【Murasame】：Ahh... Master, you beast!␂【ムラサメ】：「ううっ、ご主人がどんどん、ケダモノに……！」␂【丛雨】：「呜，主人越来越禽兽了……」␂【叢雨】：「嗚，主人越來越禽獸了……」
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_172
+␂【Murasame】：Haah, haah... F-Fine. In that case, I shall show you no mercy!␂【ムラサメ】：「はぁ、はぁ、な、ならば、吾輩も、も、もう、容赦はせぬぞ……！」␂【丛雨】：「呼，呼，那、那本座也不、不会让你轻松！」␂【叢雨】：「呼，呼，那、那本座也不、不會讓你輕鬆！」
+voice0 ０３・ムラサメ/mur309_173
+␂【Murasame】：Take this!␂【ムラサメ】：「うりゃっ！」␂【丛雨】：「接招！」␂【叢雨】：「接招！」
+␂【Masaomi】：Ah, hey!␂【将臣】：「あっ、ちょっ？！」␂【将臣】：「啊、喂？！」␂【將臣】：「啊、喂？！」
+␂Murasame-chan sticks a finger up my butt as well.␂ムラサメちゃんもフェラをしながら、俺の肛門をイジリだした。␂小雨也开始一边口交一边玩弄我的肛门。␂小雨也開始一邊口交一邊玩弄我的肛門。
+␂She wiggles it around, then starts plunging it in and out.␂くにくにと細い指先を小刻みに、出し入れする。␂她用纤细的手指轻轻地在我肛门处做活塞运动。␂她用纖細的手指輕輕地在我肛門處做活塞運動。
+␂It's both pleasurable and oddly tickling.␂くすぐったいような、気持ちいいような未知の感覚が俺を襲う。␂一种又痒又舒服的未知的感觉向我袭来。␂一種又癢又舒服的未知的感覺向我襲來。
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_174
+␂【Murasame】：B-Behold my prostate massage!␂【ムラサメ】：「ぜ、前立腺まっさーじ、なのだ！」␂【丛雨】：「这、这叫按摩前列腺！」␂【叢雨】：「這、這叫按摩前列腺！」
+sprite0 change ev313a/Ca+ev313a/Cd>-593.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_175
+␂【Murasame】：What do you think!?␂【ムラサメ】：「ご主人、どうだ？」␂【丛雨】：「主人，怎么样？」␂【叢雨】：「主人，怎麼樣？」
+␂【Masaomi】：Where'd you learn something like that!?␂【将臣】：「どこで、そんな技を？！」␂【将臣】：「你在哪里学会的？！」␂【將臣】：「你在哪裡學會的？！」
+voice0 ０３・ムラサメ/mur309_176
+␂【Murasame】：When you live for 500 years, you see a lot of things.␂【ムラサメ】：「５００年も生きておれば、色々と見てきておる」␂【丛雨】：「活了五百年，本座什么都见过」␂【叢雨】：「活了五百年，本座什麼都見過」
+sprite0 change ev313a/Ca+ev313a/Cb>-596.5,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_177
+␂【Murasame】：I know all the secrets of the Tomotake family!␂【ムラサメ】：「代々朝武家の秘め事も、吾輩は全部……」␂【丛雨】：「朝武家历代的房事，本座全都……」␂【叢雨】：「朝武家歷代的房事，本座全都……」
+␂【Masaomi】：Wait, you've been peeping on them all this time!?␂【将臣】：「もしかして、ずっと覗き見してたの？！」␂【将臣】：「难道你一直在偷窥？！」␂【將臣】：「難道你一直在偷窺？！」
+␂Tomotake-san would faint if she learned about this.␂朝武さんが知ったら、卒倒しそうな事実である。␂要是给朝武知道了，她肯定会晕过去的。␂要是被朝武知道了，她絕對會暈過去的。
+voice0 ０３・ムラサメ/mur309_178
+␂【Murasame】：There were fewer things to do for leisure in the past, so people naturally spent more time engaged in carnal pleasures.␂【ムラサメ】：「娯楽が少なかった昔は、男女は今よりもよくまぐわったのだ」␂【丛雨】：「以前娱乐手段少，男女交欢比现在勤快」␂【叢雨】：「以前娛樂手段少，男女交歡比現在勤快」
+voice0 ０３・ムラサメ/mur309_179
+␂【Murasame】：Why do you think people had so many children in the past?␂【ムラサメ】：「だから、子供が多かったのだぞ」␂【丛雨】：「所以孩子也更多」␂【叢雨】：「所以孩子也更多」
+␂【Masaomi】：Okay, that makes sense, but that still doesn't excuse peeping!␂【将臣】：「納得はしたけど、覗き見はダメだろ？」␂【将臣】：「这我倒是能理解，可你怎么能偷窥呢？」␂【將臣】：「這我倒是能理解，但你怎麼能偷窺呢？」
+voice0 ０３・ムラサメ/mur309_180
+␂【Murasame】：I won't do it anymore.␂【ムラサメ】：「もうせん」␂【丛雨】：「不会再犯了」␂【叢雨】：「不會再犯了」
+sprite0 change ev313a/Ca+ev313a/Cc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_181
+␂【Murasame】：After all, I have you now, Master.␂【ムラサメ】：「ご主人とこうして、交わることができたのだ」␂【丛雨】：「毕竟可以和主人交合了」␂【叢雨】：「畢竟可以和主人交合了」
+voice0 ０３・ムラサメ/mur309_182
+␂【Murasame】：There is nothing to be jealous of anymore.␂【ムラサメ】：「もう、うらやましくはないからせん」␂【丛雨】：「已经不会去羡慕他们了」␂【叢雨】：「已經不會去羨慕他們了」
+␂【Masaomi】：Murasame-chan...␂【将臣】：「ムラサメちゃん……」␂【将臣】：「小雨……」␂【將臣】：「小雨……」
+voice0 ０３・ムラサメ/mur309_183
+␂【Murasame】：Skin is so warm... You're so warm, Master.␂【ムラサメ】：「人肌は温い……。ご主人は温いのう……」␂【丛雨】：「人的身体好暖和……主人你暖和……」␂【叢雨】：「人的身體好暖和……主人好暖和……」
+voice0 ０３・ムラサメ/mur309_184
+␂【Murasame】：I love you... my beloved Master.␂【ムラサメ】：「愛おしい……。吾輩はご主人が愛おしくてたまらん……」␂【丛雨】：「可爱啊……主人真是太可爱了……」␂【叢雨】：「可愛啊……主人真是太可愛了……」
+sprite0 change ev313a/Ca+ev313a/Cg>-591.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_185
+␂【Murasame】：Mmph... *kiss* Mm, mmm...␂【ムラサメ】：「んっ、ちゅっ、んん……」␂【丛雨】：「嗯、啾、嗯……」␂【叢雨】：「嗯、啾、嗯……」
+␂Murasame-chan starts sucking on my dick again.␂ムラサメちゃんは丁寧に、俺のペニスを再び舐め始めた。␂小雨又开始仔细地舔起我的那话儿。␂小雨又開始仔細地舔起我的陰莖。
+␂Despite how assertive she is, her touch is gentle and caring.␂あくまでも優しいてつきで、可愛がってくれる。␂舔得温柔而小心。␂舔得溫柔而小心。
+␂When I look at her, I realize something.␂その様子を見て、思う。␂看着她这样……␂看著她這樣……
+␂All this time, Murasame-chan just wanted to be close to someone.␂彼女はずっとこうして、人と肌を重ねたかったのだと。␂我忽然领悟到，她一直想要这样与人肌肤相亲。␂我忽然領悟到，她一直想要這樣與人肌膚相親。
+␂She just wanted to be able to touch them.␂人と触れ合いたかったのだと。␂一直想要这样与人互相爱抚。␂一直想要這樣與人互相愛撫。
+␂But until recently, even that simple wish had been denied to her.␂そんな当たり前の欲求すら、封じて彼女はずっと一人でいたのだ。␂至今为止，她一直禁锢着自己的生理需求。␂至今為止，她一直禁錮著自己的生理需求。
+␂For the sake of Hoori, she sacrificed herself.␂穂織の人達のために、犠牲になったのだ。␂为了穗织的人做出了牺牲。␂為了穗織的人做出了犧牲。
+␂When I think of that, love for her wells up within me.␂そう思うと、俺は彼女を愛さずにはいられない。␂一想到这里，我就觉得我必须好好地爱她。␂一想到這裡，我就覺得我必須好好地愛她。
+␂【Masaomi】：Murasame-chan, I'll love you enough to make up for your 500 years of loneliness.␂【将臣】：「ムラサメちゃん、俺が５００年分可愛がってあげる」␂【将臣】：「小雨，我把五百年份的疼爱献给你」␂【將臣】：「小雨，我要把五百年份的疼愛獻給你」
+␂【Masaomi】：I promise I won't stop until you're satisfied.␂【将臣】：「今までを取り戻すくらい、すごくすごく可愛がってあげるから」␂【将臣】：「我要疼爱疼爱再疼爱，把你失去的都补偿回来」␂【將臣】：「我要疼愛疼愛再疼愛，把你失去的都補償回來」
+␂【Masaomi】：Mm...␂【将臣】：「ん……」␂【将臣】：「嗯……」␂【將臣】：「嗯……」
+␂I start licking her pussy again.␂俺は彼女のとろとろになった花弁を優しく舐め回す。␂我开始舔舐她湿漉漉的花瓣。␂我開始舔舐她濕漉漉的花瓣。
+␂At the same time, I bring my other hand forward.␂同時に愛液に濡れた指先で、彼女の一番感じる部分に。␂同时我开始用沾满爱液的指尖挑逗她最敏感的部位。␂同時我開始用沾滿愛液的指尖挑逗她最敏感的部位。
+␂And I touch her most sensitive spot, her clit.␂大きくなったクリトリスに触れる。␂就是她那变大了的阴核。␂就是她那變大了的陰蒂。
+sprite0 change ev313a/Ca>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_186
+␂【Murasame】：Ah!?␂【ムラサメ】：「あっ！？」␂【丛雨】：「啊！？」␂【叢雨】：「啊！？」
+sprite0 change ev313a/Ca+ev313a/Cf>-593.0,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_187
+␂【Murasame】：Haahn! Nnngh!␂【ムラサメ】：「はぁんっ、んんんっ！」␂【丛雨】：「啊、嗯！」␂【叢雨】：「啊、嗯！」
+␂Murasame-chan shudders throughout her entire body.␂ぴくん！　とムラサメちゃんの全身が揺れた。␂小雨全身用力一颤。␂小雨全身用力一顫。
+␂As I thought, this is where she's most sensitive.␂やっぱりここが女の子は一番弱いみたいだ。␂看来女孩子的这里确实最敏感啊。␂看來女孩子的確是這裡最敏感啊。
+sprite0 change ev313a/Ca+ev313a/Cg>-591.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_188
+␂【Murasame】：Haah, omm! *kiss* *smack* Mm, mmph!␂【ムラサメ】：「はぁ、はぁ、んっ、ちゅっ、あっ、ちゅっぱっ、んっ、んん……！」␂【丛雨】：「啊、啊、嗯、啾、啊、啾、嗯、嗯……」␂【叢雨】：「啊、啊、嗯、啾、啊、啾、嗯、嗯……」
+␂But not even that is enough to get her to stop sucking on my dick.␂それでも彼女は快楽を受け止めながらも、俺への愛撫はやめない。␂但即使在承受我带来的快感，她也没有停止爱抚我。␂但即使在承受我帶來的快感，她也沒有停止愛撫我。
+␂If anything, she's now sucking even harder.␂それどころか、刺激はより強くなってくる。␂不仅如此，刺激变得比刚才更强烈了。␂不僅如此，刺激變得比剛才更強烈了。
+␂At this rate, I'll end up cumming first.␂このままでは先にイかされてしまう。␂这样下去我会先撑不住的。␂這樣下去我會先撐不住的。
+␂Resisting the urge to orgasm, I continue kissing Murasame-chan's pussy.␂俺は射精感を抑え付け、彼女の下腹部を責め続けた。␂我压抑住自己的射精感，继续抚弄她的下腹部。␂我壓抑住自己的射精感，繼續撫弄她的下腹部。
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_189
+␂【Murasame】：Mmph...*kiss* Ahh! *smack* Ahh, mm... *slurp* Mm!␂【ムラサメ】：「んっ、ちゅっ、あっ、はぁん、あっ、んっ、ちゅっ、\nんんっ！」␂【丛雨】：「嗯、啾、啊、啊、啊、嗯、啾、\n嗯！」␂【叢雨】：「嗯、啾、啊、啊、啊、嗯、啾、\n嗯！」
+voice0 ０３・ムラサメ/mur309_190
+␂【Murasame】：Ahh, mmph! Mm, mmgh! Mmph!␂【ムラサメ】：「はぁ、はぁ、んっ、ぺろっ、んっ、ちゅっ、んっ、んっ、\nんっ！」␂【丛雨】：「啊、啊、嗯、啾、嗯、啾、嗯、嗯、\n嗯！」␂【叢雨】：「啊、啊、嗯、啾、嗯、啾、嗯、嗯、\n嗯！」
+voice0 ０３・ムラサメ/mur309_191
+␂【Murasame】：Ahh, mmph... Mm! Mmm!␂【ムラサメ】：「ぺろっ、んっ、ちゅっ、んっ、んんんっ！」␂【丛雨】：「啾、嗯、啾、嗯、嗯！」␂【叢雨】：「啾、嗯、啾、嗯、嗯！」
+␂She sucks my dick, strokes my shaft, and fondles my balls all at once.␂唾液でベットリとした俺のペニスを細い指で、しごき、玉袋を揉む。␂她用纤细的手指玩弄沾满唾液的阴茎，揉捏我的阴囊。␂她用纖細的手指玩弄沾滿唾液的陰莖，揉捏我的陰囊。
+␂She even lightly bites my tip and rubs her tongue against my urethra.␂亀頭を甘噛みしながら、尿道に舌先をちろちろと当てる。␂一边吻着龟头，一边用舌尖挑逗尿道。␂一邊吻著龜頭，一邊用舌尖挑逗尿道。
+␂Gah.␂ぐわっ。␂我下体一抖。␂我下體一抖。
+␂The urge to cum is welling up within me.␂どんどん射精感が高まってくる。␂射精欲越来越强烈了。␂射精的慾望越來越強烈了。
+␂My dick wants release, and it's not taking no for an answer.␂俺の中で、猛獣のように早く出したいという気持ちが暴れまわる。␂我的射精冲动已经如发狂的野兽一般，迫不及待想要出来了。␂我的射精衝動已經如發狂的野獸一般，迫不及待想要出來了。
+␂【Masaomi】：Ah! Ngh! M-Murasame-chan!␂【将臣】：「あっ、くっ、ム、ムラサメちゃん……！」␂【将臣】：「啊、呃，小、小雨！」␂【將臣】：「啊、呃，小、小雨！」
+␂I draw my head back for a moment.␂俺はいったん、クンニを止めて彼女に向かって声をあげる。␂我暂停口交，向她搭话。␂我暫時停止舔陰，向她搭話。
+␂【Masaomi】：I-I'm gonna cum!␂【将臣】：「お、俺、たぶん、もうすぐ出る……！」␂【将臣】：「我，大概，我快射了！」␂【將臣】：「我，大概，我快射了！」
+sprite0 change ev313a/Ca+ev313a/Ch>-593.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_192
+␂【Murasame】：Haah... Go ahead, Master.␂【ムラサメ】：「はぁ、はぁ、いいぞ、ご主人……」␂【丛雨】：「呼、呼，可以啊，主人……」␂【叢雨】：「呼、呼，可以啊，主人……」
+voice0 ０３・ムラサメ/mur309_193
+␂【Murasame】：I-I've been holding back as well.␂【ムラサメ】：「わ、吾輩も、ずっとガマンしていたところだ……」␂【丛雨】：「本、本座也一直在忍耐着呢……」␂【叢雨】：「本、本座也一直在忍耐著呢……」
+voice0 ０３・ムラサメ/mur309_194
+␂【Murasame】：Mmph, ahh... L-Let's cum together!␂【ムラサメ】：「んっ、あっ、い、いっしょに、イくのだ……！」␂【丛雨】：「嗯，啊，一、一起去吧……」␂【叢雨】：「嗯，啊，一、一起去吧……」
+sprite0 change ev313a/Da+ev313a/Dg>-591.5,88.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_195
+␂【Murasame】：Mm, mmph... *kiss* *slurp* Mm... *suck* Ahh!␂【ムラサメ】：「んっ、ちゅっ、んっ、ぺろっ、んっ、ちゅっ、んっ、んん……！」␂【丛雨】：「嗯、啾、嗯、啾、嗯、啾、嗯、嗯……」␂【叢雨】：「嗯、啾、嗯、啾、嗯、啾、嗯、嗯……」
+voice0 ０３・ムラサメ/mur309_196
+␂【Murasame】：*lick* *smack* Mm, mmph!␂【ムラサメ】：「ぺろっ、んっ、ちゅっ、んっ、んんんっ、あっ、んんっ！」␂【丛雨】：「啾、嗯、啾、嗯、嗯、啊、嗯！」␂【叢雨】：「啾、嗯、啾、嗯、嗯、啊、嗯！」
+␂Murasame-chan bobs her head up and down, trying to finish me off.␂ラストスパートとばかりに、ムラサメちゃんは激しく首を上下に動かし俺の性器を擦りあげる。␂小雨开始激烈地上下活动脖子，就像最后冲刺一样要将我推向高潮。␂小雨開始激烈地上下活動脖子，就像最後衝刺一樣，要將我推向高潮。
+␂Every time she rubs her tongue against the back of my shaft, my hips buck.␂裏スジに舌が這い回るたびに、俺は腰を浮かすほど感じてしまう。␂每当她用舌头舔舐我的阴茎腹，我就觉得腰一阵上翘。␂每當她用舌頭舔舐我的陰莖腹，我就覺得腰一陣上翹。
+␂This is it.␂ああ、もう限界だ。␂啊，到极限了。␂啊，到極限了。
+␂My balls are throbbing.␂睾丸がどくんどくんと脈を打ちはじめた。␂睾丸的脉搏越来越强烈。␂睪丸的脈搏越來越強烈。
+␂【Masaomi】：Murasame-chan, I'm cumming!␂【将臣】：「ムラサメちゃん、イくよ……！」␂【将臣】：「小雨，我要去了……」␂【將臣】：「小雨，我要去了……」
+␂A jolt of electricity runs from my brain down my spine and into my dick.␂俺の背筋から、股間へと電流のような感覚が駆け抜ける。␂后背传来一阵奔向腿间的电流。␂後背傳來一陣奔向腿間的電流。
+␂There's no stopping it now.␂精子が尿道を通って、押し出されるのがわかった。␂我能感受到精子通过尿道喷涌而出。␂我能感受到精子通過尿道噴湧而出。
+␂I...␂俺は――␂我……␂我……
+@CloseArchive ev313a
+mur_part_09_sel:
+@OpenArchive ev313a
+␅select 0:"Blow my load in her mouth" 1:"Spray it on her face"␅select 0:"ムラサメちゃんの口の中に出したい" 1:"ムラサメちゃんの顔を白く汚したい"␅select 0:"想射在小雨嘴里" 1:"想在小雨的脸上射满白污"␅select 0:"想射在小雨嘴裡" 1:"想用白濁玷汙小雨的臉"
+if lwrk[0] == 0
+	jump :309_01A
+endif
+if lwrk[0] == 1
+	jump :309_01B
+endif
+309_01A:
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+.sprite0 ev313a/Fa+ev313a/Fe>-595.5,89.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０３・ムラサメ/mur309_197
+␂【Murasame】：Mmph, mm!? Mmmmm!␂【ムラサメ】：「んっ？！　んっ、んんんっ……！」␂【丛雨】：「嗯？！嗯、嗯……」␂【叢雨】：「嗯？！嗯、嗯……」
+␂I cum inside Murasame-chan's mouth.␂俺はムラサメちゃんの口の中に、大量の白濁液を放出した。␂我在小雨嘴里射出了大量白浊液体。␂我在小雨嘴裡射出了大量白濁液體。
+voice0 ０３・ムラサメ/mur309_198
+␂【Murasame】：Mmph, mm, mmm! Mmgh, mmm!␂【ムラサメ】：「んっ、んっ、んんっ、んんんっ、ん……！」␂【丛雨】：「嗯、嗯、嗯、嗯、嗯……」␂【叢雨】：「嗯、嗯、嗯、嗯、嗯……」
+voice0 ０３・ムラサメ/mur309_199
+␂【Murasame】：*gulp* *gulp*!␂【ムラサメ】：「んっ、――っくん」␂【丛雨】：「嗯……咕嘟」␂【叢雨】：「嗯……咕嘟」
+␂She tries her best to gulp my semen down.␂彼女は俺の精液を飲んだ。␂她喝下了我的精液。␂她喝下了我的精液。
+␂But there's too much of it, and it starts spilling out of her mouth. ␂それでも、小さな口に収まり切らなかった、精液がまだ溢れ出る。␂但她的嘴太小，容纳不下全部，一些精液溢了出来。␂但她的嘴太小，容納不下全部，一些精液溢了出來。
+sprite0 change ev313a/Ga+ev313a/Gg>-591.5,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_200
+␂【Murasame】：Haah, haah... *lick* Haah... *lick*␂【ムラサメ】：「はぁ、はぁ、んっ、ちゅっ、ぺろっ、んっ、ちゅっ……」␂【丛雨】：「呼、呼、嗯、啾、啾、嗯、啾……」␂【叢雨】：「呼、呼、嗯、啾、啾、嗯、啾……」
+execute
+voice0 ０３・ムラサメ/mur309_201
+␂【Murasame】：So this is what your semen tastes like, Master... *lick*␂【ムラサメ】：「これが、ご主人の味か……ぺろっ、ちゅっ……」␂【丛雨】：「这就是主人的味道……啾、啾……」␂【叢雨】：「這就是主人的味道……啾、啾……」
+␂I expected her to be disgusted, but instead, she licks my cum right up.␂彼女は嫌がるどころか、丹念に俺のペニスについた精液を舐め取る。␂她不仅没嫌弃，还仔细地把沾在我那上面的精液都舔了。␂她不僅沒嫌棄，還仔細地把沾在陰莖的精液都舔了乾淨。
+␂【Masaomi】：Ah, Murasame-chan, hold on...␂【将臣】：「あっ、ムラサメちゃん、ちょっと……」␂【将臣】：「啊，小雨，我说……」␂【將臣】：「啊，小雨，我說……」
+␂My dick's super sensitive since I just came.␂射精した直後のぺろぺろ攻撃は、すごくくすぐったい。␂刚射完被这样舔着好痒的。␂剛射完被這樣舔著好癢。
+␂But Murasame-chan isn't stopping.␂でも、彼女は一向にやめようとしない。␂可她完全没有停手的意思。␂但她完全沒有停手的意思。
+sprite0 change ev313a/Ga+ev313a/Gc>-596.0,78.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_202
+␂【Murasame】：It's bitter, Master.␂【ムラサメ】：「……苦いぞ、ご主人」␂【丛雨】：「……好苦啊，主人」␂【叢雨】：「……好苦啊，主人」
+␂【Masaomi】：You don't have to drink it if you don't want to.␂【将臣】：「だったら、舐めなくてもいいから」␂【将臣】：「那不舔也没关系」␂【將臣】：「那不舔也沒關係」
+voice0 ０３・ムラサメ/mur309_203
+␂【Murasame】：That would be such a waste!␂【ムラサメ】：「嫌じゃもったいない」␂【丛雨】：「不行，太浪费了」␂【叢雨】：「不行，太浪費了」
+voice0 ０３・ムラサメ/mur309_204
+␂【Murasame】：This semen belongs to me!␂【ムラサメ】：「これは、全部吾輩のものだ……」␂【丛雨】：「这些全都是本座的」␂【叢雨】：「這些全都是本座的」
+voice0 ０３・ムラサメ/mur309_205
+␂【Murasame】：I'm the only one who knows how it tastes...␂【ムラサメ】：「ご主人の味を知っているのは、吾輩だけ……」␂【丛雨】：「知道主人味道的只有本座一个……」␂【叢雨】：「知道主人味道的只有本座一個……」
+voice0 ０３・ムラサメ/mur309_206
+␂【Murasame】：Hehe, what a happy thought.␂【ムラサメ】：「ふふっ、そう思うだけで、吾輩はとても嬉しい……」␂【丛雨】：「呵呵，一想到这里，本座也开心起来啦……」␂【叢雨】：「呵呵，一想到這裡，本座也開心起來啦……」
+	.sprite0 ev313a/Ga+ev313a/Gc>-596.0,78.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Murasame-chan...␂【将臣】：「ムラサメちゃん……」␂【将臣】：「小雨……」␂【將臣】：「小雨……」
+␂Shit, she's cute.␂くそっ、可愛いな。␂天哪，太可爱了。␂天啊，太可愛了。
+␂There isn't anyone in the world cuter than her.␂こんなに女の子を可愛いって思ったことなんてない。␂我从没发现女孩子竟然能这样可爱。␂我從沒發現女孩子竟然能這麼可愛。
+␂Murasame-chan, I want you.␂ムラサメちゃん、俺はもっと君が欲しい。␂小雨，我好想要你啊。␂小雨，我好想要你啊。
+voice0 ０３・ムラサメ/mur309_215
+␂【Murasame】：Hm? Master...␂【ムラサメ】：「む、ご主人……」␂【丛雨】：「唔，主人……」␂【叢雨】：「唔，主人……」
+voice0 ０３・ムラサメ/mur309_216
+␂【Murasame】：You're getting hard again.␂【ムラサメ】：「また固くなってきたぞ……」␂【丛雨】：「它又变硬了……」␂【叢雨】：「它又變硬了……」
+␂【Masaomi】：It's because you said all those cute things.␂【将臣】：「ムラサメちゃんがあんまり可愛いこと言うからだよ」␂【将臣】：「还不是因为你说的话太可爱了」␂【將臣】：「還不是因為你說的話太可愛了」
+execute
+voice0 ０３・ムラサメ/mur309_217
+␂【Murasame】：...I-I did?␂【ムラサメ】：「……か、可愛いのか……？」␂【丛雨】：「……可、可爱吗……」␂【叢雨】：「……可、可愛嗎……」
+voice0 ０３・ムラサメ/mur309_218
+␂【Murasame】：How cute am I to you, Master?␂【ムラサメ】：「ご主人から見て、吾輩はどれくらい可愛いのだ？」␂【丛雨】：「在主人看来，本座有多可爱？」␂【叢雨】：「在主人看來，本座有多可愛？」
+␂【Masaomi】：The cutest person in the whole wide world.␂【将臣】：「誰よりも、だよ」␂【将臣】：「比任何人都可爱」␂【將臣】：「比任何人都可愛」
+.scene 朝武_風呂場B TIME:1000
+execute
+␂I get up and hug Murasame-chan.␂俺は起き上がると、ぎゅっとムラサメちゃんを抱きしめた。␂我坐起身来，抱住小雨。␂我坐起身來，抱住小雨。
+␂She feels different from how she was when we first had sex.␂この間とは微妙に感覚が違う。␂跟之前的感觉有些许微妙的不同。␂跟之前的感覺有些許微妙的不同。
+␂There's a tangibility to her that didn't exist when she was just a spirit.␂実体のムラサメちゃんの身体は、よりしっかりと存在しているような気がする。␂实际存在的身体给我一种更强烈的、她确实存在于此的感觉。␂實際存在的身體給我一種更強烈的、她確實存在於此的感覺。
+voice0 ０３・ムラサメ/mur309_219
+␂【Murasame】：Ah...␂【ムラサメ】：「あ……」␂【丛雨】：「啊……」␂【叢雨】：「啊……」
+voice0 ０３・ムラサメ/mur309_220
+␂【Murasame】：I'm happy, Master...␂【ムラサメ】：「嬉しいぞ……ご主人……」␂【丛雨】：「好开心，主人……」␂【叢雨】：「好開心，主人……」
+voice0 ０３・ムラサメ/mur309_221
+␂【Murasame】：This is the first time I have ever felt so close to someone.␂【ムラサメ】：「こんなに、誰かを近くに感じたのは初めてじゃ……」␂【丛雨】：「本座还是第一次和别人有这么近的关系……」␂【叢雨】：「本座還是第一次和別人有這麼近的關係……」
+␂【Masaomi】：It's the same for me.␂【将臣】：「俺もそうだよ」␂【将臣】：「我也是」␂【將臣】：「我也是」
+␂But I want to get even closer.␂もっと近づきたい。␂好想靠得更近。␂好想靠得更近。
+␂Closer to the girl sitting next to me.␂もっともっとこの子のそばに。␂好想和她一直在一起。␂好想和她一直在一起。
+␂【Masaomi】：Murasame-chan, I want to be one with you.␂【将臣】：「ムラサメちゃんと、ひとつになりたい」␂【将臣】：「我想与你合体」␂【將臣】：「我想與你合體」
+␂The words just naturally flow out of my mouth.␂ごく自然にそんな言葉がこぼれた。␂我自然而然地说出了这样的话。␂我自然而然地說出了這樣的話。
+voice0 ０３・ムラサメ/mur309_222
+␂【Murasame】：...As do I.␂【ムラサメ】：「……吾輩もだ」␂【丛雨】：「……本座也想」␂【叢雨】：「……本座也想」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+jump :309_01com
+309_01B:
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+.sprite0 ev313a/Ea+ev313a/Ec>-596,78 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０３・ムラサメ/mur309_207
+␂【Murasame】：Ah!␂【ムラサメ】：「あっ……！」␂【丛雨】：「啊……」␂【叢雨】：「啊……」
+␂My dick throbs, and I blow my load all over Murasame-chan's face.␂どくん！　と飛び出した俺の精子がムラサメちゃんの顔を汚した。␂我喷出来的精液沾在了小雨脸上。␂我噴出來的精液沾在了小雨臉上。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+execute
+sprite0 change ev313a/Ea+ev313a/Ef>-593,70.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_208
+␂【Murasame】：Aaaaaaaaaahhh!␂【ムラサメ】：「ああああああああああっ！」␂【丛雨】：「啊！」␂【叢雨】：「啊啊啊啊啊啊啊啊啊啊啊！」
+␂At the same time, Murasame-chan stiffens.␂と、同時にムラサメちゃんも、全身をぶるっと震わせて声を張り上げる。␂同时小雨也浑身颤抖着叫了出来。␂同時小雨也渾身顫抖著叫了出來。
+␂It looks like she just came too.␂彼女も絶頂に達したようだった。␂她似乎也高潮了。␂她似乎也高潮了。
+sprite0 change ev313a/Ea+ev313a/Ec>-596,78 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_209
+␂【Murasame】：Haah, haah...␂【ムラサメ】：「はぁ、はぁ……」␂【丛雨】：「呼、呼……」␂【叢雨】：「呼、呼……」
+voice0 ０３・ムラサメ/mur309_210
+␂【Murasame】：It has such a strong odor...␂【ムラサメ】：「すごい雄の匂いじゃ……」␂【丛雨】：「好浓厚的雄性气味……」␂【叢雨】：「好濃厚的雄性氣味……」
+␂【Masaomi】：R-Really?␂【将臣】：「そ、そう？」␂【将臣】：「是、是吗？」␂【將臣】：「是、是嗎？」
+voice0 ０３・ムラサメ/mur309_211
+␂【Murasame】：I feel as though my senses have heightened since returning to my mortal body.␂【ムラサメ】：「人に戻ったせいか、五感が敏感になったのかもしれんな」␂【丛雨】：「或许是因为恢复了人身，本座的五感变得敏锐了」␂【叢雨】：「或許是因為恢復了人身，本座的五感變得敏銳了」
+␂【Masaomi】：Sorry for getting your face dirty.␂【将臣】：「顔汚しちゃったね、ごめんよ」␂【将臣】：「把你脸弄脏了，对不起」␂【將臣】：「把你臉弄髒了，對不起」
+␂It felt so good I couldn't stop myself.␂気持ち良過ぎて、我慢できなかった。␂太舒服了，我没忍住。␂太舒服了，我沒忍住。
+voice0 ０３・ムラサメ/mur309_212
+␂【Murasame】：Worry not.␂【ムラサメ】：「気にするでない」␂【丛雨】：「别在意」␂【叢雨】：「別在意」
+voice0 ０３・ムラサメ/mur309_213
+␂【Murasame】：I care not how you dirty me, Master.␂【ムラサメ】：「吾輩はご主人になら、どんなに汚されても構わん」␂【丛雨】：「主人你想把本座弄得多脏都没关系」␂【叢雨】：「主人你想把本座弄得多髒都沒關係」
+voice0 ０３・ムラサメ/mur309_214
+␂【Murasame】：In fact, I would prefer if you dirty me some more...␂【ムラサメ】：「いや、むしろ汚してほしいくらいだ……」␂【丛雨】：「不如说，本座更希望被你弄脏……」␂【叢雨】：「不如說，本座更希望被你弄髒……」
+	.sprite0 ev313a/Ea+ev313a/Ec>-596,78 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Murasame-chan...␂【将臣】：「ムラサメちゃん……」␂【将臣】：「小雨……」␂【將臣】：「小雨……」
+␂Shit, she's cute.␂くそっ、可愛いな。␂天哪，太可爱了。␂天啊，太可愛了。
+␂There isn't anyone in the world cuter than her.␂こんなに女の子を可愛いって思ったことなんてない。␂我从没发现女孩子竟然能这样可爱。␂我從沒發現女孩子竟然能這麼可愛。
+␂Murasame-chan, I want you.␂ムラサメちゃん、俺はもっと君が欲しい。␂小雨，我好想要你啊。␂小雨，我好想要你啊。
+voice0 ０３・ムラサメ/mur309_215
+␂【Murasame】：Hm? Master...␂【ムラサメ】：「む、ご主人……」␂【丛雨】：「唔，主人……」␂【叢雨】：「唔，主人……」
+voice0 ０３・ムラサメ/mur309_216
+␂【Murasame】：You're getting hard again.␂【ムラサメ】：「また固くなってきたぞ……」␂【丛雨】：「它又变硬了……」␂【叢雨】：「它又變硬了……」
+␂【Masaomi】：It's because you said all those cute things.␂【将臣】：「ムラサメちゃんがあんまり可愛いこと言うからだよ」␂【将臣】：「还不是因为你说的话太可爱了」␂【將臣】：「還不是因為你說的話太可愛了」
+execute
+voice0 ０３・ムラサメ/mur309_217
+␂【Murasame】：...I-I did?␂【ムラサメ】：「……か、可愛いのか……？」␂【丛雨】：「……可、可爱吗……」␂【叢雨】：「……可、可愛嗎……」
+voice0 ０３・ムラサメ/mur309_218
+␂【Murasame】：How cute am I to you, Master?␂【ムラサメ】：「ご主人から見て、吾輩はどれくらい可愛いのだ？」␂【丛雨】：「在主人看来，本座有多可爱？」␂【叢雨】：「在主人看來，本座有多可愛？」
+␂【Masaomi】：The cutest person in the whole wide world.␂【将臣】：「誰よりも、だよ」␂【将臣】：「比任何人都可爱」␂【將臣】：「比任何人都可愛」
+.scene 朝武_風呂場B TIME:1000
+execute
+␂I get up and hug Murasame-chan.␂俺は起き上がると、ぎゅっとムラサメちゃんを抱きしめた。␂我坐起身来，抱住小雨。␂我坐起身來，抱住小雨。
+␂She feels different from how she was when we first had sex.␂この間とは微妙に感覚が違う。␂跟之前的感觉有些许微妙的不同。␂跟之前的感覺有些許微妙的不同。
+␂There's a tangibility to her that didn't exist when she was just a spirit.␂実体のムラサメちゃんの身体は、よりしっかりと存在しているような気がする。␂实际存在的身体给我一种更强烈的、她确实存在于此的感觉。␂實際存在的身體給我一種更強烈的、她確實存在於此的感覺。
+voice0 ０３・ムラサメ/mur309_219
+␂【Murasame】：Ah...␂【ムラサメ】：「あ……」␂【丛雨】：「啊……」␂【叢雨】：「啊……」
+voice0 ０３・ムラサメ/mur309_220
+␂【Murasame】：I'm happy, Master...␂【ムラサメ】：「嬉しいぞ……ご主人……」␂【丛雨】：「好开心，主人……」␂【叢雨】：「好開心，主人……」
+voice0 ０３・ムラサメ/mur309_221
+␂【Murasame】：This is the first time I have ever felt so close to someone.␂【ムラサメ】：「こんなに、誰かを近くに感じたのは初めてじゃ……」␂【丛雨】：「本座还是第一次和别人有这么近的关系……」␂【叢雨】：「本座還是第一次和別人有這麼近的關係……」
+␂【Masaomi】：It's the same for me.␂【将臣】：「俺もそうだよ」␂【将臣】：「我也是」␂【將臣】：「我也是」
+␂But I want to get even closer.␂もっと近づきたい。␂好想靠得更近。␂好想靠得更近。
+␂Closer to the girl sitting next to me.␂もっともっとこの子のそばに。␂好想和她一直在一起。␂好想和她一直在一起。
+␂【Masaomi】：Murasame-chan, I want to be one with you.␂【将臣】：「ムラサメちゃんと、ひとつになりたい」␂【将臣】：「我想与你合体」␂【將臣】：「我想與你合體」
+␂The words just naturally flow out of my mouth.␂ごく自然にそんな言葉がこぼれた。␂我自然而然地说出了这样的话。␂我自然而然地說出了這樣的話。
+voice0 ０３・ムラサメ/mur309_222
+␂【Murasame】：...As do I.␂【ムラサメ】：「……吾輩もだ」␂【丛雨】：「……本座也想」␂【叢雨】：「……本座也想」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+jump :309_01com
+309_01com:
+@CloseArchive ev313a
+@OpenArchive ev314a
+voice0 ０３・ムラサメ/mur309_223
+␂【Murasame】：Hehe, this will be my second time doing it for the first time...␂【ムラサメ】：「ふふ、ご主人とは二度目の初めてじゃな……」␂【丛雨】：「嘻嘻，这是向主人第二次献上初夜了……」␂【叢雨】：「嘻嘻，這是向主人第二次獻上初夜了……」
+.scene 画面_黒 TIME:1000
+.sprite0 ev314a/Aa+ev314a/Ab>489.0,322.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０３・ムラサメ/mur309_224
+␂【Murasame】：Ngh, nnngh!␂【ムラサメ】：「くっ、んっ、んん……！」␂【丛雨】：「呃、嗯、嗯……」␂【叢雨】：「呃、嗯、嗯……」
+execute
+sprite0 change ev314a/Aa>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_225
+␂【Murasame】：Nn, ahh! Haah, nngh...␂【ムラサメ】：「んっ、あっ、はぁっ、ん……！」␂【丛雨】：「嗯、啊、啊、嗯……」␂【叢雨】：「嗯、啊、啊、嗯……」
+␂I'm now lying on my back with Murasame-chan straddling me.␂寝転んだ俺の上に、ムラサメちゃんが馬乗りになる。␂小雨骑在躺倒着的我身上。␂小雨騎在躺倒著的我身上。
+␂After lifting herself above my dick, Murasame-chan tries to stick it in herself.␂そして、自ら俺の勃起したペニスを膣口にあてがい、挿入しようとする。␂她自己扶起我那家伙抵在她的下面准备塞进去。␂她自己扶起我那傢伙抵在她的下面準備塞進去。
+sprite0 change ev314a/Ba>0,0 TIME:300
+execute
+␂【Masaomi】：Murasame-chan, are you okay?␂【将臣】：「ムラサメちゃん、大丈夫？」␂【将臣】：「小雨，你没事吧？」␂【將臣】：「小雨，你沒事吧？」
+␂I give her a look of concern.␂俺は彼女の様子を見て、心配になる。␂我看着她这副模样感觉有些担心。␂我看著她這副模樣感覺有些擔心。
+␂While we had sex once before, that was before Murasame-chan returned to her body.␂前回、一度性交はしたが、実体に戻ったムラサメちゃんとは初めてだ。␂虽然我们上次做过，但恢复人身之后这还是她第一次交媾。␂雖然我們上次做過，但恢復人身之後這還是她第一次交媾。
+␂She'll have to deal with the pain of losing her virginity a second time.␂彼女は再び破瓜の痛みに耐えることになってしまった。␂她需要再次承受破瓜之痛。␂她需要再次承受破瓜之痛。
+sprite0 change ev314a/Ba+ev314a/Bb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_226
+␂【Murasame】：Kh... Th-This is nothing...␂【ムラサメ】：「くっ、な、何のこれ……しき……」␂【丛雨】：「哼，这、这不算……什么……」␂【叢雨】：「哼，這、這不算……什麼……」
+sprite0 change ev314a/Ba>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_227
+␂【Murasame】：I have the opportunity to offer my virginity to you twice.␂【ムラサメ】：「好いた男に、二度も処女を捧げられるのだ……」␂【丛雨】：「能把处子之身两次献给喜欢的男人……」␂【叢雨】：「能兩次把處女之身獻給喜歡的男人……」
+sprite0 change ev314a/Ba+ev314a/Bb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_228
+␂【Murasame】：Nothing could make me happier, Master... Nn... Nngh! ␂【ムラサメ】：「女として、これ以上の幸せはないぞ、ご主人……んっ、くっ！」␂【丛雨】：「对女孩子来说没有比这更幸福的事情了，主人……嗯，呃！」␂【叢雨】：「對女孩子來說沒有比這更幸福的事情了，主人……嗯，呃！」
+␂【Masaomi】：You don't have to force yourself, though.␂【将臣】：「無理はしなくていいんだよ？」␂【将臣】：「你没必要勉强的」␂【將臣】：「你不需要勉強自己」
+sprite0 change ev314a/Ba>0,0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_229
+␂【Murasame】：I-I am fine. I've experienced this once before, after all.␂【ムラサメ】：「へ、平気じゃ、一度経験したことだからなっ！」␂【丛雨】：「没、没事，都做过一次了！」␂【叢雨】：「沒、沒事，都做過一次了！」
+sprite0 change ev314a/Ba+ev314a/Bb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_230
+␂【Murasame】：B-Besides, it is becoming bearable much faster this time... Ngh!␂【ムラサメ】：「そ、それに、だんだん良くなって……くぅんっ！」␂【丛雨】：「而、而且，不是会越来越舒服的吗……嗯！」␂【叢雨】：「而、而且，不是會越來越舒服的嗎……嗯！」
+␂Fluids spill out of Murasame-chan's pussy.␂じゅぷっとムラサメちゃんの花弁から愛液がしたたれる。␂小雨的花瓣中流出爱液。␂小雨的花瓣中流出愛液。
+␂I guess it feels good for her too.␂彼女も少しずつ感じてきているんだ。␂她也慢慢有了感觉。␂她也慢慢有了感覺。
+␂I caress her thighs and grind my dick against her.␂俺は優しく彼女の太ももを撫でながら、ゆっくりとペニスの先端で膣壁を擦る。␂我一边温柔地抚摸她的屁股，一边慢慢用那家伙在她的浅处摩擦。␂我一邊溫柔地撫摸她的屁股，一邊慢慢用那傢伙在她的淺處摩擦。
+sprite0 change ev314a/Ba+ev314a/Bc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_231
+␂【Murasame】：Aaaahh!␂【ムラサメ】：「あああっ！」␂【丛雨】：「啊！」␂【叢雨】：「啊！」
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+␂*squelch*!␂じゅぷぷっ！␂噗！␂噗！
+␂Surprised by the sensation, Murasame-chan lowers her waist, sliding my dick in all the way.␂彼女の膣が一気に俺の亀頭を飲み込んだ。␂她的阴道一口气就把我的龟头吞了下去。␂她的陰道一口氣就把我的龜頭吞了下去。
+␂I reflexively buck my hips.␂俺は思わず腰が震えた。␂我不禁腰部发颤。␂我的腰部不禁顫動著。
+␂Waves of pleasure assail my brain.␂とんでもない快感が、脳髄に響いた。␂一股强烈的快感回荡在脑髓中。␂一股強烈的快感迴盪在腦髓中。
+␂And Murasame-chan's juices soak my crotch.␂愛液が、俺の股間にまで垂れてくる。␂爱液滴到了我的腿上。␂愛液滴到了我的腿上。
+␂Her pussy is clamped down tightly around me.␂小さなムラサメちゃんの性器が、俺の性器を強く強く抱きしめていた。␂小雨娇小的性器正在用力勒紧我的性器。␂小雨嬌小的性器正在用力纏緊我的性器。
+␂【Masaomi】：Ngh! Holy shit!␂【将臣】：「くっ、すごい……！」␂【将臣】：「啊，太棒了……」␂【將臣】：「啊，太棒了……」
+␂She's so tight it actually hurts a little.␂痛いほどのしめつけだ。␂这箍得我有些发疼。␂這纏得我有些疼。
+␂But it also feels like heaven.␂でも、それ以上に気持ちいい。␂但是快感超越了疼痛。␂但是快感超越了疼痛。
+␂Murasame-chan's pussy is warm and soft.␂温かくて、まるで全身を彼女の中に沈めたような感覚がした。␂非常温暖，感觉就好像整个身体都沉到了她的体内一样。␂非常溫暖，感覺就好像整個身體都沉到了她的體內一樣。
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_232
+␂【Murasame】：Haah, haah... Your dick's so hot...␂【ムラサメ】：「はぁ、はぁ、んっ、あっ、熱いぞ……、ご主人……」␂【丛雨】：「呼、呼、嗯、啊、好烫……主人……」␂【叢雨】：「呼、呼、嗯、啊、好燙……主人……」
+voice0 ０３・ムラサメ/mur309_233
+␂【Murasame】：And it keeps twitching inside my pussy.␂【ムラサメ】：「それに、こんなに吾輩のオマ●コの中で蠢いておる……」␂【丛雨】：「而且还在本座的●里面颤抖……」␂【叢雨】：「而且還在本座的小穴裡面顫抖……」
+voice0 ０３・ムラサメ/mur309_234
+␂【Murasame】：I can tell just how much you like it.␂【ムラサメ】：「ご主人が、感じてるのが手にとるようにわかるぞ……」␂【丛雨】：「可以清晰感觉到主人正快感连连……」␂【叢雨】：「可以清晰感覺到主人正快感連連……」
+voice0 ０３・ムラサメ/mur309_235
+␂【Murasame】：It's showing on your face as well.␂【ムラサメ】：「切なげな顔をしておるな……」␂【丛雨】：「你的表情有些难受……」␂【叢雨】：「你的表情有些難受……」
+voice0 ０３・ムラサメ/mur309_236
+␂【Murasame】：You're cute, Master...␂【ムラサメ】：「可愛いのう、ご主人……」␂【丛雨】：「好可爱啊，主人……」␂【叢雨】：「好可愛啊，主人……」
+voice0 ０３・ムラサメ/mur309_237
+␂【Murasame】：Seeing that face has made all this pain worth it.␂【ムラサメ】：「その顔を見たら、痛みなどどうでも良いわ……」␂【丛雨】：「看着这张脸，本座就完全不觉得疼了……」␂【叢雨】：「看著這張臉，本座就完全不覺得痛了……」
+voice0 ０３・ムラサメ/mur309_238
+␂【Murasame】：But we're just getting started.␂【ムラサメ】：「ご主人、もっと吾輩で気持ち良くなるのじゃ」␂【丛雨】：「主人，在本座体内变得更舒服吧」␂【叢雨】：「主人，在本座體內變得更舒服吧」
+voice0 ０３・ムラサメ/mur309_239
+␂【Murasame】：Haah, haah... Master! Master!!␂【ムラサメ】：「はぁ、はぁ、ご主人、ご主人……！」␂【丛雨】：「呼、呼，主人，主人……」␂【叢雨】：「呼、呼，主人，主人……」
+␂【Masaomi】：Ngh! Whoa... Waah!␂【将臣】：「くっ、ちょっ……うわっ！」␂【将臣】：「呃，喂……哇！」␂【將臣】：「呃，喂……哇！」
+␂Murasame-chan starts moving her hips up and down, stimulating my cock.␂ムラサメちゃんは自ら腰をさらに沈めたり、浮かしたりして俺の性器に刺激を送り込んできた。␂小雨开始自己高高低低地活动腰部，刺激我的下体。␂小雨開始自己高高低低地活動腰部，刺激我的下體。
+␂Her soft folds rub against me.␂からみつく彼女のヒダ。␂她的褶皱包裹着我。␂她的皺褶包裹著我。
+␂It's like they're enveloping me.␂亀頭やカリに、ねっとりとした生暖かな感覚がする。␂龟头和冠状沟传来黏糊粘稠湿暖的感觉。␂龜頭和冠狀溝傳來黏糊黏稠濕暖的感覺。
+␂Every time Murasame-chan moves, my dick twitches in pleasure.␂それに呼応するように、俺のペニスも勝手にぴくんぴくんと痙攣したように震えた。␂与此同时，我的下体也不由自主地有规律地抖动起来。␂與此同時，我的下體也不由自主地有規律地抖動起來。
+␂It continues growing harder inside her, irrespective of my will.␂俺の意思とは関係なく、性器が快感を求めてムラサメちゃんの膣に触れまくる。␂那话儿不顾我的意志，为了快感主动开始索求小雨的阴道。␂我的小弟弟不顧我的意志，為了快感主動開始索求小雨的陰道。
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_240
+␂【Murasame】：Ahh, haah! Ah, ahh, ahh!␂【ムラサメ】：「あっ、はぁっ、んっ、あっ、ああっ！」␂【丛雨】：「啊、呼、嗯、啊、啊！」␂【叢雨】：「啊、呼、嗯、啊、啊！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_241
+␂【Murasame】：Nn, nngh, ah, ahh! Haah, haah, nn, ahh, ahh!␂【ムラサメ】：「んっ、くっ、あっ、あっ、はぁ、はぁ、んっ、あっ、\nんんっ！」␂【丛雨】：「嗯、呃、啊、啊、啊、啊、嗯、啊、\n嗯！」␂【叢雨】：「嗯、呃、啊、啊、啊、啊、嗯、啊、\n嗯！」
+sprite0 change ev314a/Ca+ev314a/Cf>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_242
+␂【Murasame】：M-Master, I can feel you rampaging inside me! Haaahn!␂【ムラサメ】：「ご、ご主人のが、熱いのが、吾輩の中で、暴れて……\nはぁんっ！」␂【丛雨】：「主、主人那热热的，正在本座的里面疯狂地……\n啊！」␂【叢雨】：「主、主人那熱熱的，正在本座的裡面瘋狂地……\n啊！」
+voice0 ０３・ムラサメ/mur309_243
+␂【Murasame】：Ah, ah, nnhaah, ahh! Haah, nngh, ahh!␂【ムラサメ】：「あっ、やっ、んっ、あっ、はぁ、んっ、あっ、あああっ！」␂【丛雨】：「啊、呀、嗯、啊、啊、嗯、啊、啊！」␂【叢雨】：「啊、呀、嗯、啊、啊、嗯、啊、啊！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_244
+␂【Murasame】：If you keep grinding your dick in my pussy like that, I'll―Ah ahh!␂【ムラサメ】：「そ、そんなにごりごりと、オマ●コをオチ●チンで擦ったら、あっ、んっ、くぅん！」␂【丛雨】：「别、别这样拿●在●上摩擦啊，啊、嗯、呃！」␂【叢雨】：「別、別這樣用小雞雞在小穴裡摩擦啊，啊、嗯、呃！」
+␂Murasame-chan moans in pleasure as she thrusts her hips.␂俺の上でよがるムラサメちゃんの声がどんどん艶っぽくなる。␂小雨骑在我身上，她的声音越来越浪。␂小雨騎在我身上，她的聲音越來越浪。
+␂Her tiny nipples stiffen before my eyes.␂小さな胸の上の可愛い乳首がピン！　と勃起していた。␂她的微微隆起之上，可爱的乳头竖得尖尖的。␂在她的微微隆起之上，可愛的乳頭豎得尖尖的。
+␂Entranced, I reach out and grab her boobs.␂俺は彼女とつながったまま、腕をのばしてその乳首をつまんだ。␂我维持和她交合的姿势，伸出手捏住了她的乳头。␂我維持和她交合的姿勢，伸出手捏住了她的乳頭。
+␂【Masaomi】：Your nipples are really stiff, Murasame-chan.␂【将臣】：「すごい、こりこりしてるよ、ムラサメちゃん」␂【将臣】：「哇，这里硬邦邦的，小雨」␂【將臣】：「哇，這裡硬梆梆的耶，小雨」
+␂【Masaomi】：You're such a naughty girl.␂【将臣】：「エッチなおっぱいだね」␂【将臣】：「好色情的胸部啊」␂【將臣】：「好色情的胸部啊」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_245
+␂【Murasame】：Ah, haah, ngh... O-Of course they are!␂【ムラサメ】：「あっ、はぁっ、んっ、あっ、当たり前じゃっ！」␂【丛雨】：「啊、啊、嗯、啊，当然啦！」␂【叢雨】：「啊、啊、嗯、啊，當然啦！」
+voice0 ０３・ムラサメ/mur309_246
+␂【Murasame】：What do you think we're doing right now, Master!?␂【ムラサメ】：「吾輩達は、今まぐわっておるのだぞ、ご主人！」␂【丛雨】：「我们正在交合啊，主人！」␂【叢雨】：「我們正在交合啊，主人！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_247
+␂【Murasame】：O-Of course my nipples would get h―Hyaahn!␂【ムラサメ】：「ち、乳首が勃っても、仕方な――ひゃん！」␂【丛雨】：「乳、乳头会硬起来也很……呀！」␂【叢雨】：「乳、乳頭會硬起來也很……呀！」
+␂Murasame-chan arches her back in response to me pinching her nipples.␂乳首をつよめにきゅっとつまんだら、ムラサメちゃんが背筋をのけぞらせる。␂我稍稍在手上加了点力，小雨就翘起了后背。␂我稍稍在手上加了點力，小雨就翹起了後背。
+␂At the same time, a torrent of fluids pours out of her.␂同時にまた花園から、透明な液があふれてくる。␂与此同时，她的花园里又漏出了些许透明的液体。␂與此同時，她的花園裡又漏出了些許透明的液體。
+␂I guess her nipples are really sensitive, too.␂ここも弱点なんだ。␂这里也是她的弱点。␂這裡也是她的弱點。
+␂I continue playing with them as I thrust away.␂俺はムラサメちゃんの乳首をくりくりとイジりながら、腰を動かし続ける。␂我一边玩弄小雨的乳头，一边继续活动着腰部。␂我一邊玩弄小雨的乳頭，一邊繼續活動著腰部。
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_248
+␂【Murasame】：Ah, nn, ahh, haah!␂【ムラサメ】：「あっ、んっ、あっ、はぁん！」␂【丛雨】：「啊、嗯、啊、啊！」␂【叢雨】：「啊、嗯、啊、啊！」
+voice0 ０３・ムラサメ/mur309_249
+␂【Murasame】：D-Don't just play with my boobs, Master! Aaahh!␂【ムラサメ】：「おっ、おっぱいばかり、そんなに責めるなご主人――ああんっ！」␂【丛雨】：「就、就知道玩胸，不要这么用力啊，主人……啊！」␂【叢雨】：「就、就知道玩胸，不要這麼用力啊，主人……啊！」
+␂【Masaomi】：But I like them. They're cute.␂【将臣】：「俺、ムラサメちゃんのおっぱい可愛いから好きだよ」␂【将臣】：「你胸部好可爱，我喜欢」␂【將臣】：「你的胸部好可愛，我喜歡」
+␂【Masaomi】：So, sorry, but I'm gonna keep playing with 'em.␂【将臣】：「だから、もっと触らせて」␂【将臣】：「所以让我多摸摸吧」␂【將臣】：「所以讓我多摸摸吧」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_250
+␂【Murasame】：Haah, haah! S-Says the man who once mocked them!␂【ムラサメ】：「はぁ、はぁ、ま、前は硬いと馬鹿にしておったくせに！」␂【丛雨】：「啊、啊，之、之前你还说好硬，取笑本座呢！」␂【叢雨】：「啊、啊，之、之前你還說好硬，取笑本座呢！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_251
+␂【Murasame】：Ah, ngh... Men are such insensitive creatures... Ah, ngh, aahh!␂【ムラサメ】：「あっ、んっ、男というのは、現金なものだな……あっ、くぅん！」␂【丛雨】：「啊、嗯，男人真是见风使舵……啊，嗯！」␂【叢雨】：「啊、嗯，男人真是會見風轉舵……啊，嗯！」
+␂【Masaomi】：Is that still bothering you?␂【将臣】：「あの時のこと、まだ気にしてたの？」␂【将臣】：「你还很在意那时的事情吗？」␂【將臣】：「你還很在意那時的事情嗎？」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_252
+␂【Murasame】：O-Of course it is!␂【ムラサメ】：「あ、当たり前じゃ！」␂【丛雨】：「当、当然了！」␂【叢雨】：「當、當然了！」
+voice0 ０３・ムラサメ/mur309_253
+␂【Murasame】：You wounded my pure maiden heart back then!␂【ムラサメ】：「あ、あの時、吾輩の乙女はぁとは、と、とても傷ついたのだぞ、ご主人っ！」␂【丛雨】：「那、那时本座的少女心，特、特别受伤啊，主人！」␂【叢雨】：「那、那時本座的少女心，很、很受傷啊，主人！」
+␂【Masaomi】：Sorry. I barely touched them back then, so I didn't get a good feel for them.␂【将臣】：「ごめんよ、あの時はちょっと触っただけだったから」␂【将臣】：「抱歉，那时我只是稍微碰了碰而已」␂【將臣】：「抱歉，那時我只是稍微碰了碰而已」
+␂【Masaomi】：But now I know they're wonderful boobs.␂【将臣】：「こうして、ちゃんと触ると、やっぱり女の子だなって感じる」␂【将臣】：「像这样亲手摸摸，确实能感觉到你是个女孩子」␂【將臣】：「像這樣親手摸摸，就能感覺到你真的是個女孩子」
+␂【Masaomi】：They really turn me on.␂【将臣】：「どきどきする」␂【将臣】：「好心动」␂【將臣】：「好心動」
+voice0 ０３・ムラサメ/mur309_254
+␂【Murasame】：This is just the beginning, Master.␂【ムラサメ】：「……もっと、どきどきさせてやるぞ、ご主人」␂【丛雨】：「……本座可以让你更加心动，主人」␂【叢雨】：「……本座可以讓你更加心動，主人」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_255
+␂【Murasame】：Allow me to show you the full extent of my charm! Nnngh!␂【ムラサメ】：「吾輩の魅力を、思い知るがいい……くぅんっ！」␂【丛雨】：「好好体会一下本座的魅力吧……嗯！」␂【叢雨】：「好好體會一下本座的魅力吧……嗯！」
+␂Murasame-chan shakes her hips from side to side.␂ムラサメちゃんは、腰を左右に捻り始めた。␂小雨开始左右晃动腰部。␂小雨開始左右晃動腰部。
+␂The motion causes my dick to stick to the walls of her pussy.␂さらに強く膣壁に、俺の性器が密着する。␂她的阴道越来越紧密地贴合着我的下面。␂她的陰道越來越緊密地貼合著我的下面。
+␂It feels like I'm merging with her.␂すごい一体感。␂好强烈的融合感。␂好強烈的融合感。
+␂Feeling a blissful sense of unity, I succumb to the pleasure.␂女の子とひとつになっているという感触に、俺は嬉しくて打ち震える。␂跟女孩子合为一体的触感，让我高兴得浑身颤抖。␂跟女孩子合為一體的觸感，讓我高興得渾身顫抖。
+␂It's like we've become one in both body and soul.␂身も心もひとつになったような、多幸感に泣き出したくなるほどだ。␂身心合而为一，原来会给人带来这么强烈的幸福感与满足感。␂身心合而為一，原來會給人帶來這麼強烈的幸福感與滿足感。
+␂Is sex with the girl you love always this amazing?␂好きな異性とのセックスとは、こんなにすごいことなのか。␂原来跟喜欢的异性做爱是这么棒的事情啊。␂原來跟喜歡的異性做愛是這麼棒的事情啊。
+␂【Masaomi】：Murasame-chan! Murasame-chan!␂【将臣】：「ムラサメちゃん、ムラサメちゃん！」␂【将臣】：「小雨，小雨！」␂【將臣】：「小雨，小雨！」
+␂I grab Murasame-chan's hips and start thrusting in tune with her.␂俺は彼女の腰をしっかりとつかんで、彼女の動きに合わせて下半身を動かす。␂我紧紧抓住她的腰，配合她的动作开始活动下半身。␂我緊緊抓住她的腰，配合她的動作開始活動下半身。
+␂My dick plunges into her depths over and over.␂亀頭が何度も彼女の膣を、強く擦る。␂我的龟头不断在她体内激烈摩擦。␂我的龜頭不斷在她體內激烈摩擦。
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_256
+␂【Murasame】：Ah Aaahn! Master! Master!␂【ムラサメ】：「あっ、ああんっ、ご主人、ご主人っ！」␂【丛雨】：「啊、啊，主人，主人！」␂【叢雨】：「啊、啊，主人，主人！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_257
+␂【Murasame】：Haah, ahh, aaahh!␂【ムラサメ】：「んっ、くっ、あっ、はぁっ、あっ、ああっ……！」␂【丛雨】：「嗯、呃、啊、啊、啊、啊！」␂【叢雨】：「嗯、呃、啊、啊、啊、啊！」
+sprite0 change ev314a/Ca+ev314a/Cf>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_258
+␂【Murasame】：Th-This is amazing! You're so deep inside me! Aah, aaahh!␂【ムラサメ】：「す、すごいっ、あっ、こんなに奥まで、あっ、んんんっ……！」␂【丛雨】：「好、好棒，啊，这么深，啊、嗯！」␂【叢雨】：「好、好棒，啊，這麼深，啊、嗯！」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_259
+␂【Murasame】：I-I can feel every little movement you make!␂【ムラサメ】：「ご、ご主人のが、吾輩の中に、どんどん来る……！」␂【丛雨】：「主、主人的在本座体内，一下又一下的……」␂【叢雨】：「主、主人的在本座體內，一下又一下的……」
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_260
+␂【Murasame】：Aaah! Ngh, ah, haahn!␂【ムラサメ】：「ああっ！　んっ、あっ、はぁんっ！」␂【丛雨】：「啊！嗯、啊、啊！」␂【叢雨】：「啊！嗯、啊、啊！」
+voice0 ０３・ムラサメ/mur309_261
+␂【Murasame】：Haah, haah! I-It feels so good...␂【ムラサメ】：「はぁ、はぁ、き、気持ちいい……んっ……！」␂【丛雨】：「啊、啊，好、好舒服……嗯！」␂【叢雨】：「啊、啊，好、好舒服……嗯！」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_262
+␂【Murasame】：M-Master, more! I want more!␂【ムラサメ】：「ご、ご主人、もっとじゃっ、もっと、吾輩を――！」␂【丛雨】：「主、主人，用力，再用点力！」␂【叢雨】：「主、主人，用力，再用點力！」
+sprite0 change ev314a/Ca+ev314a/Cf>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_263
+␂【Murasame】：Ah, haah! Nnhaah! Aaahh!␂【ムラサメ】：「あっ、はぁっ、んんんんっ、ああああっ！」␂【丛雨】：「啊、啊、嗯、啊！」␂【叢雨】：「啊、啊、嗯、啊！」
+␂Murasame-chan's eyes glaze over.␂ムラサメちゃんの俺を見る目がとろんとしてきた。␂小雨看向我的眼神越来越迷离。␂小雨看向我的眼神越來越迷離。
+␂Her mouth also hangs slack.␂蕩けるような表情。␂她的表情特别陶醉。␂她的表情十分陶醉。
+␂And drool spills from her lips.␂唇からは、少しヨダレが垂れて。␂她的嘴边滴下来一点口水。␂她的嘴邊滴下來一點口水。
+␂She's totally lost herself to the pleasure.␂彼女は、すっかり快楽の虜になっていた。␂她已经成了快感的奴隶。␂她已經成了快感的奴隸。
+␂【Masaomi】：Ngh! Aaah!␂【将臣】：「くっ、あ……！」␂【将臣】：「呃、啊！」␂【將臣】：「呃、啊！」
+␂At the same time, I too drown in the pleasure.␂俺もムラサメちゃんから叩き込まれる快感に、酔いしれる。␂我也沉浸在小雨给我带来的强烈快感当中。␂我也沉浸在小雨給我帶來的強烈快感當中。
+␂Even though I just came, I can feel another orgasm coming on.␂さっき出したばかりなのに、もう睾丸が脈を打ち始めた。␂明明刚刚才射过，我睾丸那里这就传来了强烈的脉搏。␂明明剛剛才射過，我睪丸那裡現在又傳來了強烈的脈動。
+␂I wanna cum.␂出したい。␂好想射。␂好想射。
+␂But I hold the desire in.␂だが、耐える。␂但我要忍住。␂但我要忍住。
+␂I want to stay connected to Murasame-chan for as long as I can.␂もっとこの子と繋がっていたいから。␂我要和她结合更久。␂我要和她結合更久。
+␂【Masaomi】：Murasame-chan! Murasame-chan!␂【将臣】：「ムラサメちゃん、ムラサメちゃん……！」␂【将臣】：「小雨，小雨！」␂【將臣】：「小雨，小雨！」
+␂Desperately holding back my orgasm, I keep thrusting.␂射精感を無理矢理抑えつつ、彼女を突き上げる。␂我勉强控制住自己的射精欲，将她顶高。␂我勉強控制住自己的射精慾，將她往上頂。
+␂The obscene sound of flesh slapping against flesh fills the bathroom.␂ぐちゅっ、とイヤらしい音が風呂で響く。␂啾啾的淫荡声音回响在浴室。␂啾啾的淫蕩聲音迴響在浴室。
+␂I ravage Murasame-chan with my dick.␂俺のペニスが、まだ幼さの残るムラサメちゃんの性器を激しく犯していた。␂我的下体在小雨那稚嫩的器官上猛烈地抽插着。␂我的下體在小雨那稚嫩的器官上猛烈地抽插著。
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_264
+␂【Murasame】：Ahh, haah, ahh, haah, ngh!␂【ムラサメ】：「んっ、あっ、はぁ、はぁ、んっ、ああっ！」␂【丛雨】：「嗯、啊、啊、啊、嗯、啊！」␂【叢雨】：「嗯、啊、啊、啊、嗯、啊！」
+sprite0 change ev314a/Ca+ev314a/Cb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_265
+␂【Murasame】：M-Master... Nngh, haahh!␂【ムラサメ】：「ご、ご主人、んっ、あっ、はぁんっ、んんっ！」␂【丛雨】：「主、主人，嗯、啊、啊、嗯！」␂【叢雨】：「主、主人，嗯、啊、啊、嗯！」
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_266
+␂【Murasame】：I-I can feel it!␂【ムラサメ】：「せ、せりあがってくる……！」␂【丛雨】：「越、越来越高了！」␂【叢雨】：「越、越來越高了！」
+voice0 ０３・ムラサメ/mur309_267
+␂【Murasame】：Something big is welling up within me!␂【ムラサメ】：「わ、吾輩の中で、えっちな感じが、どんどん湧き上がってくるのじゃ……！」␂【丛雨】：「本、本座体内色色的感觉越来越高昂了！」␂【叢雨】：「本、本座體內色色的感覺越來越高昂了！」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_268
+␂【Murasame】：Ah, gh, ahh! I-I'm scared...␂【ムラサメ】：「あっ、んっ、はぁんっ、こ、怖いっ……」␂【丛雨】：「啊、嗯、啊，好、好可怕……」␂【叢雨】：「啊、嗯、啊，好、好可怕……」
+sprite0 change ev314a/Ca+ev314a/Cf>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_269
+␂【Murasame】：Th-This feels way better than before. Haah, ah, ah, aaaahh!␂【ムラサメ】：「ま、前よりずっと、すごい快感が……はぁ、はぁ、あっ、あああっ！」␂【丛雨】：「快、快感比之前更强烈……啊、啊、啊、啊！」␂【叢雨】：「快、快感比之前更強烈……啊、啊、啊、啊！」
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_270
+␂【Murasame】：Ahh! I feel as though I might faint!␂【ムラサメ】：「あああっ、もう、気を失いそうじゃ……！」␂【丛雨】：「啊，不行，要晕了……」␂【叢雨】：「啊，不行，要暈了……」
+voice0 ０３・ムラサメ/mur309_271
+␂【Murasame】：My consciousness is growing dim!␂【ムラサメ】：「んっ、あっ、い、意識が、と、飛んでしまう……！」␂【丛雨】：「嗯、啊，要、要意、意识模糊了……」␂【叢雨】：「嗯、啊，意、意、意識要模糊了……」
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_272
+␂【Murasame】：Master! Master!␂【ムラサメ】：「ご主人っ、ご主人……！」␂【丛雨】：「主人，主人……」␂【叢雨】：「主人，主人……」
+␂Murasame-chan's pussy contracts around me.␂ムラサメちゃんの膣圧が、さらに増す。␂小雨的下面越来越紧。␂小雨的下面越來越緊。
+␂She squeezes down so hard it feels like my dick is getting crushed.␂俺の男根が、食いちぎられそうなくらいぎゅうぎゅうと締め付けられる。␂紧得几乎要夹断我的阴茎。␂緊得幾乎要夾斷我的陰莖。
+␂The folds of her pussy caress my tip.␂彼女のヒダが俺の亀頭や、裏スジを抱きしめる。␂她的褶皱紧贴着我的龟头和茎身腹部。␂她的皺褶緊貼著我的龜頭和莖身腹部。
+␂I can no longer tell where my dick ends and her pussy begins.␂もう、どこまでが俺でどこまでが彼女の肉体なのかわからなくなってくる。␂我都分不清哪里是我哪里是她了。␂我都分不清哪邊是我，哪邊是她了。
+␂Ahh!␂ああ……！␂啊……␂啊……
+␂We've truly become one.␂今、俺達は本当にひとつに、なった。␂现在我们真的融为了一体。␂現在我們真的融為了一體。
+␂My heart fills with joy.␂歓喜で胸が震えた。␂我开心得胸口发颤。␂我開心得胸口微顫著。
+␂And at the same time, a jolt of pleasure runs through me.␂と、同時に背筋に電流のような、快感が流れた。␂同时后背传来一股电流窜过一样的快感。␂同時後背傳來一股像電流竄過一樣的快感。
+␂【Masaomi】：Murasame-chan, I'm gonna cum!␂【将臣】：「ムラサメちゃん、俺、もう、出るよ！」␂【将臣】：「小雨，我要射了！」␂【將臣】：「小雨，我要射了！」
+␂I support her slender waist with my arms.␂彼女の細い腰を支えながら、俺は叫んだ。␂我撑住她的纤腰叫道。␂我撐住她的纖腰叫道。
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_273
+␂【Murasame】：I-I'm nearing climax as well!␂【ムラサメ】：「わ、吾輩も、もう限界だ……！」␂【丛雨】：「本、本座也不行了……」␂【叢雨】：「本、本座也不行了……」
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_274
+␂【Murasame】：Gh, ah, ahh, aaahh!␂【ムラサメ】：「んっ、くっ、あっ、ふあっ、んっ、あっ、ああああっ！」␂【丛雨】：「嗯、呃、啊、哇、嗯、啊、啊！」␂【叢雨】：「嗯、呃、啊、哇、嗯、啊、啊！」
+sprite0 change ev314a/Ca+ev314a/Cd>486.0,324.0 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_275
+␂【Murasame】：I-I'm cumming!␂【ムラサメ】：「いっ、イくっ！」␂【丛雨】：「要、要去了！」␂【叢雨】：「要、要去了！」
+sprite0 change ev314a/Ca+ev314a/Ce>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_276
+␂【Murasame】：M-Master, I'm cumming too!␂【ムラサメ】：「ご、ご主人、吾輩も、イくうっ！」␂【丛雨】：「主、主人，本座也要去了！」␂【叢雨】：「主、主人，本座也要去了！」
+voice0 ０３・ムラサメ/mur309_277
+␂【Murasame】：C-Cum with me, Master!␂【ムラサメ】：「き、きてくれっ、ご主人っ！」␂【丛雨】：「来、来吧，主人！」␂【叢雨】：「來、來吧，主人！」
+␂Murasame-chan's entire body trembles.␂俺の上で腰を振る彼女も、ぶるっと全身を振るわせる。␂小雨在我身上晃着腰，全身颤抖。␂小雨在我身上晃著腰，全身顫抖。
+␂We're both at approaching climax.␂お互いもう限界だ。␂我们都到极限了。␂我們都到極限了。
+␂【Masaomi】：Murasame-chan, I'm cumming!␂【将臣】：「ムラサメちゃん、イくよ！」␂【将臣】：「小雨，我去了！」␂【將臣】：「小雨，我去了！」
+sprite0 change ev314a/Ca+ev314a/Cc>486.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_278
+␂【Murasame】：Aaaaahh!␂【ムラサメ】：「あああ……！」␂【丛雨】：「嗯！」␂【叢雨】：「嗯！」
+␂I...␂俺は――␂我……␂我……
+@CloseArchive ev314a
+309_01com_sel:
+@OpenArchive ev314a
+␅select 0:"Cum inside Murasame-chan" 1:"Cum all over Murasame-chan"␅select 0:"ムラサメちゃんの膣内に射精したい" 1:"ムラサメちゃんの身体に精子をかけたい"␅select 0:"想射在小雨的阴道里" 1:"想把精子全部洒在小雨身上"␅select 0:"想射在小雨的陰道裡" 1:"想把精子全部灑在小雨身上"
+if lwrk[0] == 0
+	jump :309_02A
+endif
+if lwrk[0] == 1
+	jump :309_02B
+endif
+309_02A:
+.sprite0 ev314a/Ca+ev314a/Cc>486.0,322.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Ngh!␂【将臣】：「うっ！！」␂【将臣】：「呃！！」␂【將臣】：「呃！！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev314a/Ea+ev314a/Ec>486.0,322.5 TIME:300
+execute
+␂My dick throbs, and I pour all my semen inside her.␂どっくん！　と俺はムラサメちゃんの膣内に、一気に精を放った。␂我一口气在小雨的里面射了出来。␂我一口氣在小雨的裡面射了出來。
+execute
+sprite0 change ev314a/Ea+ev314a/Ef>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_279
+␂【Murasame】：Aaaaaaaaaaaaaaaaaaahhhh!␂【ムラサメ】：「あああああああああああっ！」␂【丛雨】：「啊！」␂【叢雨】：「啊啊啊啊啊啊啊啊啊啊啊啊！」
+␂At the same time, Murasame-chan lets out a scream.␂ムラサメちゃんも、同時に声を上げて、達した。␂与此同时，小雨也大叫出来，达到了高潮。␂與此同時，小雨也大叫出來，達到了高潮。
+␂Her pussy twitches as I fill it with my cum.␂俺の精子が注がれる間、何度もぴくんぴくんと小さな身体を震わせている。␂在我向她体内注入精液的时候，她的身体也在不断地轻轻颤抖。␂在我向她體內注入精液的時候，她的身體也在不斷地輕輕顫抖。
+sprite0 change ev314a/Ea+ev314a/Eb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_280
+␂【Murasame】：Ah, ah, aahh... Ahh...␂【ムラサメ】：「あっ、あっ、ああああ……」␂【丛雨】：「啊、啊、啊……」␂【叢雨】：「啊、啊、啊啊啊啊……」
+sprite0 change ev314a/Ea+ev314a/Eg>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_281
+␂【Murasame】：Y-You came inside me, Master...␂【ムラサメ】：「ご、ご主人のが、吾輩の中に……」␂【丛雨】：「主、主人的在本座体内……」␂【叢雨】：「主、主人的在本座體內……」
+voice0 ０３・ムラサメ/mur309_282
+␂【Murasame】：Haah, haah... I can feel your hot semen filling me up.␂【ムラサメ】：「はぁ、はぁ、感じるぞ、ご主人の熱が、どんどん注がれておる……」␂【丛雨】：「啊、啊，感觉到了，主人那烫烫的，正在射进来……」␂【叢雨】：「啊、啊，感覺到了，主人那燙燙的，正在射進來……」
+␂Murasame-chan looks down at me, half-conscious.␂ムラサメちゃんは、半ば放心したような表情で、俺を見下ろしていた。␂小雨用半恍惚的神情低头看着我。␂小雨用半恍惚的神情低頭看著我。
+␂Drool spills from her cute lips.␂可愛らしい唇には、ヨダレが糸を引く。␂她可爱的嘴唇上还挂着口水。␂她可愛的嘴唇上還掛著口水。
+␂And at the same time, a mixture of cum and juices spills from her pussy.␂性器からは、愛液と精子の混じった液が、どろりと溢れた。␂下体则不断溢出掺杂着爱液与精液的液体。␂下體則不斷溢出摻雜著愛液與精液的液體。
+␂She looks so sexy right now.␂淫靡な光景。␂真是片淫荡的风景。␂真是片淫蕩的風景。
+␂But at the same time, there's a hint of youthfulness left in her face.␂でも、ムラサメちゃんの幼い顔立ちは、やっぱりまだ少女のままで。␂但小雨那年幼的脸庞又确实是少女模样。␂但小雨那年幼的臉龐又確實是少女模樣。
+␂The contrast between her mature expression and youthful looks is amazing.␂少女と女の入り混じった、魅力的なコントラストを作り出していた。␂少女味与女人味交织在一起，形成了富有魅力的鲜明对比。␂少女味與女人味交織在一起，形成了富有魅力的鮮明對比。
+309_02B:
+bgm0 bgm14
+execute
+.sprite0 ev314a/Ca+ev314a/Cc>486.0,322.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Gah!␂【将臣】：「くうっ！」␂【将臣】：「呃！」␂【將臣】：「呃！」
+␂Just before I cum, I pull out.␂射精する寸前で、ペニスを彼女の花弁から強引に引き抜く。␂在射精前一瞬，我强行将那家伙从她的花瓣里拔了出来。␂在射精前一刻，我強行將陰莖從她的花瓣裡拔了出來。
+execute
+sprite0 change ev314a/Ga+ev314a/Gb>489.0,322.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_283
+␂【Murasame】：Ngh!␂【ムラサメ】：「くぅんっ！」␂【丛雨】：「嗯！」␂【叢雨】：「嗯！」
+␂The moment I do, Murasame-chan arches her back.␂その瞬間、刺激でムラサメちゃんが、背筋を伸ばしてのけぞる。␂那一瞬，小雨因为受到强烈刺激而挺直了背板。␂那一瞬，小雨因為受到強烈刺激而挺直了背板。
+␂The friction from pulling out so fast pushes me over the edge.␂俺のペニスも強い摩擦を受ける。␂我的下体也被强烈地摩擦了一下。␂我的下體也被強烈地摩擦了一下。
+␂The dam bursts, and I cum all over Murasame-chan.␂睾丸から放出された精子が、尿道を一気に駆け抜けた。␂来自睾丸的精液一口气经由尿道奔涌出来。␂來自睪丸的精液一口氣經由尿道奔湧出來。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev314a/Da+ev314a/Db>489,322.5 TIME:300
+execute
+␂My sticky cum dirties her pure white skin.␂どっくん！　と俺はムラサメちゃんの白い肌を白い液で、汚す。␂就这样，我在小雨那白嫩的肌肤上打满了白浊液。␂就這樣，我在小雨那白嫩的肌膚上灑滿了白濁液。
+sprite0 change ev314a/Da+ev314a/Df>485.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_284
+␂【Murasame】：Aaaaaaaaaaaaaaaahhhhh!␂【ムラサメ】：「あああああああああああっ！」␂【丛雨】：「啊！」␂【叢雨】：「啊啊啊啊啊啊啊啊啊啊啊啊！」
+␂*twitch* *twitch*␂ぴくんぴくん！␂（不断抽动）␂（不斷抽動）
+␂As I cum, Murasame-chan spasms.␂ムラサメちゃんは、俺の上で身体を俺の精液で汚しながら、痙攣していた。␂小雨在我身上颤抖着，全身被精液玷污。␂小雨在我身上顫抖著，全身被精液玷汙。
+sprite0 change ev314a/Da+ev314a/Dg>487.5,323.5 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_285
+␂【Murasame】：Haah, haah...␂【ムラサメ】：「はぁ、はぁ、はぁ……」␂【丛雨】：「呼、呼、呼……」␂【叢雨】：「呼、呼、呼……」
+voice0 ０３・ムラサメ/mur309_286
+␂【Murasame】：You came so much, Master...␂【ムラサメ】：「すごく出たな、ご主人……」␂【丛雨】：「射得好多啊，主人……」␂【叢雨】：「射出好多啊，主人……」
+voice0 ０３・ムラサメ/mur309_287
+␂【Murasame】：Even though you just came a moment ago...␂【ムラサメ】：「さっきあんなに出したばかりなのに……」␂【丛雨】：「明明刚刚才射了那么多……」␂【叢雨】：「明明剛剛才射了那麼多……」
+voice0 ０３・ムラサメ/mur309_288
+␂【Murasame】：You've dyed my body white...␂【ムラサメ】：「……吾輩の身体をこんなにしおって……」␂【丛雨】：「……竟然把本座的身体搞成这样……」␂【叢雨】：「……竟然把本座的身體搞成這樣……」
+␂Murasame-chan scoops up a bit of my cum and looks down at it.␂ムラサメちゃんが、身体に付着した俺の精液を手につけて、じっと眺めた。␂小雨用手沾起粘在她身上的精液，看了看。␂小雨用手沾起黏在她身上的精液，看了看。
+␂It drips slowly down her finger.␂細い指と指の中で、俺の精液が垂れて、落ちる。␂我的精液从她纤细的手指之中的缝隙间落了下来。␂我的精液從她纖細的手指之中的縫隙間落了下來。
+␂She looks so sexy right now.␂淫靡な光景。␂真是一副淫荡的场景。␂真是一副淫蕩的場景。
+␂But at the same time, there's a hint of youthfulness left in her face.␂でも、ムラサメちゃんの幼い顔立ちは、やっぱりまだ少女のままで。␂但小雨那年幼的脸庞又确实是少女模样。␂但小雨那年幼的臉龐又確實是少女模樣。
+␂The contrast between her mature expression and youthful looks is amazing.␂少女と女の入り混じった、魅力的なコントラストを作り出していた。␂少女味与女人味交织在一起，形成了富有魅力的鲜明对比。␂少女味與女人味交織在一起，形成了富有魅力的鮮明對比。
+jump :309_02com
+@DisableWindow
+jump 310・ムラサメちゃんルート１０ver1.2.ks
+309_02com:
+.scene 朝武_風呂場B TIME:1000
+bgm0 bgm53
+execute
+␂【Masaomi】：Are you okay, Murasame-chan? Does it hurt anywhere?␂【将臣】：「ムラサメちゃん、平気？　どこか痛くない？」␂【将臣】：「小雨，你没事吧？有没有哪里疼？」␂【將臣】：「小雨，你沒事吧？有沒有哪裡痛？」
+␂As the afterglow fades, I'm suddenly filled with worry.␂俺は少しずつ冷めていく興奮を名残惜しいと思いつつも、彼女の身体を気遣わずにはいられない。␂兴奋感慢慢冷却，我一边意犹未尽一边担心起她的身体。␂興奮感慢慢冷卻，我一邊意猶未盡一邊擔心起她的身體。
+.bustshot0 ムラサメA/裸>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 Z:229.12201 Y:2116 X:2 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_289
+␂【Murasame】：Yes, I'm perfectly fine.␂【ムラサメ】：「……ああ、平気じゃ」␂【丛雨】：「……嗯，没事」␂【叢雨】：「……嗯，沒事」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/真面目な顔>-22,1091.5+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_290
+␂【Murasame】：Though I may feel sore later.␂【ムラサメ】：「後になって、少しは痛むかもしれんが……」␂【丛雨】：「回头可能会有些疼……」␂【叢雨】：「等等可能會有點痛……」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1084+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_291
+␂【Murasame】：But even so, I'm glad.␂【ムラサメ】：「それでも、これでいい」␂【丛雨】：「但那也无妨」␂【叢雨】：「但那也無妨」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情/最大限に不満>-24.5,1120+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_292
+␂【Murasame】：I had the opportunity to offer my body to the man I love.␂【ムラサメ】：「生身で、好いた男に初めてを捧げられた……」␂【丛雨】：「毕竟能用肉身将第一次献给喜欢的男人……」␂【叢雨】：「畢竟能用肉身將第一次獻給喜歡的男人……」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/最大限に不満>-24.5,1120+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_293
+␂【Murasame】：I no longer have any regrets.␂【ムラサメ】：「もう、これで、吾輩はこの先何があっても悔いはない……」␂【丛雨】：「本座从今往后不会有什么遗憾了……」␂【叢雨】：「本座從今以後不會有什麼遺憾了……」
+␂...Huh?␂――え？␂啊？␂啊？
+␂【Masaomi】：Murasame-chan, what's that supposed to mean?␂【将臣】：「ムラサメちゃん、それってどういう意味？」␂【将臣】：「小雨，你这是什么意思？」␂【將臣】：「小雨，你這是什麼意思？」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_294
+␂【Murasame】：......␂【ムラサメ】：「……」␂【丛雨】：「……」␂【叢雨】：「……」
+␂Murasame-chan silently stares at me for a few seconds.␂ムラサメちゃんは、俺の顔をじっとしばらく見つめて。␂小雨盯着我的脸。␂小雨盯著我的臉。
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1087+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+voice0 ０３・ムラサメ/mur309_295
+␂【Murasame】：We should clean ourselves off, Master.␂【ムラサメ】：「洗い流さねばな、ご主人」␂【丛雨】：「得洗干净啊，主人」␂【叢雨】：「得洗乾淨啊，主人」
+.bustshot0 erase TIME:300
+execute
+␂Smiling, she ignores my question.␂微笑んで、答えてはくれなかった。␂她微笑着，但并没有回答我。␂她微笑著，但並沒有回答我。
+.scene 朝武_自室D TIME:1000
+bgm0 fadeout TIME:1000
+.bustshot0 ムラサメA/寝間着>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1094+ムラサメA/髪かぶせ>-27.5,1104.5 Z:0 Y:2154 X:2 TIME:300
+execute
+voice0 ０３・ムラサメ/mur309_296
+␂【Murasame】：Good night, Master.␂【ムラサメ】：「お休み、ご主人」␂【丛雨】：「晚安，主人」␂【叢雨】：「晚安，主人」
+␂【Masaomi】：Yeah. Night, Murasame-chan.␂【将臣】：「うん、お休み、ムラサメちゃん」␂【将臣】：「嗯，晚安，小雨」␂【將臣】：「嗯，晚安，小雨」
+.scene 朝武_自室C TIME:1000
+.bustshot0 erase TIME:300
+execute
+␂I turn off the light.␂挨拶をして、すぐに電気を消した。␂我们互道晚安后立刻关了灯。␂我們互道晚安後立刻關了燈。
+␂We're both tired after all that sex.␂二度目とは言っても、性交した後で二人とも疲れていた。␂虽说是第二次，但男女之事确实很累人。␂雖說是第二次，但做愛這件事的確很累。
+␂After eating dinner, we both went straight back to our room to sleep.␂風呂の後、夕食を摂ってすぐに就寝することにする。␂洗完澡之后，我们吃过晚餐立刻就睡了。␂洗完澡之後，我們吃完晚餐後倒頭就睡了。
+voice0 ０３・ムラサメ/mur309_297
+␂【Murasame】：Zzz... Zzz...␂【ムラサメ】：「すー、すー……」␂【丛雨】：「呼……呼……」␂【叢雨】：「呼……呼……」
+␂Murasame-chan falls asleep instantly.␂ムラサメちゃんの寝息はすぐに聞こえてきた。␂很快小雨那边就传来了鼻息。␂很快小雨那邊就傳來了鼻息。
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+␂But I can't sleep a wink.␂でも、俺は眠れない。␂但我却睡不着。␂但我卻睡不著。
+␂I'm physically exhausted but mentally wide awake.␂身体はくたくただったが、意識はばっちり覚醒したまま。␂虽然身体很累，但我的意识很清晰。␂雖然身體很累，但我的意識很清晰。
+␂There's something on my mind.␂気になることがあったから。␂因为有件事情我很在意。␂因為有件事情我很在意。
+.scene 街_雰囲気B TIME:1000
+bgm0 bgm08
+.bustshot0 ムラサメA/私服>0,0+ムラサメA/表情/えへへ>-104.5,1087.5+ムラサメA/髪かぶせ>-105.5,1104.5 Z:0 Y:2174 X:60 TIME:300
+execute
+␂【Masaomi】：Have you decided to remain human?␂【将臣】：「ムラサメちゃんは、もう人に戻る決心はついた？」␂【将臣】：「小雨，你下定决心恢复人身了吗？」␂【將臣】：「小雨，你下定決心恢復人身了嗎？」
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情/えへへ>-104.5,1087.5+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5
+execute
+␂【Murasame】：...I do not know.␂【ムラサメ】：「……わからん」␂【丛雨】：「……不知道」␂【叢雨】：「……不知道」
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-104,1084+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5
+execute
+␂【Murasame】：In all honesty, part of me thinks I shouldn't remain human.␂【ムラサメ】：「正直、戻るべきではないのではないかと思っておる」␂【丛雨】：「说实话，本座在思考自己是不是不应该恢复人身」␂【叢雨】：「說實話，本座在思考自己是不是不應該恢復人身」
+.scene 朝武_風呂場B TIME:1000
+bustshot0 change ムラサメA/私服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-101,1087+ムラサメA/髪かぶせ>-105.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情/最大限に不満>-24.5,1120+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+␂【Murasame】：I had the opportunity to offer my body to the man I love.␂【ムラサメ】：「生身で、好いた男に初めてを捧げられた……」␂【丛雨】：「毕竟能用肉身将第一次献给喜欢的男人……」␂【叢雨】：「畢竟能用肉身將第一次獻給喜歡的男人……」
+bustshot0 change ムラサメA/裸>0,0+ムラサメA/表情/最大限に不満>-24.5,1120+ムラサメA/髪かぶせ>-27.5,1104.5 ムラサメA/裸>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1084+ムラサメA/髪かぶせ>-27.5,1104.5
+execute
+␂【Murasame】：I no longer have any regrets.␂【ムラサメ】：「もう、これで、もう吾輩はこの先何があっても悔いはない……」␂【丛雨】：「本座从今往后不会有什么遗憾了……」␂【叢雨】：「本座從今以後不會有什麼遺憾了……」
+.scene 朝武_自室C TIME:1000
+.bustshot0 erase TIME:300
+execute
+␂【Masaomi】：Murasame-chan...␂【将臣】：「……ムラサメちゃん」␂【将臣】：「……小雨」␂【將臣】：「……小雨」
+␂Her words are weighing on my mind.␂あの時の言葉が気になって仕方ない。␂我很在意她那时说的话。␂我很在意她那時說的話。
+␂I turn around and look at the girl sleeping next to me.␂俺は寝返りを打ち、隣で眠る彼女の方を見る。␂我翻过身看着睡在我一旁的她。␂我翻過身看著睡在我一旁的她。
+␂She has her back turned to me.␂彼女は俺に背を向けたまま。␂她依然背对着我。␂她依然背對著我。
+voice0 ０３・ムラサメ/mur309_298
+␂【Murasame】：Are you unable to sleep, Master?␂【ムラサメ】：「ご主人、眠れぬのか？」␂【丛雨】：「主人，你睡不着吗？」␂【叢雨】：「主人，你睡不著嗎？」
+␂【Masaomi】：You're still awake?␂【将臣】：「起きてたの？」␂【将臣】：「你醒着？」␂【將臣】：「你醒著？」
+se0 電灯スイッチ（ひも）
+voice0 ０３・ムラサメ/mur309_299
+␂【Murasame】：My eyes just opened.␂【ムラサメ】：「今、目が覚めたのだ」␂【丛雨】：「刚醒」␂【叢雨】：「剛醒」
+voice0 ０３・ムラサメ/mur309_300
+␂【Murasame】：I felt you staring at me.␂【ムラサメ】：「ご主人からの視線を感じたせいかのう」␂【丛雨】：「因为感觉到主人在看本座」␂【叢雨】：「因為感覺到主人在看本座」
+voice0 ０３・ムラサメ/mur309_301
+␂【Murasame】：Don't forget, I am still Murasamemaru's caretaker. I'm especially sensitive to the auras and gazes of others.␂【ムラサメ】：「これでも、叢雨丸の管理者だからな、人の気配や視線には敏感なのだ」␂【丛雨】：「本座可是丛雨丸的管理者，对人的气息或者视线很敏感的」␂【叢雨】：「本座可是叢雨丸的管理者，對人的氣息或者視線很敏感的」
+␂【Masaomi】：Ah. Well, don't worry, I'm not gonna do anything to you.␂【将臣】：「そう、でも俺はムラサメちゃんに何もしないから」␂【将臣】：「是吗，可我不会对你做什么的」␂【將臣】：「是嗎，但我不會對你做什麼的」
+␂【Masaomi】：You can relax.␂【将臣】：「ゆっくり休んで」␂【将臣】：「好好休息吧」␂【將臣】：「好好休息吧」
+voice0 ０３・ムラサメ/mur309_302
+␂【Murasame】：Liar. You were going to do something lewd, were you not?␂【ムラサメ】：「嘘じゃ、えっちぃことをするつもりであったのであろう」␂【丛雨】：「骗人，肯定是想做色色的事情吧」␂【叢雨】：「騙人，一定是想做色色的事情吧」
+voice0 ０３・ムラサメ/mur309_303
+␂【Murasame】：Heh. I can see right through you, Master.␂【ムラサメ】：「ふっ、吾輩にはお見通しだぞ、ご主人」␂【丛雨】：「哼，本座已经全部看穿了，主人」␂【叢雨】：「哼，本座已經全部看穿了，主人」
+␂Murasame-chan snickers, her back still turned to me.␂俺に背を向けたまま、くすくすと笑っていた。␂小雨背对着我嘻嘻笑了起来。␂小雨背對著我嘻嘻笑了起來。
+␂I watch her shoulders shake.␂肩が震えている。␂她的肩膀在颤抖。␂她的肩膀在顫抖。
+␂【Masaomi】：Even if you are my girlfriend, I wouldn't do that without asking first.␂【将臣】：「いくら彼女でも勝手にそんなことしないよ」␂【将臣】：「就算是我女友，我也不会做出这样的事情」␂【將臣】：「就算是我女友，我也不會隨便做出這樣的事情」
+␂I'm not that unscrupulous.␂そこまで無節操じゃない。␂我可没那么不要脸。␂我可沒那麼不要臉。
+voice0 ０３・ムラサメ/mur309_304
+␂【Murasame】：It was a joke.␂【ムラサメ】：「冗談じゃ」␂【丛雨】：「开玩笑的」␂【叢雨】：「開玩笑的」
+voice0 ０３・ムラサメ/mur309_305
+␂【Murasame】：I know how kind you are, Master.␂【ムラサメ】：「吾輩のご主人は、優しいからのう……」␂【丛雨】：「谁让本座的主人那么温柔呢……」␂【叢雨】：「誰叫本座的主人那麼溫柔呢……」
+␂【Masaomi】：Oh, please...␂【将臣】：「そ、そうでもない」␂【将臣】：「也、也不是这样的」␂【將臣】：「也、也不是這樣的」
+␂I blush at the sudden praise.␂急に褒められて、照れる。␂忽然被夸奖，我很害羞。␂忽然被誇獎，我很害羞。
+voice0 ０３・ムラサメ/mur309_306
+␂【Murasame】：No need to be humble.␂【ムラサメ】：「謙遜しなくともよい」␂【丛雨】：「主人不必谦虚」␂【叢雨】：「主人不必謙虛」
+voice0 ０３・ムラサメ/mur309_307
+␂【Murasame】：It's because you are as kind as you are that Murasamemaru was able to exhibit its full potential and bring an end to the curse.␂【ムラサメ】：「ご主人が、優しい男であったからこそ、叢雨丸は本来の力を発揮し祟り神の怒りは鎮まったのだ」␂【丛雨】：「正因主人温柔，丛雨丸才能使出原本的力量，平息祟神的怒火」␂【叢雨】：「正因主人溫柔，叢雨丸才能使出原本的力量，平息祟神的怒火」
+voice0 ０３・ムラサメ/mur309_308
+␂【Murasame】：You protected me, Yoshino, and Mako.␂【ムラサメ】：「吾輩や芳乃や、茉子を守ってくれた」␂【丛雨】：「主人保护了本座、芳乃和茉子」␂【叢雨】：「主人保護了本座、芳乃和茉子」
+voice0 ０３・ムラサメ/mur309_309
+␂【Murasame】：Even though it meant risking your life, you protected us.␂【ムラサメ】：「命の危険すらあったのに、守ってくれた……」␂【丛雨】：「冒着生命危险，保护了我们……」␂【叢雨】：「冒著生命危險，保護了我們……」
+voice0 ０３・ムラサメ/mur309_310
+␂【Murasame】：And you had no ulterior motive for doing so.␂【ムラサメ】：「そこには、何の打算もなかったであろう」␂【丛雨】：「主人的所有行为，里面都不带有丝毫私心」␂【叢雨】：「主人的所有行為，裡面都不帶有絲毫私心」
+voice0 ０３・ムラサメ/mur309_311
+␂【Murasame】：That alone is enough to make you worthy of respect, Master.␂【ムラサメ】：「それだけで、吾輩は、ご主人を尊敬できるのだ」␂【丛雨】：「光凭这点，本座就很敬佩主人」␂【叢雨】：「光憑這點，本座就很敬佩主人」
+␂【Masaomi】：Murasame-chan...␂【将臣】：「ムラサメちゃん……」␂【将臣】：「小雨……」␂【將臣】：「小雨……」
+␂Why's she suddenly bringing this up?␂突然どうしてこんなことを言うのだろう。␂她怎么突然说这种话。␂她怎麼突然說這種話。
+␂I'm worried.␂俺は不安を感じる。␂我觉得有些担心。␂我覺得有些擔心。
+␂What's she thinking right now?␂ムラサメちゃんは何を思い、考えているのだろう。␂小雨究竟在想什么呢？␂小雨究竟在想什麼呢？
+voice0 ０３・ムラサメ/mur309_312
+␂【Murasame】：Master.␂【ムラサメ】：「ご主人」␂【丛雨】：「主人」␂【叢雨】：「主人」
+␂Still looking away from me, Murasame-chan calls my name.␂背を向けたまま、呼ばれる。␂她背对着呼唤我。␂她背對著呼喚我。
+␂【Masaomi】：What?␂【将臣】：「何？」␂【将臣】：「怎么？」␂【將臣】：「怎麼？」
+voice0 ０３・ムラサメ/mur309_313
+␂【Murasame】：Are your parents healthy?␂【ムラサメ】：「……ご主人の両親は健在なのか？」␂【丛雨】：「……你的父母还健在吗？」␂【叢雨】：「……你的父母還健在嗎？」
+␂【Masaomi】：Huh? Y-Yeah, they are.␂【将臣】：「――え？　う、うん、まあ」␂【将臣】：「啊？啊，嗯，还健在的」␂【將臣】：「啊？啊，嗯，還健在」
+␂Now she's talking about my parents?␂どうして俺の親のことを？␂为什么要提到我父母？␂為什麼要提到我父母？
+␂I'm confused.␂俺は戸惑う。␂我很疑惑。␂我很疑惑。
+voice0 ０３・ムラサメ/mur309_314
+␂【Murasame】：Once you've figured out how to revitalize this town, you should return home.␂【ムラサメ】：「町おこしが一段落したら、帰るが良いご主人」␂【丛雨】：「待振兴小镇的事情告一段落之后，你就可以回去了，主人」␂【叢雨】：「待振興小鎮的事情告一段落之後，你就可以回去了，主人」
+␂【Masaomi】：...Huh?␂【将臣】：「……え」␂【将臣】：「……什么？」␂【將臣】：「……什麼？」
+voice0 ０３・ムラサメ/mur309_315
+␂【Murasame】：As I'm sure you know, Hoori is a special place.␂【ムラサメ】：「穂織は知っての通り、やはり特殊な場所なのだ」␂【丛雨】：「如你所知，穗织确实是个特殊的地方」␂【叢雨】：「如你所知，穗織的確是個特殊的地方」
+voice0 ０３・ムラサメ/mur309_316
+␂【Murasame】：But more importantly, it is an inconvenient town to live in. And it's in bad shape.␂【ムラサメ】：「それに不便じゃ。財政も苦しいしのう」␂【丛雨】：「而且生活不便，财政又吃紧」␂【叢雨】：「而且生活不便，財政又吃緊」
+voice0 ０３・ムラサメ/mur309_317
+␂【Murasame】：Thinking about it in the long term, there is no reason for you to stay here.␂【ムラサメ】：「長い目で見れば、ここにご主人が留まることは、良いことではないのだ」␂【丛雨】：「从长远来看，让主人留在这里不是好事」␂【叢雨】：「從長遠來看，讓主人留在這裡不是好事」
+␂【Masaomi】：You may have a point, but still...␂【将臣】：「それは、そうだけど、でも」␂【将臣】：「话是这么说，可是」␂【將臣】：「話是這麼說，可是」
+␂I like Hoori.␂俺はもう穂織が好きだった。␂我已经喜欢上穗织了。␂我已經喜歡上穗織了。
+␂No, I like the people who live here.␂いや、ここに居る人達が好きだった。␂不，我喜欢的是在这里的人们。␂不，我喜歡的是在這裡的人們。
+␂But more importantly, Murasame-chan―␂それに、ここにはムラサメちゃんが――␂而且，小雨也在这里……␂而且，小雨也在這裡……
+voice0 ０３・ムラサメ/mur309_318
+␂【Murasame】：Besides...␂【ムラサメ】：「何より」␂【丛雨】：「最重要的是」␂【叢雨】：「最重要的是」
+␂I open my mouth to argue, but Murasame-chan cuts me off before I can.␂俺が口を開こうとしたら、ムラサメちゃんが言葉を続ける。␂不待我开口，小雨就继续说了下去。␂不待我開口，小雨就繼續說了下去。
+voice0 ０３・ムラサメ/mur309_319
+␂【Murasame】：Your family is not here, Master.␂【ムラサメ】：「ここには、ご主人の家族がおらん」␂【丛雨】：「主人的亲人不在这里」␂【叢雨】：「主人的親人不在這裡」
+␂【Masaomi】：My family...␂【将臣】：「家族……」␂【将臣】：「亲人……」␂【將臣】：「親人……」
+voice0 ０３・ムラサメ/mur309_320
+␂【Murasame】：I understand this better than anyone, Master. This is a heartfelt warning.␂【ムラサメ】：「吾輩にはわかるのだ、ご主人、これは吾輩の心からの忠告だ」␂【丛雨】：「本座深有体会，主人。这是本座发自内心的忠告」␂【叢雨】：「本座深有體會，主人。這是本座發自內心的忠告」
+voice0 ０３・ムラサメ/mur309_321
+␂【Murasame】：Cherish your family.␂【ムラサメ】：「家族を大切にせよ」␂【丛雨】：「要珍惜你的家人」␂【叢雨】：「要珍惜你的家人」
+voice0 ０３・ムラサメ/mur309_322
+␂【Murasame】：Surely, you've heard the saying as well...␂【ムラサメ】：「よく言うではないか」␂【丛雨】：「常言道……」␂【叢雨】：「常言道……」
+voice0 ０３・ムラサメ/mur309_323
+␂【Murasame】：You only learn to appreciate your parents after they're gone.␂【ムラサメ】：「孝行したい時に、親はなしじゃ……」␂【丛雨】：「子欲养而亲不待……」␂【叢雨】：「子欲養而親不待……」
+␂【Masaomi】：Murasame-chan...␂【将臣】：「ムラサメちゃん……」␂【将臣】：「小雨……」␂【將臣】：「小雨……」
+␂Murasame-chan's voice is quiet.␂俺はムラサメちゃんの声はあくまでも静かで。␂小雨的声音很平静。␂小雨的聲音很平靜。
+␂But it's also firm, brooking no disagreement.␂でも、異論を挟むことができない、強い意志が感じられた。␂但我能感觉她说得很坚定，不容我反驳。␂但我能感覺她說得很堅定，不容我反駁。
+␂I have no choice but to swallow the words I was going to say.␂俺は言おうとした言葉を、胸の内に留めるしかない。␂我只能将自己想说出口的话留在心中。␂我只能將自己想說出口的話留在心中。
+voice0 ０３・ムラサメ/mur309_324
+␂【Murasame】：Good night, Master.␂【ムラサメ】：「お休み、ご主人」␂【丛雨】：「晚安，主人」␂【叢雨】：「晚安，主人」
+␂Murasame-chan falls silent.␂ムラサメちゃんは、そのまま黙り込んだ。␂这就是小雨今晚说的最后一句话。␂這就是小雨今晚說的最後一句話。
+.scene 画面_黒 TIME:1000
+execute
+␂After thinking about what she said for a long time, I end up closing my eyes without another word.␂俺は散々迷った末、結局何も言わず自分も目をつぶった。␂我犹豫了很久，但最后还是什么也没说就睡了。␂我猶豫了很久，但最後還是什麼也沒說就睡了。
+␂When she became a sacrifice, Murasame-chan had to part with everyone she knew.␂彼女は人柱となった時、多くの人と、いや全ての人と別れたのだ。␂她在成为祭品的时候与许多人，不，是与所有人道别了。␂她在成為祭品的時候，與許多人，不，是與所有人道別了。
+␂Including her family.␂その中には当然、家族もいただろう。␂其中当然有她的家人。␂其中當然有她的家人。
+␂【Masaomi】：It's not as simple as just returning to being human.␂【将臣】：「……ただ人に戻ればいいってもんじゃないんだ」␂【将臣】：「……只让她恢复人身不行啊」␂【將臣】：「……只讓她恢復人身不行啊」
+␂I've finally realized just how big the burden Murasame-chan's carrying really is.␂俺は彼女の抱えるモノの大きさに、ようやく気づく。␂我这才意识到她背负的东西有多沉重。␂我這才意識到她背負的東西有多沉重。
+␂I was a fool.␂俺は馬鹿だ。␂我真是太傻了。␂我真是太傻了。
+␂I never once thought about what the true cause of her suffering was.␂彼女の本当の苦しみも悲しみにも、思い至らず。␂我竟然没设想到她真正的痛苦与悲伤。␂我竟然沒設想到她真正的痛苦與悲傷。
+␂But still...␂だけど。␂但是……␂但是……
+␂Even so...␂だけど、俺は――␂但是，我……␂但是，我……
+voice0 ０３・ムラサメ/mur309_325
+␂【Murasame】：Zzz... Zzz...␂【ムラサメ】：「すー、すー……」␂【丛雨】：「呼……呼……」␂【叢雨】：「呼……呼……」
+␂I listen to Murasame-chan's soft breathing.␂どうか、いい夢を。␂祝你好梦。␂祝你有個好夢。
+␂May her dreams, at the very least, be sweet.␂彼女の微かな寝息を聞きながら、俺はそう祈った。␂我听着她微弱的鼻息声，如是祈祷道。␂我聽著她微弱的鼻息聲，如此祈禱著。
+@CloseArchive ev314a
+jump 310・ムラサメちゃんルート１０ver1.2.ks

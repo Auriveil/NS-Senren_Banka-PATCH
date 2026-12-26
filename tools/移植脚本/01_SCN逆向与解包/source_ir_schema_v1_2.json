@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-ir/1.0",
+  "title": "千恋万花 源剧本级中间表示（BS5 / SCN-KS 共用）",
+  "description": "用于官方BS5、SCN反编译KS、移植BS5的统一规范化IR。所有节点保留原始文件1-based行号，供回查；本IR不替代原文，仅作对齐与裁决底稿。",
+  "type": "object",
+  "required": ["schema_version", "book", "source", "labels", "statements", "texts", "flow", "assets", "anomalies"],
+  "properties": {
+    "schema_version": {"const": "source-ir/1.0"},
+    "book": {"type": "string", "description": "3位/带字母书号，如 001、110"},
+    "source": {
+      "type": "object",
+      "required": ["kind", "path", "sha256", "line_count"],
+      "properties": {
+        "kind": {"enum": ["official_bs5", "ported_bs5", "scn_ks"]},
+        "path": {"type": "string"},
+        "sha256": {"type": "string"},
+        "line_count": {"type": "integer"},
+        "encoding": {"type": "string"},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "labels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "line", "kind"],
+        "properties": {
+          "name": {"type": "string"},
+          "line": {"type": "integer"},
+          "end_line": {"type": "integer"},
+          "kind": {"enum": ["entry", "com", "select", "branch_A", "branch_B", "branch_com", "after", "dummy", "route", "other"]},
+          "statement_ids": {"type": "array", "items": {"type": "string"}},
+          "raw": {"type": "string"}
+        }
+      }
+    },
+    "statements": {
+      "type": "array",
+      "description": "逐行规范化语句；非文本命令与文本行都保留。op 统一：label/text/select/voice/bgm/se/streamse/scene/bg/sprite/bustshot/silver/execute/wait/if/else/endif/jump/label/goto/sflag/cg_sflag/envupdate/delayrun/system/other。",
+      "items": {
+        "type": "object",
+        "required": ["sid", "line", "op", "raw"],
+        "properties": {
+          "sid": {"type": "string", "pattern": "^[^:]+:[^:]+:[0-9]+$"},
+          "line": {"type": "integer"},
+          "end_line": {"type": "integer"},
+          "label": {"type": "string"},
+          "local": {"type": "boolean", "description": "BS5 行首点号（局部命令）"},
+          "op": {"type": "string"},
+          "args": {"type": "string", "description": "去除操作码后的原始参数串"},
+          "params": {"type": "object", "additionalProperties": true},
+          "refs": {"type": "array", "items": {"type": "string"}},
+          "branch": {"type": "array", "items": {"type": "string"}, "description": "当前 if 条件栈（如 lwrk[0] == 0）"},
+          "raw": {"type": "string"}
+        }
+      }
+    },
+    "texts": {
+      "type": "array",
+      "description": "按源顺序排列的正文/台词规范条目。旁白 speaker=null。",
+      "items": {
+        "type": "object",
+        "required": ["tid", "line", "label", "lang", "speaker", "text"],
+        "properties": {
+          "tid": {"type": "string"},
+          "line": {"type": "integer"},
+          "label": {"type": "string"},
+          "sid": {"type": "string"},
+          "speaker": {"type": ["string", "null"], "description": "日文原文说话人标记（不含括号和冒号）"},
+          "voice": {"type": ["string", "null"], "description": "voice ID basename（去掉 folder 前缀）"},
+          "voice_raw": {"type": ["string", "null"]},
+          "voice_channel": {"type": ["integer", "string", "null"]},
+          "lang": {"type": "object", "additionalProperties": {"type": "string"}},
+          "text": {"type": "string", "description": "默认取日文正文（去 ruby 标签）"},
+          "raw": {"type": "string"},
+          "ruby": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "flow": {
+      "type": "object",
+      "properties": {
+        "selects": {"type": "array", "items": {"type": "object", "properties": {"line": {"type": "integer"}, "label": {"type": "string"}, "options": {"type": "array", "items": {"type": "object"}}}}},
+        "ifs": {"type": "array", "items": {"type": "object"}},
+        "jumps": {"type": "array", "items": {"type": "object"}},
+        "labels": {"type": "array", "items": {"type": "string"}},
+        "missing_flow_ops": {"type": "array", "items": {"type": "string"}, "description": "SCN-KS 反编译中确认丢失的流程语句（如 select/if/jump）"}
+      }
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "scenes": {"type": "array", "items": {"type": "string"}},
+        "bgs": {"type": "array", "items": {"type": "string"}},
+        "sprites": {"type": "array", "items": {"type": "string"}},
+        "bustshots": {"type": "array", "items": {"type": "string"}},
+        "archives": {"type": "array", "items": {"type": "string"}},
+        "cg_sflags": {"type": "array", "items": {"type": "string"}},
+        "bgm": {"type": "array", "items": {"type": "string"}},
+        "se": {"type": "array", "items": {"type": "string"}},
+        "voices": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "anomalies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "line": {"type": "integer"},
+          "code": {"type": "string"},
+          "detail": {"type": "string"},
+          "raw": {"type": "string"}
+        }
+      }
+    }
+  }
+}

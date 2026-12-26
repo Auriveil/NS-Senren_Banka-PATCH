@@ -1,0 +1,1833 @@
+﻿mak_part_3:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 5-1
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+␂【Masaomi】：Mm... Mmm.␂【将臣】：「んっ……んん」␂【将臣】：「唔……唔唔」␂【將臣】：「嗯……嗯嗯」
+scene 朝武_自室M TIME:1500 MASK:rule_7
+bgm0 bgm34
+␂【Masaomi】：Fwaahh... Morning already?␂【将臣】：「ふぁっ、ああぁぁ～～……もう朝か……」␂【将臣】：「呼……已经早上了啊……」␂【將臣】：「呼……已經早上了啊……」
+␂The room is much brighter than it usually is at this hour.␂部屋の中は大分明るくなってきている。␂阳光已经把屋子里面照亮了。␂陽光已經照亮了屋子裡面。
+␂I'm getting up at the same time, though. I guess that just means summer's getting closer.␂時間はそれほど変わらないから、それだけ夏が近づいているという事だろう。␂起床的时间没有变，但阳光已经照了进来，说明夏天越来越近了。␂起床的時間沒有變，但陽光已經照了進來，說明夏天越來越近了。
+␂【Masaomi】：Guess I better get up...␂【将臣】：「起きないと……」␂【将臣】：「得赶紧起来才行……」␂【將臣】：「得趕緊起來才行……」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 IZ:229.12201 IY:2137 IX:302 TIME:300
+voice0 ０３・ムラサメ/mur203_001
+␂【Murasame】：Good morning, Master.␂【ムラサメ】：「おはよう、ご主人」␂【丛雨】：「早上好，主人」␂【叢雨】：「早安，主人」
+␂【Masaomi】：Morning, Murasame-chan.␂【将臣】：「おはよう、ムラサメちゃん」␂【将臣】：「早上好，小雨」␂【將臣】：「早安，小雨」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur203_002
+␂【Murasame】：You still seem tired.␂【ムラサメ】：「まだ眠そうじゃのう」␂【丛雨】：「你好像还很困啊」␂【叢雨】：「你好像還很睏啊」
+␂【Masaomi】：I slept about as well as I usually do.␂【将臣】：「寝たのはいつも通りなんだけどな」␂【将臣】：「我可是正常时间睡的」␂【將臣】：「我明明是正常時間睡的」
+␂【Masaomi】：But I did a lot of things yesterday I'm not used to doing. That might have tired me out more than I realized. Fwaahh...␂【将臣】：「昨日は慣れないことしたから、自分でも気付かないうちに疲れてたのかも。ふぁっ、ああああ～～……」␂【将臣】：「可能因为昨天过得和平时不一样，所以不知不觉中累着了吧。呼……」␂【將臣】：「可能因為昨天過得和平時不一樣，所以不知不覺中累了吧。呼……」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_003
+␂【Murasame】：Ah, yes. You are handling things in Mako's stead.␂【ムラサメ】：「そう言えば、茉子の代わりに色々しておったな」␂【丛雨】：「说起来你昨天替茉子做了不少事啊」␂【叢雨】：「說起來你昨天替茉子做了不少事啊」
+␂【Masaomi】：Only a few things here and there, since she's always doing everything herself.␂【将臣】：「いつもお世話になってばっかりだから、たまにはな」␂【将臣】：「一直都在受她照顾，所以偶尔也该让我帮她分担一下」␂【將臣】：「一直都在受她照顧，所以偶爾也該讓我幫她分擔一下」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Still, it wasn't easy doing all that work.␂しかし慣れないと家事も大変だな。␂不过家务这种东西，做不惯的话还挺累的。␂不過家事這種東西，做不習慣的話還挺累的。
+␂It took the night for it to set in, but all that crouching did a number on my lower back.␂一晩経ってから気付いたけど、中腰になることが多かったせいか、少し腰が痛い。␂可能因为昨天一直在弯腰做家务，过了一晚上感觉腰有点疼。␂可能因為昨天一直在彎腰做家事，過了一晚上感覺腰有點痛。
+␂【Masaomi】：Anyway, I gotta make sure to learn how to do these things so I can keep helping out.␂【将臣】：「とりあえず、これからも手伝えることは手伝って、まず家事をちゃんと覚えていかないと」␂【将臣】：「总之我必须先认真学学做家务，以后也要尽可能帮她分担一下」␂【將臣】：「總之我必須先認真學學做家事，以後也要儘可能幫她分擔一下」
+␂Before that, though, I need to go to my morning training.␂けどその前に、まずは朝のトレーニングだ。␂不过在这之前，得先去完成早上的锻炼才行。␂不過在這之前，得先去完成早上的鍛鍊才行。
+scene 画面_黒 TIME:1000 MASK:rule_3
+@SetLight 0,0,256
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+␂Upon heading into the living room after getting dressed, I notice something strange.␂服を着替えてリビングに向かったのだが……変だな。␂我把衣服换好之后走到了客厅……好像有点不对劲啊。␂我把衣服換好之後走到了起居室……好像有點不對勁啊。
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 IZ:229.12201 IY:2137 IX:302 TIME:300
+voice0 ０３・ムラサメ/mur203_004
+␂【Murasame】：Mako's not here.␂【ムラサメ】：「茉子の姿がないな」␂【丛雨】：「没看见茉子啊」␂【叢雨】：「沒看見茉子啊」
+␂【Masaomi】：Maybe she's still cleaning the bathroom?␂【将臣】：「まだお風呂場の掃除をしてるのかな？」␂【将臣】：「还在清扫浴室吗？」␂【將臣】：「還在清掃浴室嗎？」
+bustshot0 erase X:<@300 TIME:300
+scene 空_青空 TIME:2000
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情/真面目な顔2>-1,1060.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:5000 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_005
+␂【Murasame】：Master! She's not here, either! You may enter.␂【ムラサメ】：「ごしゅじーん、こっちにもおらんから入っても大丈夫\nじゃぞ～」␂【丛雨】：「主人，她不在这边，你可以进来～」␂【叢雨】：「主人，她不在這邊，你可以進來～」
+scene 朝武_風呂場A TIME:2000
+␂With Murasame-chan giving me the all-clear, I took a step inside.␂ムラサメちゃんに様子を見てもらってから、風呂場に足を踏み入れる。␂我先让小雨确认了一下浴室里的状况，然后走进了浴室里。␂我先讓小雨確認了一下浴室裡的狀況，然後走進了浴室裡。
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 IZ:229.12201 IY:2137 IX:302 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_006
+␂【Murasame】：Judging by the state of things, it appears she has not cleaned it yet. Perhaps she is not coming today?␂【ムラサメ】：「この様子じゃと掃除もまだのようだな。今日は来ておらんのではないか？」␂【丛雨】：「这么一看，好像浴室也没打扫啊。她是不是今天还没来？」␂【叢雨】：「這麼一看，好像浴室也沒打掃啊。她是不是今天還沒來？」
+␂【Masaomi】：That's odd... This would be the first time she's stayed home since I got here.␂【将臣】：「それは珍しい……。俺が来てからは初めてだろ？」␂【将臣】：「这可是稀罕事……我搬过来这段时间，从没见她来这么晚过」␂【將臣】：「這真是難得耶……我搬過來這段時間，從沒見她來這麼晚過」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情/驚き>-1.5,1110.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_007
+␂【Murasame】：It would be her first time being late, even.␂【ムラサメ】：「それどころか、遅刻自体が初めてだ」␂【丛雨】：「岂止如此，这可是她头一次迟到」␂【叢雨】：「豈止如此，這可是她第一次遲到」
+␂【Masaomi】：Hitachi-san is usually pretty diligent.␂【将臣】：「常陸さんってそういう部分はしっかりしてそうだもんな」␂【将臣】：「毕竟常陆在这方面应该是很可靠的」␂【將臣】：「畢竟常陸在這方面應該是很可靠的」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_008
+␂【Murasame】：The Hitachi family has done nothing but diligently serve the Tomotake family for generations.␂【ムラサメ】：「常陸家の者は代々生真面目に朝武家に仕えておる者ばかりじゃよ」␂【丛雨】：「常陆家的每一代人都非常认真地对待侍奉朝武家的这份职责」␂【叢雨】：「常陸家的每一代人都非常認真地對待侍奉朝武家的這份職責」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：I heard the Hitachi family are descendants of the eldest son who laid the curse.␂【将臣】：「常陸家って、呪いを残した長男の子孫なんだってな」␂【将臣】：「我听说，常陆家是当年留下了诅咒的长子的后代」␂【將臣】：「我聽說，常陸家是當年留下了詛咒的長子的後代」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur203_009
+␂【Murasame】：Did she tell you that?␂【ムラサメ】：「本人から聞いたのか？」␂【丛雨】：「是她本人告诉你的？」␂【叢雨】：「是她本人告訴你的？」
+␂【Masaomi】：There's something I want to be sure of, though. Is it true that her family hasn't suffered any because of their lineage?␂【将臣】：「一応確認しておきたいんだが……血筋のことで常陸家が理不尽な目に遭ってることは……本当にないのか？」␂【将臣】：「我想再确认一下……他们家真的没有因为血统的事而受到欺压吧……？」␂【將臣】：「我想再確認一下……他們家真的沒有因為血統的事而受到欺壓吧……？」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1120.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情/ベース>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1120.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_010
+␂【Murasame】：There is no need for concern about that. As far as I am aware, I can count the number of times anyone of the Hitachi family has been ostracized on one hand.␂【ムラサメ】：「その心配は無用だぞ。知っておるのは当事者の常陸家、朝武家を除いても片手で数えられる程度」␂【丛雨】：「你的担心是多余的。除去常陆家和朝武家这两家当事人，知道这件事的人用一只手就能数得过来」␂【叢雨】：「你的擔心是多餘的。除去常陸家和朝武家這兩家當事人，知道這件事的人用一隻手就能數得過來」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+voice0 ０３・ムラサメ/mur203_011
+␂【Murasame】：Do you believe that Yoshino has harassed Mako somehow?␂【ムラサメ】：「芳乃が茉子に嫌がらせをしておると思うか？」␂【丛雨】：「难道你觉得芳乃在欺负茉子吗？」␂【叢雨】：「難道你覺得芳乃會欺負茉子嗎？」
+␂【Masaomi】：Most people don't know about her lineage, then?␂【将臣】：「じゃあ、ほとんどの人はそのことを知らないのか」␂【将臣】：「那也就是说，绝大多数人都不知道这件事啊」␂【將臣】：「那也就是說，絕大多數人都不知道這件事啊」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_012
+␂【Murasame】：Most are unaware of the legend's details.␂【ムラサメ】：「大抵の者は、あの例の言い伝えの事実も知らんしな」␂【丛雨】：「大部分人连那个传说的真相都不知道」␂【叢雨】：「大部分人連那個傳說的真相都不知道」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_013
+␂【Murasame】：In all honesty, there have been times when they have suffered hardship.␂【ムラサメ】：「とはいえ、正直に言えば……色々と苦労しておる時期もあった」␂【丛雨】：「不过……说实话，有段时间他们家确实过得很苦」␂【叢雨】：「不過……說實話，有段時間她們家確實過得很苦」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1bベースe笑顔1m>-26.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情/ベース>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_014
+␂【Murasame】：That is all in the past, however. Due to their dedication to the Tomotake family, those details became taboo and faded from the town's memory.␂【ムラサメ】：「だが昔のことだ。朝武家に対する献身の甲斐あって、その話は禁句になり、町の記憶からも薄れていった」␂【丛雨】：「但那也是很久之前的事了。他们家为朝武家的付出获得了肯定，于是那件事被禁止讨论，镇上的人也就慢慢淡忘了」␂【叢雨】：「但那也是很久之前的事了。他們家為朝武家的付出獲得了肯定，於是那件事被禁止討論，鎮上的人也就慢慢淡忘了」
+␂【Masaomi】：I see...␂【将臣】：「そうか……」␂【将臣】：「原来如此……」␂【將臣】：「原來如此……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+␂【Masaomi】：So, is that also the reason why Hitachi-san can see you too?␂【将臣】：「常陸さんにもムラサメちゃんが見えているのも、子孫なのが理由なのか？」␂【将臣】：「所以说，常陆能看到你是因为她是那个长子的后代？」␂【將臣】：「所以說，常陸能看到妳是因為她是那個長子的後代？」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_015
+␂【Murasame】：Possibly. It has not been limited to Mako. Previous generations of the Hitachi family could see me as well.␂【ムラサメ】：「おそらくな。茉子だけでなく、代々常陸家の者には吾輩の姿が見えておった」␂【丛雨】：「应该是这个原因。不光是茉子，常陆家每一代人都能看见本座」␂【叢雨】：「應該是這個原因。不光是茉子，常陸家每一代人都能看見本座」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1120.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_016
+␂【Murasame】：Let us drop the subject, Master. There is nothing more to discuss.␂【ムラサメ】：「もうよそう、ご主人。全ては終わった話だ」␂【丛雨】：「主人，不谈这个了吧。都已经是过去的事了」␂【叢雨】：「主人，不談這個了。都已經是過去的事了」
+␂【Masaomi】：Yeah, you're right. Sorry for asking such weird questions.␂【将臣】：「ああ、わかった。変なこと聞いてすまなかった」␂【将臣】：「嗯，知道了。抱歉，问了这种不太愉快的问题」␂【將臣】：「嗯，知道了。抱歉，問了這種不太愉快的問題」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂This topic wouldn't be of interest to Hitachi-san, anyway.␂この話題は、常陸さんにとって面白いものではないだろう。␂对常陆来说，这一定是个沉重的话题。␂對常陸來說，這一定是個沉重的話題。
+␂Besides, investigating the issue wouldn't do any good since it's already been resolved.␂それに、もう昔に解決しているのなら、調べても詮無きことだ。␂而且既然事情在过去就已经解决，再去调查也没有意义了。␂而且既然事情在過去就已經解決，再去調查也沒有意義了。
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+bgm0 fadeout TIME:5000
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Murasame-chan and I return to the living room without having found Hitachi-san.␂リビングに戻っても、そこに常陸さんの姿はなかった。␂我们回到了客厅，依然没有找到常陆。␂我們回到了起居室，依然沒有看到常陸。
+␂【Masaomi】：I wonder where she is.␂【将臣】：「本当、どうしたんだろう？」␂【将臣】：「究竟是怎么回事啊？」␂【將臣】：「究竟是怎麼回事啊？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur203_017
+␂【Murasame】：Perhaps she just overslept?␂【ムラサメ】：「ぐっすり眠っておるのではないか？」␂【丛雨】：「说不定还在呼呼大睡吧？」␂【叢雨】：「說不定還在呼呼大睡吧？」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_018
+␂【Murasame】：She has never gone a day without doing the housework. Maybe she is trying to relieve some of the exhaustion she has built up over all these years.␂【ムラサメ】：「家事をせぬ日などなかったからな。身体が今までの疲れを取ろうとしておるのかもしれん」␂【丛雨】：「毕竟她天天都在不停做家务。可能是她的身体想缓解积攒至今的疲劳，所以才睡到现在吧」␂【叢雨】：「畢竟她天天都在不停做家事。可能是她的身體想紓解積攢至今的疲勞，所以才睡到現在吧」
+␂【Masaomi】：I hope that's all it is.␂【将臣】：「それならいいんだけど」␂【将臣】：「如果是这样倒也好」␂【將臣】：「如果是這樣倒是不錯」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂This is still concerning, though.␂ちょっと気になる。␂有点在意。␂有點在意。
+␂But if I tried calling her this early, I'd probably just disturb her.␂とはいえ、時間が時間だ。さすがにこんな早朝から電話するのも迷惑だろう。␂但现在还是太早了。这么一大早就打电话过去也会打扰她吧。␂但現在還是太早了。這麼一大早就打電話過去也會打擾她吧。
+␂And if she is sleeping, I want to let her keep doing so.␂それに、寝てるなら、そのままにしてあげたい。␂而且如果她在睡觉的话，我还是不想打扰到她。␂而且如果她在睡覺的話，我還是不想打擾到她。
+␂【Masaomi】：Guess I'll head off to Grandpa's training, then.␂【将臣】：「とりあえず、トレーニングに行くか」␂【将臣】：「总之，先去锻炼吧」␂【將臣】：「總之，先去鍛鍊吧」
+␂I'll try calling her cell or her house if she's still not here when I get back.␂もし戻ってきても姿が見えなかったら、その時は携帯か家に連絡を入れてみよう。␂如果我锻炼回来之后她还没来的话，那我就给她家里或者给她手机打个电话看看吧。␂如果我鍛鍊回來之後她還沒來的話，那我就打電話到她家裡或者打手機看看吧。
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 空_青空 TIME:2000
+bgm0 bgm37
+bustshot0 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/通常1be真面目m>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:0 Y:5000 X:48 TIME:300
+bustshot0 change 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_001
+␂【Genjuurou】：Alright, that is enough for today.␂【玄十郎】：「よしっ、今日はこれまで」␂【玄十郎】：「好，今天到此为止」␂【玄十郎】：「好，今天到此為止」
+␂【Masaomi】：Thank you.␂【将臣】：「ありがとうございました」␂【将臣】：「非常感谢」␂【將臣】：「非常感謝」
+scene 学院_学院前A TIME:2000
+bustshot0 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/通常1be真面目m>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+␂【Masaomi】：Ah... I'm starving. I'd better get back.␂【将臣】：「あー……腹減った。早く戻ろう」␂【将臣】：「啊——肚子饿死了。我先赶紧回去吃饭了」␂【將臣】：「啊——肚子餓死了。我先趕緊回去吃飯了」
+bustshot0 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔2>-90,1584+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+voice0 ０９・玄十郎/gen203_002
+␂【Genjuurou】：Make sure to eat a hearty breakfast.␂【玄十郎】：「食事はよく噛むようにな」␂【玄十郎】：「吃饭的时候要细嚼慢咽啊」␂【玄十郎】：「吃飯的時候要細嚼慢嚥啊」
+␂【Masaomi】：You don't need to treat me like a kid, ya know.␂【将臣】：「そこまで子どもじゃないってば」␂【将臣】：「我已经不是小孩子啦」␂【將臣】：「我已經不是小孩子啦」
+␂I say that with a laugh as I turn to head back to the house.␂と、笑いながら家に戻ろうとしたときだった。␂我一边笑一边准备往家走，就在此时——␂我一邊笑一邊準備往家走，就在此時——
+bgm0 fadeout TIME:2000
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 玄十郎A/剣道着>0,0+玄十郎A/表情/真面目>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:0 Y:2639 X:48 TIME:500
+execute
+bustshot0 change 玄十郎A/剣道着>0,0+玄十郎A/表情/驚き>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_003
+␂【Genjuurou】：M-Masaomi!␂【玄十郎】：「むっ……将臣っ！」␂【玄十郎】：「唔……将臣！」␂【玄十郎】：「嗚……將臣！」
+␂【Masaomi】：...Huh?␂【将臣】：「……え？」␂【将臣】：「……啊？」␂【將臣】：「……啊？」
+se0 茂み
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 bgm29
+␂Suddenly, something leaps out from the nearby bushes.␂突如として、藪から何かが飛び出してきた！␂突然，有东西从草丛里跳了出来！␂突然，有東西從草叢裡跳了出來！
+␂It's a dark shadow, rushing right at me.␂黒い影がそのまま真っ直ぐ俺に襲い掛かってくる！␂黑色的影子直接冲着我袭来！␂黑色的影子直接衝著我襲來！
+␂Unable to avoid the collision, I instinctively brace myself. However...␂思わず身構えるが、もう間に合わず――␂我立即摆好架势，但已经来不及了。␂我立即擺好架勢，但已經來不及了。
+bgm0 fadeout TIME:2000
+@ShowAnimation 10,sd202,2,400,0
+.sprite0 X:0 Y:0 Z:0 TIME:300
+@FadeAnimation 10,300,100
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_001
+␂【Puppy】：Woof! Woof, woof! Woof, woof!␂【子犬】：「わん！　わんっ、わわん、わんわん！」␂【小狗】：「汪！汪、汪汪、汪汪！」␂【小狗】：「汪！汪、汪汪、汪汪！」
+␂【Masaomi】：A... A puppy?␂【将臣】：「……こ、子犬？」␂【将臣】：「……小、小狗？」␂【將臣】：「……小、小狗？」
+@UnlockTrophy mako3
+bgm0 bgm25
+␂The thing that has leaped out at me is far cuter than I was expecting.␂飛びかかってきたのは、想像していたよりもずっと可愛い生き物だった。␂跳出来的是比我想象中可爱得多的小动物。␂跳出來的是比我想像中可愛得多的小動物。
+␂I reflexively pick up the puppy, holding it in my hands.␂俺は反射的に、その子犬を抱きかかえる。␂我下意识地抱住了这只小狗。␂我下意識地抱住了這隻小狗。
+␂It must've been wandering around the mountains. It's so covered in dirt I mistook it for a dark shadow.␂山の中を走り回っていたのだろう。黒い影だと見間違えたぐらいドロドロに汚れている。␂可能是因为一直在山里跑吧。它身上全是泥，脏得我差点把它错看成黑影了。␂可能是因為一直在山裡跑吧。它身上全是泥，髒得我差點把它錯看成黑影了。
+
+.sprite0 X:0 Y:0 Z:0 TIME:300
+@FadeAnimation 10,300,0
+␂【Masaomi】：Ah, man... Now my clothes are all dirty.␂【将臣】：「あーあ……俺の服までドロドロに……」␂【将臣】：「哎呀……把我的衣服也搞得全是泥……」␂【將臣】：「哎呀……把我的衣服也搞得全是泥巴……」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔1>-92.5,1584+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 IZ:229.12201 IY:2699 IX:-251 TIME:300
+voice0 ０９・玄十郎/gen203_004
+␂【Genjuurou】：It's unusual to find a dog here.␂【玄十郎】：「犬とは珍しい」␂【玄十郎】：「居然是狗啊，真少见」␂【玄十郎】：「居然是狗啊，真少見」
+␂【Masaomi】：Yeah, it is. I haven't seen many people keeping them as pets, either.␂【将臣】：「そういや、あんまり見ないね。ペットとして飼ってる人も」␂【将臣】：「说起来这里确实没怎么见过狗，好像也没人当宠物养」␂【將臣】：「說起來這裡確實沒怎麼見到狗，好像也沒人當寵物養」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔1be笑顔2m>-92.5,1584+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+voice0 ０９・玄十郎/gen203_005
+␂【Genjuurou】：It's not illegal to keep pets around here.␂【玄十郎】：「飼うことが禁じられているわけではないがな」␂【玄十郎】：「这里倒没有禁止饲养犬类」␂【玄十郎】：「這裡倒沒有禁止飼養犬類」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情/通常1>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot1 change 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/通常1be真面目m>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情/寂しい>-95,1590.5+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔beきょとん1m>-92.5,1583+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_006
+␂【Genjuurou】：But as Hoori is a tourist destination, it'd be a problem if they went missing or were abandoned and then became strays. Not to mention the issue with the cursed spirits.␂【玄十郎】：「逃げたり捨てたりで野犬化すると、観光地としては色々と困る。それに祟り神の問題もあった」␂【玄十郎】：「但这里毕竟是旅游景点，如果狗逃出来了，或者被人丢弃之后变成了野狗的话，就会给我们带来各种麻烦。而且祟神也是一大问题」␂【玄十郎】：「但這裡畢竟是旅遊景點，如果狗逃出來了，或者被人丟棄之後變成了野狗的話，就會給我們帶來各種麻煩。而且祟神也是一大問題」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1114.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_019
+␂【Murasame】：Try being attacked by a feral dog on top of a cursed spirit. It is not pleasant.␂【ムラサメ】：「祟り神に加えて、野犬にでも襲われたりしてみろ。たまったものではないぞ」␂【丛雨】：「被祟神袭击的时候，你再被野狗袭击试试。肯定受不了的」␂【叢雨】：「被祟神襲擊的時候，你再被野狗襲擊試試。肯定受不了的」
+␂That goes without saying.␂そりゃそうだ。␂说得也是。␂說得也是。
+.bustshot1 erase TIME:750
+.scene 山_山の中１A TIME:750 STYLE:8
+.bustshot1 祟り神A/進化前>0,0+祟り神A/無効>0,0 Z:229.12201 Y:797 X:143 TIME:750
+.film TYPE:3 TIME:750
+@DisableWindow
+execute
+␂I'd be a goner for sure if I had to go up against a cursed spirit and a feral dog at the same time.␂あんな化け物を相手にしながら、同時に野犬も相手にするなんて……絶対に死ぬ。␂一边和那种怪物对峙，同时还要应对野狗的攻击……绝对会死的。␂一邊和那種怪物對峙，同時還要應對野狗的攻擊……絕對會死的。
+.bustshot1 erase TIME:750
+.scene 学院_学院前A TIME:750 STYLE:8
+.bg enlarge MAG:512 TIME:750 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:750
+.film erase TIME:750
+@DisableWindow
+execute
+voice0 ０３・ムラサメ/mur203_020
+␂【Murasame】：Although...␂【ムラサメ】：「しかし……」␂【丛雨】：「不过……」␂【叢雨】：「不過……」
+.bustshot1 erase TIME:1000
+.bg enlarge MAG:256 TIME:1000 BGOX:0 BGOY:0 BLUR:0
+@DisableWindow
+execute
+@ShowAnimation 10,sd202,2,400,0
+.sprite0 X:0 Y:0 Z:0 TIME:300
+@FadeAnimation 10,300,100
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_002
+␂【Puppy】：Ruff! Woof! Woof, woof, wooooof!␂【子犬】：「わるっふ！　わんっ！　わーーーーーんっ！」␂【小狗】：「哇呜！汪！汪呜————！」␂【小狗】：「哇嗚！汪！汪嗚————！」
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:5000 X:2 TIME:300
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_021
+␂【Murasame】：This one appears rather friendly. It must not be feral.␂【ムラサメ】：「随分となついておるのう。少なくとも野犬ではなさそうだ」␂【丛雨】：「这狗还真亲近人呀。看来不是野狗」␂【叢雨】：「這狗還真親近人呀。看來不是野狗」
+␂【Masaomi】：Ah, come on! Calm down already!␂【将臣】：「ああ、もう！　ちょっと落ち着けって」␂【将臣】：「啊啊，真是的！你稍微安分一点」␂【將臣】：「啊啊，真是的！你稍微安分一點」
+␂The puppy is struggling and barking relentlessly.␂バタバタと暴れ、吠えまくる子犬。␂小狗拼命晃动四肢，不停地吠叫着。␂小狗拚命晃動四肢，不停地吠叫著。
+␂But it doesn't seem like it's trying to get out of my grasp.␂だがそれは、俺の手から逃げたがっている様には見えない。␂不过它并不像是要从我手里逃走。␂不過牠並不像是要從我手裡逃走。
+␂In fact, the way it's lightly pawing at me is almost like it's trying to cling to me.␂むしろ俺の胸にしがみつくように、前脚で軽くひっかいて来る。␂更像是想抓住我的胸口一样，用前爪轻轻地刨着我。␂更像是想抓住我的胸口一樣，用前爪輕輕地刨著我。
+␂【Masaomi】：Don't do that! You're gonna get my clothes all―nevermind, too late.␂【将臣】：「だからそんなことされたら服が――って、もう手遅れか……」␂【将臣】：「都说了别这样刨，我的衣服都被你——唉，已经晚了……」␂【將臣】：「都說了別這樣刨，我的衣服都被你——唉，已經晚了……」
+␂My t-shirt is already covered with mud.␂すでに俺のＴシャツは泥と土で黒く汚れてしまっている。␂我的Ｔ恤已经沾满了黑乎乎的泥土，脏得不成样子。␂我的Ｔ恤已經沾滿了黑漆漆的泥土，髒得不成樣子。
+
+.sprite0 X:0 Y:0 Z:0 TIME:300
+@FadeAnimation 10,300,0
+␂【Masaomi】：Well, crap... What should we do with it?␂【将臣】：「まいったな……祖父ちゃん、どうすればいいかな？」␂【将臣】：「真没办法……外公，怎么办比较好？」␂【將臣】：「真沒辦法……外公，怎麼辦比較好？」
+bustshot2 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔beきょとん1m>-92.5,1583+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 IZ:229.12201 IY:2699 IX:-251 TIME:300
+voice0 ０９・玄十郎/gen203_007
+␂【Genjuurou】：Well, you can't just leave it here.␂【玄十郎】：「さすがに放っておくわけにもいかんだろう」␂【玄十郎】：「也不能放着它不管吧」␂【玄十郎】：「也不能放著它不管吧」
+bustshot2 玄十郎A/剣道着>0,0+玄十郎A/表情/通常1>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot2 change 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_008
+␂【Genjuurou】：Clearly, you need to return it to its owner, which could be a tourist or someone in town.␂【玄十郎】：「町の者にしろ観光客にしろ、飼い主に返した方がいいに決まっている」␂【玄十郎】：「不管它是镇上的狗还是游客的狗，还是把它送回到主人身边比较好」␂【玄十郎】：「不管牠是鎮上的狗還是遊客的狗，還是把牠送回到主人身邊比較好」
+␂【Masaomi】：Should I take it to the police station, then?␂【将臣】：「警察につれて行けばいい？」␂【将臣】：「要直接交给警察吗？」␂【將臣】：「要直接交給警察嗎？」
+bustshot2 玄十郎A/剣道着>0,0+玄十郎A/表情/きょとん2>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot2 change 玄十郎A/剣道着>0,0+玄十郎A/表情/きょとん1>-94,1590.5+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_009
+␂【Genjuurou】：No. I can ask around at the pet stores and kennels in town. That would probably be faster.␂【玄十郎】：「いや、ペットも泊まれる宿を中心に、ワシが訊いてみよう。おそらくその方が早い」␂【玄十郎】：「不，我帮你去问下那些允许带宠物入住的旅馆，看有没有游客的宠物走丢了，这样比较快」␂【玄十郎】：「不，我幫你去問一下那些允許帶寵物入住的旅館，看有沒有遊客的寵物走丟了，這樣比較快」
+␂【Masaomi】：What do we do with it until then, though?␂【将臣】：「じゃあ見つかるまでの間は？」␂【将臣】：「那在找到主人之前怎么办？」␂【將臣】：「那在找到主人之前怎麼辦？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot2 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔2>-90,1584+玄十郎A/髪かぶせ>-110,1682 Z:0 Y:2639 X:48 TIME:500
+execute
+bustshot2 change 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔1>-92.5,1584+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔1be笑顔2m>-92.5,1584+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_010
+␂【Genjuurou】：I shall take care of it myself, of course.␂【玄十郎】：「どれ……ワシの方で預かるとするか」␂【玄十郎】：「那就……先寄养在我这里吧」␂【玄十郎】：「那就……先寄養在我這裡吧」
+.bustshot2 erase TIME:500
+@ShowAnimation 10,sd202,3,0,0
+@FadeAnimation 10,500,100
+execute
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_003
+␂【Puppy】：Woof! Woof! Woof woof! Ruff!␂【子犬】：「わん！　わんっ！　わんわん！　わっふぅ！」␂【小狗】：「汪！汪！汪汪！汪呜！」␂【小狗】：「汪！汪！汪汪！汪嗚！」
+␂Grandpa reaches for the puppy and tries to take it from me, but it thrashes in opposition.␂祖父ちゃんが手を伸ばすと、子犬は拒絶するように暴れまわった。␂外公刚一伸手，小狗就像在拒绝一样疯狂挣扎。␂外公剛一伸手，小狗就像在拒絕一樣瘋狂掙扎。
+
+@FadeAnimation 10,500,0
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_022
+␂【Murasame】：My, it is rather fond of you, Master.␂【ムラサメ】：「ほう、随分とご主人になついておるのう」␂【丛雨】：「哎呀，看来它和主人你很亲近啊」␂【叢雨】：「哎呀，看來牠和主人你很親近啊」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔1be笑顔2m>-92.5,1584+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:500
+execute
+bustshot1 change 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔2>-90,1584+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_011
+␂【Genjuurou】：It doesn't seem to like me.␂【玄十郎】：「ワシにはなつきそうにないな」␂【玄十郎】：「看来它是不会亲近我了」␂【玄十郎】：「看來牠不太想親近我啊」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/通常1be真面目m>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot1 change 玄十郎A/剣道着>0,0+玄十郎A/表情/通常1>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔beきょとん1m>-92.5,1583+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_012
+␂【Genjuurou】：Is it because I smell like an old man? That's rather depressing...␂【玄十郎】：「……加齢臭、というやつか……？　寂しいものだ……」␂【玄十郎】：「……是因为所谓的老人臭吗……？唉，真让人伤心……」␂【玄十郎】：「……是因為所謂的老人臭嗎……？唉，真讓人傷心……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_023
+␂【Murasame】：Such violent thrashing. It apparently would much rather have you take care of it.␂【ムラサメ】：「この暴れっぷり。どうやらご主人が預かるのが、一番よさそうじゃな」␂【丛雨】：「看它挣扎的样子，恐怕还是先放在主人这里比较好」␂【叢雨】：「看牠掙扎的樣子，恐怕還是先放在主人這裡比較好」
+␂【Masaomi】：Can I really take it back to the house, though?␂【将臣】：「けど、連れて帰っても大丈夫かな？」␂【将臣】：「可是，把它带回去没问题吗？」␂【將臣】：「可是，把牠帶回去沒問題嗎？」
+bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいbベースeベースm>-1,1120.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:300
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb笑顔2e微笑みm>-5.5,1115+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_024
+␂【Murasame】：I am sure Yasuharu and Yoshino would be alright with it.␂【ムラサメ】：「安晴と芳乃であれば、まあ大丈夫であろう」␂【丛雨】：「安晴和芳乃他们应该会同意的吧」␂【叢雨】：「安晴和芳乃他們應該會同意的吧」
+bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情/ベース>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:300
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_025
+␂【Murasame】：I have at least never heard them say they hate animals.␂【ムラサメ】：「少なくとも、動物嫌いという話は聞いたことがない」␂【丛雨】：「至少没听说过他们讨厌动物」␂【叢雨】：「至少沒聽說過他們討厭動物」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/通常1be真面目m>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:500
+execute
+␂【Masaomi】：I'll take it with me for now and explain everything to Yasuharu-san and Tomotake-san.␂【将臣】：「ひとまず俺が連れて帰るよ。安晴さんと朝武さんには俺から説明しておく」␂【将臣】：「那我先领回去吧。我去跟安晴叔叔和朝武说一下」␂【將臣】：「那我先帶回去吧。我去跟安晴叔叔和朝武說一下」
+␂【Masaomi】：Murasame-chan says she thinks they'll be okay with it.␂【将臣】：「ムラサメちゃんも、多分大丈夫だろうって言ってくれてるから」␂【将臣】：「小雨也说了应该没关系的」␂【將臣】：「小雨也說了應該沒關係的」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔2be寂しいm>-90,1583+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot1 change 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔1be笑顔2m>-92.5,1584+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_013
+␂【Genjuurou】：Alright. Bring it to me if you have any issues, and I'll take care of it.␂【玄十郎】：「わかった。もし問題があればすぐにワシのところに預けにこい」␂【玄十郎】：「我知道了，如果出了什么问题的话就送到我这里来吧」␂【玄十郎】：「我知道了，如果出了什麼問題的話就送到我這裡來吧」
+bustshot1 玄十郎A/剣道着>0,0+玄十郎A/表情/通常1>-94.5,1590.5+玄十郎A/髪かぶせ>-110,1682 Z:229.12201 Y:2699 X:48 TIME:300
+bustshot1 change 玄十郎A/剣道着>0,0+玄十郎A/表情（追加）/笑顔1be笑顔2m>-92.5,1584+玄十郎A/髪かぶせ>-110,1682 玄十郎A/剣道着>0,0+玄十郎A/表情/笑顔2>-90,1584+玄十郎A/髪かぶせ>-110,1682
+voice0 ０９・玄十郎/gen203_014
+␂【Genjuurou】：With this being such a small town, I'm sure I'll find the owner quickly.␂【玄十郎】：「なに、狭い町だ、すぐに見つかる」␂【玄十郎】：「放心，咱们这地方小，马上就能找到主人了」␂【玄十郎】：「放心，我們這地方小，馬上就能找到主人了」
+␂【Masaomi】：Thanks, I will.␂【将臣】：「そっちはよろしく」␂【将臣】：「那就拜托了」␂【將臣】：「那就拜託了」
+bustshot1 erase TIME:300
+scene 空_青空 TIME:2000
+␂【Masaomi】：That's about all we can do, I guess... Man, what a mess. I can't believe I found a dog.␂【将臣】：「仕方ないとはいえ……困ったなぁ。まさか犬を拾うことになるとは……」␂【将臣】：「虽然遇到这种事也没有办法……不过真是头疼。没想到会捡到一只狗……」␂【將臣】：「雖然遇到這種事也沒有辦法……不過真是頭痛。沒想到會撿到一隻狗……」
+␂I better head back and get permission from Yasuharu-san and Tomotake-san first.␂まず戻って安晴さんと朝武さんに許可をもらわないと。␂必须先回去得到安晴叔叔和朝武的许可才行。␂必須先回去得到安晴叔叔和朝武的許可才行。
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_004
+␂【Puppy】：Woof...␂【子犬】：「……わふ……」␂【小狗】：「……汪呜……」␂【小狗】：「……汪嗚……」
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 TIME:300 IX:-50
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:0 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot1 茉子A/裸>0,0+茉子A/表情/寂しい>26.5,1228.5+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 1,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot1 change 茉子A/裸>0,0+茉子A/表情/悲しい>26,1224+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_005
+␂【Mako】：(Oh no... Neither Arichi-san nor Murasame-sama has realized it's me.)␂【茉子】：「（ああ……有地さんにもムラサメ様にも気付いてもらえない）」␂【茉子】：「（啊……有地和丛雨大人都没能把我认出来）」␂【茉子】：「（啊……有地和叢雨大人都沒能把我認出來）」
+bustshot1 茉子B/ベース>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>65,1231.5+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+bustshot1 change 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>65.5,1232.5+茉子B/髪かぶせ>54,1244
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_006
+␂【Mako】：(This isn't going to work... I never would've imagined I'd get turned into a dog.)␂【茉子】：「（やっぱりダメですかぁ……まさか犬になったなんて、想像できませんよね）」␂【茉子】：「（果然不行啊……也是，谁能想象到我会变成狗呢）」␂【茉子】：「（果然不行啊……也是，誰能想像到我會變成狗呢）」
+bustshot1 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+bustshot1 change 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>65,1234+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>65,1231.5+茉子B/髪かぶせ>54,1244
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_007
+␂【Mako】：(I still can't believe this is my body now. I wish this was just a bad dream.)␂【茉子】：「（ワタシ自身、未だに信じられていませんし……悪い夢であって欲しい）」␂【茉子】：「（连我自己都还不敢相信……真希望只是在做噩梦）」␂【茉子】：「（連我自己都還不敢相信……真希望只是在做噩夢）」
+bustshot1 茉子B/ベース>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>9,1228+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+bustshot1 change 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>65.5,1232.5+茉子B/髪かぶせ>54,1244 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/寂しい>26.5,1228.5+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_008
+␂【Mako】：(Is this part of the beast's curse? Will I ever be able to turn back?)␂【茉子】：「（これ、獣の呪いなんでしょうか？　ワタシ、ちゃんと元に戻れるのかな……？）」␂【茉子】：「（这是兽灵的诅咒吗？我能变回原来的样子吗……？）」␂【茉子】：「（這是獸靈的詛咒嗎？我能變回原來的樣子嗎……？）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 1,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 1
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:2000
+wait 1000 CLICK:True
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+bgm0 bgm34
+bustshot1 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:229.12201 Y:2761 X:53 IZ:229.12201 IY:2761 IX:353 TIME:300
+voice0 １０・安晴/yas203_001
+␂【Yasuharu】：Morning, Masaomi-kun.␂【安晴】：「おはよう、将臣君」␂【安晴】：「早上好，将臣」␂【安晴】：「早安，將臣」
+␂【Masaomi】：Good morning.␂【将臣】：「おはようございます」␂【将臣】：「早上好」␂【將臣】：「早安」
+bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:229.12201 Y:2761 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5
+voice0 １０・安晴/yas203_002
+␂【Yasuharu】：Well now, where did that dog come from?␂【安晴】：「おや、その犬は……どうしたんだい？」␂【安晴】：「咦，这只狗……是怎么回事？」␂【安晴】：「咦，這隻狗……是怎麼回事？」
+␂【Masaomi】：I found it in the mountains. It's apparently fond of me, though I don't really get why.␂【将臣】：「山の方で拾いました。理由はさっぱりわからないんですが、なつかれたみたいで」␂【将臣】：「是在山上捡的。它好像非常亲近我，我也压根不知道为什么」␂【將臣】：「是在山上撿的。牠好像非常黏我，我也根本不知道為什麼」
+bustshot1 安晴A/私服>0,0+安晴A/表情/2通常2>-73.5,1571 Z:229.12201 Y:2761 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas203_003
+␂【Yasuharu】：It's a stray dog without a collar... And it seems used to people?␂【安晴】：「首輪をしていないから野良犬……にしては、人に慣れてるね」␂【安晴】：「没带项圈，说明是只野狗……可是这野狗还真是不怕人啊」␂【安晴】：「沒帶項圈，說明是隻野狗……可是這野狗還真是不怕人啊」
+␂【Masaomi】：Grandpa is looking for its owner as we speak. Would it be alright for me to look after it here until then?␂【将臣】：「祖父ちゃんに今飼い主を捜してもらっていますから、ここで面倒をみてもいいですか？」␂【将臣】：「我外公正在帮忙寻找施主，找到之前可以先把它留在咱们这里照顾吗？」␂【將臣】：「我外公正在幫忙尋找施主，找到之前可以先把牠留在我們這裡照顧嗎？」
+bustshot1 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:229.12201 Y:2761 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5
+voice0 １０・安晴/yas203_004
+␂【Yasuharu】：I don't see why not. Yoshino isn't averse to dogs as far as I know.␂【安晴】：「いいんじゃないかな？　芳乃も犬が苦手という事もないだろうしね」␂【安晴】：「没问题吧？反正芳乃应该也不怕狗」␂【安晴】：「沒問題吧？反正芳乃應該也不怕狗」
+␂【Masaomi】：Thank you very much.␂【将臣】：「ありがとうございます」␂【将臣】：「非常感谢」␂【將臣】：「非常感謝」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情/笑顔1>48,1264+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+voice0 ０１・芳乃/yos203_001
+␂【Yoshino】：Good morning.␂【芳乃】：「おはようございます」␂【芳乃】：「早上好」␂【芳乃】：「早安」
+␂【Masaomi】：Morning, Tomotake-san.␂【将臣】：「朝武さん、おはよう」␂【将臣】：「早上好，朝武」␂【將臣】：「早安，朝武」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-26 TIME:500
+execute
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_002
+␂【Yoshino】：Hm? What is a puppy doing here?␂【芳乃】：「？？？　どうしたんですか、その子犬」␂【芳乃】：「嗯？？？那只小狗是哪里来的」␂【芳乃】：「嗯？？？那隻小狗是哪裡來的」
+␂【Masaomi】：I found it while I was training.␂【将臣】：「トレーニングに行った時に拾ったんだ」␂【将臣】：「去锻炼的时候捡到的」␂【將臣】：「去鍛鍊的時候撿到的」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子B/ベース>0,0+茉子B/表情/驚き>59.5,1237.5+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 2,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot2 change 茉子B/ベース>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>64,1229.5+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_009
+␂【Mako】：(Yoshino-sama! I'm so glad she's alright... Ahh, but I'm the one who's not alright at the moment!)␂【茉子】：「（芳乃様！　無事でよかった……ああ、でも今度はワタシが無事ではないんです！）」␂【茉子】：「（芳乃大人！您没事真是太好了……啊啊，可现在是我出事了！）」␂【茉子】：「（芳乃大人！您沒事真是太好了……啊啊，可是現在是我出事了！）」
+.bustshot2 茉子B/ベース>0,0+茉子B/表情/しまった!2>61,1232+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+.bustshot1 芳乃B/私服>0,0+芳乃B/表情/笑顔3>-9,1265+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-26 TIME:300
+execute
+bustshot2 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_010
+␂【Mako】：(It's me! Please notice it's me, Yoshino-sama!)␂【茉子】：「（ワタシです、気付いて下さい！　芳乃様！）」␂【茉子】：「（是我呀，请认出我来吧！芳乃大人！）」␂【茉子】：「（是我呀，請認出我來吧！芳乃大人！）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 2,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 2
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情（追加）/笑顔3b笑顔4e笑顔3m>-10.5,1265+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_003
+␂【Yoshino】：Hehe. It's so lively and adorable.␂【芳乃】：「ふふ、とっても元気で可愛らしいですね」␂【芳乃】：「呵呵，这么有精神，真可爱」␂【芳乃】：「呵呵，這麼有精神，真可愛」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子A/裸腕差分>0,0+茉子A/表情/悲しい>26,1224+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 2,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_011
+␂【Mako】：(Of course it didn't work...)␂【茉子】：「（やっぱりダメですよねぇ……）」␂【茉子】：「（果然还是认不出来啊……）」␂【茉子】：「（果然還是認不出來啊……）」
+bustshot1 芳乃B/私服>0,0+芳乃B/表情（追加）/目を見開くb驚きe寝ぼけ眼m>-10,1267+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-26 TIME:0
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 2,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 2
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_004
+␂【Yoshino】：Aw... Now it seems dejected all of a sudden.␂【芳乃】：「あっ……元気がなくなってしまいました」␂【芳乃】：「啊……突然没精神了」␂【芳乃】：「啊……突然沒精神了」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_026
+␂【Murasame】：It was rather spirited when we found it in the woods.␂【ムラサメ】：「拾ったときは、かなり元気だったのだがな」␂【丛雨】：「刚捡到的时候可是相当活泼的」␂【叢雨】：「剛撿到的時候可是相當活潑的」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot2 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+@SetSpeakerThumbnail 300,False,芳乃A/私服>0:0+芳乃A/表情（追加）/寂しいb表情e照れるm>46:1257+芳乃A/髪かぶせ>51.5:1279
+voice0 ０１・芳乃/yos203_005
+␂【Yoshino】：Maybe it's just tired?␂【芳乃】：「疲れたんでしょうか……？」␂【芳乃】：「是累了吗……？」␂【芳乃】：「是累了嗎……？」
+bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_027
+␂【Murasame】：It appears to be gazing at me rather despondently.␂【ムラサメ】：「吾輩にはションボリしておるようにも見えるがのう」␂【丛雨】：「本座觉得它是精神上有点沮丧」␂【叢雨】：「本座覺得牠是精神上有點沮喪」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot3 茉子A/裸>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 3,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot3 change 茉子A/裸>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>25,1230.5+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>59.5,1239+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_012
+␂【Mako】：(Have you figured it out, Murasame-sama!? Maybe if I think about it hard enough, I'll be able to mentally send her a message!)␂【茉子】：「（わかってくれますか、ムラサメ様ッ！？　もしかして、強く願えば、ムラサメ様にはワタシの思いが届くかも！）」␂【茉子】：「（丛雨大人，您察觉到了吗！？莫非只要我的意念够强，就能把我的想法传达给丛雨大人了吗！）」␂【茉子】：「（叢雨大人，您察覺到了嗎！？莫非只要我的意念夠強，就能把我的想法傳達給叢雨大人了嗎！）」
+bustshot3 茉子B/ベース>0,0+茉子B/表情（追加）/戦闘用b考えるe考えるm>62,1231+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+bustshot3 change 茉子B/ベース>0,0+茉子B/表情（追加）/戦闘用b真面目2e戦闘用m>64,1231.5+茉子B/髪かぶせ>54,1244 茉子A/裸腕差分>0,0+茉子A/表情（追加）/戦闘用2b真面目e考える2am>27.5,1224.5+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/真面目>27.5,1226.5+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情（追加）/真剣m納得顔e真剣m>18.5,1227+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_013
+␂【Mako】：(Can you hear me, Murasame-sama? This is Hitachi Mako. I am speaking to you directly...)␂【茉子】：「（きこえますか……ムラサメ様……常陸茉子です……今……ムラサメ様に直接呼びかけています……）」␂【茉子】：「（您听得见吗……丛雨大人……我是常陆茉子……现在……我在直接呼唤丛雨大人……）」␂【茉子】：「（您聽得見嗎……叢雨大人……我是常陸茉子……現在……我在直接呼喚叢雨大人……）」
+bustshot3 茉子A/裸腕差分>0,0+茉子A/表情/真剣>27.5,1227+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+bustshot3 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/戦闘用2b真面目e考える2am>27.5,1224.5+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/戦闘用b真面目2e戦闘用m>64,1231.5+茉子B/髪かぶせ>54,1244
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_014
+␂【Mako】：(Please realize it's me, Hitachi Mako. I am Hitachi Mako...)␂【茉子】：「（気付いて下さい、常陸茉子です……常陸茉子なんです……）」␂【茉子】：「（请您注意到吧，常陆茉子……我是常陆茉子……）」␂【茉子】：「（請您注意到吧，常陸茉子……我是常陸茉子……）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 3,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 3
+.bustshot2 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+.bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:722 TIME:300
+execute
+␂【Masaomi】：...Is it just me, or has it been staring really hard at Murasame-chan for some reason?␂【将臣】：「……なんかさっきから、ムラサメちゃんのことをジッと見てるな」␂【将臣】：「……总觉得从刚才开始，它就一直在盯着小雨看」␂【將臣】：「……總覺得從剛才開始，牠就一直在盯著小雨看」
+bustshot2 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot2 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_006
+␂【Yoshino】：Perhaps it can see her?␂【芳乃】：「もしかして、ムラサメ様のことが見えるんでしょうか？」␂【芳乃】：「难道说它能看见丛雨大人？」␂【芳乃】：「難道說牠能看見叢雨大人？」
+bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/怒り叫びb悲しいe真剣m>-1,1109.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情/真剣>-1,1057.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_028
+␂【Murasame】：I have heard that animals are shrewd at discerning such things. It would not be unusual for it to be able to see me.␂【ムラサメ】：「動物はその手の気配に鋭いとも聞く。見えておっても不思議ではないかもしれぬ」␂【丛雨】：「听说动物对本座这类存在比较敏感。它能看见可能也很正常吧」␂【叢雨】：「聽說動物對本座這類存在比較敏感。牠能看見可能也很正常吧」
+.bustshot2 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/怒り>-22.5,1106.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+bgm0 volume VOL:0 TIME:3000
+voice0 ０３・ムラサメ/mur203_029
+␂【Murasame】：Although, perhaps this little one is... Staaare...␂【ムラサメ】：「しかし、こやつもしや……ジー……」␂【丛雨】：「不过，这家伙莫非……盯……」␂【叢雨】：「不過，這傢伙莫非……盯……」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子A/裸>0,0+茉子A/表情/笑顔1>24,1211+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 2,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_015
+␂【Mako】：(Did you get my message, Murasame-sama!?)␂【茉子】：「（届きましたか、ムラサメ様！？）」␂【茉子】：「（您明白了吗，丛雨大人！？）」␂【茉子】：「（您明白了嗎，叢雨大人！？）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 2,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 2
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bgm0 volume VOL:128 TIME:3000
+voice0 ０３・ムラサメ/mur203_030
+␂【Murasame】：Perhaps it is famished?␂【ムラサメ】：「腹を空かせておるのではないか？」␂【丛雨】：「它是不是肚子饿了？」␂【叢雨】：「牠是不是肚子餓了？」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子A/裸>0,0+茉子A/表情/寂しい>26.5,1228.5+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 2,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot2 change 茉子A/裸>0,0+茉子A/表情/悲しい>26,1224+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>31,1231+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_016
+␂【Mako】：(Why am I not surprised...? Okay, I get it. It's not going to work...)␂【茉子】：「（そうですよね……はい、無理だってわかってましたよ……）」␂【茉子】：「（果然是这样……好吧，我早就知道这是徒劳的了……）」␂【茉子】：「（果然是這樣……好吧，我早就知道會徒勞無功的……）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 2,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 2
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂【Masaomi】：What do puppies eat, anyway?␂【将臣】：「子犬って……何を食べるんだろ？」␂【将臣】：「小狗的话……应该喂什么啊？」␂【將臣】：「小狗的話……應該餵什麼啊？」
+bustshot1 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:53 IZ:229.12201 IY:2761 IX:353 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5
+voice0 １０・安晴/yas203_005
+␂【Yasuharu】：It is probably best to give it specialized dog food. There is a chance it could have an allergy to something.␂【安晴】：「やっぱり犬専用の物をあげた方がいいんじゃないかな？　もしかしたら、アレルギーとか持ってるかもしれないしね」␂【安晴】：「还是喂专门的狗粮比较好吧？如果乱喂东西的话它可能会过敏的」␂【安晴】：「還是餵專門的狗糧比較好吧？如果亂餵東西的話它可能會過敏的」
+␂I remember hearing on TV once that fish-based food is best for dogs.␂そういう犬には魚ベースのドッグフードがいいって、テレビで言ってた気がする。␂我记得电视上说过，给这种狗喂以鱼为原料的狗粮比较好来着。␂我記得電視上說過，給這種狗餵以魚為原料的狗糧比較好來著。
+␂But can we even get that kind of dog food here?␂しかし、この町で手に入るんだろうか？␂可是，那种狗粮能在这个镇子上买到吗？␂可是，那種狗糧能在這個鎮子上買到嗎？
+␂【Masaomi】：Before that, though, I'd say it needs a bath.␂【将臣】：「とにかく、まずは身体を洗った方がいいかな」␂【将臣】：「总之，先把它的身子洗干净比较好吧」␂【將臣】：「總之，先把牠的身體洗乾淨比較好吧」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb考える2e笑顔1m>49.5,1264.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_007
+␂【Yoshino】：I think you're right. It does smell a little...␂【芳乃】：「そうですね。少し、臭うかも……」␂【芳乃】：「没错。好像，稍微有点臭……」␂【芳乃】：「沒錯。好像，稍微有點臭……」
+␂【Masaomi】：I know I would feel reluctant to eat like that.␂【将臣】：「このままで食事をするのは、俺としてもはばかるよ」␂【将臣】：「拖着一身泥去吃饭的话，就算是我也觉得不太好」␂【將臣】：「拖著一身泥去吃飯的話，就算是我也覺得不太好」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:300
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_008
+␂【Yoshino】：By the way, do you know what happened to Mako?␂【芳乃】：「そういえば、茉子はどうしたんですか？」␂【芳乃】：「话说，茉子她怎么了？」␂【芳乃】：「話說，茉子她怎麼了？」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:-666 TIME:500
+.bustshot2 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas203_006
+␂【Yasuharu】：Huh? I haven't seen her...␂【安晴】：「え？　僕は見ていないけど……」␂【安晴】：「啊？我没见到她啊……」␂【安晴】：「啊？我沒見到她啊……」
+bustshot2 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+voice0 ０３・ムラサメ/mur203_031
+␂【Murasame】：Has she still not arrived yet?␂【ムラサメ】：「まだ来ておらんのか？」␂【丛雨】：「她还没过来吗？」␂【叢雨】：「她還沒過來嗎？」
+.bustshot1 erase TIME:500
+.bustshot2 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_009
+␂【Yoshino】：Has she not been here at all this morning?␂【芳乃】：「もしかして朝からずっと、来てないんですか？」␂【芳乃】：「难道说她从早上到现在就没来过？」␂【芳乃】：「難道說她從早上到現在就沒來過？」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 2,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot2 change 茉子A/裸>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_017
+␂【Mako】：(I'm here! I'm right here!)␂【茉子】：「（ココにいます、いるんですよぉ）」␂【茉子】：「（我在这里，我已经在这里了呀）」␂【茉子】：「（我在這裡，我已經在這裡了呀）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 2,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 2
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot2 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:773 TIME:500
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+execute
+bustshot2 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas203_007
+␂【Yasuharu】：Has she contacted either of you?␂【安晴】：「芳乃か将臣君に、何か連絡は？」␂【安晴】：「芳乃，将臣，她联系过你们吗？」␂【安晴】：「芳乃，將臣，她聯繫過你們嗎？」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_010
+␂【Yoshino】：I haven't heard anything.␂【芳乃】：「私のところには、特に何も」␂【芳乃】：「她并没有跟我打过电话」␂【芳乃】：「她並沒有打電話給我」
+␂【Masaomi】：I haven't gotten any word from her, either.␂【将臣】：「俺のところにも連絡なんてありませんでしたよ」␂【将臣】：「我也完全没收到她的联系」␂【將臣】：「我也完全沒收到她的聯繫」
+bustshot2 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 Z:229.12201 Y:2761 X:773 TIME:300
+bustshot2 change 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5
+voice0 １０・安晴/yas203_008
+␂【Yasuharu】：Well, if she's taking the day off, then that's fine... but this would be a first.␂【安晴】：「まあ、休むなら休むでいいんだけど……こんなことは、初めてだよね」␂【安晴】：「怎么说呢，要是想休息的话当然可以休息，但是招呼都不打还真是头一次」␂【安晴】：「怎麼說呢，要是想休息的話當然可以休息，但連招呼都沒打還真是頭一次」
+bustshot1 芳乃B/私服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>-22,1262.5+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:300
+voice0 ０１・芳乃/yos203_011
+␂【Yoshino】：And the fact that she hasn't contacted anyone is concerning.␂【芳乃】：「しかも何の連絡もないというのが、気になります」␂【芳乃】：「而且她没跟任何人联系过，这个有点奇怪」␂【芳乃】：「而且她沒跟任何人聯繫過，這個有點奇怪」
+bustshot2 安晴A/私服>0,0+安晴A/表情/4真面目>-72.5,1570 Z:229.12201 Y:2761 X:773 TIME:300
+bustshot2 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas203_009
+␂【Yasuharu】：It might be best to try getting a hold of her. We'll have to get breakfast ready ourselves.␂【安晴】：「一度、連絡を入れてみた方がいいかもしれないね。あと朝食の準備もしないと」␂【安晴】：「还是联系她一下比较好吧。还得准备一下早饭才行」␂【安晴】：「還是聯繫她一下比較好吧。還得準備一下早餐才行」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>50,1263.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>47.5,1258+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_012
+␂【Yoshino】：We'll be late if we try to make breakfast now.␂【芳乃】：「でも今からご飯を炊いていては、遅くなりますね」␂【芳乃】：「可是现在开始煮饭的话，也要很晚才能吃上了」␂【芳乃】：「可是現在開始煮飯的話，也要很晚才能吃了」
+␂【Masaomi】：And I can't really get anything ready when I'm covered in dirt like this...␂【将臣】：「俺も、こんなに汚れたままで準備するわけにもいかないから……」␂【将臣】：「我现在身上太脏了，也不能就这么去准备早饭……」␂【將臣】：「我現在身上太髒了，不能就這麼去準備早餐……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot2 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot2 change 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5
+voice0 １０・安晴/yas203_010
+␂【Yasuharu】：I'll go out and get something, then. Especially since I'll likely need to put something together for the dog to eat as well.␂【安晴】：「なら僕が買いに行ってこよう。その子犬の食事も用意しないといけないかもしれないからね」␂【安晴】：「那我就去外面买吧。反正也得给小狗准备吃的才行」␂【安晴】：「那我就去外面買吧。反正也得給小狗準備吃的才行」
+␂【Masaomi】：I'm sorry for the trouble.␂【将臣】：「すみません。よろしくお願いします」␂【将臣】：「抱歉。那就拜托您了」␂【將臣】：「抱歉。那就拜託您了」
+bustshot2 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5 Z:0 Y:2686 X:53 TIME:300
+voice0 １０・安晴/yas203_011
+␂【Yasuharu】：No harm done. These things happen sometimes.␂【安晴】：「たまにはそういうのもいいものだ」␂【安晴】：「偶尔这样也不错」␂【安晴】：「偶爾這樣也不錯」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot2 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:229.12201 Y:2761 X:773 TIME:500
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情/笑顔1>48,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+execute
+bustshot2 change 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5
+voice0 １０・安晴/yas203_012
+␂【Yasuharu】：Alright, Yoshino. I'll leave contacting Mako to you.␂【安晴】：「それじゃあ芳乃、連絡の方は任せたよ」␂【安晴】：「那么芳乃，联系茉子的事就交给你了」␂【安晴】：「那麼芳乃，聯繫茉子的事就交給妳了」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change _54,300
+voice0 ０１・芳乃/yos203_013
+␂【Yoshino】：I'm on it.␂【芳乃】：「わかった」␂【芳乃】：「我知道了」␂【芳乃】：「我知道了」
+se0 ▽ドア開ける／居間
+bustshot2 erase X:>@300 TIME:300
+␂【Masaomi】：And I'll go get cleaned off in the bath.␂【将臣】：「それじゃあ俺は、その間に風呂に入るよ」␂【将臣】：「那我就先去洗澡吧」␂【將臣】：「那我就先去洗澡吧」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+@ShowAnimation 12,sd202,0,0,0
+@FadeAnimation 12,500,100
+execute
+␂【Masaomi】：Come on, little guy. You're coming with me. I'll make you nice and clean.␂【将臣】：「ほら、お前もこっちに来い。綺麗に汚れを落としてやるから」␂【将臣】：「来，你也一起过来吧。我会把你洗得干干净净的」␂【將臣】：「來，你也一起過來吧。我會把你洗得乾乾淨淨的」
+@SetAnimationDiff 12,5,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>31,1231+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_018
+␂【Mako】：(Wah!? Th-The bath? Well, maybe it won't matter so much since I'm a dog... No, wait. He'll still be naked!␂【茉子】：「（え！？　お、お風呂って……それは確かに、今は犬の身体ですから問題はないような、いやでも裸には違いないような）」␂【茉子】：「（啊！？洗、洗澡……现在我确实是一只小狗所以没什么问题，啊不对，我这样仍然算裸体吧……）」␂【茉子】：「（啊！？洗、洗澡……現在我確實是一隻小狗所以沒什麼問題，啊不對，我這樣仍然算裸體吧……）」
+
+.sprite2 X:0 Y:0 Z:0 TIME:300
+@FadeAnimation 12,300,0
+␂【Masaomi】：Hey, get back here! You're gonna get dirt all over the place!␂【将臣】：「ああこら、逃げるな！　そんなドロドロのままで走り回る\nなー！」␂【将臣】：「喂，别跑啊！你全身都是泥，别到处乱跑啊——」␂【將臣】：「喂，別跑啊！你全身都是泥，別到處亂跑啊——」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+.bustshot2 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_032
+␂【Murasame】：Hmm... Perhaps it is not fond of baths?␂【ムラサメ】：「ふむ……湯浴みが嫌いなのかのう？」␂【丛雨】：「唔……是讨厌洗澡吗？」␂【叢雨】：「嗯……是討厭洗澡嗎？」
+bustshot2 芳乃A/私服>0,0+芳乃A/表情/表情>46,1266+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot2 change 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_014
+␂【Yoshino】：Dogs are good at sensing our intentions, I guess.␂【芳乃】：「動物って、本当に雰囲気でこちらの意図を察するんですね」␂【芳乃】：「看来动物真的很擅长通过气氛来解读我们的想法」␂【芳乃】：「看來動物真的很擅長透過氣氛來解讀我們的想法」
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+voice0 ０３・ムラサメ/mur203_033
+␂【Murasame】：It certainly is not feral.␂【ムラサメ】：「やはり野犬ではなさそうじゃな」␂【丛雨】：「果然不像是野狗」␂【叢雨】：「果然不像是野狗」
+bustshot2 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot2 change 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_015
+␂【Yoshino】：Anyway, I better contact Mako.␂【芳乃】：「とりあえず私は茉子に連絡を入れないと」␂【芳乃】：「总之我先去联系茉子吧」␂【芳乃】：「總之我先去聯繫茉子吧」
+bgm0 fadeout TIME:3000
+.bustshot1 erase TIME:500
+.bustshot2 erase TIME:500
+execute
+scene 空_青空 TIME:2000
+bgm0 bgm23
+␂【Masaomi】：Whew, I finally got you.␂【将臣】：「ふぅー。やっと捕まえた」␂【将臣】：「呼——终于抓住你了」␂【將臣】：「呼——終於抓住你了」
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 12,cut_y_sprite,0,0,1,Scroll,-50,0,300,False
+.bustshot1 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405
+@ShowCutin 1,cut_y_sprite,-62,-5,0.85,Scroll,-112,-5,300,True
+execute
+bustshot1 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>65,1234+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244
+voice0 ０２・茉子/mak203_019
+␂【Mako】：(P-Please wait! I must compose myself. Remain calm, me. Keep it together!)␂【茉子】：「（まっ、待って下さいっ！　落ち着きましょう、一旦落ち着いて、冷静になりましょう！）」␂【茉子】：「（请、请等一下！我们都镇定一下吧，先稳住情绪，好好冷静一下吧！）」␂【茉子】：「（請、請等一下！我們都鎮定一下吧，先穩住情緒，好好冷靜一下吧！）」
+␂【Masaomi】：Argh, knock it off already. Sit still, and it'll all be over soon.␂【将臣】：「あー。うるさいうるさい、暴れるな。すぐにすむからジッとしてろ」␂【将臣】：「唉，烦死了烦死了，你别乱动。马上就洗好了，给我老实待着」␂【將臣】：「唉，煩死了煩死了，你別亂動。馬上就洗好了，給我老實待著」
+␂Arichi-san pins me down to keep me from escaping and starts taking off his clothes.␂逃げ出そうとするワタシを器用に押さえながら、服を脱いでいく有地さん。␂有地一边脱着衣服，一边牢牢地按住了想要逃出去的我。␂有地一邊脫著衣服，一邊牢牢地按住了想要逃出去的我。
+␂Oh god... I-I'm about to see a boy... n-naked!␂あっ、ひゃ……お、男の人の裸……裸が……。␂啊，呀……男、男人的裸体……裸体啊……␂啊，呀……男、男人的裸體……裸體啊……
+␂【Masaomi】：And now to take off my underwear.␂【将臣】：「最後にパンツを脱いで」␂【将臣】：「然后是内裤……」␂【將臣】：「然後是內褲……」
+bustshot1 茉子A/裸>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:126.82799 Y:2347 X:-32 ORDER:405 TIME:300
+voice0 ０２・茉子/mak203_020
+␂【Mako】：(Unyaaaaah!?!?)␂【茉子】：「（わにゃーーーーーーーーッッ！？！？）」␂【茉子】：「（哇呀！？！？）」␂【茉子】：「（哇呀！？！？）」
+@HideCutin 12,Scroll,-50,0,300
+@HideCutin 1,Scroll,-112,-5,300
+execute
+@DeleteCutin 12
+@DeleteCutin 1
+streamse0 ■風呂 TIME:1000
+scene 朝武_風呂場A TIME:2000
+bgm0 bgm25
+@DisableWindow
+@ShowAnimation 12,sd202,1,0,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_021
+␂【Mako】：(Wh-Why has it come to this...?)␂【茉子】：「（な、なんで……こんなことに……）」␂【茉子】：「（为、为什么……会变成这样……）」␂【茉子】：「（為、為什麼……會變成這樣……）」
+␂【Masaomi】：Huh, you're all calm all of a sudden.␂【将臣】：「お？　なんか急に大人しくなったな」␂【将臣】：「咦？怎么突然就安静下来了」␂【將臣】：「咦？怎麼突然就安靜下來了」
+␂【Masaomi】：Don't worry, it's alright. I'm not gonna eat you or anything.␂【将臣】：「大丈夫大丈夫。別に取って食いやしないから」␂【将臣】：「没事的没事的。我又不会吃了你」␂【將臣】：「沒事的沒事的。我又不會吃了你」
+␂Arichi-san smiles brightly down at me, or rather, the puppy, in a reassuring way.␂有地さんはワタシ……というか、子犬を安心させようと、にこやかな笑顔を浮かべる。␂有地为了让我……为了让小狗安下心来，正对着我微笑。␂有地為了讓我……為了讓小狗安下心來，正對著我微笑。
+␂He's completely naked, with every bit of him dangling freely.␂――裸のまま。ぶらぶらさせたままで。␂而且一丝不挂。胯下还挂着那玩意儿。␂而且一絲不掛。胯下還晃著那東西。
+bustshot0 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸>0,0+茉子A/表情/恥ずかしい2>33,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情/悲しい>26,1224+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_022
+␂【Mako】：(Waah... I feel like I am doing something wrong peeking at him like this.)␂【茉子】：「（ああ……まるで覗いてるような、いけないことをしている気分です）」␂【茉子】：「（啊啊……感觉自己就像在偷窥，就像在做什么不该做的事一样）」␂【茉子】：「（啊啊……感覺自己就像在偷窺，就像在做什麼不該做的事一樣）」
+␂【Masaomi】：Dogs like it when you pet their head or scratch behind their eyes, don't they?␂【将臣】：「確か、眉間とか耳の後ろの辺りを撫でると喜ぶんだよな」␂【将臣】：「我记得只要抚摸眉间和耳朵后面，狗就会很开心来着」␂【將臣】：「我記得只要撫摸眉間和耳朵後面，狗就會很開心來著」
+␂【Masaomi】：There's a good boy.␂【将臣】：「よーしよしよし」␂【将臣】：「乖，乖」␂【將臣】：「乖，乖」
+@SetAnimationDiff 12,6,0
+bustshot0 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情/恥ずかしい2>33,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>9,1228+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165 茉子B/ベース>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>65,1231.5+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165
+voice0 ０２・茉子/mak203_023
+␂【Mako】：(Ah, wait... Nn, ahh... This feels nice... I can't resist it at all.)␂【茉子】：「（あっ、やぁ……んっ、んん……これ、気持ちいい……ああ、身体が逆らえない……）」␂【茉子】：「（啊、呀……嗯、嗯嗯……这个、太舒服了……啊啊，身体没法抵抗……）」␂【茉子】：「（啊、呀……嗯、嗯嗯……這個、太舒服了……啊啊，身體沒辦法抵抗……）」
+␂【Masaomi】：Or maybe not. You're actually a girl, huh?␂【将臣】：「あ、ついてない。お前メスだったのかー」␂【将臣】：「啊，没带把。原来你是母的啊——」␂【將臣】：「啊，沒有雞雞。原來妳是母的啊——」
+@SetAnimationDiff 12,5,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_024
+␂【Mako】：(Wha!? And just where are you looking!?)␂【茉子】：「（な！？　どこを見てるんですかぁぁ！？）」␂【茉子】：「（什么！？你在看哪里啊啊啊！？）」␂【茉子】：「（什麼！？你在看哪裡啊啊啊！？）」
+␂【Masaomi】：No wonder you're so cute. You're certainly a beauty.␂【将臣】：「道理で可愛いと思った。美人さんだな、お前は」␂【将臣】：「怪不得看着这么可爱，你还是个小美女啊」␂【將臣】：「怪不得這麼可愛，妳還是個小美女啊」
+@SetAnimationDiff 12,1,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/恥ずかしい2>33,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>26,1227.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_025
+␂【Mako】：(H-He called me cute again... Wait, no. He didn't mean me―he meant the dog.)␂【茉子】：「（ま、また可愛いって……ううん、違う。ワタシじゃなくて犬のことですよね）」␂【茉子】：「（又、又说我可爱……不、不对。说的是小狗可爱，不是我可爱）」␂【茉子】：「（又、又說我可愛……不、不對。說的是小狗可愛，不是我可愛）」
+␂【Masaomi】：There, there. What a good girl.␂【将臣】：「よーしよしよし。いい子だいい子」␂【将臣】：「乖，乖。真是条乖狗狗」␂【將臣】：「乖，乖。真是條乖狗狗」
+@SetAnimationDiff 12,6,0
+bustshot0 茉子A/裸>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>26,1227.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸>0,0+茉子A/表情/恥ずかしい2>33,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_026
+␂【Mako】：(Not again... Ah, his fingers feel so good... Ahh... It's like I'm really a dog.)␂【茉子】：「（また……あっ、指……気持ちいい……あっ、あぁぁ……ワタシ、本当に犬になってるみたい）」␂【茉子】：「（又摸……啊，手指……好舒服……啊、啊啊啊……我好像真的变成狗了）」␂【茉子】：「（又摸……啊，手指……好舒服……啊、啊啊啊……我好像真的變成狗了）」
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_027
+␂【Puppy(Mako)】：Woof... Woof... Aroo...␂【子犬（茉子）】：「わふぅ……わふぅ……はっ、んんっ」␂【小狗（茉子）】：「汪呜……汪呜……哈、呜呜」␂【小狗（茉子）】：「汪嗚……汪嗚……哈、嗚嗚」
+␂【Masaomi】：So you like getting pet here, huh?␂【将臣】：「本当に、ここら辺を撫でると気持ちいいんだな」␂【将臣】：「果然摸这里会觉得很舒服啊」␂【將臣】：「果然摸這裡會覺得很舒服啊」
+␂【Masaomi】：Where else? Oh, that's right, the tail. I've heard the base of the tail is a good spot, too.␂【将臣】：「あとは……どこだっけ？　ああ、そうそう、お尻だ。尻尾の付け根辺りがいいって聞いたことがある」␂【将臣】：「然后还有……哪里来着？啊对了对了，是屁股啊。之前听说过，摸屁股上的尾巴根的话，狗会很舒服来着」␂【將臣】：「然後還有……哪裡來著？啊對了對了，是屁股啊。之前聽說過，摸屁股上的尾巴根部的話，狗會很舒服來著」
+@SetAnimationDiff 12,5,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_028
+␂【Mako】：(Y-You are NOT touching my butt!)␂【茉子】：「（さっ、さすがにお尻はいけませんよ！？）」␂【茉子】：「（再、再怎么说也不能摸屁股啊！？）」␂【茉子】：「（再、再怎麼說也不能摸屁股啊！？）」
+␂【Masaomi】：Whoa! Angry again? Boy, you're a moody little thing.␂【将臣】：「おお！？　また怒られた……結構気難しいな、お前」␂【将臣】：「哇啊！？又生气了……你还挺难伺候啊」␂【將臣】：「哇啊！？又生氣了……妳還挺難伺候啊」
+␂【Masaomi】：Oh well. Let's get you cleaned up.␂【将臣】：「まあいいや。とにかく洗ってしまおう」␂【将臣】：「算了。总之给你洗干净吧」␂【將臣】：「算了。總之幫妳洗乾淨吧」
+␂【Masaomi】：Stay still, and this'll be over in a jiffy.␂【将臣】：「すぐに終わるからジッとしてろよ～」␂【将臣】：「马上就洗完了，给我老老实实待着啊」␂【將臣】：「馬上就洗完了，給我老老實實待著啊」
+@SetAnimationDiff 12,6,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/恥ずかしい>28.5,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/寂しい>26.5,1228.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>26,1227.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_029
+␂【Mako】：(Ah, now he's touching me all over... Ah, yah! Ahh, nn... The way he's touching me feels kinda dirty.)␂【茉子】：「（あっ、今度は身体全体に……あっ、やっ、んんっ……その指使い、ちょっぴり、やらしい）」␂【茉子】：「（啊，这次开始摸全身了……啊、呀、嗯嗯……这种指法，有点下流）」␂【茉子】：「（啊，這次開始摸全身了……啊、呀、嗯嗯……這種指法，有點下流）」
+␂【Masaomi】：That's a good girl. We're almost there. Hang in there just a little bit longer.␂【将臣】：「いい子だなぁ。よしよし、そのままもうちょっとだけ我慢してくれよ」␂【将臣】：「真是个乖狗狗啊。好乖好乖，就这样再忍一会儿就行了」␂【將臣】：「真是個乖狗狗啊。好乖好乖，就這樣再忍一會就行了」
+␂【Masaomi】：Still, though, I wonder what happened to Hitachi-san. I hope she just overslept or something.␂【将臣】：「にしても……常陸さんはどうしたんだろ？　単なる寝坊なら、それでいいんだけど」␂【将臣】：「话说回来……常陆到底怎么了？如果只是睡过头了的话也就算了」␂【將臣】：「話說回來……常陸到底怎麼了？如果只是睡過頭了的話也就算了」
+@SetAnimationDiff 12,4,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>26,1227.5+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/寂しい>26.5,1228.5+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_030
+␂【Mako】：(But I'm right here...)␂【茉子】：「（……はぁ……ワタシなら、本当にここにいるんですが……）」␂【茉子】：「（……唉……我就在这里啊……）」␂【茉子】：「（……唉……我就在這裡啊……）」
+␂【Masaomi】：Hitachi-san... Have you decided on what you want, yet?␂【将臣】：「そういえば、目標はもう決まったのかな……？」␂【将臣】：「话说，她已经决定好目标了吗……？」␂【將臣】：「話說，她已經決定好目標了嗎……？」
+␂【Masaomi】：The other day, you said you wanted to fall in love, but will that really happen?␂【将臣】：「あの時は、恋をしたいって言ってたけど……本当に恋をするのかな？」␂【将臣】：「当时她说想要恋爱……可是她真的会去谈恋爱吗？」␂【將臣】：「當時她說想要戀愛……可是她真的會去談戀愛嗎？」
+␂【Masaomi】：I'm sure if you put your mind to it, you could get a boyfriend in no time. Especially given how cute you are.␂【将臣】：「常陸さんが本気になれば、恋人を作るなんてすぐだろうなぁ。アレだけ可愛いんだから……」␂【将臣】：「常陆如果是认真的话，肯定很快就能找到对象了。毕竟她那么可爱……」␂【將臣】：「常陸如果是認真的話，肯定很快就能找到對象了。畢竟她那麼可愛……」
+␂【Masaomi】：Who might the lucky guy end up being, though?␂【将臣】：「相手は……誰になるんだろ……？」␂【将臣】：「她会……找谁当对象呢……？」␂【將臣】：「她會……找誰當對象呢……？」
+@SetAnimationDiff 12,1,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/呆れ>30,1221+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_031
+␂【Mako】：(A-Arichi-san... Has he actually figured out that I've turned into a dog?)␂【茉子】：「（あ、有地さん……実はワタシが犬になっていることに気付いているんじゃありませんか？）」␂【茉子】：「（啊，有地……你是不是已经知道我变成狗了？）」␂【茉子】：「（啊，有地……你是不是已經知道我變成狗了？）」
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>31,1231+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>26,1227.5+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_032
+␂【Mako】：(Perhaps he thinks I'm going to try to kill him again for complimenting me?)␂【茉子】：「（だからまた、褒め殺しにしようとしているんじゃ……？）」␂【茉子】：「（所以又想捧杀我……？）」␂【茉子】：「（所以又想故意把我捧上天……？）」
+bustshot0 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>59.5,1238.5+茉子B/髪かぶせ>54,1244 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子B/ベース>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>60,1238.5+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb上目使いe上目使いm>59.5,1239.5+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>59.5,1239+茉子B/髪かぶせ>54,1244
+voice0 ０２・茉子/mak203_033
+␂【Mako】：(But... if he hasn't figured it out, then is this how he truly feels?)␂【茉子】：「（でも……もし気付いていないなら、これって有地さんが本当に思ってることに……？）」␂【茉子】：「（可是……如果他不知道的话，也就说明这是有地的真实想法……？）」␂【茉子】：「（可是……如果他不知道的話，也就說明這是有地的真實想法……？）」
+␂【Masaomi】：I'm worried. Extremely worried. Argh, so worried!!␂【将臣】：「気になる。非常に気になる。ああ、気になるぅぅぅ～～～」␂【将臣】：「想知道。好想知道。啊啊，我好想知道啊～～～」␂【將臣】：「想知道。好想知道。啊啊，我好想知道啊～～～」
+␂Arichi-san rubs his hands all over me in an effort to relieve his anxieties.␂そんな不安をかき消そうとするように、有地さんがワシャワシャと身体をまさぐってくる。␂不知是不是为了打消这种不安，有地卖力地抓挠着我的全身。␂不知是不是為了打消這種不安，有地賣力地抓撓著我的全身。
+@SetAnimationDiff 12,6,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_034
+␂【Mako】：(Eep! Nn, ahh, aahh! H-His fingers are going everywhere! Aaaahn!)␂【茉子】：「（ひゃっ、んっ！　ぁっ、ぅっ……ぁぁぁ、そっ、そんなところまで指で、ああぁぁ……ッ）」␂【茉子】：「（呀、嗯！啊、呜……啊啊啊，连那种地方都用手指碰，啊啊啊啊……）」␂【茉子】：「（呀、嗯！啊、嗚……啊啊啊，連那種地方都用手指碰，啊啊啊啊……）」
+␂【Masaomi】：Okay, that takes care of most of the body. Now to get underneath you.␂【将臣】：「っと、身体の泥は大体落とせたな。後は股の辺りを――」␂【将臣】：「好嘞，身上的泥基本上洗掉了。然后只要把屁股周围——」␂【將臣】：「好，身上的泥基本上洗掉了。然後只要把屁股周圍——」
+@SetAnimationDiff 12,5,0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るｅ焦るm>25,1224+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165 茉子B/ベース>0,0+茉子B/表情/しまった!2>61,1232+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165
+voice0 ０２・茉子/mak203_035
+␂【Mako】：(Huh!? You can't go there! I may be a dog now, but you are NOT touching me there!)␂【茉子】：「（はっ！？　やだ、そこはっ！　い、いくら犬の身体であってもソコはいけませんっ！）」␂【茉子】：「（啊！？不要，那里是！就、就算现在是小狗的身体，也不能碰那里！）」␂【茉子】：「（啊！？不要，那裡是！就、就算現在是小狗的身體，也不能碰那裡！）」
+␂【Masaomi】：Whoa! Why're you struggling again!? Stop that! Come on, just calm down.␂【将臣】：「ああ！？　また暴れ出した！？　ダメだって！　こら、大人しくしろってば」␂【将臣】：「啊啊！？又开始挣扎了！？别动啊！喂，给我老实点」␂【將臣】：「啊啊！？又開始掙扎了！？別動啊！喂，給我老實點」
+␂Arichi-san grabs me to keep me from escaping.␂逃がすまいとワタシの身体を掴みあげる有地さん。␂为了不让我逃走，有地抓住我的身子，把我拎了起来。␂為了不讓我逃走，有地抓住我的身子，把我拎了起來。
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子B/ベース>0,0+茉子B/表情/しまった!2>61,1232+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165
+voice0 ０２・茉子/mak203_036
+␂【Mako】：(Aaah! You're going to see every part of me, holding me like that!!)␂【茉子】：「（ああ！？　ですからその体勢は色々と丸見えになりますから――！？）」␂【茉子】：「（呀啊！？这种姿势的话我全身都会被看光啦——！？）」␂【茉子】：「（呀啊！？這種姿勢的話我全身都會被看光啦——！？）」
+␂【Masaomi】：What the hell has gotten into you? Did I wash you wrong or something?␂【将臣】：「どうしたんだよ、急に暴れて。俺の洗い方が悪かったのか……？」␂【将臣】：「怎么突然开始闹了。是我洗的方法不对……？」␂【將臣】：「怎麼突然開始鬧了。是我洗的方法不對嗎……？」
+␂【Masaomi】：Alright, already. I'm sorry, okay? Just settle down, I'm begging you.␂【将臣】：「悪かった。謝るから、落ちついてくれ。頼むよー」␂【将臣】：「是我的错。我向你道歉，求你安分下来吧」␂【將臣】：「是我的錯。我跟你道歉，求妳安分下來吧」
+bgm0 fadeout TIME:3000
+streamse1 光の玉 VOL:64 TIME:5000
+␂【Masaomi】：Hey, wha! What now?␂【将臣】：「って、なっ……なんだ……？」␂【将臣】：「咦，怎……怎么回事……？」␂【將臣】：「咦，怎……怎麼回事……？」
+@SetAnimationDiff 12,0,0
+@SuppressSpeakerThumbnail
+voice0 ０２・茉子/mak203_037
+␂【Puppy(Mako)】：Woof?␂【子犬（茉子）】：「わふ？」␂【小狗（茉子）】：「汪呜？」␂【小狗（茉子）】：「汪嗚？」
+@DisableWindow
+sprite2 erase
+␂Sensing the unease in Arichi-san's voice, I take a look around, and... something's glowing?␂有地さんの声に違和感を覚えたワタシが辺りを見回すと、何かが光っている……？␂从有地的惊叹声中感受到了一丝异常。环顾四周，好像有什么东西在发光……？␂從有地的驚嘆聲中感受到了一絲異常。環顧四周，好像有什麼東西在發光……？
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情/きょとん>27,1230.5+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>25,1230.5+茉子A/髪かぶせ>24.5,1243 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>59.5,1239+茉子B/髪かぶせ>54,1244
+voice0 ０２・茉子/mak203_038
+␂【Mako】：(No, not something. I'M the one who's glowing!)␂【茉子】：「（いえ、違いますね。光ってるのはワタシの身体……！？）」␂【茉子】：「（不，不对。是我的身体在发光……！？）」␂【茉子】：「（不，不對。是我的身體在發光……！？）」
+␂【Masaomi】：Huh!? What the hell!?␂【将臣】：「えっ！？　ちょっ、一体これは――」␂【将臣】：「啊！？等等，这是——」␂【將臣】：「啊！？等等，這是——」
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+voice0 ０２・茉子/mak203_039
+␂【Mako】：(Now what's happening!?)␂【茉子】：「（今度は一体何が！？）」␂【茉子】：「（这次又要发生什么了！？）」␂【茉子】：「（這次又要發生什麼事了！？）」
+streamse1 volume VOL:128 TIME:3000
+␂For some unknown reason, the shining grows brighter and brighter, until...␂わけのわからないまま、その輝きは増していって――␂就在我们还在感到莫名其妙的时候，这道光越来越强烈——␂就在我們還在感到莫名其妙的時候，這道光越來越強烈——
+␂【Masaomi】：Uwaah!?␂【将臣】：「うわぁぁっ！？」␂【将臣】：「哇啊啊！？」␂【將臣】：「哇啊啊！？」
+streamse0 fadeout TIME:3000
+streamse1 fadeout TIME:3000
+se0 ≪エフェクト４
+scene 画面_白 TIME:500 MASK:rule_12
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+␂The light grows to a bright, blinding white.␂目の前が真っ白になるほどの光。␂光芒强烈到把视野闪成了一片雪白。␂光芒強烈到把視野閃成了一片雪白。
+␂I feel myself get knocked to the ground as if the glow has physical mass to it.␂と同時に、まるで輝きが質量を持ったみたいに、俺の身体が押し潰されるように、床に倒された。␂与此同时，光芒好像突然产生了质量，把我的身子压倒在地板上。␂與此同時，光芒好像突然產生了重量，把我的身體壓倒在地板上。
+se0 ☆むぎゅ
+se0 ★ぶつかる３
+.quake LEVEL:30 VECTOR:4 TIME:250
+␂【Masaomi】：Gah!?␂【将臣】：「ごっ！？」␂【将臣】：「咳呵！？」␂【將臣】：「咳呵！？」
+␂【Masaomi】：That hurt...␂【将臣】：「いっ、てぇぇぇ……」␂【将臣】：「疼、疼死了……」␂【將臣】：「痛、痛死了……」
+␂I must've hit my head.␂後頭部を軽く打ってしまったらしい。␂我似乎磕到了后脑勺。␂我似乎撞到了後腦勺。
+␂It's throbbing painfully.␂ちょっとズキズキする。␂脑袋传来阵阵刺痛。␂腦袋傳來陣陣刺痛。
+␂And there's something soft and warm pressing down on top of me.␂そして身体には、むにゅりと何か柔らかい物が押し付けられていた。␂接着我感到自己身上好像压着什么柔软的东西。␂接著我感到自己身上好像壓著什麼柔軟的東西。
+␂It's probably just the dog... Wait, hold on.␂多分、さっきの子犬だろうな……って、あれ？␂估计是刚刚的小狗吧……等等，咦？␂估計是剛剛的小狗吧……等等，咦？
+␂...Huh? There doesn't seem to be that much fur anymore... And it's heavy.␂……あれ？　それにしては体毛が少ないような……そして、重い。␂……咦？就小狗来说，这体毛有点少啊……而且很沉。␂……咦？就小狗來說，這體毛有點少啊……而且很重。
+␂It's definitely not light enough for me to easily pick it up anymore.␂決して軽々と持ち上げられる重さではないぞ？␂这可不是我能轻松举起来的重量啊。␂這可不是我能輕鬆舉起來的重量啊。
+streamse1 ■風呂 VOL:96 TIME:1000
+.scene 画面_黒 TIME:1000
+@DisableWindow
+execute
+bgm0 bgm25
+␂【Masaomi】：And what the hell was up with all that glowing...?␂【将臣】：「というか、さっきの光は一体……なんなんだ？」␂【将臣】：「话说回来，刚刚的光芒……到底是什么？」␂【將臣】：「話說回來，剛剛的光芒……到底是什麼？」
+␂The light has already subsided by the time I open my eyes again.␂目を開けると、すでに光は治まっていた。␂我把眼睛睁开，发现光芒已经消散了。␂我把眼睛睜開，發現光芒已經消散了。
+␂And it's definitely not a dog that's on top of me.␂あと、俺の身体に乗っているのも子犬ではなかった。␂另外，压在我身上的也不是什么小狗。␂另外，壓在我身上的也不是什麼小狗。
+␂Most of the fur that covered its body just a moment ago isn't there anymore. It's somehow soft and pleasantly warm.␂さっきまでのふさふさだった体毛がない。なんか柔らかくて、心地いい温もりがある。␂刚刚蓬松的体毛不见了。感觉软软的，温温热热的很舒服。␂剛剛蓬鬆的體毛不見了。感覺軟軟的，溫溫熱熱的很舒服。
+␂What is this thing? I've never seen it before.␂そして……なんだろう、この見たことない物体は。␂还有……眼前这东西是什么，我怎么没见过这种东西。␂還有……眼前這東西是什麼，我怎麼沒見過這種東西。
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂There's a slit running through it... I can see some kind of a slit right at my eye level.␂割れている……。何かの割れ目が俺の目の前にある。␂还是裂开的……竖在我眼前的是一条裂缝。␂還是裂開的……豎在我眼前的是一條裂縫。
+␂What the hell is this thing?␂これは一体、何なんだろうか？␂这到底是怎么回事？␂這到底是怎麼回事？
+␂And what the hell is going on? What was that glowing just now? Where did the dog go?␂というか……何が一体どうなった？　さっきの光は？　子犬はどこに行った？␂话说……到底发生了什么事？刚刚的光芒是什么？小狗去哪了？␂話說……到底發生了什麼事？剛剛的光芒是什麼？小狗去哪了？
+.scene 朝武_風呂場A TIME:1000
+@DisableWindow
+execute
+␂I check the door and see it's still securely closed.␂出入り口を確認するが、扉はしっかりと閉められている。␂我看了一眼门口，门关得紧紧的。␂我看了一眼門口，門關得緊緊的。
+␂It doesn't look like it got out. Where did it go, then?␂子犬が出入りした様子はない。なら一体、どこに行ったんだ？␂小狗应该并没有跑出去。那它到底哪里去了？␂小狗應該並沒有跑出去。那牠到底哪裡去了？
+␂Also...␂そして――␂还有——␂還有——
+␂It looks rather... fleshy.␂やけに生々しい感じがするんだけど……。␂有一种鲜活又逼真的感觉……␂有一種鮮活又逼真的感覺……
+␂The lines of it are beautiful with a faintly pink interior.␂綺麗な立て筋に、ほんのりと奥がピンク色。␂这道直缝很漂亮，隐约还能看到里面是粉色的。␂這道直縫很漂亮，隱約還能看到裡面是粉色的。
+␂I feel like I have an idea of what it is, but at the same time, I don't...␂なんとなーく、心当たりがあるような……？　でもよくわからないような……？␂总觉得好像有点印象……？但又有点陌生……？␂總覺得好像有點印象……？但又有點陌生……？
+.scene 画面_黒 TIME:1000
+@DisableWindow
+execute
+␂What is with this mysterious slit?␂この謎のワレメは一体なんなんだろうか？␂这个神秘的裂缝到底是什么东西？␂這個神秘的裂縫到底是什麼東西？
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Reaching out my fingers, I try lightly touching the slit.␂俺は指を伸ばして、そのワレメにそっと触れてみた。␂我伸出手指，轻轻碰了一下那道裂缝。␂我伸出手指，輕輕碰了一下那道裂縫。
+␂But then, suddenly...␂その瞬間――␂就在这一瞬间——␂就在這一瞬間——
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+voice0 ０２・茉子/mak203_040
+␂【Voice】：Hyaah!?␂【声】：「ひゃっ！？」␂【声音】：「呀！？」␂【聲音】：「呀！？」
+␂I hear a yelp.␂と、声が上がる。␂我听到了叫声。␂我聽到了叫聲。
+␂And it came from lower down my body.␂しかも、俺の下半身の方から。␂而且，是从我下半身的方向传过来的。␂而且，是從我下半身的方向傳過來的。
+␂The slit in front of me begins moving strangely in response to the voice.␂その声に合わせて、目の前のワレメもヒクッ……と、謎の動きを見せた。␂随着这叫声，眼前的裂缝也……神奇地抽动了一下。␂隨著這叫聲，眼前的裂縫也……神奇地抽動了一下。
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27.5,1229.5+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るｅ焦るm>25,1224+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_041
+␂【Voice】：What the heck just happened... Wait! I-I can speak!␂【声】：「一体、何がどうなって……あれ？　しゃ、喋れます！」␂【声音】：「到底发生了什么……咦？能、能说话了！」␂【聲音】：「到底發生了什麼事……咦？能、能說話了！」
+␂【Masaomi】：Hitachi-san, is that you...?␂【将臣】：「……その声、もしかして……常陸さん？」␂【将臣】：「……这个声音，莫非是……常陆？」␂【將臣】：「……這個聲音，莫非是……常陸？」
+bustshot0 茉子B/ベース>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>59.5,1239+茉子B/髪かぶせ>54,1244 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>65,1234+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244 茉子B/ベース>0,0+茉子B/表情/しまった!2>61,1232+茉子B/髪かぶせ>54,1244
+voice0 ０２・茉子/mak203_042
+␂【Mako】：Huh? Oh, yes, it's me, but what just―Whaaat!?␂【茉子】：「え？　あ、はい、そうですが、一体何がどうなっ……\nてぇ――ッ」␂【茉子】：「啊？啊、是我，到底发生了什么……哎——！？」␂【茉子】：「啊？啊、是我，到底發生了什麼事……咦——！？」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+bgm0 fadeout TIME:3000
+@OpenArchive ev204a
+sprite0 ev204a/Aa+ev204a/Ab>-351.5,0 X:312 Y:178 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+voice0 ０２・茉子/mak203_043
+␂【Mako】：......␂【茉子】：「………」␂【茉子】：「……」␂【茉子】：「……」
+␂Upon fully grasping the situation, we both freeze in place.␂状況を把握して、お互いに凍りつく。␂认清当前的状况后，我们都僵住了。␂認清當前的狀況後，我們都僵住了。
+␂Hitachi-san is on top of me.␂俺の上に乗っているのは常陸さん。␂趴在我身上的是常陆。␂壓在我身上的是常陸。
+␂And given how much skin and warmth there is... she's completely naked?␂しかもこの肌色率と、全身の温もり……全裸……？␂而且这种大面积的肤色以及全身感受到的温暖……全裸……？␂而且這種大面積的膚色以及全身感受到的溫暖……全裸……？
+␂I'm in close contact with a naked Hitachi-san?␂俺は今、裸の常陸さんと密着をしている……？␂我现在，和全裸的常陆紧贴在一起……？␂我現在，和全裸的常陸緊貼在一起……？
+␂Which means this is her butt... and this slit is―NO FUCKING WAY!␂とするならば、コレは太ももで……この筋って、まっままっままままままさか！？␂如果是这样的话，这就是大腿……那这条缝，是是是是、是是是是！？␂如果是這樣的話，這就是大腿……那這條縫，是是是是、是是是是！？
+␂【Masaomi】：...*gulp*␂【将臣】：「……ゴキュっ……」␂【将臣】：「……咕咚……」␂【將臣】：「……吞口水……」
+␂I know it's wrong for me to stare at it, but I can't take my eyes off that slit.␂見てはいけないものだと思いつつも……俺はその筋から目が離せない。␂虽然我知道我不该看……但我的视线无法离开那条缝。␂雖然我知道我不該看……但我的視線無法離開那條縫。
+␂With all my focus on the thing in front of me, I've forgotten about the parts I can't see.␂あまりに目の前のモノに集中してしまったあまり……俺は視界にない部分のことを忘れていたのだ。␂我的精神太集中于眼前看到的东西了……完全忘了我视线之外的状况。␂我的精神太集中於眼前看到的東西了……完全忘了我視線之外的狀況。
+␂If Hitachi-san's crotch is exposed and almost riding me like this...␂常陸さんが俺に対して股間をさらすように乗っているということは……。␂如果常陆是以屁股朝着我的方式趴在我身上的话……␂如果常陸是以屁股朝著我的方式壓在我身上的話……
+␂That must mean that my own crotch is exposed to her...␂俺の股間は常陸さんに対して晒されているということで――␂那我的下半身也正暴露在常陆的眼前——␂那我的下半身也正暴露在常陸的眼前——
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>25,1230.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+sprite0 change <0 ev204a/Aa+ev204a/Ac>-351.5,0
+execute WAIT:False
+bgm0 bgm22
+voice0 ０２・茉子/mak203_044
+␂【Mako】：Is this dangly thing in front of me a b-boy's thingy... Awah, ababababa...␂【茉子】：「ぶらぶらが目の前に……こっ、これが男性のぶらぶら……あわっ、あばばばば……」␂【茉子】：「有东西在眼前晃来晃去……这、这就是男生晃来晃去的……哇、啊哇哇哇哇……」␂【茉子】：「有東西在眼前晃來晃去……這、這就是男生晃來晃去的……哇、啊哇哇哇哇……」
+␂【Masaomi】：Wahh!?␂【将臣】：「んふぅぅ……っ！？」␂【将臣】：「唔嗯……！？」␂【將臣】：「嗚嗯……！？」
+␂Hitachi-san's breath brushes lightly against my cock, and an inhuman noise erupts from me in response.␂常陸さんの漏らす吐息が俺の息子を軽く撫で、思わず変な声が出てしまった。␂常陆呼出的气息轻轻吹拂着我的小儿子，我一不小心就发出了奇怪的叫声。␂常陸呼出的氣息輕輕吹拂著我的小兒子，我一不小心就發出了奇怪的叫聲。
+␂My dick reacts to the sensation against my will, and...␂そうなると、意思とは関係なく反応してしまうもので――␂这样搞的话，它就会不由自主地作出反应——␂這樣搞的話，它就會不由自主地作出反應——
+voice0 ０２・茉子/mak203_045
+␂【Mako】：Eek!? I-It just twitched... Waah! I-It's rising up and getting stiffer! It's like it's alive or something!␂【茉子】：「ひっ！？　び、ビクンって動いた……はっ！？　む、むくむくって……むくむくって、別の生き物みたいに――」␂【茉子】：「呀！？抖、抖了一下……啊！？在、在膨胀……在膨胀，就像是独立的生物一样——」␂【茉子】：「呀！？抖、抖了一下……啊！？在、在膨脹……在膨脹，就像是獨立的生物一樣——」
+sprite0 ev204a/Ba+ev204a/Be>-351.5,0 X:312 Y:178 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るｅ焦るm>25,1224+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_046
+␂【Mako】：I-Is it an alien!?␂【茉子】：「え、エイリアン！？」␂【茉子】：「外、外星人！？」␂【茉子】：「外、外星人！？」
+␂【Masaomi】：It's not an alien!␂【将臣】：「エイリアンじゃないよ！」␂【将臣】：「才不是外星人！」␂【將臣】：「才不是外星人！」
+voice0 ０２・茉子/mak203_047
+␂【Mako】：But, but, it's twitching and getting stiff!␂【茉子】：「で、ですが、ですがぁっ、ぶらぶらが、むくむくでっ、\nひぃぅっ」␂【茉子】：「可、可是、可是，它晃来晃去的，还会变大，呀」␂【茉子】：「可、可是、可是，它晃來晃去的，還會變大，呀」
+voice0 ０２・茉子/mak203_048
+␂【Mako】：Arichi-san, your mini-me is, well... it's so much more amazing than I imagined.␂【茉子】：「有地さんの将臣君が、将臣さんに……なんだか思っていたよりも凄い……」␂【茉子】：「有地的小将臣，变成了将臣先生……比我想象的还夸张……」␂【茉子】：「有地的小將臣，變成了將臣先生……比我想像的還誇張……」
+␂【Masaomi】：Why are you phrasing it like that!?␂【将臣】：「その表現もどうなの！？」␂【将臣】：「你这是什么比喻！？」␂【將臣】：「妳這是什麼比喻！？」
+␂【Masaomi】：And stop staring at me down there! I won't be able to keep it under control at this rate!␂【将臣】：「というか、そんなに凝視しないで……こうなると、自分じゃ止めることができなくて」␂【将臣】：「话说你别一直盯着看了……现在这样我自己是控制不住的」␂【將臣】：「話說妳別一直盯著看了……現在這樣我自己是控制不住的」
+sprite0 ev204a/Ba+ev204a/Be>-351.5,0 X:312 Y:178 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>25,1230+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243
+sprite0 change <0 ev204a/Ba+ev204a/Bc>-351.5,0
+execute WAIT:False
+voice0 ０２・茉子/mak203_049
+␂【Mako】：I-I'm sorry, I couldn't help it―Wait! Why am I even doing like this!?␂【茉子】：「もっ、申し訳ありません、つい――ってぇ、ワタシなんという格好……っ！？」␂【茉子】：「非、非常抱歉，一不小心就——等一下，我这是什么姿势……！？」␂【茉子】：「非、非常抱歉，一不小心就——等一下，我這是什麼姿勢……！？」
+bustshot0 茉子B/ベース>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>65,1233.5+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子B/ベース>0,0+茉子B/表情/しまった!2>61,1232+茉子B/髪かぶせ>54,1244+茉子B/頬>85,1165
+voice0 ０２・茉子/mak203_050
+␂【Mako】：Y-Y-Y-Y-You need to stop looking down there at me too!␂【茉子】：「ああああ有地さんの方こそ、そんなところを凝視しないで下さいよぉ！」␂【茉子】：「啊啊啊啊不要光说我，你也别一直盯着那种地方看啊！」␂【茉子】：「啊啊啊啊不要光說我，你也別一直盯著那種地方看啊！」
+␂【Masaomi】：Sorry! But I can't move until YOU get off of me!␂【将臣】：「ごめん！　けど常陸さんがどいてくれないと、俺も動けなくて！」␂【将臣】：「对不起！可是如果你不起来的话，我也动不了啊！」␂【將臣】：「對不起！可是如果妳不起來的話，我也動不了啊！」
+sprite0 ev204a/Ba+ev204a/Bb>-351.5,0 X:312 Y:178 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情/目をギュッと閉じる>25,1229.5+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+bustshot0 change 茉子A/裸腕差分>0,0+茉子A/表情/焦る>27,1223+茉子A/髪かぶせ>24.5,1243
+voice0 ０２・茉子/mak203_051
+␂【Mako】：I'm so sorry about that! I-I'll just―␂【茉子】：「大変申し訳ありませんっ、す、すぐに――」␂【茉子】：「非常抱歉，我、我马上——」␂【茉子】：「非常抱歉，我、我馬上——」
+bgm0 fadeout TIME:3000
+streamse0 →→走る／家／靴下【速い】 TIME:3000
+␂Hitachi-san starts scrambling to get off me when we hear the sound of rapidly approaching footsteps.␂常陸さんが慌てて俺の上からどこうとしたとき、ダダダダと誰かの走る足音が響いた。␂常陆慌慌张张地想从我身上起来的时候，走廊里传来了咚咚咚咚的脚步声，有人跑过来了。␂常陸慌慌張張地想從我身上起來的時候，走廊裡傳來了咚咚咚咚的腳步聲，有人跑過來了。
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:5000 X:-746 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情/焦る2>50,1260+芳乃A/髪かぶせ>51.5,1279 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>-5.5,1262.5+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_016
+␂【Yoshino】：A-Arichi-san, bad news! Mako's mother said she hasn't been back since―␂【芳乃】：「あ、有地さん、大変です！　茉子が、茉子が昨日から家に戻っていないって――」␂【芳乃】：「有、有地，大事不好了！茉子、茉子她昨天晚上连家都没回——」␂【芳乃】：「有、有地，大事不好了！茉子、茉子她昨天晚上連家都沒回——」
+sprite0 ev204a/Ba+ev204a/Bf>-351.5,0 X:312 Y:178 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 茉子A/裸腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>25,1230.5+茉子A/頬>33,1151+茉子A/髪かぶせ>24.5,1243 Z:0 Y:5000 X:-32 TIME:300
+voice0 ０２・茉子/mak203_052
+␂【Mako, Masaomi】：―Ah...␂【茉子・将臣】：『――あっ』␂【茉子・将臣】：『——啊』␂【茉子・將臣】：『——啊』
+streamse0 fadeout TIME:100
+se0 ▽ドア開ける／風呂（内側／勢いよく）
+.sprite1 朝武_風呂場A X:0 Y:0 Z:0 TP:0 ORDER:401 IZ:0 IY:400 IX:0
+@ShowCutin 11,cut_x_lef,0,0,1,Scroll,0,-50,300,False
+.bustshot2 芳乃A/私服>0,0+芳乃A/表情（追加）/考える2b恥ずかしいe真面目な顔m>47.5,1267+芳乃A/髪かぶせ>51.5,1279 Z:126.82799 Y:2355 X:-26 ORDER:405
+@ShowCutin 2,cut_x_lef,-676,-79,0.85,Scroll,-676,-129,300,True
+execute
+voice0 ０１・芳乃/yos203_017
+␂【Yoshino】：...Huh?␂【芳乃】：「………………は？」␂【芳乃】：「………………啊？」␂【芳乃】：「………………啊？」
+.sprite3 朝武_風呂場A X:0 Y:0 Z:0 TP:0 ORDER:401 IZ:0 IY:-400 IX:0
+@ShowCutin 13,cut_x_rig,0,0,1,Scroll,0,50,300,False
+.bustshot3 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:126.82799 Y:2155 X:2 ORDER:405
+@ShowCutin 3,cut_x_rig,632,-209,0.85,Scroll,632,-159,300,True
+execute
+bustshot3 change ムラサメA/刀服>0,0+ムラサメA/表情/にやにや2>-26.5,1104+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_034
+␂【Murasame】：Well, now. This is quite the thing to be doing in broad daylight.␂【ムラサメ】：「ほう、これはまた……真昼間からやるもんじゃのう」␂【丛雨】：「哎哟，这可真是……大白天的就这么有干劲」␂【叢雨】：「哎喲，這可真是……大白天的就這麼有幹勁」
+␂Tomotake-san opens the door and stands frozen stiff before us.␂扉を開けて、目の前の光景に固まる朝武さん。␂朝武打开门，面对眼前的景象呆住了。␂朝武打開門，面對眼前的景象呆住了。
+␂And who could blame her?␂そりゃそうだろう……。␂那肯定会呆住啊……␂那當然會呆住啊……
+␂Hitachi-san is lying on top of me with our crotches in each other's faces.␂なんせ全裸の男女がお互いの性器を見せ合うような体勢を取っているんだから。␂毕竟这姿势就像是全裸的男女在互相盯着对方的性器官看呢。␂畢竟這姿勢就像是全裸的男女在互相盯著對方的性器官看呢。
+bustshot2 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>-5.5,1262.5+芳乃B/前髪>-6,1282 Z:126.82799 Y:2355 X:-26 ORDER:405 TIME:300
+bustshot2 change 芳乃B/私服>0,0+芳乃B/表情/ぐぬぬ2>-3.5,1265.5+芳乃B/前髪>-6,1282 芳乃B/私服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>-4,1258.5+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_018
+␂【Yoshino】：Wha-Wha-Wha...␂【芳乃】：「な、な、な……」␂【芳乃】：「你、你、你……」␂【芳乃】：「你、你、你……」
+streamse1 fadeout TIME:3000
+.sprite0 erase ORDER:100 TIME:1000 TP:0
+@CloseArchive ev204a
+@DeleteCutin 11
+@DeleteCutin 2
+@DeleteCutin 13
+@DeleteCutin 3
+.scene 空_青空 TIME:1000
+@DisableWindow
+execute
+bgm0 bgm24
+bustshot1 芳乃A/私服>0,0+芳乃A/表情/恥ずかしい（強い）>46,1250.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:5000 X:-746 TIME:300
+voice0 ０１・芳乃/yos203_019
+␂【Yoshino】：WHAT THE HELL ARE YOU DOOIIINNNG!?␂【芳乃】：「何をしてるんですかぁぁぁぁぁぁぁぁぁぁぁぁーーーーーーー……っ！」␂【芳乃】：「你们在干什么啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊———————！」␂【芳乃】：「你們在幹什麼啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊———————！」
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:2000
+wait 1000 CLICK:True
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+bgm0 bgm23
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>47.5,1266.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-26 IZ:229.12201 IY:2348 IX:-326 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>45.5,1267.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_020
+␂【Yoshino】：Your clothes were where you said they'd be, Mako.␂【芳乃】：「確かに、茉子が言っていた場所に服が置いてあったわ」␂【芳乃】：「确实在茉子说的地方找到了衣服」␂【芳乃】：「確實在茉子說的地方找到了衣服」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/忍者服マフラー下げ>0,0+茉子A/表情/悲しい>25.5,1239.5+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:500
+execute
+bustshot0 change _90,sin,2000 茉子A/忍者服マフラー下げ>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5
+voice0 ０２・茉子/mak203_053
+␂【Mako】：My apologies for inconveniencing you.␂【茉子】：「すみません。お手数をおかけして」␂【茉子】：「抱歉。麻烦您了」␂【茉子】：「抱歉。麻煩您了」
+␂Having changed into her ninja outfit, Hitachi-san bows her head sadly.␂ひとまず忍び装束に着替えた常陸さんが、申し訳なさそうに頭を下げる。␂常陆换回了忍者服，非常愧疚地低下了头。␂常陸換回了忍者服，非常愧疚地低下了頭。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂【Masaomi】：I'm sorry too.␂【将臣】：「申し訳ありません」␂【将臣】：「非常抱歉」␂【將臣】：「非常抱歉」
+␂I bow as well for some reason.␂つられて、何故か俺まで頭を下げてしまった。␂不知为何，我也跟着她低下了头。␂不知為何，我也跟著她低下了頭。
+␂I don't really think I need to apologize to Tomotake-san, but with things being as awkward as they are, I might as well.␂俺が朝武さんに謝らなければいけない理由はないと思うのだが……気まずいから、つい。␂我倒不觉得我需要向朝武道歉……不过感觉太尴尬了，所以还是说了声对不起……␂我倒不覺得我需要向朝武道歉……不過感覺太尷尬了，所以還是說了聲對不起……
+␂Man, that was something...␂さすがにアレはなぁ……。␂刚刚那副样子实在太那啥了……␂剛剛那副樣子實在太那個了……
+␂Even an innocent child with no sexual knowledge would think they'd seen something they shouldn't have.␂性の知識がおぼつかない子供であっても『見てはいけないものを見てしまったのではないか？』と思ってしまうだろう。␂就算是没什么性知识的小孩，恐怕也会觉得“我是不是看到了什么不该看的东西？”␂就算是沒什麼性知識的小孩，恐怕也會覺得“我是不是看到了什麼不該看的東西？”
+␂It was that kind of position.␂それぐらいの体勢だったから。␂刚刚我们俩的姿势就是如此下流。␂剛剛我們倆的姿勢就是如此下流。
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_035
+␂【Murasame】：Now then, what on Earth happened?␂【ムラサメ】：「それで、一体何がどうなっておるのだ？」␂【丛雨】：「所以，到底发生了什么事？」␂【叢雨】：「所以，到底發生了什麼事？」
+␂【Masaomi】：I don't know how to answer that...␂【将臣】：「何が起きたのかは俺にもさっぱり……」␂【将臣】：「我是真的不知道到底发生了什么事……」␂【將臣】：「我是真的不知道到底發生了什麼事……」
+␂【Masaomi】：I was washing the dog, and then Hitachi-san appeared out of nowhere, totally naked, and collided with me.␂【将臣】：「例の子犬を洗っていたら、裸の常陸さんが突然、どこからともなく現れて、俺とぶつかって」␂【将臣】：「我在给那只小狗洗澡的时候，全裸的常陆突然不知道从哪里冒了出来，然后跟我撞在一块」␂【將臣】：「我在幫那隻小狗洗澡的時候，全裸的常陸突然不知道從哪裡冒了出來，然後跟我撞在一塊」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/拗ねるbジトメe考える2m>48,1265.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-26 TIME:500
+execute
+voice0 ０１・芳乃/yos203_021
+␂【Yoshino】：Is that so...?␂【芳乃】：「……はーん……？」␂【芳乃】：「……啊～～……？」␂【芳乃】：「……蛤～～……？」
+␂【Masaomi】：It's the truth! That would be one hell of a shitty lie if I were lying!␂【将臣】：「いや本当だってば！　これが嘘なら、誤魔化し方が下手過ぎるって！」␂【将臣】：「我说的是真的啊！我要撒谎的话也不会用这么荒谬的理由来蒙人啊！」␂【將臣】：「我說的是真的啊！我要撒謊的話也不會用這麼荒謬的理由來騙人啊！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:0 Y:2376 X:-32 TIME:500
+execute
+␂【Masaomi】：What really happened, Hitachi-san!?␂【将臣】：「本当にどうなってるの、常陸さん！？」␂【将臣】：「常陆，到底是怎么回事！？」␂【將臣】：「常陸，到底是怎麼回事！？」
+␂【Masaomi】：Don't tell me this is another ninja trick!␂【将臣】：「まさか……これも“忍者だから”なんて言わないよね！？」␂【将臣】：「你该不会……又要用“因为我是忍者”搪塞过去吧！？」␂【將臣】：「妳該不會……又要用“因為我是忍者”搪塞過去吧！？」
+bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>64.5,1247+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:0 Y:2376 X:-32 TIME:300
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>65,1248+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>64.5,1249+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_054
+␂【Mako】：You probably won't believe me when I say this, but that dog was actually me.␂【茉子】：「それが、にわかには信じられないと思うのですが……あの子犬は、実はワタシなんです」␂【茉子】：「这个，可能我说了大家也没法相信……其实那只小狗就是我」␂【茉子】：「這個，可能我說了大家也沒辦法相信……其實那隻小狗就是我」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 朝武_リビングA TIME:1500 MASK:rule_16
+bgm0 bgm39
+.bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:229.12201 Y:2368 X:-752 TIME:500
+.bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>64.5,1249+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>64.5,1247+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_055
+␂【Mako】：...And then, a cursed spirit appeared and attacked me. I lost consciousness right around then.␂【茉子】：「その時祟り神が現れ、ワタシに襲い掛かってきて……そのまま意識を失いました」␂【茉子】：「当时祟神出现了，而且朝我袭来……然后我就失去了意识」␂【茉子】：「當時祟神出現了，而且朝我襲來……然後我就失去了意識」
+bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_036
+␂【Murasame】：There must have been some taint remaining...␂【ムラサメ】：「おそらく、まだ残っていた穢れであろうな……」␂【丛雨】：「恐怕是残留的污秽吧……」␂【叢雨】：「恐怕是殘留的汙穢吧……」
+␂I can't believe the taint Murasame-chan was worried about before did something like this...␂以前にムラサメちゃんが気にしていた穢れが、まさかこんな形で……。␂以前小雨提到的污秽居然以这种形式……␂以前小雨提到的汙穢居然以這種形式……
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/忍者服マフラー下げ>0,0+茉子A/表情/寂しい>26,1244+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:500
+execute
+bustshot0 change 茉子A/忍者服マフラー下げ>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>8.5,1243.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_056
+␂【Mako】：When I woke up, my line of sight was lower to the ground, and any time I tried to speak, it came out as a woof.␂【茉子】：「目を覚ましたら、やけに視点が低くなっていて、喋ろうとすると『わん』としか言えなくなっていて」␂【茉子】：「等我醒过来，才发现视角变得很低，说话的时候也只能发出“汪”的叫声」␂【茉子】：「等我醒過來，才發現視角變得很低，說話的時候也只能發出“汪”的叫聲」
+bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>65,1248+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:0 Y:2376 X:-32 TIME:300
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/戦闘用b真面目2e戦闘用m>63.5,1247+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子A/忍者服マフラー下げ>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5 茉子A/忍者服マフラー下げ>0,0+茉子A/表情/寂しい>26,1244+茉子A/髪かぶせ>24,1258.5
+voice0 ０２・茉子/mak203_057
+␂【Mako】：I had no idea what had happened, but my priority was to check on Yoshino-sama and make sure she was okay, so I hid my clothes and left the shrine.␂【茉子】：「何が何だかわからなかったんですが、とにかく芳乃様の安全を確認しなければ！　と思って服を隠して、なんとか本殿を出ました」␂【茉子】：「虽然当时并不知道究竟发生了什么，但我一心想要先确认芳乃大人的安全，于是就把衣服藏了起来，想办法离开了正殿」␂【茉子】：「雖然當時並不知道究竟發生了什麼事，但我一心想要先確認芳乃大人的安全，於是就把衣服藏了起來，想辦法離開了正殿」
+␂She hid her clothes there?␂そこは服を隠すんだ……？␂这种时候还要藏衣服……？␂這種時候還要藏衣服……？
+␂Thinking about it, though, I guess it's understandable for her to do some odd things like that in such a confusing situation.␂と思ったけど、混乱してるときって、そういう無意味な行動をとることもあるよな。␂我虽然冒出了这个疑问，不过思维混乱的时候，也确实可能会做这种没有意义的行动就是了。␂我雖然冒出了這個疑問，不過思維混亂的時候，也確實可能會做這種沒有意義的行動就是了。
+␂【Masaomi】：But then why were you at school?␂【将臣】：「それでなんで、学院にいたの？」␂【将臣】：「那么你为什么会待在学校？」␂【將臣】：「那麼妳為什麼會待在學校？」
+bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>8.5,1243.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:0 Y:2376 X:-32 TIME:300
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>64.5,1249+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>64.5,1247+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_058
+␂【Mako】：Well... My senses got thrown off due to being turned into a dog, so I ended up getting lost.␂【茉子】：「それが……犬になったせいか感覚が変で、迷ってしまったんです」␂【茉子】：「这个……可能是由于变成狗之后感官紊乱的缘故，我迷了路」␂【茉子】：「這個……可能是由於變成狗之後感官紊亂的緣故，我迷了路」
+bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情/寂しい>26,1244+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:300
+voice0 ０２・茉子/mak203_059
+␂【Mako】：I spent the whole night wandering all over the place...␂【茉子】：「一晩中あちこち走り回りまして……」␂【茉子】：「整个晚上都在到处跑来跑去……」␂【茉子】：「整個晚上都在到處跑來跑去……」
+␂【Masaomi】：That's when you found me and leaped out.␂【将臣】：「俺を見つけて飛びかかってきた、と」␂【将臣】：「然后看到我就扑了过来」␂【將臣】：「然後看到我就撲了過來」
+bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>25.5,1243+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:300
+bustshot0 change _90,400 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情/寂しい>26,1244+茉子A/髪かぶせ>24,1258.5
+voice0 ０２・茉子/mak203_060
+␂【Mako】：Yes, and you know the rest.␂【茉子】：「はい。その後のことは……ご承知の通りです」␂【茉子】：「是的。之后的事……大家也都已经知道了」␂【茉子】：「是的。之後的事……大家也都已經知道了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_037
+␂【Murasame】：And so, you turned back into a human while he was in the midst of cleaning you.␂【ムラサメ】：「身体を洗われておる最中に、人間の姿に戻ったというわけじゃな」␂【丛雨】：「所以是在洗身子的时候变回了人样是吧」␂【叢雨】：「所以是在洗澡的時候變回了人樣是吧」
+␂【Masaomi】：You changed back after having hot water poured on you.␂【将臣】：「お湯をかけたら、元の身体に戻る」␂【将臣】：「浇上热水后就会恢复成原来的身体」␂【將臣】：「淋上熱水後就會恢復成原來的身體」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情/寂しい>26,1244+茉子A/髪かぶせ>24,1258.5 Z:229.12201 Y:2368 X:-32 TIME:500
+execute
+␂【Masaomi】：Did you drown in a spring that had a tragic legend about a dog drowning in it?␂【将臣】：「犬が溺れたという悲劇的な伝説のある泉で、溺れたりしたんですか？」␂【将臣】：「在一个悲剧的传说中，有只狗溺死在某座泉水中。你也在那溺过水不成？」␂【將臣】：「在一個悲劇的傳說中，有隻狗溺死在某座泉水中。難道妳也在那溺水過？」
+bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5 Z:229.12201 Y:2368 X:-32 TIME:300
+voice0 ０２・茉子/mak203_061
+␂【Mako】：Is this really the time to bring up old manga references?␂【茉子】：「そんな古いマンガの設定を持ち出されても……」␂【茉子】：「这都什么年代的漫画了……」␂【茉子】：「這都什麼年代的漫畫了……」
+␂【Masaomi】：Right, sorry. It's not that I don't believe you. It's just hard to wrap my head around.␂【将臣】：「いや、ゴメン。疑うわけではないんだけど……どうしても、まだ信じ切れてなくて」␂【将臣】：「好吧，对不起。我不是在怀疑你……但我一时半会儿实在是没法完全相信」␂【將臣】：「好吧，對不起。我不是在懷疑妳……但我一時之間實在是沒辦法完全相信」
+bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>25.5,1243+茉子A/髪かぶせ>24,1258.5 Z:229.12201 Y:2368 X:-32 TIME:300
+bustshot0 change 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>27,1245+茉子A/髪かぶせ>24,1258.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>64.5,1249.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>64.5,1247+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_062
+␂【Mako】：I guess that's to be expected. I'm still wondering if perhaps I wasn't dreaming or something.␂【茉子】：「仕方ありません。ワタシだって、夢でも見てるんじゃないかと、まだ疑っていますから」␂【茉子】：「这也是没办法的事。我到现在也还在怀疑，我是不是做了什么奇怪的梦」␂【茉子】：「這也是沒辦法的事。我到現在也還在懷疑，我是不是做了什麼奇怪的夢」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>47,1257+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279 芳乃B/私服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>-22,1262.5+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_022
+␂【Yoshino】：Is this even possible? The medium's grudge has abated, hasn't it?␂【芳乃】：「そんなこと、あり得るんでしょうか？　憑代の怨みは、治まったんですよね？」␂【芳乃】：「这种事真的有可能发生吗？宿体的怨恨已经消散了才对吧？」␂【芳乃】：「這種事真的有可能發生嗎？宿體的怨恨已經消散了才對吧？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur203_038
+␂【Murasame】：About that...␂【ムラサメ】：「それなのだが……」␂【丛雨】：「关于这一点……」␂【叢雨】：「關於這一點……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_039
+␂【Murasame】：I'm sorry! There is something I have been keeping from you, Mako, Yoshino.␂【ムラサメ】：「すまん！　芳乃と茉子には隠していることがあったのだ」␂【丛雨】：「抱歉！本座有事瞒着芳乃和茉子」␂【叢雨】：「抱歉！本座有事瞞著芳乃和茉子」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Murasame-chan proceeds to tell the girls about how the grudge still remains sealed inside the medium.␂そうしてムラサメちゃんは、憑代に封じられた怨みが残っていることを２人に説明して聞かせた。␂小雨向两人说明了被封印进宿体的怨恨其实还有残留的事。␂小雨向兩人說明了被封印進宿體的怨恨其實還有殘留的事。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_023
+␂【Yoshino】：So, the curse can come back?␂【芳乃】：「では呪いが、再び……？」␂【芳乃】：「那么，诅咒又会……？」␂【芳乃】：「那麼，詛咒又會……？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_040
+␂【Murasame】：No, it would be better to consider it starting anew rather than coming back.␂【ムラサメ】：「いや、再びと言うよりも……新たに起きたと考えるべきであろう」␂【丛雨】：「不，与其说“又”……应该说是产生了新的诅咒才对」␂【叢雨】：「不，與其說“又”……應該說是產生了新的詛咒才對」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1114.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_041
+␂【Murasame】：Last time we saw ears sprout, but this is the first time someone has been fully changed into a dog.␂【ムラサメ】：「耳が生えることはあっても、身体ごと犬になったのは初めてのことじゃからな」␂【丛雨】：「毕竟以前最多是人长出狗耳，整个人变成狗本座也是第一次见」␂【叢雨】：「畢竟以前最多是人長出狗耳，整個人變成狗本座也是第一次見」
+␂【Masaomi】：But the person who can use the power of the medium is dead, right? How can there be a new curse?␂【将臣】：「でも、憑代の力を使役できる術者は死んでるんだろ？　なのになんで、新しい呪いが？」␂【将臣】：「可是，能操控宿体之力的术士已经死了吧？那为什么会有新的诅咒出现？」␂【將臣】：「可是，能操控宿體之力的術士已經死了吧？那為什麼會有新的詛咒出現？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_042
+␂【Murasame】：That is likely because the curse has rebounded.␂【ムラサメ】：「それは……人を呪わば穴二つというものかもしれぬな」␂【丛雨】：「这个……应该说是因为“害人者亦害己”吧」␂【叢雨】：「這個……應該說是因為“害人者亦害己”吧」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1114.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_043
+␂【Murasame】：The grudge that was sealed in the medium is a grudge with its head cut off. It was controlled with magic.␂【ムラサメ】：「憑代に封印された怨みは、首を斬り落とされた怨みだ。それを呪術で制御しておった」␂【丛雨】：「被封印进宿体的怨恨，是被砍下头后产生的怨恨。古人用咒术抑制着这份怨恨」␂【叢雨】：「被封印進宿體的怨恨，是被砍下頭後產生的怨恨。古人用咒術抑制著這份怨恨」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_044
+␂【Murasame】：However, if there is no one to control it, the grudge will attack those connected by blood―the members of the Hitachi family.␂【ムラサメ】：「しかし、その制御をする者がおらぬとなれば……怨みはその血を引き継ぐ、常陸家の者を襲う」␂【丛雨】：「但是，如果没有人去进行抑制的话……这份怨恨就会去袭击咒术使用者的后代，也就是常陆家的人」␂【叢雨】：「但是，如果沒有人去進行抑制的話……這份怨恨就會去襲擊咒術使用者的後代，也就是常陸家的人」
+␂【Masaomi】：Even though Hitachi-san herself isn't the one who laid the curse?␂【将臣】：「常陸さん自身は、誰かを呪ったりする人じゃないのに？」␂【将臣】：「可常陆根本不会去诅咒别人啊」␂【將臣】：「可是常陸根本不會去詛咒別人啊」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_045
+␂【Murasame】：That is just how curses are.␂【ムラサメ】：「呪いとは……そういうものなのだ」␂【丛雨】：「所谓诅咒……就是这样的东西」␂【叢雨】：「所謂詛咒……就是這樣的東西」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>24.5,1246+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:500
+execute
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>59,1254+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>59.5,1254+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>59,1254.5+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_063
+␂【Mako】：That's it... That's why it was saying things like, "Found you," and, "This is the right blood."␂【茉子】：「そうか……だからあの時『見つけた』『その血に間違いない』と」␂【茉子】：「原来如此……所以我当时听到了“找到你了”、“你是他们的后人”之类的话啊」␂【茉子】：「原來如此……所以我當時聽到了“找到了”、“妳是他們的後人”之類的話啊」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+␂【Masaomi】：Can we get rid of the curse using Murasamemaru?␂【将臣】：「叢雨丸を使えば、呪いを解くことが出来たりするのか？」␂【将臣】：「能用丛雨丸解除这个诅咒吗？」␂【將臣】：「能用叢雨丸解除這個詛咒嗎？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+voice0 ０３・ムラサメ/mur203_046
+␂【Murasame】：Murasamemaru cannot fully cleanse cursed spirits on its own.␂【ムラサメ】：「祟り神を祓うようにはいかん」␂【丛雨】：「不能像祓除祟神那样处理」␂【叢雨】：「不能像祓除祟神那樣處理」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子A/忍者服マフラー下げ腕差分>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>27,1238.5+茉子A/髪かぶせ>24,1258.5 Z:0 Y:2376 X:-32 TIME:500
+execute
+bustshot0 change 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>63.5,1245+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 茉子B/忍者服マフラー下げ>0,0+茉子B/表情/困り笑い>64.5,1245+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5
+voice0 ０２・茉子/mak203_064
+␂【Mako】：If you could simply slash away a curse, we would've done away with Yoshino's curse as soon as you first arrived, Arichi-san.␂【茉子】：「それができれば、芳乃様の呪いも有地さんが現れた時点で解けていますよ」␂【茉子】：「如果这么简单就能解决的话，有地刚被选中时就能解除芳乃大人的诅咒了」␂【茉子】：「如果這麼簡單就能解決的話，有地剛被選中時就能解除芳乃大人的詛咒了」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Gotta say, I'm not liking the outlook on this one so far.␂この状況を、楽観視しているわけではあるまい。␂她并不是对现在的状况抱有乐观的态度。␂她並不是對現在的狀況抱有樂觀的態度。
+␂Hitachi-san is doing her best to act cheerful so as not to worry the rest of us.␂こちらに気を遣わせまいとするように、常陸さんは努めて明るく振る舞っていた。␂为了不让我们太操心，常陆才努力地表现出乐观的样子。␂為了不讓我們太操心，常陸才努力地表現出樂觀的樣子。
+␂And while I totally get that, I can't help but feel pissed off at the situation.␂それがハッキリとわかるからこそ……俺はそれが、悔しくて仕方なかった。␂就是因为我很清楚这一点……才会如此不甘心。␂就是因為我很清楚這一點……才會如此不甘心。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+.bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>59.5,1254+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:229.12201 Y:2368 X:-752 TIME:500
+execute
+bustshot1 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真剣>-22,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_047
+␂【Murasame】：Did you sense any of the beast's thoughts when you made contact with it? Such as anything that may help us unravel the curse.␂【ムラサメ】：「獣と接触した時に、何か思念を感じなかったか？　呪いを解く手がかりになるような、何かを」␂【丛雨】：「你和兽灵接触的时候，有没有感受到它的思绪？能成为解除诅咒的线索的某种思绪」␂【叢雨】：「妳和獸靈接觸的時候，有沒有感受到它的思緒？能成為解除詛咒的線索的某種思緒」
+bustshot0 茉子B/忍者服マフラー下げ>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>65,1248+茉子B/忍者服マフラー下げ用>65,1107.5+茉子B/髪かぶせ>53.5,1259.5 Z:229.12201 Y:2368 X:-752 TIME:300
+voice0 ０２・茉子/mak203_065
+␂【Mako】：I don't recall anything like that...␂【茉子】：「そう言ったことは特に……」␂【茉子】：「我倒是没感受到类似的东西……」␂【茉子】：「我倒是沒感受到類似的東西……」
+bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1114.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_048
+␂【Murasame】：Well then... Hmm. Sorry, I am not certain of what to do here.␂【ムラサメ】：「となると……うーむ。すまん、吾輩ではよくわからぬ」␂【丛雨】：「这样的话……唔——抱歉，本座也想不太明白」␂【叢雨】：「這樣的話……嗚——抱歉，本座也搞不太明白」
+␂【Masaomi】：Maybe we should go see what Komakawa-san might have to say about the curse.␂【将臣】：「呪いに関してなら、駒川さんにも相談しておいた方がいいかも」␂【将臣】：「如果是关于诅咒的事，跟驹川大夫也讨论一下应该比较好吧」␂【將臣】：「如果是關於詛咒的事，跟駒川大夫也討論一下應該比較好吧」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/真剣>50,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/静かな怒り>49,1266.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_024
+␂【Yoshino】：Good idea. I'll contact her immediately!␂【芳乃】：「そうですね、すぐに連絡をしてみましょう！」␂【芳乃】：「你说得对，马上联系她吧！」␂【芳乃】：「你說得對，馬上聯絡她吧！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 街_診療所A TIME:1000 MASK:rule_3
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいb訝しむ2e寂しい_悲しいm>-43,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る2b笑顔1e寂しい_悲しいm>-46,1415+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_001
+␂【Mizuha】：Oh no... I can't believe Hitachi-san is the one who's cursed now.␂【みづは】：「なんてことだ……まさか、今回は常陸さんが呪われるなんて……」␂【美津叶】：「天啊……没想到这次轮到常陆被诅咒了……」␂【美津葉】：「怎麼會這樣……沒想到這次輪到常陸被詛咒了……」
+␂【Masaomi】：What do you think? Do you think there's a way we can break it?␂【将臣】：「どう思いますか？　どうすれば、呪いは解けると思いますか？」␂【将臣】：「您怎么想？您觉得怎么做才能解开诅咒呢？」␂【將臣】：「您怎麼看呢？您覺得怎麼做才能解開詛咒呢？」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_002
+␂【Mizuha】：The only way I can think of would be to grant the medium's wish.␂【みづは】：「それはやっぱり……憑代の願いを叶えるしかないと思う」␂【美津叶】：「这个……我觉得还是必须实现宿体的愿望才行」␂【美津葉】：「這個……我覺得還是必須實現宿體的願望才行」
+bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困るe真面目な顔m>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_003
+␂【Mizuha】：Since the cursed spirits last time were a means of collecting the pieces of the medium, I believe it may have some sort of intention this time as well.␂【みづは】：「祟り神も憑代を集めるためのものだったわけだから。今回も何かしらの意図があるんじゃないかと思うんだが」␂【美津叶】：「祟神也是为了收集宿体碎片才出现的。所以我觉得这次的事也存在着某种意图」␂【美津葉】：「祟神也是為了收集宿體碎片才出現的。所以我覺得這次的事也存在著某種意圖」
+␂【Masaomi】：An intention, huh...?␂【将臣】：「意図……ですか……？」␂【将臣】：「意图……吗……？」␂【將臣】：「意圖……嗎……？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>50,1263.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_025
+␂【Yoshino】：If the Hitachi family is being cursed out of revenge, then it may be after...␂【芳乃】：「常陸家に対する復讐で呪っているのなら、その目的は……」␂【芳乃】：「如果是为了报复常陆家而进行诅咒的话，它的目的就是……」␂【芳乃】：「如果是為了報復常陸家而進行詛咒的話，它的目的就是……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1>0,0+茉子A/表情/寂しい>34,1247+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+␂...Hitachi-san's life?␂常陸さんの命……？␂常陆的性命……？␂常陸的性命……？
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>38.5,1249.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+voice0 ０２・茉子/mak203_066
+␂【Mako】：......␂【茉子】：「………」␂【茉子】：「……」␂【茉子】：「……」
+␂She's probably reached the same conclusion.␂同じ考えに至ったのだろう。␂可能她和我想得一样吧。␂可能她和我想的一樣吧。
+␂A soft gasp can be heard coming from Hitachi-san's mouth.␂常陸さんが静かに息を呑む気配が伝わってきた。␂我感觉到常陆静静地屏住了呼吸。␂我感覺到常陸靜靜地屏住了呼吸。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_004
+␂【Mizuha】：No, I doubt the beast's objective would be to get revenge on the Hitachi family.␂【みづは】：「いや、獣の目的は常陸家への復讐ではないはずだ」␂【美津叶】：「不，兽灵的目的应该不是对常陆家复仇」␂【美津葉】：「不，獸靈的目的應該不是對常陸家復仇」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+@SetSpeakerThumbnail 300,False,茉子A/私服1>0:0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5:1249+茉子A/髪かぶせ>32:1261.5
+voice0 ０２・茉子/mak203_067
+␂【Mako】：Huh!?␂【茉子】：「――えっ！？」␂【茉子】：「——哎！？」␂【茉子】：「——咦！？」
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+voice0 ０３・ムラサメ/mur203_049
+␂【Murasame】：What?␂【ムラサメ】：「なんじゃと？」␂【丛雨】：「你说什么？」␂【叢雨】：「妳說什麼？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+␂【Masaomi】：Excuse me, but what exactly do you mean?␂【将臣】：「すみません、それは一体どういう意味ですか？」␂【将臣】：「抱歉，请问这是什么意思？」␂【將臣】：「抱歉，請問這是什麼意思？」
+␂【Masaomi】：It seems to me that this would conflict with what Murasame-chan told us.␂【将臣】：「ムラサメちゃんの意見とは違っているみたいなんですが」␂【将臣】：「好像您的见解和小雨的有出入」␂【將臣】：「好像您的見解和小雨的有出入」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:500
+execute
+voice0 ０７・みづは/miz203_005
+␂【Mizuha】：What has she said?␂【みづは】：「ムラサメ様はなんて仰ってるの？」␂【美津叶】：「丛雨大人是怎么说的？」␂【美津葉】：「叢雨大人是怎麼說的？」
+␂【Masaomi】：That the curse has come home to roost...␂【将臣】：「人を呪わば穴二つって……」␂【将臣】：「她说害人者亦害己……」␂【將臣】：「她說害人者亦害己……」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change <0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_006
+␂【Mizuha】：I see. She is certainly right about that.␂【みづは】：「なるほど。確かにそれは、ムラサメ様が正しい」␂【美津叶】：「原来如此。确实，丛雨大人说的这些都是对的」␂【美津葉】：「原來如此。確實，叢雨大人說的這些都是對的」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔e説明顔m>-44,1413+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_007
+␂【Mizuha】：Curses naturally have a tendency to rebound. It literally means that the curse will bounce back to the person who laid it.␂【みづは】：「呪いには呪詛返しと言うものが存在する。文字通り呪った本人に呪詛が跳ね返ることなんだけどね」␂【美津叶】：「诅咒存在所谓的“诅咒反噬”。正如字面意思，指的是下诅咒的人会遭到自己下的诅咒的反噬」␂【美津葉】：「詛咒存在所謂的“詛咒反噬”。正如字面意思，指的是下詛咒的人會遭到自己下的詛咒的反噬」
+bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/考える顔>-45.5,1427+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_008
+␂【Mizuha】：Murasame-sama's conclusions are essentially based on that principle, but the curse rebounds to the person who laid it when the curse is broken.␂【みづは】：「ムラサメ様の見解はそれに基づいたものだけど、呪詛返しは呪詛を破った時点で相手に返るものだ」␂【美津叶】：「丛雨大人的见解是基于这个概念提出的，不过“诅咒反噬”在诅咒被破解的那一刻就会反噬到诅咒者身上」␂【美津葉】：「叢雨大人的見解是基於這個概念提出的，不過“詛咒反噬”在詛咒被破解的那一刻就會反噬到詛咒者身上」
+␂【Masaomi】：So basically, you're saying that if the curse was gonna rebound, it would've done it the moment we put the medium back together?␂【将臣】：「それはつまり、憑代を揃えたあの瞬間に呪詛が返っているべきってことですか」␂【将臣】：「也就是说，在集齐宿体碎片的一瞬间，诅咒反噬就应该起作用了，对吗」␂【將臣】：「也就是說，在集齊宿體碎片的一瞬間，詛咒反噬就應該起作用了，對嗎」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_010
+␂【Mizuha】：But that may not be what happened this time since the curse only transferred when Hitachi-san came into contact with the medium.␂【みづは】：「だが今回のソレは、常陸さんが接触しなければ発生しなかったかもしれない」␂【美津叶】：「但是这次的事件，如果常陆不去接触宿体的话应该就不会发生才对」␂【美津葉】：「但是這次的事件，如果常陸不去接觸宿體的話應該就不會發生才對」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_011
+␂【Mizuha】：Curse rebound is just a law, a natural reaction that occurs when a curse's power has nowhere else to go.␂【みづは】：「呪詛返しはただの法則、行き場を失った力がもたらす反動だ」␂【美津叶】：「诅咒反噬的发生只是诅咒的法则之一，是没有了去处的力量产生的反作用力」␂【美津葉】：「詛咒反噬的發生只是詛咒的法則之一，是沒有了方向的力量產生的反作用力」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_012
+␂【Mizuha】：But I get the sense that that's just not how things played out this time.␂【みづは】：「けれど今回の呪いはそうじゃない気がする……」␂【美津叶】：「但我觉得这次的诅咒应该不是这样的……」␂【美津葉】：「但我覺得這次的詛咒應該不是這樣的……」
+bustshot0 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+voice0 ０７・みづは/miz203_013
+␂【Mizuha】：So I don't believe that revenge on the Hitachi family is the goal here.␂【みづは】：「たんなる常陸家への復讐ではないと思うよ」␂【美津叶】：「这应该并不单纯是对常陆家的复仇」␂【美津葉】：「這應該並不單純是對常陸家的復仇」
+␂【Masaomi】：You mean it could have other intentions?␂【将臣】：「他に何かしらの意図がある、と？」␂【将臣】：「您的意思是，它还有其他的意图吗？」␂【將臣】：「您的意思是，它還有其他的意圖嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/きょとん>34.5,1249+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_068
+␂【Mako】：And it might not necessarily be out to kill me?␂【茉子】：「だから、命を奪うものではないと？」␂【茉子】：「所以您是说这并不会致命？」␂【茉子】：「所以您是說這並不會致命？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_050
+␂【Murasame】：Th-That makes sense... Sorry, I may have been a little presumptuous.␂【ムラサメ】：「そ、そうなのか……すまん……吾輩、少々先走ってしまったようだ」␂【丛雨】：「这、这样啊……抱歉……本座好像有些先入为主了」␂【叢雨】：「這、這樣啊……抱歉……本座好像有些先入為主了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/きょとんb焦るｅ焦るm>32.5,1242.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:500
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_069
+␂【Mako】：There's no need to apologize. I would have probably reached the same conclusion had we not consulted with Mizuha-san.␂【茉子】：「い、いえ、そんな。みづはさんに相談していなければ、ワタシだって同じことを考えたと思いますから」␂【茉子】：「不、不用、不用道歉。如果没和美津叶大夫商量的话，我肯定也会和丛雨大人抱有同样的想法的」␂【茉子】：「不、不用、不用道歉。如果沒和美津葉大夫商量的話，我肯定也會和叢雨大人抱有同樣的想法」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情/真剣>50,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>45.5,1267.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_026
+␂【Yoshino】：Anyway, what matters now is the beast's intent.␂【芳乃】：「とにかく重要なのは、獣の目的ですね」␂【芳乃】：「总之，重要的是要搞清楚兽灵的目的吧」␂【芳乃】：「總之，重要的是要搞清楚獸靈的目的吧」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_014
+␂【Mizuha】：I want you to try remembering what happened again when you came into contact with the cursed spirit.␂【みづは】：「祟り神と接触した時のことを、もう一度しっかりと思い出して欲しい」␂【美津叶】：「常陆，你再好好回忆一下和祟神接触时的场景」␂【美津葉】：「常陸，妳再好好回憶一下和祟神接觸時的場景」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔e説明顔m>-44,1413+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいbベースe困るm>-44,1422+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_015
+␂【Mizuha】：Was there any kind of hint or something?␂【みづは】：「何かヒントになるようなことはなかったかな？」␂【美津叶】：「没有什么能成为线索的细节吗？」␂【美津葉】：「沒有什麼能成為線索的細節嗎？」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 茉子A/私服1>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>38.5,1249.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot0 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:500
+execute
+bustshot1 change 茉子A/私服1>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_070
+␂【Mako】：I immediately lost consciousness, so I honestly can't say...␂【茉子】：「と言われましても、すぐに意識を失ってしまいましたから……」␂【茉子】：「我当时一下子就失去意识了，好像不太记得什么细节……」␂【茉子】：「我當時一下子就失去意識了，好像不太記得什麼細節……」
+bustshot0 みづはA/私服>0,0+みづはA/表情/困る2>-46,1411.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_016
+␂【Mizuha】：Then was there anything you did differently at the time? And I don't necessarily mean actions, but what you were thinking.␂【みづは】：「なら……その時、普段と違うことをしてなかった？　ああ、別に行動じゃなくて、考えた内容でもいい」␂【美津叶】：「那么……当时你有没有做什么平时没做过的事？并不仅限于行动，还包括你当时心里想的事」␂【美津葉】：「那麼……當時妳有沒有做什麼平時沒做過的事？並不僅限於行動，還包括妳當時心裡想的事」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot1 change ^45,sin,200 茉子A/私服1>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>32.5,1248.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>38.5,1249.5+茉子A/髪かぶせ>32,1261.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_071
+␂【Mako】：Huh!? W-Well, umm... Does that really have any bearing on this?␂【茉子】：「え゛っ！？　そっ、それは……その……考えた内容なんて、関係あります……か？」␂【茉子】：「啊！？这、这个……那什么……我当时心里想的事，真的有关系吗……？」␂【茉子】：「啊！？這、這個……那什麼……我當時心裡想的事，真的有關係嗎……？」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情/考える顔>-45.5,1427+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_017
+␂【Mizuha】：If it isn't out of revenge against the Hitachi family, then there has to be a reason it would attack you, Hitachi Mako, specifically.␂【みづは】：「常陸家への復讐でないとすれば、常陸茉子という個人を襲った理由があるはずなんだ」␂【美津叶】：「既然不是对常陆家的复仇，那么它袭击了你这个个体，一定是基于某个理由」␂【美津葉】：「既然不是對常陸家的復仇，那麼它襲擊了妳這個個體，一定是基於某個理由」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔e説明顔m>-44,1413+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_018
+␂【Mizuha】：You've come into contact with it several times before this, which makes me wonder why it only reacted this time.␂【みづは】：「それに、今までにも何度か接触があったにも関わらず、何故今回だけ反応したのか、ということも」␂【美津叶】：「而且在这之前，它也和你接触过几次了，为什么只有这次产生了反应？我们就是要搞清楚这个」␂【美津葉】：「而且在這之前，它也和妳接觸過幾次了，為什麼只有這次產生了反應？我們就是要搞清楚這個」
+bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_019
+␂【Mizuha】：If anything out of the ordinary happened, that could end up being the cause.␂【みづは】：「もし普段と違うことがあったのならば、それがキッカケだった可能性がある」␂【美津叶】：「如果你做了什么以前没做过的事，那很可能就是此次事件发生的契机」␂【美津葉】：「如果妳做了什麼以前沒做過的事，那很可能就是此次事件發生的契機」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい>36,1248.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot0 みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:500
+execute
+bustshot1 change 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい2>40.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>73,1251+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5
+voice0 ０２・茉子/mak203_072
+␂【Mako】：That may be so, but, uh... I mean, well...␂【茉子】：「それは……そうかもしれませんが……でも、あの、だからって、その、あの」␂【茉子】：「这个……虽然可能是这样……可是，那个……就算这样……也太……」␂【茉子】：「這個……雖然可能是這樣……可是，那個……就算這樣……也太……」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_020
+␂【Mizuha】：There was something you were thinking about, wasn't there?␂【みづは】：「何か特別なことがあるんだね？」␂【美津叶】：「也就是说你确实做了一些跟平时不一样的事？」␂【美津葉】：「也就是說妳確實做了一些跟平時不一樣的事？」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>73,1251+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 Z:229.12201 Y:2373 X:-758 TIME:300
+voice0 ０２・茉子/mak203_073
+␂【Mako】：But that doesn't...␂【茉子】：「ですからそれは……」␂【茉子】：「可是我……」␂【茉子】：「可是我……」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_021
+␂【Mizuha】：Hitachi-san, this is most vital.␂【みづは】：「常陸さん、これはとても大事なことなんだよ」␂【美津叶】：「常陆，这是非常重要的事，你明白吗」␂【美津葉】：「常陸，這是非常重要的事，妳明白嗎」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>16.5,1246.5+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 Z:229.12201 Y:2373 X:-758 TIME:300
+voice0 ０２・茉子/mak203_074
+␂【Mako】：......␂【茉子】：「………」␂【茉子】：「……」␂【茉子】：「……」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/真面目な顔>47.5,1263+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:500
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/真剣>-22,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:81.62332 Y:2162 X:542 TIME:500
+execute
+voice1 ０１・芳乃/yos203_027
+voice2 ０３・ムラサメ/mur203_051
+␂【Yoshino, Murasame】：Mako!␂【芳乃・ムラサメ】：『茉子』␂【芳乃・丛雨】：『茉子』␂【芳乃・叢雨】：『茉子』
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>16.5,1246.5+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>72.5,1250+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい>36,1248.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい2>40.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+bgm0 fadeout TIME:3000
+voice0 ０２・茉子/mak203_075
+␂【Mako】：Er.........<size=64%>love.<size=100%>␂【茉子】：「ぅっ………………<size=64%>こぃ<size=100%>……です」␂【茉子】：「呜………………是恋爱……啦」␂【茉子】：「嗚………………是戀愛……啦」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:500
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+execute
+bgm0 bgm25
+@SetSpeakerThumbnail 300,False,みづはA/私服>0:0+みづはA/表情/きょとん>-48.5:1428+みづはA/メガネ>-38.5:1415+みづはA/髪かぶせ>-45.5:1434
+voice0 ０７・みづは/miz203_022
+␂【Mizuha】：What was that?␂【みづは】：「なんだって？」␂【美津叶】：「是什么？」␂【美津葉】：「是什麼？」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情/表情>46,1266+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_028
+␂【Yoshino】：What did you say?␂【芳乃】：「今、なんて言ったの？」␂【芳乃】：「你刚刚说了什么？」␂【芳乃】：「你剛剛說了什麼？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい2>40.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい>36,1248.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_076
+␂【Mako】：I said...<size=72%>love.<size=100%>␂【茉子】：「ですからっ……<size=72%>こぃ<size=100%>……と」␂【茉子】：「都说了……是恋爱……」␂【茉子】：「都說了……是戀愛……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/怒り叫びb真剣e驚きm>-1,1061.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur203_052
+␂【Murasame】：Out with it, woman!␂【ムラサメ】：「ハッキリ答えぬか！」␂【丛雨】：「根本听不清啊！」␂【叢雨】：「根本聽不清啊！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/目をギュッと閉じる>32.5,1248+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_077
+␂【Mako】：Argh, fine!␂【茉子】：「ぁぁぁ……もぉ！」␂【茉子】：「啊啊啊……真是的！」␂【茉子】：「啊啊啊……真是的！」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb目をギュッと閉じるe戦闘用2m>32.5,1235+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb目をギュッと閉じるe目をギュッと閉じるm>32.5,1235+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_078
+␂【Mako】：Love! It was love! I was thinking a lot about love!␂【茉子】：「恋ですっ！　恋っ！　恋について色々と考えていたん\nですっ！」␂【茉子】：「是恋爱！恋爱！我当时想了很多关于恋爱的事！」␂【茉子】：「是戀愛！戀愛！我當時想了很多關於戀愛的事！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:500
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:81.62332 Y:2162 X:542 TIME:500
+execute
+voice1 ０１・芳乃/yos203_029
+voice2 ０３・ムラサメ/mur203_053
+␂【Yoshino, Murasame】：......␂【芳乃・ムラサメ】：『………』␂【芳乃・丛雨】：『……』␂【芳乃・叢雨】：『……』
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/感嘆>-47.5,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_023
+␂【Mizuha】：By "love," you mean THAT love? Romantic love?␂【みづは】：「コイって……あの恋？　恋愛？」␂【美津叶】：「恋爱……你说恋爱？谈恋爱？」␂【美津葉】：「戀愛……妳說戀愛？談戀愛？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/寂しい>34,1247+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 _90,400
+voice0 ０２・茉子/mak203_079
+␂【Mako】：...Yes...␂【茉子】：「……はぃ……」␂【茉子】：「……是的……」␂【茉子】：「……是的……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-746 TIME:500
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+bustshot0 change 芳乃B/私服>0,0+芳乃B/表情（追加）/目を見開くb驚きe寝ぼけ眼m>-10,1267+芳乃B/前髪>-6,1282 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_030
+␂【Yoshino】：Love... You were thinking about love?␂【芳乃】：「恋……茉子が恋……」␂【芳乃】：「恋爱……茉子想恋爱……」␂【芳乃】：「戀愛……茉子想戀愛……」
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_054
+␂【Murasame】：The cursed spirit reacted because you were thinking about love?␂【ムラサメ】：「恋について考えておると、祟り神が反応……するものなのか？」␂【丛雨】：「只要一思考恋爱的事，祟神就会……产生反应吗？」␂【叢雨】：「只要一思考戀愛的事，祟神就會……產生反應嗎？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい2>40.5,1241.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい>36,1248.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_080
+␂【Mako】：I'm not really sure, but I remember something.␂【茉子】：「よくわかりませんが……でも、思い出しました」␂【茉子】：「虽然搞不懂是怎么回事……不过，我现在想起来了」␂【茉子】：「雖然搞不懂是怎麼回事……不過，我現在想起來了」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:300
+voice0 ０２・茉子/mak203_081
+␂【Mako】：Right before the beast appeared...␂【茉子】：「獣が現れる直前に」␂【茉子】：「就在兽灵出现前的那一瞬间」␂【茉子】：「就在獸靈出現前的那一瞬間」
+bgm0 volume VOL:0 TIME:3000
+.bustshot0 erase TIME:750
+.scene 神社_神社内D TIME:750 STYLE:8
+.film TYPE:3 TIME:750
+@SetLight 0,0,256
+@DisableWindow
+execute
+␂"I want to experience love. I want to fall in love..."␂『……恋をしたい……好きになりたい……』␂『……想谈恋爱……想喜欢上某个人……』␂『……想談戀愛……想喜歡上某個人……』
+bgm0 volume VOL:128 TIME:3000
+.scene 街_診療所A TIME:750 STYLE:8
+@SetLight 0,0,256
+.film erase TIME:750
+.bg enlarge MAG:512 TIME:750 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:750
+@DisableWindow
+execute
+voice0 ０２・茉子/mak203_082
+␂【Mako】：I feel like I sensed that intention from it.␂【茉子】：「という意思を感じたような気がします」␂【茉子】：「我好像感受到了这样的思绪」␂【茉子】：「我好像感受到了這樣的思緒」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:500
+execute
+bustshot1 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_055
+␂【Murasame】：The beast said it... wanted to fall in love?␂【ムラサメ】：「獣が……誰かを好きになりたいと、伝えてきたのか？」␂【丛雨】：「兽灵……向你传达了“想要喜欢上某个人”的思绪吗？」␂【叢雨】：「獸靈……向妳傳達了“想要喜歡上某個人”的思緒嗎？」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/寂しい>34,1247+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/目をギュッと閉じる>32.5,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/寂しい>34,1247+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_083
+␂【Mako】：Oh, no. I was the one who actually said that.␂【茉子】：「あ、いえ、実はそれは……ワタシが口にした言葉なんです」␂【茉子】：「啊、不是的，其实这句话……是我自言自语的时候说出来的」␂【茉子】：「啊、不是的，其實這句話……是我自言自語的時候說出來的」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>16.5,1246.5+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_084
+␂【Mako】：But I heard the "I want to experience love and to fall in love" part in my own head too, like it was repeating my own words.␂【茉子】：「ワタシの言葉を反復するように『恋がしたい』『好きになりたい』という意思が頭の中に……」␂【茉子】：「它就像在重复我说的话一样，一直将“想谈恋爱”、“想喜欢上某个人”的思绪传进我的脑中……」␂【茉子】：「它就像在重複我說的話一樣，一直將“想談戀愛”、“想喜歡上某個人”的思緒傳進我的腦中……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい>36,1248.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/目をギュッと閉じる>32.5,1248+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_085
+␂【Mako】：Aahhh! I cannot believe I had to openly admit something so embarrassing... This is too much.␂【茉子】：「あああ……まさかこんな恥ずかしいことを人前で公表しなければならないとは……恥ずかしすぎます」␂【茉子】：「啊啊啊……没想到我居然要把这么羞耻的事在这么多人面前说出来……太难为情了」␂【茉子】：「啊啊啊……沒想到我居然要把這麼害羞的事在這麼多人面前說出來……太難為情了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:500
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:500
+execute
+bustshot1 change 芳乃B/私服>0,0+芳乃B/表情/驚き>-8.5,1270+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos203_031
+␂【Yoshino】：...Mako, do you have someone you're interested in?␂【芳乃】：「……茉子、誰か気になる人がいるの？」␂【芳乃】：「……茉子，你有喜欢的人了？」␂【芳乃】：「……茉子，妳有喜歡的人了？」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>38.5,1249.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>33.5,1246+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_086
+␂【Mako】：N-Not exactly! I don't have anyone specific in mind. It's just...␂【茉子】：「そ、そうではありません！　具体的な相手がいるわけではなくて、ただ、その……」␂【茉子】：「不、不是这样的！没有具体的某个对象，只是、那个……」␂【茉子】：「不、不是這樣的！沒有具體的某個對象，只是、那個……」
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>16.5,1246.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:681 TIME:300
+.bustshot1 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:300
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>73,1251+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_087
+␂【Mako】：When you decided that you wanted to learn how to do things for yourself, Yoshino-sama, I thought about what goal I could strive for too. And, when I did...␂【茉子】：「芳乃様が“ご自分の周りのことぐらいはできるように”と目標を持たれたみたいに、ワタシも何か目標をと考えた時に……」␂【茉子】：「我想到了芳乃大人定下的目标是“要学会照顾自己”，于是我就想着我也要定一个目标才行……」␂【茉子】：「我想到了芳乃大人訂下的目標是“要學會照顧自己”，於是我就想著我也要訂一個目標才行……」
+bustshot1 芳乃B/私服>0,0+芳乃B/表情（追加）/目を見開くb驚きe寝ぼけ眼m>-10,1267+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:300
+voice0 ０１・芳乃/yos203_032
+␂【Yoshino】：You came up with wanting to fall in love?␂【芳乃】：「恋をしてみたい、と思ったの？」␂【芳乃】：「所以这个目标就是“想谈恋爱”吗？」␂【芳乃】：「所以這個目標就是“想談戀愛”嗎？」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>72.5,1250+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:681 TIME:300
+bustshot0 change _27,noret,500_27,500 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>73,1251+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_088
+␂【Mako】：Yes... I am truly sorry.␂【茉子】：「……はぃ……申し訳ありません」␂【茉子】：「……是的……非常抱歉」␂【茉子】：「……是的……非常抱歉」
+bustshot1 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>-4.5,1264.5+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-746 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb考える1eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_033
+␂【Yoshino】：There's nothing to apologize for. I was just a bit surprised by it, that's all. Love, huh?␂【芳乃】：「謝る必要はないでしょう。ただちょっと意外だっただけ……そうなんだ、恋を……」␂【芳乃】：「没有道歉的必要吧。我只是觉得有点意外……原来如此，想谈恋爱……」␂【芳乃】：「沒有道歉的必要吧。我只是覺得有點意外……原來如此，想談戀愛……」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/恥ずかしい2>40.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/悲しい>33.5,1242.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_089
+␂【Mako】：...Much to my own embarrassment.␂【茉子】：「……お恥ずかしい限りです」␂【茉子】：「……实在太难为情了」␂【茉子】：「……實在太難為情了」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/困る3b笑顔1e笑顔1m>-44,1424.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいb笑顔2e微笑みm>-48,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/笑顔1>-45,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/笑顔1b困る3e笑顔1m>-53,1430+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_024
+␂【Mizuha】：There's nothing to be ashamed of for wanting to fall in love, Hitachi-san. Thank you for admitting that to us.␂【みづは】：「恋愛感情を恥じる必要はないよ、常陸さん。話してくれてありがとう」␂【美津叶】：「不用对自己的恋爱感情感到羞耻，常陆。谢谢你能讲出来给我们听」␂【美津葉】：「不用對自己的戀愛感情感到羞恥，常陸。謝謝你妳能講出來給我們聽」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/寂しい>34,1247+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb真面目e真面目m>35,1248+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_090
+␂【Mako】：Does that give us any kind of hint, though?␂【茉子】：「でも……こんなことでもヒントになるんでしょうか？」␂【茉子】：「可是……这种事能成为线索吗？」␂【茉子】：「可是……這種事能成為線索嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情/考える顔>-45.5,1427+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_025
+␂【Mizuha】：Love... Love... The beast and love...␂【みづは】：「恋……恋か……獣が恋ねぇ……」␂【美津叶】：「恋爱……恋爱啊……兽灵想恋爱啊……」␂【美津葉】：「戀愛……戀愛啊……獸靈想戀愛啊……」
+bustshot0 みづはA/私服>0,0+みづはA/表情/ベース>-46.5,1427.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情/困る2>-46,1411.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/困る3>-49.5,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/きょとん>-48.5,1428+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_026
+␂【Mizuha】：Perhaps the beast is filled with resentment for being spurned by the person it loved, and it's lashing out for that reason?␂【みづは】：「獣には好きな相手がいて、思いを遂げることなく討たれ、その無念が……とか……？」␂【美津叶】：「兽灵有着喜欢的对象，但是没能达成愿望就被杀死了，所以想要实现生前的……愿望……？」␂【美津葉】：「獸靈有著喜歡的對象，但是沒能達成願望就被殺死了，所以想要實現生前的……願望……？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+␂【Masaomi】：What do you think, Murasame-chan?␂【将臣】：「ムラサメちゃんはどう思う？」␂【将臣】：「小雨你觉得呢？」␂【將臣】：「小雨妳覺得呢？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1103.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+voice0 ０３・ムラサメ/mur203_056
+␂【Murasame】：I have already missed the mark once today.␂【ムラサメ】：「吾輩の予想はすでに外れておるからのう」␂【丛雨】：「本座可是一开始就已经猜错了」␂【叢雨】：「本座可是一開始就已經猜錯了」
+␂【Masaomi】：You gotta stop thinking like that. I'd like to hear what you think.␂【将臣】：「そういうことはあまり考えなくていいから。とりあえず、意見を聞かせて欲しい」␂【将臣】：「这种事不用太在意。总之，我们想听听你的意见」␂【將臣】：「這種事不用太在意。總之，我們想聽聽妳的意見」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_057
+␂【Murasame】：...So be it.␂【ムラサメ】：「……わかった」␂【丛雨】：「……好吧」␂【叢雨】：「……好吧」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+.bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情/きょとん>34.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+execute
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_058
+␂【Murasame】：However, there is something I wish to confirm first, Mako.␂【ムラサメ】：「だがその前に一つ確認をしておきたいのだ、茉子」␂【丛雨】：「但是在这之前本座想先和你确认一件事，茉子」␂【叢雨】：「但是在這之前本座想先和妳確認一件事，茉子」
+bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>67,1257.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_091
+␂【Mako】：Oh, yes, what is it?␂【茉子】：「あ、はい、なんでしょうか？」␂【茉子】：「啊、好的，请问是什么事呢？」␂【茉子】：「啊、好的，請問是什麼事呢？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真剣>-22,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/怒りb困ったe困ったm>-29,1105.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_059
+␂【Murasame】：You said that the beast expressed its intent as wanting to experience love and wanting to fall in love, correct?␂【ムラサメ】：「獣の意思は“恋をしたい”、“好きになりたい”と言っておったのだな？」␂【丛雨】：「兽灵的意识说的是“想谈恋爱”和“想喜欢上某个人”，没错吧？」␂【叢雨】：「獸靈的意識說的是“想談戀愛”和“想喜歡上某個人”，沒錯吧？」
+bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb上目使いe上目使いm>67,1258+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>67,1257+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_092
+␂【Mako】：Yes, that should be it. That is what I had originally said myself.␂【茉子】：「はい、そのはずです。もともと、ワタシが言ったことですが」␂【茉子】：「是的，应该是这样。不过这两句话本来是我说的」␂【茉子】：「是的，應該是這樣。不過這兩句話本來是我說的」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_060
+␂【Murasame】：In that case, perhaps the beast was reacting to the desire to fall in love rather than the emotion of love itself.␂【ムラサメ】：「であれば、獣が反応したのは恋の感情ではなく“誰かを好きになりたい”という欲求に対してではないか？」␂【丛雨】：「也就是说，兽灵是对“想喜欢上某个人”这个诉求产生了反应，而不是对恋爱本身产生了反应，你觉得呢？」␂【叢雨】：「也就是說，獸靈是對“想喜歡上某個人”這個訴求產生了反應，而不是對戀愛本身產生了反應，妳覺得呢？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/ベースb困ったe真剣m>-35,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_061
+␂【Murasame】：If the beast already loved someone, it is rather odd that it responded to Mako's wish to fall in love.␂【ムラサメ】：「獣が恋をしておったのならば、茉子が感じた“好きになりたい”という意思はいささか妙だ」␂【丛雨】：「如果兽灵生前已经恋爱过的话，那么茉子所感受到的“想要喜欢上某人”的思绪就有些奇怪了」␂【叢雨】：「如果獸靈生前已經戀愛過的話，那麼茉子所感受到的“想要喜歡上某人”的思緒就有些奇怪了」
+␂【Masaomi】：Makes sense...␂【将臣】：「そうか……」␂【将臣】：「原来如此……」␂【將臣】：「原來如此……」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_062
+␂【Murasame】：I cannot be sure until we gather more information, but I believe the beast wishes to know what love is.␂【ムラサメ】：「細かい事情までは分からぬが、獣は恋というものを知りたいと思っておる」␂【丛雨】：「虽然不知道具体的原因，但本座觉得兽灵是想知道恋爱到底是怎么回事」␂【叢雨】：「雖然不知道具體的原因，但本座覺得獸靈是想知道戀愛到底是怎麼回事」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb悲しいe恥ずかしいm>-8,1114.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_063
+␂【Murasame】：And, unfortunately, Mako appeared with her wish to fall in love.␂【ムラサメ】：「そして折り悪く“恋をしたい”と願う茉子が現れる」␂【丛雨】：「然后很不凑巧，茉子到正殿里去许愿“想要恋爱”」␂【叢雨】：「然後很不湊巧，“想要戀愛”的茉子出現在它的面前」
+␂【Masaomi】：Which means this curse's goal is to learn about love?␂【将臣】：「じゃあ……この呪いの目的は、恋を知ること？」␂【将臣】：「那么……这次诅咒的目的是为了了解恋爱？」␂【將臣】：「那麼……這次詛咒的目的是為了了解戀愛？」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_064
+␂【Murasame】：I would say it is more like she is possessed than cursed.␂【ムラサメ】：「呪いというよりは……“取り憑かれた”と言うべきかもしれぬな」␂【丛雨】：「与其说是诅咒……不如说是“被附身”了吧」␂【叢雨】：「與其說是詛咒……不如說是“被附身”了吧」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_065
+␂【Murasame】：Most normal possessions do not turn out like this, but this beast is far too powerful.␂【ムラサメ】：「普通なら、憑依されてもこんなことにはならぬが、獣の力が強すぎる。ゆえに――」␂【丛雨】：「正常来说，就算被附体了也不会变成这样，但是兽灵的力量太强了。所以……」␂【叢雨】：「正常來說，就算被附體了也不會變成這樣，但是獸靈的力量太強了。所以……」
+␂【Masaomi】：And that's why Hitachi-san turned into a dog?␂【将臣】：「常陸さんは、子犬の姿になった……？」␂【将臣】：「常陆就变成了小狗的样子……？」␂【將臣】：「常陸就變成了小狗的樣子……？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情/困る>-47.5,1421+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいbベースe困るm>-44,1422+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_027
+␂【Mizuha】：Umm... Pardon me, but would you mind telling me what Murasame-sama's thoughts are as well?␂【みづは】：「あー……申し訳ないんだけれど、私にもムラサメ様のご意見を教えてもらえないだろうか？」␂【美津叶】：「啊——不好意思，能不能把丛雨大人的意见也讲给我听听？」␂【美津葉】：「啊——不好意思，能不能把叢雨大人的意見也講給我聽聽？」
+␂【Masaomi】：Right, sorry about that.␂【将臣】：「ああ、すみません」␂【将臣】：「啊，对不起」␂【將臣】：「啊，對不起」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I quickly run through Murasame-chan's thoughts with Komakawa-san.␂俺は手早く、ムラサメちゃんの意見をそのまま駒川さんに伝える。␂我立即把小雨的意见原封不动地转达给了驹川大夫。␂我立即把小雨的意見原封不動地轉達給了駒川大夫。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_028
+␂【Mizuha】：Interesting. That is probably the most reasonable assumption.␂【みづは】：「なるほど、そう考えるのが一番妥当かもしれない……」␂【美津叶】：「原来如此，确实往这方面考虑最为妥当……」␂【美津葉】：「原來如此，確實朝這方向考慮最為妥當……」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>67,1257+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot0 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:500
+execute
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb上目使いe上目使いm>67,1258+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_093
+␂【Mako】：Being possessed by the beast means that this is different than the previous curse, doesn't it? Would we be able to exorcise it?␂【茉子】：「取り憑かれたということは……以前の呪いとは違うんですよね？　お祓いってできるんでしょうか？」␂【茉子】：「如果我是被附身的话……那和以前的诅咒就不一样了吧？能通过祓禊净化掉吗？」␂【茉子】：「如果我是被附身的話……那和以前的詛咒就不一樣了吧？能通過祓禊淨化掉嗎？」
+bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/寂しい_悲しいbベースe困るm>-44,1422+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/困る3b困る3eきょとんm>-49.5,1422.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_029
+␂【Mizuha】：Given how powerful it is, forcefully exorcising it will likely be difficult.␂【みづは】：「獣の力を考えると、無理矢理祓うのは難しいだろうね」␂【美津叶】：「考虑到兽灵的力量，强行祓除比较困难吧」␂【美津葉】：「考慮到獸靈的力量，強行祓除比較困難吧」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>50,1263.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos203_034
+␂【Yoshino】：How do we get rid of it, then?␂【芳乃】：「それじゃあ……どうすれば……？」␂【芳乃】：「那……应该怎么办……？」␂【芳乃】：「那……應該怎麼辦……？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:0 Y:2464 X:13 TIME:500
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/訝しむ2>-43,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_030
+␂【Mizuha】：The means to do so haven't changed. As I said before, the best way is to fulfill the beast's wishes.␂【みづは】：「そこは変わらない。最初に言った通り、一番確実なのは獣の望みを叶えることだろう」␂【美津叶】：「基本的做法还是不变的。就像一开始说的一样，实现兽灵的愿望是最稳妥的方法」␂【美津葉】：「基本的做法還是不變的。就像一開始說的一樣，實現獸靈的願望是最穩定的方法」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot1 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:500
+execute
+@SetSpeakerThumbnail 300,False,茉子A/私服1腕差分>0:0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5:1249+茉子A/髪かぶせ>32:1261.5
+voice0 ０２・茉子/mak203_094
+␂【Mako】：And by that, you mean...␂【茉子】：「それって、つまり……」␂【茉子】：「也就是说……」␂【茉子】：「也就是說……」
+bustshot1 みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:733 TIME:300
+bustshot1 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz203_031
+␂【Mizuha】：Teach the beast what the emotion of love is.␂【みづは】：「獣に恋という感情を教えてあげればいい」␂【美津叶】：「只要让兽灵明白何谓恋爱就行了」␂【美津葉】：「只要讓獸靈明白何謂戀愛就行了」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>67,1257.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak203_095
+␂【Mako】：How exactly do we do that, though?␂【茉子】：「でも教えるなんて、一体どうやって……？」␂【茉子】：「可是，要怎么让它体会到啊……？」␂【茉子】：「可是，要怎麼讓它體會到啊……？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_066
+␂【Murasame】：That is simple. While the beast is possessing you, your souls are connected to one another.␂【ムラサメ】：「そこについては問題ない。取り憑かれるということは、茉子の魂と獣の魂が繋がっておるということだ」␂【丛雨】：「这个倒是不难。现在你已经被附体了，也就是说你的灵魂已经和兽灵的灵魂连接在一起了」␂【叢雨】：「這個倒是不難。現在妳已經被附體了，也就是說妳的靈魂已經和獸靈的靈魂連接在一起了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>67,1257.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-758 TIME:500
+.bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb驚きe困ったe>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>32.5,1249+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_096
+␂【Mako】：W-Wait a moment, Murasame-sama... Are you saying what I think you are?␂【茉子】：「ま、待って下さい、ムラサメ様……その言い方は、も……もしや……？」␂【茉子】：「请、请等一下，丛雨大人……按您的说法，莫……莫非……？」␂【茉子】：「請、請等一下，叢雨大人……按您的說法，莫……莫非……？」
+bustshot1 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot1 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur203_067
+␂【Murasame】：If you fall in love, then the beast will naturally come to know what love is. Essentially...␂【ムラサメ】：「茉子が恋をすれば、自然と獣も恋を知ることになる。つまり――」␂【丛雨】：「只要茉子谈了恋爱，兽灵自然就会了解到恋爱之情了。简而言之——」␂【叢雨】：「只要茉子談了戀愛，獸靈自然就會了解到戀愛之情了。簡而言之——」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/笑顔2bベースe微笑みm>-1,1101.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot1 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb笑顔2eベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur203_068
+␂【Murasame】：You just need to fall in love, according to the beast's desire!␂【ムラサメ】：「その欲求に従って、恋をすればよいのだ！」␂【丛雨】：「你就遵从自己的欲望，谈一场恋爱吧！」␂【叢雨】：「妳就遵從自己的欲望，談一場戀愛吧！」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>32.5,1248.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/焦る>34.5,1241.5+茉子A/頬>40.5,1169.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak203_097
+␂【Mako】：N-No way...␂【茉子】：「そっ、そんな……」␂【茉子】：「怎、怎么会这样……」␂【茉子】：「怎、怎麼會這樣……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情/しまった!2>68.5,1250.5+茉子B/髪かぶせ>61.5,1262.5+茉子B/頬>92.5,1183.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+voice0 ０２・茉子/mak203_098
+␂【Mako】：There is seriously no waaaaaaay!␂【茉子】：「そんなこと言われましてもぉぉぉぉぉぉぉぉ～～～～」␂【茉子】：「不要说得这么轻描淡写啊啊啊啊啊啊啊～～～～」␂【茉子】：「不要說得這麼輕描淡寫啊啊啊啊啊啊啊～～～～」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチ茉子1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチ茉子2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/2/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+jump 204・茉子－気持ちver1.00.ks

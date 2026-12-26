@@ -1,0 +1,1693 @@
+﻿yos_part_11:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 7-1
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+scene 空_青空 TIME:2000
+␂【Masaomi】：Mm, nnn...␂【将臣】：「……んっ、んんぅぅ……」␂【将臣】：「……唔，唔唔……」␂【將臣】：「……嗯，嗯嗯……」
+scene 朝武_自室M TIME:2000
+bgm0 bgm40
+␂【Masaomi】：It's already morning...?␂【将臣】：「……もう朝か」␂【将臣】：「……已经早上了啊」␂【將臣】：「……已經早上了啊」
+␂I sit up and check the time.␂身体を起こして、時間を確認してみる。␂我起身确认时间。␂我起身確認時間。
+␂Ah, looks like it's a bit later than I usually wake up.␂あっ、いつもよりちょっと遅くなってしまった。␂啊，比平时起得稍微晚了点儿。␂啊，比平時起得稍微晚了點。
+␂I should hurry up and change.␂早く着替えないと。␂得赶紧起床换衣服了。␂得趕緊起床換衣服了。
+␂【Masaomi】：But first...␂【将臣】：「でもその前に――」␂【将臣】：「不过在那之前——」␂【將臣】：「不過在那之前——」
+␂I look to my side.␂俺はすぐ隣を見る。␂我看了看自己身旁。␂我看了看自己身旁。
+bustshot0 芳乃A/裸>0,0+芳乃A/表情/呆れ>94.5,1237+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:5000 X:-55 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>84,1244+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/表情b呆れeきょとんm>85,1248.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_001
+␂【Yoshino】：Mm... Zzz...␂【芳乃】：「んっ、うー……にゃむ、にゃも……」␂【芳乃】：「嗯，唔……唔唔，唔唔……」␂【芳乃】：「嗯，嗚……姆嗯，姆嗯……」
+bustshot0 erase TIME:0
+␂Yoshino's sleeping soundly next to me...␂幸せそうな寝息を立てている芳乃。␂芳乃正在幸福地呼呼大睡。␂芳乃正在幸福地呼呼大睡。
+␂...Buck-naked.␂その姿は……裸だ。␂而她身上……则是一丝不挂。␂而她身上……則是一絲不掛。
+␂I repeat, there is a naked girl sleeping next to me.␂女の子が裸で、俺の隣で眠っている。␂赤身裸体的女孩子睡在我的身旁。␂赤身裸體的女孩子睡在我的身旁。
+␂【Masaomi】：Guess that means yesterday wasn't a dream...␂【将臣】：「昨日のことは、夢じゃないんだ……」␂【将臣】：「昨天的事情不是梦啊……」␂【將臣】：「昨天的事情不是夢啊……」
+␂【Masaomi】：That makes me so happy.␂【将臣】：「なんか色々と感慨深い」␂【将臣】：「真是感慨颇深」␂【將臣】：「真是感慨萬分」
+␂Wait, this isn't the time to be getting all emotional.␂って、ひたってる場合じゃないな。␂啊，现在不是沉浸在回忆里的时候。␂啊，現在不是沉浸在回憶裡的時候。
+␂【Masaomi】：Yoshino, it's morning. You gotta get up.␂【将臣】：「芳乃、朝だよ、起きて。ほら起きて」␂【将臣】：「芳乃，早上了，快起来。快起来啦」␂【將臣】：「芳乃，早上了，快起來。快起來啦」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情/呆れ>94.5,1237+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>84,1244+芳乃A/髪かぶせ>90.5,1260.5 芳乃B/裸>0,0+芳乃B/表情/寝ぼけ眼>30,1246+芳乃B/前髪>33,1263.5 芳乃B/裸>0,0+芳乃B/表情/気まずそう2>32,1243.5+芳乃B/前髪>33,1263.5
+voice0 ０１・芳乃/yos111_002
+␂【Yoshino】：Nnn? Nn, mm... Good morning... Mmm...␂【芳乃】：「んっ、ぅぅぅ……おはようございましゅ……んっ、んん……」␂【芳乃】：「嗯，唔唔唔……造上好……唔，唔唔……」␂【芳乃】：「嗯，嗚嗚嗚……早安……嗚，嗚嗚……」
+␂【Masaomi】：Morning. You should check the time.␂【将臣】：「おはよう。ほら、もうこんな時間だから」␂【将臣】：「早上好。快起来，都已经这么晚了」␂【將臣】：「早安。快起來，都已經這麼晚了」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>84,1244+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情/恥ずかしい>93.5,1248.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情/寂しい>87,1237.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_003
+␂【Yoshino】：Oh, right... I need to make lunch...␂【芳乃】：「はい……お弁当、作らないと……」␂【芳乃】：「好……得去做便当……」␂【芳乃】：「好……得去做便當……」
+␂【Masaomi】：Aaah! Wait, hold on! Clothes! You gotta wear some clothes!␂【将臣】：「ああ！　待った待った！　服！　ほら、服を着て！」␂【将臣】：「啊啊！等等等等！衣服！把衣服穿上！」␂【將臣】：「啊啊！等等等等！衣服！把衣服穿上！」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/気まずそう2>32,1243.5+芳乃B/前髪>33,1263.5 Z:0 Y:2333 X:-55 ORDER:405
+voice0 ０１・芳乃/yos111_004
+␂【Yoshino】：Clothes...?␂【芳乃】：「……服……？」␂【芳乃】：「……衣服……？」␂【芳乃】：「……衣服……？」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/ベース>17.5,1246.5+芳乃B/前髪>33,1263.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+voice0 ０１・芳乃/yos111_005
+␂【Yoshino】：......␂【芳乃】：「………」␂【芳乃】：「……」␂【芳乃】：「……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/裸>0,0+芳乃B/表情/目を見開く>28,1249.5+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:500
+execute
+bustshot0 change ^45,sin,200
+voice0 ０１・芳乃/yos111_006
+␂【Yoshino】：Ah!?␂【芳乃】：「―――ッッ！？」␂【芳乃】：「——！？」␂【芳乃】：「——！？」
+␂Yoshino finally comes to her senses upon realizing she's stark naked.␂一糸まとわぬ姿を見て、ようやく意識を取り戻す芳乃。␂看到自己一丝不挂，芳乃终于回过神来。␂看到自己一絲不掛，芳乃終於回過神來。
+␂She brings her arms to her chest and then glances over at me.␂慌てて恥ずかしそうに身体を隠しながら、ハッと俺の方を見た。␂她连忙羞涩地遮住身体，瞪大眼睛看着我。␂她連忙羞澀地遮住身體，瞪大眼睛看著我。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>89.5,1241+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:500
+execute
+bustshot0 change 芳乃A/裸腕差分>0,0+芳乃A/表情/焦る1>89.5,1240.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>85,1238.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_007
+␂【Yoshino】：G-Good morning, Masaomi-san.␂【芳乃】：「お、おはようございます、将臣さん」␂【芳乃】：「早、早上好，将臣」␂【芳乃】：「早、早安，將臣」
+␂【Masaomi】：Uh-huh. Morning, Yoshino.␂【将臣】：「うん。おはよう、芳乃」␂【将臣】：「嗯，早上好，芳乃」␂【將臣】：「嗯，早安，芳乃」
+bustshot0 芳乃A/裸腕差分>0,0+芳乃A/表情/照れる>87.5,1237+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：...This is kinda awkward, huh?␂【将臣】：「やっぱりすごく照れるね、こういうのは」␂【将臣】：「果然这样子很难为情啊」␂【將臣】：「果然這樣子很難為情啊」
+bustshot0 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>84,1244+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change _54,300 芳乃A/裸腕差分>0,0+芳乃A/表情/照れる>87.5,1237+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_008
+␂【Yoshino】：Yes, it's quite embarrassing. But... I'm also happy.␂【芳乃】：「はい。恥ずかしいです。でも……とても幸せです」␂【芳乃】：「是的，很难为情。但是……也很幸福」␂【芳乃】：「是的，很難為情。但是……也很幸福」
+␂【Masaomi】：Yeah, me too.␂【将臣】：「俺も。本当にそう思う」␂【将臣】：「我也这么觉得」␂【將臣】：「我也這麼覺得」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>86.5,1234.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:500
+execute
+bustshot0 change 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>93,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>93.5,1250.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>85,1239+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_009
+␂【Yoshino】：Yesterday wasn't a dream. In truth, I'm still a little sore, so I knew it had to be real... I remember everything.␂【芳乃】：「昨日のことは夢じゃないんですよね、本当に。痛みも、あの時の感覚もまだあって……ちゃんと覚えています」␂【芳乃】：「昨天发生的事情真的不是做梦啊。身体还残留着疼痛，以及那时的感觉……还清清楚楚地记着昨天的事情」␂【芳乃】：「昨天發生的事情真的不是做夢啊。身體還殘留著痛覺，以及那時的感覺……還清清楚楚地記著昨天的事情」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:300
+␂Yoshino places a hand over her stomach and closes her eyes.␂自分の下腹部に手をやって、目を閉じる芳乃。␂芳乃把手放到自己下腹部上，闭上眼睛。␂芳乃把手放到自己下腹部上，閉上眼睛。
+␂I'm happy she's happy, but... this is definitely embarrassing.␂その幸せそうな姿を見ると俺も嬉しいが……発言の内容がちょっと恥ずかしいな。␂看到她如此幸福的样子，我也高兴极了……只是她说的这些话有点难为情。␂看到她如此幸福的樣子，我也高興極了……只是她說的這些話有點難為情。
+␂After a few seconds, Yoshino realizes what she's just said and blushes.␂そのことに芳乃も気付いたのか、その頬がどんどん赤くなる。␂似乎芳乃也注意到了这件事情，她的脸越来越红了。␂似乎芳乃也注意到了這件事情，她的臉越來越紅了。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/裸>0,0+芳乃A/表情/きょとん>89.5,1245.5+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:500
+execute
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>89.5,1241+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>85,1238.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_010
+␂【Yoshino】：O-Oh yes. Just in case, I'd like to check something.␂【芳乃】：「そ、そうだ。念のために確認しておきたいんですが」␂【芳乃】：「对、对了。以防万一我想确认一下」␂【芳乃】：「對、對了。以防萬一我想確認一下」
+␂【Masaomi】：Don't worry, you haven't grown any ears.␂【将臣】：「大丈夫。耳なら生えてないよ」␂【将臣】：「放心，没长兽耳」␂【將臣】：「放心，沒長獸耳」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>93,1246+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_011
+␂【Yoshino】：I see... Thank goodness...␂【芳乃】：「そうですか……よかった……」␂【芳乃】：「是吗……太好了……」␂【芳乃】：「是嗎……太好了……」
+␂That's something neither of us gave much thought to in the heat of the moment.␂実際にセックスしている最中には、そんなことを気にしている余裕は、お互いになかった。␂在缠绵时我们都无瑕顾及这件事。␂在纏綿時我們都無瑕顧及這件事。
+␂I'm glad we can have a peaceful morning without any surprises.␂でもこうして、平穏無事な朝を迎えられたこと。␂但是现在，我们平安无事地迎来了早上。␂但是現在，我們平安無事地迎來了早上。
+␂It's a different happy feeling than the one I felt just a moment ago.␂それは先ほどとは違う意味で、とても幸せな気持ちにさせてくれた。␂这在另一种意义上为我们带来了强烈的幸福感。␂這在另一種意義上為我們帶來了強烈的幸福感。
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃B/裸>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>34.5,1246+芳乃B/前髪>33,1263.5 芳乃B/裸>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>29,1237+芳乃B/前髪>33,1263.5
+voice0 ０１・芳乃/yos111_012
+␂【Yoshino】：I think this might be the first time in my life that I've been so content in the morning.␂【芳乃】：「……こんなに穏やかで幸せな朝を迎えたのは、生まれて初めてかもしれません」␂【芳乃】：「……我可能是有生以来第一次体验到如此幸福的早晨」␂【芳乃】：「……我可能是有生以來第一次體驗到如此幸福的早晨」
+␂【Masaomi】：Same here.␂【将臣】：「俺だってそうだ」␂【将臣】：「我也一样」␂【將臣】：「我也一樣」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/裸>0,0+芳乃B/表情/微笑み>30,1247+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:500
+execute
+voice0 ０１・芳乃/yos111_013
+␂【Yoshino】：Masaomi-san...␂【芳乃】：「……将臣さん」␂【芳乃】：「……将臣」␂【芳乃】：「……將臣」
+␂【Masaomi】：Ah.␂【将臣】：「―――ッ」␂【将臣】：「——！」␂【將臣】：「——！」
+␂Yoshino wraps her arms around me and hugs me tight.␂芳乃は、俺の身体に腕を回して、抱きついてきた。␂芳乃伸出手臂，环抱住我的身体。␂芳乃伸出手臂，環抱住我的身體。
+␂I can feel the warmth of her smooth skin.␂スベスベで柔らかで温かい肌が密着。␂她那滑润、柔顺而温暖的肌肤紧贴在我身上。␂她那滑潤、柔順而溫暖的肌膚緊貼在我身上。
+␂And her boobs are pushing up against my chest.␂おっぱいが俺の胸の上で、むにゅうっと押し潰される。␂她的胸部坦荡荡地抵在我的胸膛。␂她的胸部坦蕩蕩地抵在我的胸膛。
+␂I could get used to this...␂気持ちいい……。␂好舒服……␂好舒服……
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>86.5,1234.5+芳乃A/髪かぶせ>90.5,1260.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情/笑顔1>87,1245.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_014
+␂【Yoshino】：It really is reassuring to feel your warmth, Masaomi-san. I love you.␂【芳乃】：「やっぱり……将臣さんの温もり、安心できます。大好きです」␂【芳乃】：「果然……你的温暖让我安心。最喜欢你了」␂【芳乃】：「果然……你的溫暖讓我安心。最喜歡你了」
+␂【Masaomi】：I feel the same way.␂【将臣】：「俺だってそうだよ」␂【将臣】：「我也一样」␂【將臣】：「我也一樣」
+␂【Masaomi】：I love you too, Yoshino. And I'm glad we can hug like this without worry.␂【将臣】：「芳乃のことが好きだ。こうして密着できるのが、とても幸せだ」␂【将臣】：「芳乃，我喜欢你，像现在这样和你肌肤相亲，我幸福极了」␂【將臣】：「芳乃，我喜歡妳，像現在這樣和妳肌膚相親，我真是幸福」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:-64.30868 Y:2337 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>85,1239+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_015
+␂【Yoshino】：Your heart's pounding, isn't it?␂【芳乃】：「将臣さん、ドキドキしてますね」␂【芳乃】：「将臣，你的心跳真快」␂【芳乃】：「將臣，你的心跳真快」
+␂Smiling, Yoshino presses herself against me harder.␂上機嫌で、俺にべったりとくっつく芳乃。␂芳乃甜腻地依在我身上，显得很是高兴。␂芳乃甜膩地依在我身上，顯得非常高興。
+␂【Masaomi】：Well, yeah. You're hugging me while naked.␂【将臣】：「そりゃそうだ。裸でくっつきあってるんだから」␂【将臣】：「那当然了，赤身裸体贴在一起嘛」␂【將臣】：「那當然了，我們赤身裸體貼在一起嘛」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I can feel Yoshino's warmth directly on my skin.␂芳乃の肌と触れ合い、その体温を直接感じる。␂我紧贴着芳乃的肌肤，直接感受着她的体温。␂我緊貼著芳乃的肌膚，直接感受著她的體溫。
+␂This is true bliss.␂なんて幸せなことなんだろう。␂原来世间有如此幸福的事情。␂原來世間有如此幸福的事情。
+␂Yoshino squeezes me even tighter, as if trying to press her whole being against me.␂本当にぎゅぅぅぅーーっ……と、まるで自分を押し付けるように、俺を抱きしめてくる芳乃。␂芳乃用尽全力紧紧抱着我，就好像要和我融为一体似的。␂芳乃用盡全力緊緊抱著我，就好像要和我融為一體似的。
+␂I can tell she's expressing her feelings for me through this hug.␂その抱きしめ方からも、全身で気持ちを伝えようとしてるのがわかる。␂她的拥抱方式，她的身体，都在诉说着她的心境。␂她的擁抱方式，她的身體，都在訴說著她的心境。
+␂In return, I gently but passionately hug her back, also pouring my feelings into my hug.␂俺も優しく、けれど熱く抱きしめた。胸の中の気持ちが、少しでも芳乃に伝わるように。␂为了把我的心境也传达给芳乃，我也温柔而热情地把她紧紧拥在怀中。␂為了把我的心境也傳達給芳乃，我也溫柔而熱情地把她緊緊擁在懷中。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405
+execute
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>85,1239+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_016
+␂【Yoshino】：Just hugging like this makes me happy... So happy that I don't even know what's what.␂【芳乃】：「こうしてるだけでも幸せで……幸せすぎて、変になりそうです」␂【芳乃】：「只是这样抱着就好幸福……幸福得整个人都要变得不正常了」␂【芳乃】：「只是這樣抱著就好幸福……幸福得整個人都要變得不正常了」
+␂【Masaomi】：Should I let go then?␂【将臣】：「じゃあ、離す？」␂【将臣】：「那就分开？」␂【將臣】：「那就分開？」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/考える2b恥ずかしいe真面目な顔m>86.5,1248.5+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/拗ねるbジトメe考える2m>87,1247+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_017
+␂【Yoshino】：Mrr... You bully.␂【芳乃】：「……む……意地悪ですね」␂【芳乃】：「……唔……你太坏了」␂【芳乃】：「……嗚……你太壞了」
+␂【Masaomi】：Sorry, I don't want to let go either. Let's just stay like this for a while longer.␂【将臣】：「ゴメン。俺も離したくない。だから、もう少しだけ、このままで」␂【将臣】：「抱歉，我也不想离开你。所以再抱一会儿吧」␂【將臣】：「抱歉，我也不想離開妳。所以再抱一會吧」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>85,1239+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>87,1241+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情/笑顔1>87,1245.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>93,1246+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_018
+␂【Yoshino】：Haah... I can't live without this anymore. I'm so happy. It's like my entire body is screaming, "I love you."␂【芳乃】：「はぁぁ～～、もうダメです、私。全身が嬉しいって反応してます。大好き～……って、身体中が叫んでるみたい」␂【芳乃】：「啊啊～～我已经不行了，整个人都高兴得起反应了。我全身上下都在大喊着喜欢你」␂【芳乃】：「啊啊～～我已經不行了，整個人都高興得起反應了。我全身上下都在大喊著喜歡你」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/目を見開く>28,1249.5+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃B/裸>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>33.5,1244+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 芳乃B/裸>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>33,1243.5+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5
+voice0 ０１・芳乃/yos111_019
+␂【Yoshino】：I-I'm sorry! That was a really embarrassing thing to say, wasn't it?␂【芳乃】：「す、すみません。とても恥ずかしいことを、言ってしまいました……」␂【芳乃】：「对、对不起。我说了非常难为情的话……」␂【芳乃】：「對、對不起。我說了非常難為情的話……」
+␂【Masaomi】：Not at all. In fact, I'm relieved.␂【将臣】：「いや、嬉しいよ。それに、その声ちゃんと届いてるよ」␂【将臣】：「不，我很高兴。而且，我也听到了你身体的声音」␂【將臣】：「不，我很高興。而且，我也聽到了妳身體的聲音」
+␂【Masaomi】：It feels like my body's doing the same thing.␂【将臣】：「俺の全身も、嬉しいって反応してる」␂【将臣】：「我的全身也起了高兴的反应」␂【將臣】：「我的全身也起了高興的反應」
+voice0 ０１・芳乃/yos111_020
+␂【Yoshino】：Ah...␂【芳乃】：「……あっ」␂【芳乃】：「……啊！」␂【芳乃】：「……啊！」
+␂Yoshino lets out a small gasp in surprise.␂芳乃が何かに気付いた声を漏らす。␂芳乃好像注意到了什么，不禁发出声音。␂芳乃好像注意到了什麼，不禁發出聲音。
+␂She takes a half-step back and looks at my lower half.␂ほんの少しだけ身体を離し、視線を俺の下半身に向けた。␂她稍微离开我的身体，看向我的下半身。␂她稍微離開我的身體，看向我的下半身。
+voice0 ０１・芳乃/yos111_021
+␂【Yoshino】：I-It's gotten hard again.␂【芳乃】：「ま、また……硬くなってます……」␂【芳乃】：「又……又硬了……」␂【芳乃】：「又……又硬了……」
+voice0 ０１・芳乃/yos111_022
+␂【Yoshino】：It seems to me as though it's not your whole body, but one specific part of your body... Is that what you meant?␂【芳乃】：「全身じゃなくて、一部がすごい反応してるみたいですけど……そういう意味だったんですか？」␂【芳乃】：「不是全身，而是有一部分的反应特别大啊……你刚才是想表达这个意思？」␂【芳乃】：「不是全身，而是有一部分的反應特別大啊……你剛才是想表達這個意思？」
+␂【Masaomi】：I wasn't trying to make a dirty joke!␂【将臣】：「そんな下ネタで言ったわけじゃないから！」␂【将臣】：「我可不是在说黄段子！」␂【將臣】：「我可不是在說黃色笑話！」
+␂【Masaomi】：I really am just happy that you're here!␂【将臣】：「あくまで、純粋に嬉しいってことだよ」␂【将臣】：「我纯粹是在表达自己的高兴之情」␂【將臣】：「我純粹是在表達自己的高興之情」
+voice0 ０１・芳乃/yos111_023
+␂【Yoshino】：Do you always get hard when you're "just happy"?␂【芳乃】：「嬉しいと……こんな風になるんですか？」␂【芳乃】：「高兴起来……就会变成这样吗？」␂【芳乃】：「高興起來……就會變成這樣嗎？」
+␂【Masaomi】：Guys get hard both when they're turned on and when they're happy.␂【将臣】：「興奮しててもなるし、嬉しくてもなっちゃうんです、男はそういうものなんです」␂【将臣】：「兴奋了会变成这样，高兴了也是一样。男人就是这样」␂【將臣】：「興奮了會變成這樣，高興了也是一樣。男人就是這樣」
+voice0 ０１・芳乃/yos111_024
+␂【Yoshino】：What a strange body part...␂【芳乃】：「なんて不思議な部分なんでしょうか……」␂【芳乃】：「这个部位这么神奇啊……」␂【芳乃】：「這個部位這麼神奇啊……」
+␂【Masaomi】：This is just proof of how much I love you.␂【将臣】：「それぐらい、芳乃のことが大好きだから。ぞっこんだから」␂【将臣】：「这也说明了我是如此地喜欢你，打心底里渴望着你」␂【將臣】：「這也說明了我是如此地喜歡妳，打從心底渴望著妳」
+␂【Masaomi】：I love hugging you. I love spoiling you. I love your voice, your warmth, your personality, your softness, your everything. And you're just so cute that I can't help but get hard. So―␂【将臣】：「芳乃が可愛くてしょうがないんだ。抱き合うのも好きだし、甘えられるのも、その声も、温もりも、柔らかさも、全部が好きで好きでしょうがなくて――」␂【将臣】：「你可爱得让我无法自拔。我喜欢抱紧你，喜欢被你撒娇，喜欢你的声音，你的温暖，你的柔软，你一切的一切都让我喜欢得无法自拔——」␂【將臣】：「妳可愛得讓我無法自拔。我喜歡抱緊妳，喜歡被妳撒嬌，喜歡妳的聲音，妳的溫暖，妳的柔軟，妳一切的一切都讓我喜歡得無法自拔——」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/目を見開く>28,1249.5+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃B/裸>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>33.5,1244+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 芳乃B/裸>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>35,1240+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 芳乃B/裸>0,0+芳乃B/表情/照れ怒り>32,1232.5+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5 芳乃B/裸>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>17,1244+芳乃B/前髪>33,1263.5+芳乃B/頬>44.5,1178.5
+voice0 ０１・芳乃/yos111_025
+␂【Yoshino】：～～～!! Alright, I get it, I get it! You don't have to keep going! You've made yourself perfectly clear!␂【芳乃】：「～～～……ッッ！　わかりましたわかりました！　もう言わなくて結構です、十分に伝わっていますから！」␂【芳乃】：「～～～！！我知道了我知道了！不用再说了，我已经明白了！」␂【芳乃】：「～～～！！我知道了我知道了！不用再說了，我已經明白了！」
+␂【Masaomi】：...So if there's any time you want me to indulge you, just let me know.␂【将臣】：「だからもし、甘えたいと思ったら、いつでも甘えていいから」␂【将臣】：「所以呢，你想撒娇的话随时可以跟我撒娇」␂【將臣】：「所以呢，妳想撒嬌的話隨時可以跟我撒嬌」
+␂【Masaomi】：No need to hold back. There's nothing I love more than spoiling you.␂【将臣】：「遠慮なんてしなくていいよ。俺は、芳乃に甘えられるのが大好きだから」␂【将臣】：「不用客气。我最喜欢被你撒娇了」␂【將臣】：「不用客氣。我最喜歡被妳撒嬌了」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>89,1245+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>85,1238.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>86,1238.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>89,1245+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_026
+␂【Yoshino】：Alright. In that case... could I ask for a favor?␂【芳乃】：「……わかりました。それじゃあ……早速ですが、甘えてもいいですか？」␂【芳乃】：「……我知道了。那……我现在就能撒娇吗？」␂【芳乃】：「……我知道了。那……我現在就能撒嬌嗎？」
+␂【Masaomi】：Go for it.␂【将臣】：「なんでもどうぞ」␂【将臣】：「放开手脚来吧」␂【將臣】：「儘管來吧」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>86.5,1234.5+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>87,1246+芳乃A/髪かぶせ>90.5,1260.5+芳乃A/頬>116,1165.5
+voice0 ０１・芳乃/yos111_027
+␂【Yoshino】：Can you keep hugging me for a while longer?␂【芳乃】：「もうちょっとだけ、抱きついていたいんです」␂【芳乃】：「那么，我想再抱一会儿」␂【芳乃】：「那麼，我想再抱一會」
+␂【Masaomi】：With pleasure.␂【将臣】：「そんなことなら、喜んで」␂【将臣】：「只是这样我当然乐意了」␂【將臣】：「只是這樣我當然樂意了」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:500
+execute
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>84,1246+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5
+bustshot0 change <0 <0 <0 芳乃B/裸>0,0+芳乃B/表情（追加）/笑顔3b笑顔4e笑顔3m>28.5,1246.5+芳乃B/前髪>33,1263.5
+voice0 ０１・芳乃/yos111_028
+␂【Yoshino】：Mmm... So warm... Masaomi-san. Masaomi-san♪␂【芳乃】：「んーっ……あったかぁい……将臣さん、将臣さん♪」␂【芳乃】：「唔……好暖和……将臣，将臣♪」␂【芳乃】：「嗚……好暖和……將臣，將臣♪」
+␂Yoshino's acting unusually childish.␂いつになく、まるで子供みたいに甘えてくる芳乃。␂芳乃一反往常，像个小孩子一样跟我撒着娇。␂芳乃一反往常，像個小孩子一樣跟我撒著嬌。
+␂I love seeing her like this.␂こんなに無邪気に喜んでいる姿が、俺にはとっても愛おしい。␂她如此纯真的举动真是可爱极了。␂她如此純真的舉動真的是超可愛。
+␂I reflexively strengthen my hug in response.␂思わずギュッと強く抱きしめた。␂我不由得加大了抱她的力度。␂我不由得加大了抱她的力度。
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/笑顔4>28.5,1239.5+芳乃B/前髪>33,1263.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃B/裸>0,0+芳乃B/表情/笑顔3>30,1246.5+芳乃B/前髪>33,1263.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_029
+␂【Yoshino】：Ahah. It's like you're trying to say "I love you" through hugs.␂【芳乃】：「あは、将臣さんの身体から、好きだって気持ちを感じます」␂【芳乃】：「啊啊，能感受到你的身体在说喜欢我」␂【芳乃】：「啊啊，能感受到你的身體在說喜歡我」
+␂【Masaomi】：I am. And I do love you very much.␂【将臣】：「大好きだ。本当に好きだ」␂【将臣】：「我喜欢你，喜欢极了」␂【將臣】：「我喜歡妳，真的好喜歡」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情/笑顔1>87,1245.5+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:2333 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_030
+␂【Yoshino】：But I'm afraid I love you more.␂【芳乃】：「でもきっと、私の方が将臣さんのことが好きです」␂【芳乃】：「但是呢，肯定是我更喜欢你」␂【芳乃】：「但是呢，絕對是我更喜歡你」
+␂【Masaomi】：You sure about that? I'm pretty sure I love you more. Watch this.␂【将臣】：「いや、それはどうだろう？　俺の方が、芳乃のことを好きだと思うよ？　ほら、こんな風に」␂【将臣】：「不，这就不好说了。我觉得我更喜欢你才对。比如，就像这样」␂【將臣】：「不，這就很難說了。我覺得我更喜歡妳才對。比如，就像這樣」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情/表情>85,1247.5+芳乃A/髪かぶせ>90.5,1260.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:500
+␂I pour all my love into my arms and squeeze Yoshino as tight as I can.␂愛おしさを込めて、俺はしっかりと彼女の身体を抱きしめる。␂我怀着满满的怜爱之情，抱紧她的身体。␂我懷著滿滿的憐愛之情，抱緊她的身體。
+␂Ahh, this is bliss.␂ああ、本当に気持ちがいいなぁ。␂啊，真是太舒服了。␂啊，真是太舒服了。
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>87,1241+芳乃A/髪かぶせ>90.5,1260.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情/笑顔1>87,1245.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_031
+␂【Yoshino】：You can't beat me with just that. See, this is how much I love you.␂【芳乃】：「そんなの、私だって負けません。ほら、これぐらい好きなんです」␂【芳乃】：「就这种程度，我也不会输给你。你看，我有这么喜欢你」␂【芳乃】：「就這種程度，我也不會輸給你。你看，我有這麼喜歡你」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>90.5,1241.5+芳乃A/髪かぶせ>90.5,1260.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+␂Yoshino presses herself against me even harder.␂さらに密着。␂两人贴得更紧了。␂兩人貼得更緊了。
+␂At this point, it's not just her boobs, but her whole body that's glued to me.␂もはや胸だけではない。全身がピッタリとくっついているみたいだ。␂不只是胸膛，两人全身上下都紧贴在了一起。␂不只是胸膛，兩人全身上下都緊貼在了一起。
+␂A warmth completely separate from sexual excitement spreads through me, banishing the slight morning chill.␂性的興奮とは別の熱が身体中を駆け巡って、朝というのを忘れるぐらい、身体が高揚する。␂一股不同于性冲动的炽热感驰骋全身，我的身体兴奋得忘记了现在还是早上。␂一股不同於性衝動的熾熱感馳騁全身，我的身體興奮得忘記了現在還是早上。
+␂【Masaomi】：Well, I'm not done just yet!␂【将臣】：「なんの、俺はまだいける！」␂【将臣】：「那又怎么，我还有余力！」␂【將臣】：「那又怎麼，我還有餘力！」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/笑顔3>30,1246.5+芳乃B/前髪>33,1263.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+voice0 ０１・芳乃/yos111_032
+␂【Yoshino】：Neither am I.␂【芳乃】：「私だってまだまだ」␂【芳乃】：「我也不止这点」␂【芳乃】：「我也不只這點」
+␂【Masaomi】：I love you!␂【将臣】：「好きだ！」␂【将臣】：「我喜欢你！」␂【將臣】：「我喜歡妳！」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情（追加）/笑顔3b笑顔4e笑顔3m>28.5,1246.5+芳乃B/前髪>33,1263.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+voice0 ０１・芳乃/yos111_033
+␂【Yoshino】：I love you.␂【芳乃】：「好きです」␂【芳乃】：「我喜欢你」␂【芳乃】：「我喜歡你」
+␂【Masaomi】：I love you so much!␂【将臣】：「大好きだ！」␂【将臣】：「我最喜欢你了！」␂【將臣】：「我最喜歡妳了！」
+bustshot0 芳乃B/裸>0,0+芳乃B/表情/笑顔4>28.5,1239.5+芳乃B/前髪>33,1263.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+voice0 ０１・芳乃/yos111_034
+␂【Yoshino】：I love you so much too!␂【芳乃】：「私だって大好き」␂【芳乃】：「我一样最喜欢你了」␂【芳乃】：「我一樣最喜歡你了」
+␂【Masaomi】：I love you more than the world!␂【将臣】：「愛してる！」␂【将臣】：「我爱你！」␂【將臣】：「我愛妳！」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>87,1241+芳乃A/髪かぶせ>90.5,1260.5 Z:-128.61739 Y:2341 X:-55 ORDER:405 TIME:300
+bustshot0 change 芳乃A/裸>0,0+芳乃A/表情/笑顔2>90.5,1237+芳乃A/髪かぶせ>90.5,1260.5
+voice0 ０１・芳乃/yos111_035
+␂【Yoshino】：I love you more than the world too!␂【芳乃】：「私だって愛してます」␂【芳乃】：「我一样爱你」␂【芳乃】：「我一樣愛你」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+scene 空_青空 TIME:2000
+␂Full of energy, the two of us keep shouting our love through the morning.␂朝っぱらから変なテンションになった俺たちは、そのまま何度も愛を叫びあった。␂大早上就带着一种古怪兴致的我们不停地诉说着爱意。␂大早上就懷著奇怪的高昂興致的我們不停地訴說著愛意。
+␂【Masaomi】：Yoshino!␂【将臣】：「芳乃！」␂【将臣】：「芳乃！」␂【將臣】：「芳乃！」
+bustshot0 芳乃A/裸>0,0+芳乃A/表情/笑顔2>90.5,1237+芳乃A/髪かぶせ>90.5,1260.5 Z:0 Y:5000 X:-55 TIME:300
+voice0 ０１・芳乃/yos111_036
+␂【Yoshino】：Masaomi-san!␂【芳乃】：「将臣さん！」␂【芳乃】：「将臣！」␂【芳乃】：「將臣！」
+.sprite0 bar1 Z:0 ORDER:-5 X:0 Y:-630 TIME:0
+.sprite1 bar2 Z:0 ORDER:-5 X:0 Y:630 TIME:0
+@DisableWindow
+execute
+.sprite0  ORDER:-5 X:0 Y:-480 TIME:750
+sprite1  ORDER:-5 X:0 Y:480 TIME:750
+@SetAdvType AlternativePerspective
+wait 500 CLICK:True
+.sprite2 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:400
+@ShowCutin 12,cut_x_rig,0,0,1,Scroll,50,0,300,False
+.bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:126.82799 Y:2155 X:2 ORDER:405
+@ShowCutin 1,cut_x_rig,632,-209,0.85,Scroll,682,-209,300,True
+execute
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_001
+␂【Murasame】：Should we let them know that we can hear them?␂【ムラサメ】：「いい加減、聞こえておることを教えてやるべきであろうか？」␂【丛雨】：「是不是也该告诉他们一声，我们都听得一清二楚了？」␂【叢雨】：「是不是也該告訴他們一聲，我們都聽得一清二楚了？」
+.sprite3 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:-400
+@ShowCutin 13,cut_x_lef,0,0,1,Scroll,-50,0,300,False
+.bustshot2 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いb考えるeベースm>72.5,1252+茉子B/髪かぶせ>61.5,1262.5 Z:126.82799 Y:2377 X:-38 ORDER:405
+@ShowCutin 2,cut_x_lef,-682,-17,0.85,Scroll,-732,-17,300,True
+execute
+voice0 ０２・茉子/mak111_001
+␂【Mako】：Wouldn't it be better not to interrupt?␂【茉子】：「水を差さなくても良いのでは？」␂【茉子】：「用不着去打扰他们二人的雅兴吧？」␂【茉子】：「用不著去打擾他們二人的雅興吧？」
+.sprite4 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:400 IX:0
+@ShowCutin 14,cut_x_cen,0,0,1,Scroll,0,-50,300,False
+.bustshot3 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:126.82799 Y:2726 X:53 ORDER:405
+@ShowCutin 3,cut_x_cen,76,119,0.85,Scroll,76,69,300,True
+execute
+bustshot3 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5
+voice0 １０・安晴/yas111_001
+␂【Yasuharu】：I'm just glad they're happy together.␂【安晴】：「なんにしろ、本当に幸せそうでなによりだ」␂【安晴】：「不管怎么说，他们能幸福就好」␂【安晴】：「不管怎麼說，他們能幸福就好」
+@HideCutin 12,Scroll,50,0,300
+@HideCutin 1,Scroll,682,-209,300
+execute WAIT:False
+@HideCutin 13,Scroll,-50,0,300
+@HideCutin 2,Scroll,-732,-17,300
+execute WAIT:False
+@HideCutin 14,Scroll,0,-50,300
+@HideCutin 3,Scroll,76,69,300
+execute
+@DeleteCutin 12
+@DeleteCutin 1
+@DeleteCutin 13
+@DeleteCutin 2
+@DeleteCutin 14
+@DeleteCutin 3
+bgm0 fadeout TIME:3000
+@DisableWindow
+.sprite0  ORDER:-5 X:0 Y:-585 TIME:750
+sprite1  ORDER:-5 X:0 Y:585 TIME:750
+.sprite0 erase TIME:0
+.sprite1 erase TIME:0
+execute
+@SetAdvType Default
+wait 500 CLICK:True
+scene 画面_黒 TIME:2000
+@SetLight 0,0,256
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+bgm0 bgm34
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/静かな怒り>166.5,1250+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 IZ:229.12201 IY:2338 IX:-1134 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/戦闘用>163,1246+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_037
+␂【Yoshino】：Murasame-sama!␂【芳乃】：「ムラサメ様ぁ！」␂【芳乃】：「丛雨大人！」␂【芳乃】：「叢雨大人！」
+bustshot1 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 IZ:229.12201 IY:2137 IX:1022 TIME:300
+bustshot1 change ムラサメA/刀服>0,0+ムラサメA/表情/驚き>-29,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_002
+␂【Murasame】：Wh-What is it? Why the scary face?␂【ムラサメ】：「な、なんじゃ、どうした？　そんなに怖い声を出して」␂【丛雨】：「怎、怎么，这是怎么了？为什么发出那么吓人的声音」␂【叢雨】：「怎、怎麼，這是怎麼了？為什麼發出那麼嚇人的聲音」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/戦闘用b表情e静かな怒りm>163,1253+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/静かな怒り>166.5,1250+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_038
+␂【Yoshino】：You know full well why. It's because of what you told me about intercourse!␂【芳乃】：「『どうした』ではありません。昨日の儀式の行い方についてです！」␂【芳乃】：「别装糊涂，是关于昨天举行仪式的方式！」␂【芳乃】：「別裝糊塗，是關於昨天舉行儀式的方式！」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>163,1251+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/拗ねるbジトメe考える2m>165.5,1249+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_039
+␂【Yoshino】：You deceived me, didn't you?␂【芳乃】：「私のこと、<style="rt2">たばか</style>謀りましたね？」␂【芳乃】：「您算计我了吧？」␂【芳乃】：「您算計我了吧？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/きょとんb焦るe真剣m>-27.5,1112+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_003
+␂【Murasame】：That's a rather negative way to put it.␂【ムラサメ】：「謀るとは、穏やかではないのう」␂【丛雨】：「算计这词用得也太危言耸听了」␂【叢雨】：「算計這詞用得也太危言聳聽了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>168,1243+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:500
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+execute
+bustshot1 change 芳乃A/制服>0,0+芳乃A/表情/焦る1>168,1242.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>163,1251+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>113.5,1242+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_040
+␂【Yoshino】：B-But... I heard from Masaomi-san that you don't need to sit formally and... say all that stuff at the start!␂【芳乃】：「だっ、だって、座礼をして、その……お願いを言うなんてしなくてもいいと聞きましたよ！」␂【芳乃】：「因、因为我，那个……听说根本不需要正座行礼，说出自己的请求！」␂【芳乃】：「因、因為我，那個……聽說根本不需要正座行禮，說出自己的請求！」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb寂しいe照れるm>-26,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_004
+␂【Murasame】：True, those steps aren't strictly necessary, but my advice was not meant as a joke.␂【ムラサメ】：「確かに、絶対の約束事ではないが、冗談と言うわけでもない」␂【丛雨】：「这的确不是必做之事，但也不是开玩笑」␂【叢雨】：「這的確不是必做之事，但也不是開玩笑」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur111_005
+␂【Murasame】：The fact is that yesterday went well, is it not?␂【ムラサメ】：「実際、昨日は上手くいったのであろう？」␂【丛雨】：「事实上，你昨天也很顺利吧？」␂【叢雨】：「事實上，妳昨天也很順利吧？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/焦る1>168,1242.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/照れる>166,1239+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_041
+␂【Yoshino】：W-Well... Yes, it did.␂【芳乃】：「そ、それは……その、はい」␂【芳乃】：「这、这个……是……没错」␂【芳乃】：「這、這個……是……沒錯」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/にやにや>-26.5,1096.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_006
+␂【Murasame】：I figured that was the approach Master would prefer.␂【ムラサメ】：「ご主人ならば、アレでツボにはまると思ったのだ」␂【丛雨】：「本座就知道，这么做肯定正中主人的靶心」␂【叢雨】：「本座就知道，這麼做肯定正中主人的靶心」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_007
+␂【Murasame】：And you were unsure as to how to invite him, so I simply gave you the best example.␂【ムラサメ】：「芳乃も誘い文句をどう口にするか困ると思ってな。ズバリと示したまでだ」␂【丛雨】：「本座猜测你会犹豫如何开口，才明明白白地为你指明了道路」␂【叢雨】：「本座猜測妳會猶豫如何開口，才明明白白地為妳指明了道路」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/困った>167.5,1245.5+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>95.5,1246+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情/悲しい>116.5,1245.5+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>111.5,1245.5+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_042
+␂【Yoshino】：When you put it that way... I suppose your advice did help me succeed. So, thank you?␂【芳乃】：「……そう言われると……結果としては大満足ですから、ありがとうございました………………？」␂【芳乃】：「……您这么一说……我对结果倒也非常满意，所以应该谢谢您……？」␂【芳乃】：「……您這麼一說……我對結果倒也非常滿意，所以應該謝謝您……？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/考える2>164.5,1251+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_043
+␂【Yoshino】：Ugh, I don't really want to accept that, though...␂【芳乃】：「ぅぅ、なにか釈然としません……」␂【芳乃】：「唔唔，不过还是觉得有问题……」␂【芳乃】：「嗚嗚，不過還是覺得有問題……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:722 TIME:500
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/笑顔1b困ったeベースm>-36,1107+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_008
+␂【Murasame】：Regardless, I'm glad you were able to calm down and do what needed to be done.␂【ムラサメ】：「何にせよ、落ち着くべきところに落ち着いて、よかったよかった」␂【丛雨】：「无论如何，这样你们两人的关系就稳定下来了，可喜可贺可喜可贺」␂【叢雨】：「無論如何，這樣你們兩人的關係就穩定下來了，可喜可賀可喜可賀」
+bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:300
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>-77.5,1248.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服腕差分>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_002
+␂【Mako】：Indeed. And it doesn't look like anything bad happened to you either.␂【茉子】：「そうですね。芳乃様の様子も、大きな変化は見当たりません」␂【茉子】：「没错。而且芳乃大人身上也看不出有什么变化」␂【茉子】：「沒錯。而且芳乃大人身上也看不出有什麼變化」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_044
+␂【Yoshino】：The curse is really gone. And compared to before, I feel a lot more refreshed... or I guess liberated.␂【芳乃】：「呪いは……うん。今までと比較してなんだけど……本当に、自分の中でスッキリしていて……自由になった気がする」␂【芳乃】：「诅咒……嗯，和以前相比……现在我心里真的很轻松……很自在」␂【芳乃】：「詛咒……嗯，和以前相比……現在我心裡真的很輕鬆……很自在」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5 Z:229.12201 Y:2761 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5
+voice0 １０・安晴/yas111_002
+␂【Yasuharu】：I see... I'm relieved to hear that.␂【安晴】：「そうか……。何よりだよ、その言葉は……」␂【安晴】：「是吗……能听到这话，比什么都好……」␂【安晴】：「是嗎……能聽到這話，比什麼都好……」
+bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5 Z:229.12201 Y:2761 X:53 TIME:300
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5
+voice0 １０・安晴/yas111_003
+␂【Yasuharu】：I can finally tell Akiho some good news.␂【安晴】：「これでようやく、僕も秋穂にいい報告が出来そうだ」␂【安晴】：「我终于可以对秋穗汇报点好事了」␂【安晴】：「我終於可以對秋穗匯報點好事了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+voice0 ０１・芳乃/yos111_045
+␂【Yoshino】：Father...␂【芳乃】：「お父さん……」␂【芳乃】：「爸爸……」␂【芳乃】：「爸爸……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:229.12201 Y:2761 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5
+voice0 １０・安晴/yas111_004
+␂【Yasuharu】：Ah, sorry. I didn't mean to bring up such a heavy topic this early in the morning.␂【安晴】：「あ、いや、すまない。つい、朝から暗くなってしまった」␂【安晴】：「啊，那个，抱歉。不小心在一大早上就提到沉重的话题了」␂【安晴】：「啊，那個，抱歉。不小心在一大早上就提到沉重的話題了」
+bustshot0 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:229.12201 Y:2761 X:53 TIME:300
+bustshot0 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5
+voice0 １０・安晴/yas111_005
+␂【Yasuharu】：Especially when this is a day for celebration. We haven't even had breakfast yet.␂【安晴】：「こんなに喜ばしい日なのにね！　それに、朝食だってまだなんだ！」␂【安晴】：「明明今天是这么值得庆贺的日子！而且还没开始吃早饭呢！」␂【安晴】：「明明今天是這麼值得慶賀的日子！而且還沒開始吃早餐呢！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/制服腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>-79,1241.5+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:500
+execute
+bustshot0 change 茉子A/制服腕差分>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5 茉子B/制服>0,0+茉子B/表情（追加）/笑顔2bベースe笑顔2m>-46,1246+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_003
+␂【Mako】：Good point. I'll bring breakfast right out.␂【茉子】：「そうですね。ではすぐに、朝食をお出ししますので」␂【茉子】：「是啊，那么我马上上早饭」␂【茉子】：「是啊，那麼我馬上上早餐」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 学院_学院前A TIME:1000 MASK:rule_3
+bgm0 bgm04
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5 Z:229.12201 Y:2356 X:782 IZ:229.12201 IY:2356 IX:1082 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_001
+␂【Lena】：Oh! Yoshino, Mako, Masaomi, good morning.␂【レナ】：「おー！　ヨシノ、マコ、マサオミ、おはようございますです」␂【蕾娜】：「喔——！芳乃、茉子、将臣，早上好」␂【蕾娜】：「哦——！芳乃、茉子、將臣，早安」
+␂【Masaomi】：Morning, Lena-san.␂【将臣】：「おはよう、レナさん」␂【将臣】：「早上好，蕾娜」␂【將臣】：「早安，蕾娜」
+bustshot1 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>-79,1241.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:44 IZ:229.12201 IY:2378 IX:-255 TIME:300 ORDER:-2
+voice0 ０２・茉子/mak111_004
+␂【Mako】：Good morning.␂【茉子】：「おはようございます」␂【茉子】：「早上好」␂【茉子】：「早安」
+bustshot2 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 IZ:229.12201 IY:2338 IX:-1134 TIME:300
+bustshot2 change 芳乃A/制服>0,0+芳乃A/表情/表情>163.5,1249.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_046
+␂【Yoshino】：Good morning, Lena-san. Why are you waiting out here?␂【芳乃】：「おはようございます、レナさん。こんなところでどうしたんですか？」␂【芳乃】：「早上好，蕾娜。你怎么在这里？」␂【芳乃】：「早安，蕾娜。妳怎麼在這裡？」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-117,1301+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_002
+␂【Lena】：Because yesterday's conversation was still on my mind.␂【レナ】：「それはもちろん、昨日のことであります」␂【蕾娜】：「那当然是因为昨天那件事了」␂【蕾娜】：「那當然是因為昨天那件事了」
+.bustshot1 erase TIME:500
+.bustshot2 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-117,1301+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_003
+␂【Lena】：After last night, I couldn't stop thinking about it. I just couldn't.␂【レナ】：「アレから結局どうなったのか気になって気になって。気が気ではありませんでした」␂【蕾娜】：「我太想知道那之后怎么样了，实在是在意得不得了」␂【蕾娜】：「我太想知道那之後怎麼樣了，實在是在意得不得了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>-78,1252+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情/きょとん>-76,1252+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_005
+␂【Mako】：Oh, yeah... I can see the bags under your eyes.␂【茉子】：「そういえば……目の下にクマが……」␂【茉子】：「说起来……你都有黑眼圈了……」␂【茉子】：「說起來……妳都有黑眼圈了……」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-117,1301+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/困ったb通常2e通常2m>-81,1294+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/照れる1b笑顔e通常2m>-85.5,1295.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_004
+␂【Lena】：I know... I was too excited last night to get much sleep.␂【レナ】：「そうなのです。昨日はムンムンとしてしまいまして、あまり眠れませんでした」␂【蕾娜】：「没错。昨天一直想着那种事，基本没睡着」␂【蕾娜】：「沒錯。昨天一直想著那種事，基本上都沒睡著」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Is she talking about when Yoshino went to ask for advice?␂昨日、芳乃が相談した件かな？␂是昨天芳乃咨询的那件事？␂是昨天芳乃諮詢的那件事？
+␂Huh... I guess she asked Lena-san too.␂そうか……レナさんにも相談してたんだな。␂是吗……原来也找蕾娜咨询了。␂是嗎……原來也找蕾娜諮詢了。
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb考える2e笑顔1m>167,1248+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>107.5,1239+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_047
+␂【Yoshino】：O-Oh. Well, thanks to your help, um... everything went smoothly.␂【芳乃】：「は、はい。おかげさまで、その……事なきを得ました」␂【芳乃】：「啊，嗯。多亏了你，那个……顺利解决了」␂【芳乃】：「啊，嗯。多虧了妳，那個……順利解決了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5 Z:229.12201 Y:2338 X:-834 TIME:500
+.bustshot1 レナB/制服>0,0+レナB/表情/笑顔2>-92,1269.5+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bustshot1 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_005
+␂【Lena】：Wow! Congratulations!␂【レナ】：「わお！　おめでとうございます！」␂【蕾娜】：「哇哦！恭喜你！」␂【蕾娜】：「哇哦！恭喜妳！」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_048
+␂【Yoshino】：Th-Thank you very much.␂【芳乃】：「あ、ありがとうございます」␂【芳乃】：「谢、谢谢！」␂【芳乃】：「謝、謝謝！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot1 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_006
+␂【Lena】：I've read about this! In Japan, you celebrate occasions like these by cooking red rice, right?␂【レナ】：「わたし知ってます！　こういう時、日本ではお赤飯を炊いて喜ぶのですよね？」␂【蕾娜】：「我知道的！在这种时候，日本要吃红豆饭庆祝吧？」␂【蕾娜】：「我知道的！在這種時候，日本要吃紅豆飯慶祝吧？」
+bustshot1 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot1 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_007
+␂【Lena】：I'll contact the head chef and tell him to make some right away.␂【レナ】：「板長に連絡して、すぐに準備に取り掛かってもらわねば！」␂【蕾娜】：「我这就告诉厨师长，让他做准备！」␂【蕾娜】：「我這就告訴主廚，請他做準備！」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/焦る2>167.5,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+voice0 ０１・芳乃/yos111_049
+␂【Yoshino】：Please don't!␂【芳乃】：「それは止めて下さい！」␂【芳乃】：「请不要这么做！」␂【芳乃】：「請不要這麼做！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_008
+␂【Lena】：Don't worry. The head chef is a wonderful cook!␂【レナ】：「ヘーキです。板長の作る料理は何でも美味しいです！」␂【蕾娜】：「放心，厨师长无论做什么菜都好吃极了！」␂【蕾娜】：「放心，主廚無論做什麼菜都非常好吃！」
+␂【Masaomi】：Uh, that's not the problem here.␂【将臣】：「いや、美味しさの問題ではなくて」␂【将臣】：「不，这不是好不好吃的问题」␂【將臣】：「不，這不是好不好吃的問題」
+bustshot0 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/笑顔1b笑顔1e通常1m>-107,1290+レナA/前髪かぶせ>-184.5,1377 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔2>-92,1269.5+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔2>-92,1269.5+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279
+voice0 ０４・レナ/len111_009
+␂【Lena】：And I'm sure the head chef would go all out for you, Yoshino! Red rice♪ Red rice♪␂【レナ】：「それに板長も、ヨシノのためなら張り切って作ってくれますよ！　おっせきはん～♪　おっせきはん～♪」␂【蕾娜】：「而且既然是为了芳乃，厨师长肯定会拿出自己的真本事的！红豆饭～♪红豆饭～♪」␂【蕾娜】：「而且既然是為了芳乃，主廚一定會拿出自己的真本事！紅豆飯～♪紅豆飯～♪」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 茉子B/制服>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>-38,1255.5+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+execute
+bustshot1 change 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いb考えるe戦闘用m>-38,1253+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_006
+␂【Mako】：Lena-san, this isn't the occasion you make red rice for.␂【茉子】：「レナさん、お赤飯を炊くのは別の時です」␂【茉子】：「蕾娜，红豆饭是在别的时候吃的」␂【茉子】：「蕾娜，紅豆飯是在別的時候吃的」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/驚きb驚きe訝しむm>-80,1293.5+レナB/髪かぶせ>-78,1287.5 Z:229.12201 Y:2356 X:782 TIME:300
+voice0 ０４・レナ/len111_010
+␂【Lena】：It's not?␂【レナ】：「そうなのですか？」␂【蕾娜】：「是吗？」␂【蕾娜】：「是嗎？」
+␂This is a delicate topic, so a guy like me should keep his mouth shut.␂繊細な話題だろうから、男の俺は口を挟まない方がいいだろうな。␂对于这种敏感话题，身为男性的我还是不插嘴为好。␂對於這種敏感話題，身為男性的我還是不插嘴為好。
+␂I'll just be in my corner over here.␂気配を消して大人しくしてよう。␂于是我决定老老实实待在一旁。␂於是我決定老老實實待在一旁。
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/制服>0,0+芳乃B/表情/照れ怒り>110.5,1234.5+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>113.5,1242+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_050
+␂【Yoshino】：I'm touched you care so much about me, but PLEASE don't celebrate anything. I don't want the whole world knowing.␂【芳乃】：「その気持ちだけで十分ですからお祝いなんてしないで下さい。どうか、他の人には広げないで……」␂【芳乃】：「有你这份心意已经足够了，请不要再庆祝了。请务必不要告诉其他人……」␂【芳乃】：「有妳這份心意已經足夠了，請不要再慶祝了。請務必不要告訴其他人……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服腕差分>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_011
+␂【Lena】：Okay then. Either way, I'm glad you were able to resolve what was bothering you.␂【レナ】：「わかりました。兎にも角にも、悩みが解決して本当によかったです」␂【蕾娜】：「我知道了。总而言之，能解决烦恼就好」␂【蕾娜】：「我知道了。總而言之，能解決煩惱就好」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_012
+␂【Lena】：You too, Masaomi.␂【レナ】：「マサオミも、よかったですね」␂【蕾娜】：「将臣，也恭喜你」␂【蕾娜】：「將臣，也恭喜你」
+␂【Masaomi】：Yeah. Thanks, Lena-san.␂【将臣】：「ああ、ありがとう、レナさん」␂【将臣】：「嗯，谢谢你，蕾娜」␂【將臣】：「嗯，謝謝妳，蕾娜」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_013
+␂【Lena】：As long as you two are happy, I'm happy.␂【レナ】：「いえ、お２人が幸せなのでしたら、わたしも幸せであります」␂【蕾娜】：「哪里，只要你们两人幸福，我也就觉得幸福了」␂【蕾娜】：「哪裡，只要你們兩人幸福，我也就覺得幸福了」
+bustshot0 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/笑顔1b笑顔1e通常1m>-107,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_014
+␂【Lena】：Now you can flirt whenever without worry. Including in school.␂【レナ】：「これでもう、何の心配もなくイチャイチャできますね、学院でもどこでも」␂【蕾娜】：「这样一来，两人就不用再担心什么，无论是在学校里还是在别的地方，随时随地都能亲热了」␂【蕾娜】：「這樣一來，兩人就不用再擔心什麼，無論是在學校裡還是在別的地方，隨時隨地都能親熱了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情/照れる>166,1239+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_051
+␂【Yoshino】：It's still a bit too... embarrassing to flirt in public.␂【芳乃】：「さすがに人目のあるところでは……恥ずかしくて、イチャイチャなんてできません」␂【芳乃】：「有其他人在的地方……那样太不好意思了，不会那么做的」␂【芳乃】：「有其他人在的地方……那樣太不好意思了，不會那麼做啦」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いb照れるe困り笑いm>-37,1251+茉子B/髪かぶせ>-49,1265.5 Z:0 Y:2386 X:44 TIME:500 ORDER:-2
+execute
+bustshot0 change 茉子B/制服>0,0+茉子B/表情（追加）/困ったb微笑みｅベースm>-38,1257.5+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_007
+␂【Mako】：Especially since you stand out wherever you go.␂【茉子】：「それに芳乃様の場合は、嫌でも目立ってしまいます」␂【茉子】：「而且芳乃大人她本身就够引人注目了」␂【茉子】：「而且芳乃大人她本身就夠引人注目了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:500
+execute
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_015
+␂【Lena】：Hmm... It must be tough being the Shrine Princess.␂【レナ】：「うーむ……巫女姫もなかなか大変なのですね」␂【蕾娜】：「唔……巫女大人也很辛苦啊」␂【蕾娜】：「嗚……巫女大人也很辛苦啊」
+bustshot1 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-834 TIME:300
+bustshot1 change 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_052
+␂【Yoshino】：I know there's more to it than this, but my title is part of the reason I was able to meet Masaomi-san.␂【芳乃】：「でもそのおかげと言っていいかどうかはわかりませんが……私は、将臣さんと出会えましたから」␂【芳乃】：「这么说可能不太合适……但或许正因为这个身份，我才能遇见将臣」␂【芳乃】：「這麼說可能不太合適……但或許正因為這個身份，我才能遇見將臣」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 芳乃B/制服>0,0+芳乃B/表情（追加）/笑顔4b笑顔3e笑顔4m>109,1241.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot1 change 芳乃B/制服>0,0+芳乃B/表情（追加）/笑顔3b笑顔4e笑顔3m>107,1248.5+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_053
+␂【Yoshino】：That miracle alone has made everything worth it.␂【芳乃】：「その奇跡だけで、私は十分ですよ」␂【芳乃】：「能拥有这个奇迹，我已经很满足了」␂【芳乃】：「能擁有這個奇蹟，我已經很滿足了」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>-78,1252+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+.bustshot1 レナA/制服>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bgm0 fadeout TIME:5000
+voice1 ０２・茉子/mak111_008
+voice2 ０４・レナ/len111_016
+␂【Mako, Lena, Masaomi】：......␂【茉子・レナ・将臣】：『………』␂【茉子・蕾娜・将臣】：『……』␂【茉子・蕾娜・將臣】：『……』
+␂Staying silent seems to have backfired, as Yoshino just dropped another embarrassing bombshell.␂黙ってたら、ものすっごい恥ずかしい事を言われてしまった。␂就在我默不吭声时，听到了非常难为情的话。␂就在我默不吭聲時，聽到了非常難為情的話。
+␂Though, I am happy to hear she thinks that. I can't complain.␂あ、いや、嬉しすぎて恥ずかしいことだから、俺はいいんだけど。␂啊不，因为是太高兴所以才难为情的，所以我也不怎么介意。␂啊不，因為是太高興所以才難為情，所以我也不怎麼介意。
+␂The three of us stare silently at Yoshino.␂俺たちは思わず３人そろって、芳乃の顔を見つめてしまった。␂我们三人不由得同时盯着芳乃看。␂我們三人不由得同時盯著芳乃看。
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>168,1247.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/表情>163.5,1249.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_054
+␂【Yoshino】：Hm? Is something wrong?␂【芳乃】：「………？　どうかしたんですか？」␂【芳乃】：「……嗯？怎么了？」␂【芳乃】：「……嗯？怎麼了？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子B/制服>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>-43.5,1260+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+.bustshot1 レナA/制服>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-98,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bustshot0 change 茉子B/制服>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>-43.5,1260.5+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_009
+␂【Mako】：There's nothing wrong, really. I just never thought you'd actually say that out loud.␂【茉子】：「いい言葉だとは思うんですが、まさか、芳乃様がそんなことをおっしゃるとは……」␂【茉子】：「虽然这话说得很好，真没想到芳乃大人也会说出这种话来……」␂【茉子】：「雖然這話說得很好，真沒想到芳乃大人也會說出這種話來……」
+bustshot1 レナA/制服>0,0+レナA/表情/考える>-105,1298.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot1 change レナA/制服>0,0+レナA/表情/真剣>-99.5,1302.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/真面目な顔2b日本語難しい1e真面目な顔2m>-121.5,1301.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_017
+␂【Lena】：It was a little unexpected. So this is how people brag about their beloved.␂【レナ】：「ちょっと意外でありました。これがおノロケでありますか」␂【蕾娜】：「有点意外。这就是秀恩爱吗」␂【蕾娜】：「有點意外。這就是曬恩愛嗎」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/制服>0,0+芳乃B/表情/ベース>96,1248.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/驚きb訝しむeベースm>107.5,1254.5+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情/ぐぬぬ1>114,1249+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 ^45,sin,200
+bgm0 bgm22 DELAY:2
+voice0 ０１・芳乃/yos111_055
+␂【Yoshino】：Brag... Ah!␂【芳乃】：「おノロケ………………あっ」␂【芳乃】：「秀恩爱……啊！」␂【芳乃】：「曬恩愛……啊！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/目を見開き驚く2>-103,1302.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/焦る>-97,1297+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_018
+␂【Lena】：Wah!? You're really red all of a sudden!␂【レナ】：「わ！？　頭がフットーしたみたいに顔が真っ赤ですね！」␂【蕾娜】：「哇！？脸红得跟沸腾了一样！」␂【蕾娜】：「哇！？臉紅得跟沸騰了一樣！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/制服>0,0+芳乃B/表情/驚き>109,1253.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/焦る2>167.5,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_056
+␂【Yoshino】：I-I just said something horribly embarrassing in public... again!␂【芳乃】：「わっ、私、なんだか、とっても恥ずかしい事を、人前で……ッッ！」␂【芳乃】：「我、我好像……在别人面前说了非常难为情的话……！」␂【芳乃】：「我、我好像……在別人面前說了非常難為情的話……！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1bはにかみ笑い2eベースｍ>-77.5,1241.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+.bustshot1 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+execute
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>-79,1251+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_010
+␂【Mako】：I wouldn't call it embarrassing. I think that was a wonderful sentiment.␂【茉子】：「別に恥ずかしい事ではありませんよ。とっても素敵な言葉でした」␂【茉子】：「这没什么好难为情的。说得好极了」␂【茉子】：「這沒什麼好難為情的。說得很好」
+bustshot1 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot1 change レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len111_019
+␂【Lena】：Yeah, Mako's right. That was a wonderful brag.␂【レナ】：「はい、マコの言う通りです。素敵なおノロケでありましたね」␂【蕾娜】：「对，茉子说得没错。秀恩爱秀得非常好」␂【蕾娜】：「對，茉子說得沒錯。曬恩愛曬得非常好」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/恥ずかしい（強い）>163.5,1234+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_057
+␂【Yoshino】：Gh... Kah!␂【芳乃】：「～～～……かはっ！？」␂【芳乃】：「～～～唔唔！？」␂【芳乃】：「～～～嗚嗚！？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-117,1301+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:229.12201 Y:2356 X:62 TIME:500
+execute
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5
+voice0 ０４・レナ/len111_020
+␂【Lena】：So, how exactly did you two spend your night together?␂【レナ】：「それでなのですが、お２人は一体どのような夜を過ごされたのですか？」␂【蕾娜】：「那么，两位究竟度过了什么样的夜晚呢？」␂【蕾娜】：「那麼，兩位究竟度過了什麼樣的夜晚呢？」
+␂【Masaomi】：Pfffft!␂【将臣】：「！？！？」␂【将臣】：「！？！？」␂【將臣】：「！？！？」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情（追加）/真面目な顔2b日本語難しい1e真面目な顔2m>-121.5,1301.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b笑顔1e通常1m>-105,1282.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-117,1301+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5
+voice0 ０４・レナ/len111_021
+␂【Lena】：If possible, I was, well... hoping you could describe the experience to me... if you don't mind.␂【レナ】：「できましたら、その……経験者の体験談というものを直接聞いてみたいなぁ……なんて思いまして」␂【蕾娜】：「不介意的话，那个……我想……直接听一听有经验人士的亲身体验」␂【蕾娜】：「不介意的話，那個……我想……直接聽一聽有經驗人士的親身體驗」
+voice0 ０１・芳乃/yos111_058
+␂【Yoshino】：Th-There's no way we could discuss something so shameful!␂【芳乃】：「そっ、そんな恥ずかしい事、言えるわけが――」␂【芳乃】：「那、那种难为情的事情，怎么可能说——」␂【芳乃】：「那、那種難為情的事情，怎麼可能說——」
+voice0 ０４・レナ/len111_022
+␂【Lena】：I-It was shameful!? D-Does that mean you... d-did it... i-in the butt?␂【レナ】：「は、恥ずかしい事っ！？　そ、それはもしや……お、おちり……で、ありますか？」␂【蕾娜】：「难、难为情的事情！？那、那难道是……屁、屁股……吗？」␂【蕾娜】：「難、難為情的事情！？那、那難道是……屁、屁股……嗎？」
+voice0 ０１・芳乃/yos111_059
+␂【Yoshino】：We did not! It was our first time, so we just had normal sex!␂【芳乃】：「してません！　最初なんですから、普通のセックスだけです！」␂【芳乃】：「没做那种事情！因为是第一次，所以只是正常地行了房事！」␂【芳乃】：「沒做那種事情！因為是第一次，所以只是正常地行了房事！」
+␂【Masaomi】：Um, Yoshino-san, you're being kinda loud.␂【将臣】：「よ、芳乃、さん……声が大きいです」␂【将臣】：「芳、芳乃……声音太大了」␂【將臣】：「芳、芳乃……聲音太大了」
+voice0 ０１・芳乃/yos111_060
+␂【Yoshino】：Ah! Nnn～␂【芳乃】：「あっ……～～～……ッッ」␂【芳乃】：「啊～～～！！」␂【芳乃】：「啊～～～！！」
+voice0 ０４・レナ/len111_023
+␂【Lena】：Oh, so you had normal shecks... Howaaah... Ah! I just imagined something I shouldn't have.␂【レナ】：「ふ、普通でありますか、なるほど。普通のセックチュ……ぽわぁ……ああ、よくない想像をしてしまいました」␂【蕾娜】：「正、正常地啊，原来如此。正常的房事……噗啊……啊啊，我想象了一些不妙的事」␂【蕾娜】：「正、正常地啊，原來如此。正常的房事……噗啊……啊啊，我想像了一些不妙的事」
+voice0 ０４・レナ/len111_024
+␂【Lena】：B-By the way, Yoshino. There's something I wanted to ask you.␂【レナ】：「とっ、ところでヨシノに１つ、是非とも教えていただきたいことがあるのですが」␂【蕾娜】：「对、对了，芳乃，有一件事请务必告诉我」␂【蕾娜】：「對、對了，芳乃，有一件事請務必告訴我」
+voice0 ０１・芳乃/yos111_061
+␂【Yoshino】：What is it?␂【芳乃】：「何でしょうか？」␂【芳乃】：「什么事？」␂【芳乃】：「什麼事？」
+bustshot0 レナB/制服>0,0+レナB/表情/静かな怒り>-78.5,1276.5+レナB/髪かぶせ(悲しい・静かな怒り・大きな声を出す専用)>-77,1285 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/困り笑いb通常2e訝しむm>-82,1289+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/悲しいb困ったe悲しいm>-81,1278.5+レナB/髪かぶせ>-78,1287.5 レナA/制服>0,0+レナA/表情/緊張顔>-104,1310.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_025
+␂【Lena】：Well... I hear it's supposed to hurt the first time. Is that true?␂【レナ】：「その……最初は痛いと聞きますが、それは真でありますか？」␂【蕾娜】：「那个……听说第一次很痛，此话当真？」␂【蕾娜】：「那個……聽說第一次很痛，此話當真？」
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/恥ずかしい>-97.5,1295+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_026
+␂【Lena】：And if it does hurt, how much?␂【レナ】：「もし本当に痛いのでしたら、どれぐらい痛いのでありましょう？」␂【蕾娜】：「如果真的很痛，那究竟有多痛呢？」␂【蕾娜】：「如果真的很痛，那究竟有多痛呢？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子B/制服>0,0+茉子B/表情（追加）/驚きb上目使いe上目使いm>-43.5,1261+茉子B/髪かぶせ>-49,1265.5 Z:0 Y:2386 X:44 TIME:500 ORDER:-2
+execute
+bustshot0 change 茉子B/制服>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>-43,1260+茉子B/髪かぶせ>-49,1265.5 茉子B/制服>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>-37.5,1254+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_011
+␂【Mako】：Ah, I'm curious about that too. There's only so much you can learn from books.␂【茉子】：「あ。それはワタシも、多少興味が。書物の知識だけではどうにも」␂【茉子】：「啊，这个我也想知道。书上的知识实在是不够详细」␂【茉子】：「啊，這個我也想知道。書上的知識實在是不夠詳細」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/焦る2>167.5,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_062
+␂【Yoshino】：Th-That's not really a question I want to... M-Masaomi-san?␂【芳乃】：「そっ、そんなこと訊かれても……ま、将臣さん？」␂【芳乃】：「就、就算问我这种事情……将、将臣？」␂【芳乃】：「就、就算問我這種事情……將、將臣？」
+␂【Masaomi】：Sorry. It's different for guys.␂【将臣】：「ゴメン。俺は男だから」␂【将臣】：「抱歉，我是男性」␂【將臣】：「抱歉，我是男性」
+␂I can't really comment on how much it might hurt. After all, it felt nothing but good for me.␂痛みに関しては何も言えないというか、正直気持ちよさしかありませんでした。␂关于痛不痛我毫无发言权，说实话我只觉得舒服。␂關於痛不痛我毫無發言權，說實話我只覺得舒服。
+␂The girls would probably get mad if I said that out loud, though.␂なんて正直に口にしたら、怒られるだろうな、きっと。␂如果把这种话说出来，肯定会被骂的吧。␂如果把這種話說出來，肯定會被罵的吧。
+bustshot1 レナA/制服>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 IZ:229.12201 IY:2356 IX:1082 TIME:300
+bustshot1 change レナA/制服>0,0+レナA/表情/恥ずかしい>-97.5,1295+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/寂しい>-99,1289.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_027
+␂【Lena】：So how was it, Yoshino? Did it hurt a lot?␂【レナ】：「どうなのですか、ヨシノ……？　やはり、辛くて苦しいものでありますか？」␂【蕾娜】：「究竟如何呢，芳乃……？果然是很难受很痛苦？」␂【蕾娜】：「究竟如何呢，芳乃……？果然是很難受很痛苦？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>164.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/戦闘用b表情e静かな怒りm>163,1253+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/考える2b恥ずかしいe真面目な顔m>165,1250.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_063
+␂【Yoshino】：Ugh, I don't really... But then again, I suppose I did ask for everyone's help. It's only right that I return the favor.␂【芳乃】：「うっ、それは……でも、そうですね。みんなには相談に乗ってもらったんですから。お返しはしないといけません」␂【芳乃】：「唔，这个……不过也罢，大家为我提了那么多意见，我也要回报你们」␂【芳乃】：「嗚，這個……不過也罷，大家為我提了那麼多意見，我也要回報妳們」
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-114 TIME:300
+.bustshot1 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/怒りb恥ずかしいe静かな怒りm>168,1247.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_064
+␂【Yoshino】：May I be frank for a moment?␂【芳乃】：「虚飾なく、言ってもいいですか？」␂【芳乃】：「我能毫不隐瞒地说吗？」␂【芳乃】：「我能毫不隱瞞地說嗎？」
+bustshot2 茉子B/制服>0,0+茉子B/表情（追加）/戦闘用b真面目2e戦闘用m>-39,1253+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:-675 IZ:229.12201 IY:2378 IX:-975 TIME:300 ORDER:-2
+voice0 ０２・茉子/mak111_012
+␂【Mako】：Please do!␂【茉子】：「よろしくお願い致します」␂【茉子】：「请讲」␂【茉子】：「請講」
+.bustshot2 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/考える2b恥ずかしいe真面目な顔m>165,1250.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_065
+␂【Yoshino】：To be honest, I thought I was being ripped in half.␂【芳乃】：「正直、裂けるかと思いました」␂【芳乃】：「说实话，当时我以为要裂开了」␂【芳乃】：「說實話，當時我以為要裂開了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 レナA/制服>0,0+レナA/表情/デフォルメ1>-127.5,1279.5+レナA/前髪かぶせ>-184.5,1377 Z:81.62332 Y:2361 X:602 TIME:500
+.bustshot1 茉子A/制服>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>-78,1251.5+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:-495 TIME:500 ORDER:-2
+execute
+voice1 ０４・レナ/len111_028
+voice2 ０２・茉子/mak111_013
+␂【Mako, Lena】：Eeek!␂【茉子・レナ】：『――ひぃっ』␂【茉子・蕾娜】：『——啊啊！』␂【茉子・蕾娜】：『——啊啊！』
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5 Z:229.12201 Y:2338 X:-114 TIME:500
+execute
+␂Is she throwing shade right now?␂遠まわしに、非難されているのだろうか？␂这是在绕着弯子责备我吗？␂這是在繞個彎責備我嗎？
+␂I guess I should have been gentler.␂やっぱり優しくすべきだったか。␂我是不是应该温柔一点？␂我是不是應該溫柔一點？
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 レナA/制服>0,0+レナA/表情/しょんぼり>-100,1293+レナA/前髪かぶせ>-184.5,1377 Z:81.62332 Y:2361 X:602 TIME:500
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情/寂しい>-76.5,1250+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:-495 TIME:500 ORDER:-2
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_029
+␂【Lena】：Suddenly, I'm very afraid of sex.␂【レナ】：「その一言で、わたし全てが恐ろしくなりました」␂【蕾娜】：「这一句话让我觉得一切都太可怕了」␂【蕾娜】：「這一句話讓我覺得一切都太可怕了」
+bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb恥ずかしい2e寂しいm>-72,1252.5+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:-495 TIME:300 ORDER:-2
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>-77,1249+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服腕差分>0,0+茉子A/表情/寂しい>-76.5,1250+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服腕差分>0,0+茉子A/表情（追加）/目をギュッと閉じるb目をギュッと閉じるe目をギュッと閉じるm>-78,1238+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_014
+␂【Mako】：Ripped in half... I never thought it would be that bad... It sounds like torture.␂【茉子】：「裂ける……まさか、そのような単語を聞くとは……まるで拷問のよう……」␂【茉子】：「裂开……没想到会听到这种词汇……简直像拷问……」␂【茉子】：「裂開……沒想到會聽到這種詞彙……簡直像拷問……」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>107.5,1239+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_066
+␂【Yoshino】：But still... it wasn't all bad. Actually, everything else about it was amazing.␂【芳乃】：「ですが……辛くはありませんでした。辛いというよりも……他が色々凄かったので」␂【芳乃】：「但是……并不难受，反倒是……有很多别的很难忘的体验」␂【芳乃】：「但是……並不難受，反倒是……有很多別的很難忘的體驗」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 レナA/制服>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:81.62332 Y:2361 X:602 TIME:500
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>-78,1251.5+茉子A/髪かぶせ>-78.5,1264.5 Z:81.62332 Y:2383 X:-495 TIME:500 ORDER:-2
+execute
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>-78,1252+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_015
+␂【Mako】：A-Amazing how?␂【茉子】：「す、凄かったというのは……？」␂【茉子】：「很、很难忘的体验？」␂【茉子】：「很、很難忘的體驗？」
+bustshot0 レナA/制服>0,0+レナA/表情/目を見開き驚く2>-103,1302.5+レナA/前髪かぶせ>-184.5,1377 Z:81.62332 Y:2361 X:602 TIME:300
+voice0 ０４・レナ/len111_030
+␂【Lena】：Gulp.␂【レナ】：「……ゴクリッ」␂【蕾娜】：「……（咽口水）」␂【蕾娜】：「……（咽口水）」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_067
+␂【Yoshino】：It was a series of surprises. At first it felt like my body wasn't even my own, and every touch made me tingly.␂【芳乃】：「驚きの連続でした。まるで自分の身体じゃないみたいでした。触れられる度にビリビリってするんです」␂【芳乃】：「让我惊讶的事情一个接着一个。就好像身体不属于自己了一样。每当被碰到，就涌过一阵电流」␂【芳乃】：「讓我驚訝的事情一個接著一個。就好像身體不屬於自己了一樣。每當被碰到，就湧過一陣電流」
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb考える2e笑顔1m>167,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_068
+␂【Yoshino】：And even though it was painful at first, it made me really happy. Because I could experience the warmth of being connected to someone.␂【芳乃】：「それに、痛みもありましたがそれだけじゃなくてとても幸せで、繋がったことで身体中で好きな人の熱を感じられる喜びもありました」␂【芳乃】：「而且虽然夹杂着疼痛，但不止是痛，还有幸福，还有感受到喜欢的人在自己体内的热度所带来的喜悦」␂【芳乃】：「而且雖然夾雜著疼痛，但不只是痛，還有幸福，還有感受到喜歡的人在自己體內的熱度所帶來的喜悅」
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_069
+␂【Yoshino】：It still hurt a little even after it ended, but... more than that I was satisfied. It was the first time I felt so fulfilled.␂【芳乃】：「終わったあとも痛みはあったんですが……それが吹き飛ぶぐらいに心が満たされて本当に幸せな時間を過ごせて、あんな体験は初めてでした」␂【芳乃】：「结束之后也还有些痛……但是内心的充盈完全抵消了身体的疼痛，让我度过了一段非常幸福的时光，真的是有生以来第一次体验到这种幸福」␂【芳乃】：「結束之後也還有點痛……但是內心的充盈完全抵消了身體的疼痛，讓我度過了一段非常幸福的時光，真的是有生以來第一次體驗到這種幸福」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情/きょとん>-76,1252+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_031
+␂【Lena】：Oooh... It's that wonderful?␂【レナ】：「おお……そこまで幸せなものですか」␂【蕾娜】：「噢……幸福到这种程度了吗」␂【蕾娜】：「哦……幸福到這種程度了嗎」
+bustshot1 茉子A/制服腕差分>0,0+茉子A/表情/考える2b>-78,1245.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:300 ORDER:-2
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>-78,1252+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_016
+␂【Mako】：Yoshino-sama certainly did seem rather happy this morning...␂【茉子】：「確かに今朝の芳乃様は……本当に幸せそうでしたね」␂【茉子】：「今天早上的芳乃大人……看上去确实是幸福极了」␂【茉子】：「今天早上的芳乃大人……看起來確實是很幸福」
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 レナA/制服腕差分>0,0+レナA/表情/きょとん>-96,1303.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:81.62332 Y:2361 X:602 TIME:500
+.bustshot1 茉子B/制服>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>-43.5,1260.5+茉子B/髪かぶせ>-49,1265.5+茉子B/頬>-18,1186.5 Z:81.62332 Y:2383 X:-495 TIME:500 ORDER:-2
+execute
+voice1 ０４・レナ/len111_032
+voice2 ０２・茉子/mak111_017
+␂【Mako, Lena】：...*glance*␂【茉子・レナ】：『……チラッ』␂【茉子・蕾娜】：『……（偷瞄）』␂【茉子・蕾娜】：『……（偷瞄）』
+␂The two girls shoot me a meaningful look.␂２人が何やら意味ありげな視線を俺に向けてくる。␂两人对我投来意味深长的目光。␂兩人對我投來意味深長的目光。
+␂They're probably fantasizing about what I did to her.␂きっと、芳乃とのことを想像しているんだろう。␂肯定是在想象我和芳乃的夜晚吧。␂肯定是在想像我和芳乃的夜晚吧。
+␂Cripes, this is embarrassing! How am I supposed to respond to this!?␂うわっ、もうっ、すっごい恥ずかしい！　どんな顔すりゃいいんだよ……！␂哇，这也难为情了！我该做出什么反应才好啊……！␂哇，這也難為情了！我該做出什麼反應才好啊……！
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>107.5,1239+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_070
+␂【Yoshino】：And the closer we got physically, the more I could feel just how much Masaomi-san loves me. Which is why I―␂【芳乃】：「触れ合う肌の面積が増える度に、将臣さんの愛情が伝わってくるみたいで、私のことを愛してくれてるのがわかるんです。だから私も――」␂【芳乃】：「随着肌肤接触的面积越来越大，将臣的爱意好像也传达到了我的心底，我明确感受到了他是爱着我的。所以我也——」␂【芳乃】：「隨著肌膚接觸的面積越來越大，將臣的愛意好像也傳達到了我的心底，我明確感受到了他是愛著我的。所以我也——」
+␂Unlike me, Yoshino doesn't seem embarrassed in the slightest.␂恥ずかしくなる俺とは違い、芳乃の言葉は続く。␂不同于无比害羞的我，芳乃坦言着昨天的事情。␂不同於無比害羞的我，芳乃繼續述說著昨天的事情。
+␂Though, it seems like she's so wrapped up in reminiscing that she's more talking to herself than to Hitachi-san and Lena-san.␂昨日のことを思い出して、幸せに浸っているんだろうか？　どんどん独り言みたいになっていった。␂她是回忆起了那些事情，所以沉浸于幸福之中了吗？她的话语越来越像是自言自语。␂她是回憶起了那些事情，所以沉浸於幸福之中了嗎？她的話語越來越像是自言自語。
+␂But, uh, while I'm glad she enjoyed the experience, isn't she saying a bit too much!?␂というか、その気持ちは嬉しいけど、さすがにそれはしゃべり過ぎでは！？␂话说回来，虽然你的心情让我很高兴，但是再怎么说也透露得太多了吧！？␂話說回來，雖然妳的心情讓我很高興，但是再怎麼說也透露得太多了吧！？
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情/目を見開き驚く1>-103,1313+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>-78,1251.5+茉子A/頬>-70,1172.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情/デフォルメ1>-127.5,1279.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5
+voice0 ０４・レナ/len111_033
+␂【Lena】：Physically closer!?␂【レナ】：「触れ合う肌の面積！？」␂【蕾娜】：「肌肤接触的面积！？」␂【蕾娜】：「肌膚接觸的面積！？」
+bustshot1 茉子A/制服腕差分>0,0+茉子A/表情（追加）/戦闘用2b真面目e考える2am>-75.5,1246+茉子A/頬>-70,1172.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:300 ORDER:-2
+bustshot1 change 茉子A/制服腕差分>0,0+茉子A/表情/怒り>-77.5,1246+茉子A/頬>-70,1172.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服腕差分>0,0+茉子A/表情/焦る>-76,1244.5+茉子A/頬>-70,1172.5+茉子A/髪かぶせ>-78.5,1264.5
+voice0 ０２・茉子/mak111_018
+␂【Mako】：Wh-What position did you two engage in?␂【茉子】：「ぐ、具体的にはどのような体位で、面積が増えたんですか？」␂【茉子】：「具、具体是用什么样的姿势增加面积的呢？」␂【茉子】：「具、具體是用什麼樣的姿勢增加面積的呢？」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情/笑顔2>169,1239+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+voice0 ０１・芳乃/yos111_071
+␂【Yoshino】：Well, you see―␂【芳乃】：「ですからそれは――」␂【芳乃】：「所以说就是——」␂【芳乃】：「所以說就是——」
+␂【Masaomi】：OKAY, OKAY!␂【将臣】：<size=144%>「わー！　わー！　わーーーーー！！！」<size=100%>␂【将臣】：「哇！哇！哇————！！！」␂【將臣】：「哇！哇！哇————！！！」
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+␂【Masaomi】：That's enough! We're getting deep into TMI territory here! Are you planning on giving them the whole play-by-play!?␂【将臣】：「落ち着こう！　いくらなんでもさすがにそれは言い過ぎ！　流れを全部説明する気なのか！？」␂【将臣】：「冷静下！再怎么说这也说太多了！你要把整个过程都说明一遍吗！？」␂【將臣】：「冷靜一下！再怎麼說這也說太多了！妳要把整個過程都說明一遍嗎！？」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情/驚き>109,1253.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情/目を見開く>106.5,1251.5+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>164.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/呆れ>173,1239+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_072
+␂【Yoshino】：Huh? Ah! I-I'm sorry. I just spaced out after remembering what happened last night.␂【芳乃】：「え……？　あっ、私……す、すみません。昨日のことを思い出したら、つい頭がポーッとしてしまって」␂【芳乃】：「哎……？啊，我……对、对不起。一回想起昨天的事情，我的大脑就不受控制了」␂【芳乃】：「咦……？啊，我……對、對不起。一回想起昨天的事情，我的大腦就不受控制了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-98,1303.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:229.12201 Y:2356 X:782 TIME:500
+.bustshot1 茉子A/制服>0,0+茉子A/表情/きょとん>-76,1252+茉子A/頬>-70,1172.5+茉子A/髪かぶせ>-78.5,1264.5 Z:229.12201 Y:2378 X:-675 TIME:500 ORDER:-2
+execute
+␂【Masaomi】：That's enough to satisfy you two, right?␂【将臣】：「２人も！　もう十分だよね？」␂【将臣】：「你们俩，说了这么多应该足够了吧？」␂【將臣】：「妳們兩個，說了這麼多應該足夠了吧？」
+bustshot1 茉子B/制服>0,0+茉子B/表情（追加）/困り笑いb照れるe困り笑いm>-37,1251+茉子B/髪かぶせ>-49,1265.5+茉子B/頬>-18,1186.5 Z:229.12201 Y:2378 X:-675 TIME:300 ORDER:-2
+voice0 ０２・茉子/mak111_019
+␂【Mako】：Personally, I'd like to hear a bit more...␂【茉子】：「ワタシは、少々物足りない気もしますが……」␂【茉子】：「我觉得还稍有不足……」␂【茉子】：「我覺得還稍有不足……」
+bustshot0 レナA/制服>0,0+レナA/表情/恥ずかしい>-97.5,1295+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/目を見開き驚く1>-103,1313+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服>0,0+レナA/表情/目を見開き驚く2>-103,1302.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5
+voice0 ０４・レナ/len111_034
+␂【Lena】：M-Me too. I wanna hear more.␂【レナ】：「わっ、わたしも、物足りませぬ……っ」␂【蕾娜】：「我、我也还不够……！」␂【蕾娜】：「我、我也還不夠……！」
+␂【Masaomi】：Yeah right, look at how much you two are blushing! You're one step away from short-circuiting!␂【将臣】：「そんな顔を真っ赤にして何言ってんだ！　完全にショート寸前じゃないか！」␂【将臣】：「脸都红成那样了，还说什么呢！大脑都要短路了吧！」␂【將臣】：「臉都紅成那樣了，還說什麼呢！大腦都要短路了吧！」
+␂【Masaomi】：Okay, then! It's time to go! We're gonna be late!␂【将臣】：「ほ、ほら！　早く行こう！　遅刻しちゃうよ！」␂【将臣】：「快、快走了！赶快走，不然要迟到了！」␂【將臣】：「快、快走了！趕快走，不然要遲到了！」
+bustshot1 茉子B/制服>0,0+茉子B/表情/あら、まぁ…>-41,1263.5+茉子B/髪かぶせ>-49,1265.5 Z:229.12201 Y:2378 X:-675 TIME:300 ORDER:-2
+bustshot1 change 茉子B/制服>0,0+茉子B/表情/訝しむ2>-38,1257+茉子B/髪かぶせ>-49,1265.5
+voice0 ０２・茉子/mak111_020
+␂【Mako】：Ah, he ran away.␂【茉子】：「あ、逃げましたね」␂【茉子】：「啊，逃跑了」␂【茉子】：「啊，逃跑了」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/真面目な顔2b日本語難しい1e真面目な顔2m>-121.5,1301.5+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:782 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/真面目な顔2>-100.5,1301.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len111_035
+␂【Lena】：Yep, he sure did.␂【レナ】：「はい。逃げましたね」␂【蕾娜】：「是啊，逃跑了」␂【蕾娜】：「是啊，逃跑了」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>113.5,1242+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 芳乃B/制服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>95.5,1246+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_073
+␂【Yoshino】：A-A-A-Anyway! While it does hurt... as long as it's with someone you love, it also fills you with joy. End of discussion!␂【芳乃】：「ととと、とにかく！　痛みもありますが……好きな人とであれば、とても幸せだということ、以上ですっ」␂【芳乃】：「总总总、总而言之！虽然有点疼……但是对方是自己喜欢的人，所以非常幸福，就是这样！」␂【芳乃】：「總總總、總而言之！雖然有點痛……但是對方是自己喜歡的人，所以非常幸福，就是這樣！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 学院_廊下A TIME:1000 MASK:rule_3
+bgm0 bgm04 START:p1
+bustshot0 小春B/制服>0,0+小春B/差分表情/ベース表情>-52.5,1199 Z:229.12201 Y:2350 X:762 IZ:229.12201 IY:2350 IX:1062 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-49.5,1192 小春B/制服>0,0+小春B/差分表情/笑顔2>-46,1192
+voice0 ０５・小春/koh111_001
+␂【Koharu】：Oh, good morning, Onii-chan!␂【小春】：「あ、お兄ちゃん。おはよう」␂【小春】：「啊，哥哥，早上好」␂【小春】：「啊，哥哥，早安」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/困った2>157,1498 Z:229.12201 Y:2632 X:-797 IZ:229.12201 IY:2632 IX:-1097 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493
+voice0 ０８・廉太郎/ren111_001
+␂【Rentarou】：Fwaaah... Sup, Masaomi.␂【廉太郎】：「ふぁぁぁ～～……おはよう、将臣」␂【廉太郎】：「呼啊～～早上好，将臣」␂【廉太郎】：「呼啊～～早安，將臣」
+␂【Masaomi】：Yo. Morning, you two.␂【将臣】：「ああ、おはよう。２人とも」␂【将臣】：「啊，你们俩也早上好」␂【將臣】：「啊，你們也早啊」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren111_002
+␂【Rentarou】：Hm? Hmm? Hmmm...␂【廉太郎】：「んー？　んー？　んー？」␂【廉太郎】：「嗯？嗯？嗯？」␂【廉太郎】：「嗯？嗯？嗯？」
+␂【Masaomi】：Wh-What?␂【将臣】：「な、なんだよ？」␂【将臣】：「怎、怎么了？」␂【將臣】：「怎、怎麼了？」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:0 Y:2594 X:-77 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんb考えるeきょとんm>150,1493
+voice0 ０８・廉太郎/ren111_003
+␂【Rentarou】：Oh, just thinking you seem different today.␂【廉太郎】：「いや、なーんか雰囲気違う気がして」␂【廉太郎】：「哎呀，总觉得你给人的感觉和平时不一样了」␂【廉太郎】：「哎呀，總覺得你給人的感覺和平時不一樣了」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春B/制服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-51.5,1207 Z:229.12201 Y:2350 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5
+voice0 ０５・小春/koh111_002
+␂【Koharu】：Now that he mentions it, you do seem more energetic than usual.␂【小春】：「そう言えば、今日はなんだか朝から元気な気がするね」␂【小春】：「说起来，哥哥今天好像从早上开始就显得比平常有精神」␂【小春】：「說起來，哥哥今天好像從早上開始就顯得比平常有精神」
+␂【Masaomi】：I-I do?␂【将臣】：「そ、そうか？」␂【将臣】：「是、是吗？」␂【將臣】：「是、是嗎？」
+bustshot0 小春A/制服>0,0+小春A/表情/ベース表情>-27.5,1216.5 Z:229.12201 Y:2350 X:42 TIME:300
+voice0 ０５・小春/koh111_003
+␂【Koharu】：Just a little.␂【小春】：「ほんのちょっとだけど」␂【小春】：「虽然只有一点点而已」␂【小春】：「雖然只有一點點而已」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/考える>151.5,1492.5 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 廉太郎A/制服>0,0+廉太郎A/表情/にやにや>149.5,1493.5
+bustshot0 change <0 <0 <0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495
+voice0 ０８・廉太郎/ren111_004
+␂【Rentarou】：Hmm... Ahh. Now I see. So that's what happened.␂【廉太郎】：「………。あー、なーるほど。そういうことか」␂【廉太郎】：「……啊，我知道了，原来是这么一回事」␂【廉太郎】：「……啊，我知道了，原來是這麼一回事」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 Z:0 Y:2594 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 廉太郎A/制服>0,0+廉太郎A/表情/にやにや>149.5,1493.5
+voice0 ０８・廉太郎/ren111_005
+␂【Rentarou】：You went and did it, huh? You sure work fast, you Chad.␂【廉太郎】：「お前、やりやがったなぁ。昨日の今日とは素早いじゃないか、やるねぇ」␂【廉太郎】：「你做到了啊。这才一天时间，也太迅速了吧，真有你的」␂【廉太郎】：「你做到了啊。這才一天時間，也太迅速了吧，真有你的」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：I won't deny it, but don't tell anyone.␂【将臣】：「否定はしない。だから他言は無用だぞ」␂【将臣】：「我不否认，所以请不要宣扬出去」␂【將臣】：「我不否認，所以請不要宣揚出去」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490 Z:0 Y:2594 X:-77 TIME:300
+voice0 ０８・廉太郎/ren111_006
+␂【Rentarou】：Don't worry, man. I got you.␂【廉太郎】：「わかってるってー」␂【廉太郎】：「我当然知道了」␂【廉太郎】：「我當然知道了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/不満げ>-43,1209.5
+voice0 ０５・小春/koh111_004
+␂【Koharu】：Huh? What are you two talking about?␂【小春】：「？？？　２人で何の話？」␂【小春】：「？？？你们两个这是在说什么呢？」␂【小春】：「？？？你們兩個這是在說什麼呢？」
+␂【Masaomi】：Uhh, stuff.␂【将臣】：「いやまあ、ちょっとな」␂【将臣】：「这个嘛，小事而已」␂【將臣】：「這個嘛，小事而已」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 Z:229.12201 Y:2632 X:-797 TIME:500
+.bustshot0 小春A/制服>0,0+小春A/表情/不満げ>-43,1209.5 Z:229.12201 Y:2350 X:762 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494
+voice0 ０８・廉太郎/ren111_007
+␂【Rentarou】：This is a conversation between men. Brats like you can get out.␂【廉太郎】：「大人の男同士の話だ。お子様は気にするな」␂【廉太郎】：「这是成熟男人之间的事情，小孩子不用在意」␂【廉太郎】：「這是成熟男人之間的事情，小孩子不用在意」
+bustshot0 小春B/制服>0,0+小春B/差分表情/さびしい>-51.5,1195 Z:229.12201 Y:2350 X:762 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/差分表情/考える>-50,1195
+voice0 ０５・小春/koh111_005
+␂【Koharu】：If two guys are bonding over something, it's probably something perverted.␂【小春】：「男が目と目で通じ合うとか……なんかいやらしい」␂【小春】：「两个男人用眼神传话……有点下流」␂【小春】：「兩個男人用眼神傳話……有點下流」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/困った>-33.5,1212 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5 小春A/制服>0,0+小春A/表情（追加）/不満げ2bベースeふんっm>-23,1204.5
+voice0 ０５・小春/koh111_006
+␂【Koharu】：Onii-chan, don't come crying to me if the Shrine Princess starts hating you because you got infected by Ren-nii's personality.␂【小春】：「お兄ちゃん、廉兄に感染して、巫女姫様に愛想を尽かされても知らないよ？」␂【小春】：「哥哥，你可别被廉哥传染了。不然遭巫女大人嫌弃了可不关我的事」␂【小春】：「哥哥，你可別被廉哥傳染了。不然被巫女大人討厭了，可不關我的事」
+␂【Masaomi】：I'll be careful, don't worry.␂【将臣】：「そこに関しては、気を付けるよ」␂【将臣】：「关于这个，我会注意的」␂【將臣】：「關於這個，我會注意的」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)>151,1487
+voice0 ０８・廉太郎/ren111_008
+␂【Rentarou】：What am I, some kind of plague?␂【廉太郎】：「俺は病原菌かなにかかよ」␂【廉太郎】：「我是病原菌还是什么吗」␂【廉太郎】：「我是病原體什麼的嗎」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/訝しむ>-36,1197
+voice0 ０５・小春/koh111_007
+␂【Koharu】：It's your fault everyone thinks of you like that.␂【小春】：「自業自得って言うんだよ、こういうの」␂【小春】：「这就叫自作自受」␂【小春】：「這就叫自作自受」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+␂【Masaomi】：But still, thanks. Your advice helped.␂【将臣】：「でも、世話になった。ありがとうな」␂【将臣】：「不过啊，你帮大忙了，谢谢你」␂【將臣】：「不過啊，你幫大忙了，謝謝你」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren111_009
+␂【Rentarou】：No problem. I'm just glad things didn't go the way I was worried they might.␂【廉太郎】：「おぅ。何にしろ、心配が杞憂で済んだならよかったよ」␂【廉太郎】：「嗯。总之我的担心没变成现实就好」␂【廉太郎】：「嗯。總之我的擔心沒變成現實就好」
+bustshot0 erase TIME:300
+bgm0 fadeout TIME:5000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 空_青空 TIME:2000
+␂As always, Yoshino and I eat lunch together.␂――そして、いつものように一緒に弁当を食べる昼休み。␂——于是到了中午，我们和往常一样一起吃了便当。␂——於是到了中午，我們和往常一樣一起吃了便當。
+scene 学院_学院前A TIME:2000
+bgm0 bgm41
+␂【Masaomi】：That was a great lunch!␂【将臣】：「ごちそうさまでした！」␂【将臣】：「多谢款待！」␂【將臣】：「多謝款待！」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5 _90,sin,2000
+voice0 ０１・芳乃/yos111_074
+␂【Yoshino】：I'm sorry.␂【芳乃】：「……すみません」␂【芳乃】：「……对不起」␂【芳乃】：「……對不起」
+␂【Masaomi】：Huh!? Wh-What're you apologizing for?␂【将臣】：「え！？　な、なんでいきなり謝られたの、俺？」␂【将臣】：「哎！？为什么会突然跟我道歉？」␂【將臣】：「咦！？為什麼會突然跟我道歉？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>164.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_075
+␂【Yoshino】：We didn't have much time this morning, so today's lunch ended up being kind of simple.␂【芳乃】：「今日は朝から色々ありましたから、いつもよりも、簡単な物になってしまって」␂【芳乃】：「今天早上发生了很多事情，所以这次的便当比较偷懒」␂【芳乃】：「今天早上發生了很多事情，所以這次的便當比較簡易」
+␂【Masaomi】：Don't worry, it was still good.␂【将臣】：「そんなこと気にしないでいい。十分美味しかったから」␂【将臣】：「不用在意这种事情，今天的便当也足够好吃了」␂【將臣】：「不用在意這種事情，今天的便當也非常好吃了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:126.82799 Y:2345 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>95.5,1246+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>110.5,1245.5+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_076
+␂【Yoshino】：Also... when we were walking to school, I might have said too much.␂【芳乃】：「あと……通学のときのことも。２人のことなのに、ちょっとしゃべり過ぎたと思いますから」␂【芳乃】：「还有……上学路上也是。我把只属于我们两人的事情说太多了」␂【芳乃】：「還有……上學路上也是。我把只屬於我們兩人的事情說太多了」
+␂【Masaomi】：Ah... Well, I got to hear how happy you were, so it's all good.␂【将臣】：「あー……いやまあ、芳乃が幸せに思ってくれてることがわかったから」␂【将臣】：「啊……不过也因为那些话，我知道了你有多么幸福」␂【將臣】：「啊……不過也因為那些話，我知道了妳有多麼幸福」
+␂【Masaomi】：I always like hearing how you really feel.␂【将臣】：「それに関しては、俺も嬉しかったよ」␂【将臣】：「所以那些话也让我挺高兴的」␂【將臣】：「所以那些話也讓我很高興」
+␂【Masaomi】：Also, thanks again for lunch. It really was good.␂【将臣】：「あと、いつもありがとう。美味しい弁当に感謝してる」␂【将臣】：「还有就是，谢谢你总是为我做这么美味的便当」␂【將臣】：「還有就是，謝謝妳總是為我做這麼美味的便當」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:126.82799 Y:2345 X:-114 TIME:300
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_077
+␂【Yoshino】：I can't help but smile when you say things like that. Eheheh...␂【芳乃】：「そんな風に言われると、なんだか凄く顔が緩んでしまいます……ふふふ……」␂【芳乃】：「听你这么一说，我就开心得不禁要笑出来了……嘻嘻嘻……」␂【芳乃】：「聽你這麼一說，我就開心得不禁要笑出來了……嘻嘻嘻……」
+␂【Masaomi】：Well, I was smiling the whole time I was eating.␂【将臣】：「俺なんて、食べてるときはずっと頬が緩みっぱなしだよ」␂【将臣】：「我吃便当的时候可一直都是笑着吃的」␂【將臣】：「我吃便當的時候可一直都是笑著吃啊」
+␂【Masaomi】：I was worried I'd spill food because I was smiling so much.␂【将臣】：「緩み過ぎて、ポロポロ食べかすを落とすぐらい」␂【将臣】：「笑得合不拢嘴，连嘴里的饭都漏出来了」␂【將臣】：「笑得合不攏嘴，連嘴裡的飯都掉出來了」
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5 Z:126.82799 Y:2345 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>165.5,1243+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_078
+␂【Yoshino】：You're exaggerating again. One day, though, I'll make you a lunch that really is that delicious.␂【芳乃】：「またそんなバカなこと。でも……そうなってしまうぐらい美味しい物を作れるように頑張りますね」␂【芳乃】：「你又在说这种蠢话了。不过……我会努力做出让你笑得合不拢嘴的美味食物」␂【芳乃】：「你又在說這種傻話了。不過……我會努力做出讓你笑得合不攏嘴的美味食物」
+␂【Masaomi】：I'm looking forward to it.␂【将臣】：「期待してる」␂【将臣】：「我很期待」␂【將臣】：「我很期待」
+␂【Masaomi】：To be honest, I wish I could pay you back for all these lunches somehow.␂【将臣】：「本当なら、俺の方も何かお返しできるといいんだけど」␂【将臣】：「要是我也能做点什么事情答谢你就好了」␂【將臣】：「要是我也能做點什麼事情答謝妳就好了」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:126.82799 Y:2345 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_079
+␂【Yoshino】：Spending time together and sharing your warmth with me is all I need.␂【芳乃】：「こうして一緒にいて、温もりを分けてくれるだけで……私は十分幸せですよ」␂【芳乃】：「只要能像现在这样陪在我身旁，让我感受着你的体温……我就足够幸福了」␂【芳乃】：「只要能像現在這樣陪在我身旁，讓我感受著你的體溫……我就夠幸福了」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/焦る1>168,1242.5+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_080
+␂【Yoshino】：Wait... Did I just embarrass myself again!?␂【芳乃】：「って……また、私、恥ずかしい事、言っちゃいましたか！？」␂【芳乃】：「啊……我是不是又说了什么难为情的话！？」␂【芳乃】：「啊……我是不是又說了什麼難為情的話！？」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>111.5,1245.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>95.5,1246+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>110.5,1245.5+芳乃B/前髪>111.5,1265.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_081
+␂【Yoshino】：Nnn... I've been getting worse recently. I'm so high on life that I don't even realize how embarrassing most of the things I say are.␂【芳乃】：「ぅぅ……私、最近本当にダメっぽいです。頭がボケボケで、恥ずかしい事ばっかり口にしてますね」␂【芳乃】：「唔唔……我最近真的有问题，脑子里呆呆的，总是说些难为情的话」␂【芳乃】：「嗚嗚……我最近真的有問題，腦子呆呆的，總是說些難為情的話」
+␂【Masaomi】：Don't worry about it.␂【将臣】：「気にしないでいいって、そんなこと」␂【将臣】：「不用在意这些事的」␂【將臣】：「不用在意這些事情」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+␂【Masaomi】：To be honest, I was happy to hear you say all that stuff this morning, too.␂【将臣】：「今朝だって、俺は本当に嬉しかったよ。芳乃にそう言ってもらえて」␂【将臣】：「今天早上能听到你这么说，我也很高兴」␂【將臣】：「今天早上能聽到妳這麼說，我也很高興」
+␂I look Yoshino in the eyes and take hold of her hand.␂真っ直ぐに芳乃を見つめながら、その手を握りしめる。␂我直直看着芳乃，握住她的手。␂我直直看著芳乃，握住她的手。
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+␂【Masaomi】：Sorry. This is all I can do right now.␂【将臣】：「ゴメン。今はこれぐらいしか返せなくて」␂【将臣】：「抱歉，现在我只能做这种事情答谢你」␂【將臣】：「抱歉，現在我只能做這種事情答謝妳」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_082
+␂【Yoshino】：I-It's fine. We're still in school, after all. And we decided together that we'd keep a low profile in public.␂【芳乃】：「い、いえ。学院の中ですから。目立つことはしないって、２人で話し合って決めましたし……」␂【芳乃】：「没、没事，毕竟是在学校里。我们两人都说好了，不做引人注目的事情……」␂【芳乃】：「沒、沒事，畢竟是在學校裡。我們兩人都說好了，不做引人注目的事情……」
+␂Yoshino's face falls a little as she says that.␂そこまで言ったところで、芳乃は少し寂しそうな表情を浮かべた。␂说到这，芳乃露出了有些寂寞的神情。␂說到這，芳乃露出了有些寂寞的神情。
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>164.5,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_083
+␂【Yoshino】：But... Is it alright if I complain a little?␂【芳乃】：「……でも……正直に言ってもいいですか？」␂【芳乃】：「……不过……我能说实话吗？」␂【芳乃】：「……不過……我能說實話嗎？」
+␂【Masaomi】：Yeah, go ahead.␂【将臣】：「なんでも、どうぞ」␂【将臣】：「尽管说吧」␂【將臣】：「儘管說吧」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情/悲しい>116.5,1245.5+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_084
+␂【Yoshino】：I do wish we could do more.␂【芳乃】：「ちょっと物足りない……かもしれません」␂【芳乃】：「可能是有点……不太够」␂【芳乃】：「可能是有點……不太夠」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/焦る1>168,1242.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_085
+␂【Yoshino】：I don't hate holding hands or anything. In fact, I love it. But...␂【芳乃】：「手を繋ぐのが、嫌なわけじゃないです。本当に嬉しいですよ。ですが……」␂【芳乃】：「我并不讨厌牵手。我真的很高兴。但是……」␂【芳乃】：「我並不討厭牽手。我真的很高興。但是……」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_086
+␂【Yoshino】：Now that we've connected on an even deeper level, I feel like it's not enough.␂【芳乃】：「もっと深い繋がりを知ってしまったせいか……物足りない気がします」␂【芳乃】：「可能是因为体验过更进一步的交流的原因……现在觉得这样已经不太够了」␂【芳乃】：「可能是因為體驗過更進一步的交流的原因……現在覺得這樣已經不太夠了」
+␂【Masaomi】：I totally get you.␂【将臣】：「その気持ち、俺もわかるよ」␂【将臣】：「我也明白你的心情」␂【將臣】：「我也明白妳的心情」
+␂Just last night we learned how sex makes you feel truly connected.␂セックスの、お互いの深い部分で繋がり合うという充足感を知ってしまった。␂现在我已经知晓了那种从身体最深处互相结合所带来的充实感。␂現在我已經知曉了那種從身體最深處互相結合所帶來的充實感。
+␂Both physically and spiritually. It feels great and leaves you fulfilled.␂肉体的に気持ちよくて、精神的にも満たされる幸せ。␂知晓了既让肉体舒服，又让精神满足的幸福。␂知曉了既讓肉體舒服，又讓精神滿足的幸福。
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+voice0 ０１・芳乃/yos111_087
+␂【Yoshino】：......␂【芳乃】：「………」␂【芳乃】：「……」␂【芳乃】：「……」
+␂I can tell from Yoshino's gaze that she's thinking the same thing.␂見つめ合う芳乃の目から、俺と同じ物を感じる。␂从和我对视的芳乃的目光里，我能感觉到她也和我一样。␂從和我對視的芳乃的目光裡，我能感覺到她也和我一樣。
+␂Meaning she wants to have sex again, too.␂それはつまり……彼女もまた、セックスをしたいと思っている……。␂这也就是说……她也希望再次享受昨晚的感觉……␂這也就是說……她也希望再次享受昨晚的感覺……
+␂【Masaomi】：S-Sorry! I kinda spaced out thinking about last night!␂【将臣】：「ゴッ、ゴメン！　なんか思い出しちゃって！」␂【将臣】：「抱、抱歉！我又在想昨天的事了！」␂【將臣】：「抱、抱歉！我又在想昨天的事了！」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>107.5,1239+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b悲しいe笑顔3m>109.5,1248+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_088
+␂【Yoshino】：That's okay. I'm the same.␂【芳乃】：「いえ、しょうがないです。私も、同じですから」␂【芳乃】：「不，也是没办法的，因为我也一样」␂【芳乃】：「不，也是沒辦法的，因為我也一樣」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_089
+␂【Yoshino】：Whenever we're alone together, I keep thinking back to how wonderful it was.␂【芳乃】：「２人っきりでこうしていると、あの素敵な温もりを思い出しちゃいます……」␂【芳乃】：「一旦我们两人单独在一起，就会想起那时美妙的温存……」␂【芳乃】：「一旦我們兩人單獨在一起，就會想起那時美妙的溫存……」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/照れる>166,1239+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_090
+␂【Yoshino】：It seems... I'm quite a naughty girl.␂【芳乃】：「私……本当はとってもえっちな子みたいです」␂【芳乃】：「我……好像是个好色的女孩子」␂【芳乃】：「我……好像是個好色的女孩子」
+␂【Masaomi】：That's fine by me! In fact, I love how naughty you are, Yoshino!␂【将臣】：「大丈夫！　俺はそんなエッチな芳乃も好きだ、っていうかそんな芳乃が大好きだ！」␂【将臣】：「没事！好色的芳乃我也喜欢，或者我最喜欢的就是好色的芳乃了！」␂【將臣】：「沒事！好色的芳乃我也喜歡，或者我最喜歡的就是好色的芳乃了！」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>163,1251+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb考える2e困ったm>167,1245.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/拗ねる>164,1248+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_091
+␂【Yoshino】：I don't like how you phrased that.␂【芳乃】：「………。その言い方は、微妙に嬉しくありません……」␂【芳乃】：「……这种说法我总感觉高兴不起来……」␂【芳乃】：「……這種說法我總感覺高興不起來……」
+␂【Masaomi】：Really? Damn.␂【将臣】：「そうかな？　残念だ」␂【将臣】：「是吗？真遗憾」␂【將臣】：「是嗎？真遺憾」
+␂【Masaomi】：But really, I feel the same way as you. I haven't stopped thinking about last night all day long.␂【将臣】：「でも、そんなの俺も同じだよ。今朝起きてからずっとあの時のことを考えてる」␂【将臣】：「不过我也和你一样。今天从一起床就一直在回想当时的事情」␂【將臣】：「不過我也和妳一樣。今天從一起床就一直在回想當時的事情」
+voice0 ０１・芳乃/yos111_092
+␂【Yoshino】：Sex is, how do I put this... kind of amazing.␂【芳乃】：「セックスって、なんというか……凄かったですよね」␂【芳乃】：「男女之事……怎么说呢，真是不得了」␂【芳乃】：「男女之事……怎麼說呢，真是不得了」
+␂【Masaomi】：Yeah, it really is.␂【将臣】：「うん。凄かった」␂【将臣】：「嗯，真不得了」␂【將臣】：「嗯，真不得了」
+voice0 ０１・芳乃/yos111_093
+␂【Yoshino】：My body got so hot that it didn't even feel like it was mine... and things kept on happening outside my control.␂【芳乃】：「まるで自分の身体じゃないみたいに熱くなって……コントロールできないぐらい勝手に溢れて来て」␂【芳乃】：「热得就好像不是自己的身体了一样……根本控制不住，擅自流了出来」␂【芳乃】：「熱得就好像不是自己的身體了一樣……根本控制不住，擅自流了出來」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+voice0 ０１・芳乃/yos111_094
+␂【Yoshino】：I was acting quite lewd back then.␂【芳乃】：「あの時の私、本当にいやらしかったと思います」␂【芳乃】：「那时候，我真是下流极了」␂【芳乃】：「那時候，我真是太下流了」
+␂Those words bring back vivid images of last night.␂その言葉に、俺の頭の中で昨日の光景が鮮明に甦る。␂她的话让我鲜明地回忆起了昨天的景象。␂她的話讓我鮮明地回憶起了昨天的景象。
+␂Yeah, you were lewd, alright...␂確かに、いやらしかったなぁ……。␂的确是很下流……␂的確是很下流……
+bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>110.5,1245.5+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>111.5,1245.5+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 芳乃B/制服>0,0+芳乃B/表情/悲しい>116.5,1245.5+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5
+voice0 ０１・芳乃/yos111_095
+␂【Yoshino】：But I don't think I mind acting like... that.␂【芳乃】：「でも、あんな風にいやらしくなるの……嫌じゃありませんでした」␂【芳乃】：「不过下流成那样……我也不讨厌」␂【芳乃】：「不過下流成那樣……我也不討厭」
+bustshot0 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服腕差分>0,0+芳乃A/表情/照れる>166,1239+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_096
+␂【Yoshino】：Or rather, umm... I'd like to do it again.␂【芳乃】：「というよりも……その……また、してみたいって、思っちゃってます」␂【芳乃】：「甚至我……那个……还想再做那种事情」␂【芳乃】：「甚至我……那個……還想再做那種事情」
+␂【Masaomi】：R-Really!? I was feeling bad since you said it hurt a lot.␂【将臣】：「そ、そうなんだ！？　痛みもあっただろうから、ちょっと後悔してたんだ」␂【将臣】：「是、是吗！？因为你说你疼，我有点后悔」␂【將臣】：「是、是嗎！？因為妳說妳痛，我有點後悔」
+␂【Masaomi】：I'm sure I could have been gentler or something.␂【将臣】：「もう少し優しくできたんじゃないか、って」␂【将臣】：「后悔自己当时就不能再温柔点吗」␂【將臣】：「後悔自己當時就不能再溫柔點嗎」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/戦闘用b表情e静かな怒りm>163,1253+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/考える2>164.5,1251+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_097
+␂【Yoshino】：You certainly did treat me like a plaything at one point.␂【芳乃】：「確かに、私をオモチャにしてるみたいなところはありましたね」␂【芳乃】：「是啊，当时你的有些举动就像是把我当成个玩具一样」␂【芳乃】：「是啊，當時你的有些舉動就像是把我當成個玩具一樣」
+␂【Masaomi】：Ugh. I'm sorry.␂【将臣】：「――うぐっ、すみません」␂【将臣】：「——唔，对不起」␂【將臣】：「——嗚，對不起」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_098
+␂【Yoshino】：But... it's also true that you showered me with love.␂【芳乃】：「でも……愛情をいっぱい感じて幸せだったのも本当ですよ」␂【芳乃】：「不过……我也的的确确感受到了你的真情」␂【芳乃】：「不過……我也切切實實地感受到了你的真情」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>165.5,1243+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/笑顔2>169,1239+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_099
+␂【Yoshino】：Which is why I'd like to do it again. I want to feel your love again.␂【芳乃】：「だから……またしてみたいんです。愛情を、いっぱい感じたいです」␂【芳乃】：「所以……我还想再和你做，还想再充分感受你的真情」␂【芳乃】：「所以……我還想再和你做，還想再充分感受你的真情」
+␂【Masaomi】：Gotcha. Next time I'll do my best to be gentler.␂【将臣】：「うん。今度はもっと優しくできるように頑張る」␂【将臣】：「嗯。下次我会更温柔一点的」␂【將臣】：「嗯。下次我會更溫柔一點的」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/真剣>167.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/戦闘用b表情e静かな怒りm>163,1253+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情/静かな怒り>166.5,1250+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_100
+␂【Yoshino】：No, next time it's my turn to do better! Last night I left everything to you, so I should take the lead next!␂【芳乃】：「いえ、今度は私が頑張ります。昨日はお任せになってしまいましたから、今度は私が！」␂【芳乃】：「不，下次轮到我来努力了。昨天都是你来的，下次该我了！」␂【芳乃】：「不，下次輪到我來努力了。昨天都是你來的，下次該我了！」
+␂【Masaomi】：I-I see... Well, I'm looking forward to it.␂【将臣】：「そ、そう……じゃあ、期待してるよ」␂【将臣】：「是、是吗……那我就期待下一次了」␂【將臣】：「是、是嗎……那我就期待下一次了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Wh-What's she going to do?␂な、何してくれるんだろう？␂到、到底是要做什么呢？␂到、到底是要做什麼呢？
+␂G-Give me a blowjob?␂ふぇ、フェラとかかな？␂难、难道是用嘴吗？␂難、難道是用嘴嗎？
+␂I figured she wouldn't like fellatio or cunnilingus, so I didn't bring it up. Should I have?␂もしかしたらフェラやクンニは嫌がるかもと思って、堪えてたけど……言っても大丈夫だった？␂我心想她可能讨厌舔或者被人舔，所以一直忍着……可以问她吗？␂我心想她可能討厭舔或者被人舔，所以一直忍著……可以問她嗎？
+␂Damnit... Now I'm getting horny!␂ああ……凄くもどかしい！␂啊……好想知道！␂啊……好想知道！
+␂I'm struggling to put a lid on my libido after hearing that Yoshino wants to have sex again as much as I do.␂２人ともしたいと思ってるってわかったせいか、抑え込んでたはずの欲望が……。␂知道了我们两人都想再体验那种感觉，我一直压抑着的欲望就……␂知道了我們兩人都想再體驗那種感覺，我一直壓抑著的慾望就……
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂I turn to Yoshino, unsure of how to deal with these emotions.␂熱を持て余しながら芳乃を見る。␂对体内的燥热束手无策的我看向芳乃。␂我用富含情意的眼神看向芳乃。
+bgm0 bgm51 TIME:5000
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+␂She looks back at me, her eyes burning with desire.␂すると彼女も、潤んだ瞳で俺を見つめていた。␂结果发现她也用含情脉脉的目光注视着我。␂結果發現她也用含情脈脈的目光注視著我。
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/恥ずかしい>172,1250.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5
+voice0 ０１・芳乃/yos111_101
+␂【Yoshino】：M-Masaomi-san...␂【芳乃】：「ま、将臣さん……」␂【芳乃】：「将、将臣……」␂【芳乃】：「將、將臣……」
+␂Wait, she doesn't want to, you know... Does she?␂これってもしかして……？␂这难道……？␂這難道……？
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:81.62332 Y:2348 X:-114 TIME:500
+execute
+␂【Masaomi】：Um... We probably shouldn't at school, though.␂【将臣】：「あ、いや……さすがに、学院内ではまずいよね？」␂【将臣】：「啊，但是……在学校里实在有点不妙吧？」␂【將臣】：「啊，但是……在學校裡實在有點不妙吧？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb考える2e笑顔1m>167,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_102
+␂【Yoshino】：You're right. Kissing is already risky, let alone going even further... Besides, I don't have the courage to do that outside.␂【芳乃】：「そうですね。キスもよくないのに、それ以上なんて……。外でする勇気なんてありません」␂【芳乃】：「是啊。接吻都已经很不适合了，更加过火的行为就……我实在是没有在外面做的勇气」␂【芳乃】：「是啊。接吻都已經很不適合了，更加過火的行為就……我實在是沒有在外面做的勇氣」
+␂Not to mention we'd be in deep shit on the off chance anyone found us.␂もし万が一にも見つかった時、確実に問題視される。␂万一被人看到，肯定要发展成大问题。␂萬一被人看到，肯定會發展成大問題。
+␂The last thing I want is to cause a scene.␂そんな色んな人に迷惑をかけるようなことはマズイ。␂不能做那种会给很多人添麻烦的事情。␂不能做那種會給很多人添麻煩的事情。
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>167.5,1247+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>162.5,1246+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_103
+␂【Yoshino】：Nn... This is so frustrating. If we couldn't see each other at all, then at least we―␂【芳乃】：「ぅぅ……なんだか、焦れったい。いっそ会えないぐらいになれば、こんなもどかしさも――」␂【芳乃】：「唔唔……感觉让人好心急。还不如干脆不见面，也就不会这么焦急——」␂【芳乃】：「嗚嗚……感覺讓人好心急。還不如乾脆不見面，也就不會這麼焦急——」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>164,1240.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/戦闘用b表情e静かな怒りm>163,1253+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>165,1250+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_104
+␂【Yoshino】：Actually, never mind. I wouldn't be able to stand not seeing you every day.␂【芳乃】：「いえ、やっぱりダメです。毎日会えなくなるなんて、絶対に嫌です」␂【芳乃】：「不行，还是不行，不能每天见面的话我绝对不愿意」␂【芳乃】：「不行，果然不行，不能每天見面的話我絕對不願意」
+␂【Masaomi】：It sucks, but we'll just have to tough it out while we're in public.␂【将臣】：「辛いけど、人の目があるところでは我慢しなくちゃね」␂【将臣】：「虽然难受，不过在有人耳目的地方还是得忍住」␂【將臣】：「雖然難受，不過在會被別人看到的地方還是得忍住」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_105
+␂【Yoshino】：Then, in return... will you take care of me when there's no one else around?␂【芳乃】：「じゃあ……その代りに、人目のないところでは……甘えさせてもらえますか？」␂【芳乃】：「那么……在没有其他人的地方……能跟你撒娇吗？」␂【芳乃】：「那麼……在沒有其他人的地方……能跟你撒嬌嗎？」
+␂【Masaomi】：Of course. Gotta make up for all the lost time from when we're in public.␂【将臣】：「もちろん。人前で控えてる分も含めて、いっぱいイチャイチャしよう」␂【将臣】：「当然没问题。到时候就连同现在忍着的那份一起，尽情地亲热——」␂【將臣】：「當然沒問題。到時候就連同現在忍著的那份一起，盡情地親熱——」
+␂【Masaomi】：We'll do it all again soon.␂【将臣】：「また、いっぱい愛し合おう」␂【将臣】：「尽情地缠绵吧」␂【將臣】：「盡情地纏綿吧」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:81.62332 Y:2348 X:-114 TIME:300
+voice0 ０１・芳乃/yos111_106
+␂【Yoshino】：......␂【芳乃】：「………………」␂【芳乃】：「………………」␂【芳乃】：「………………」
+␂Yoshino blushes at that.␂俺の言葉に、芳乃は顔を真っ赤に染めた。␂我的这番话让芳乃的脸蛋变得通红。␂我的這番話讓芳乃的臉蛋變得通紅。
+␂But she doesn't look reluctant at all.␂けれど、決して嫌がったりはしていない。␂但是她没有显出丝毫的不愿意。␂但是她沒有顯出絲毫的不願意。
+␂Instead, she squeezes my hand as a way of conveying her own desire.␂むしろ繋いだ手の平を、キュッと強い意志を持って、握りしめてきた。␂她反而带着强烈的意志，用力握了握牵着我的那只手。␂她反而帶著強烈的意志，用力握了握牽著我的那隻手。
+bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b悲しいe笑顔3m>109.5,1248+芳乃B/前髪>111.5,1265.5+芳乃B/頬>123,1180.5
+voice0 ０１・芳乃/yos111_107
+␂【Yoshino】：I'm looking forward to it...␂【芳乃】：「……よろしくお願いします……」␂【芳乃】：「……那就拜托了……」␂【芳乃】：「……那就拜託了……」
+␂【Masaomi】：So, uhh... What do you say to tonight?␂【将臣】：「あの……さしあたっては、今日あたり……どうかな？」␂【将臣】：「那个……姑且就定在今天……你看如何？」␂【將臣】：「那個……姑且就定在今天……妳看如何？」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情/驚き>109,1253.5+芳乃B/前髪>111.5,1265.5 Z:81.62332 Y:2348 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>112,1246+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>111.5,1245.5+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_108
+␂【Yoshino】：Tonight? Th-That might be a little...␂【芳乃】：「今日ですか？　さ、さすがに今日は……」␂【芳乃】：「今天吗？再、再怎么说今天也……」␂【芳乃】：「今天嗎？再、再怎麼說今天也……」
+␂【Masaomi】：O-Oh... Oh yeah. Sorry.␂【将臣】：「そ、そっか……そうだよね、ゴメン」␂【将臣】：「是、是吗……也是啊，抱歉」␂【將臣】：「是、是嗎……也是啊，抱歉」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/制服>0,0+芳乃A/表情/きょとん>168,1247.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:500
+execute
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/焦る1>168,1242.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_109
+␂【Yoshino】：Ah, it's not what you think. I meant what I said earlier.␂【芳乃】：「あ、違うんですよ。さっきの言葉は私の本心です」␂【芳乃】：「啊，不是的，刚才那些是我的真心话」␂【芳乃】：「啊，不是的，剛才那些是我的真心話」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>165,1241.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>163.5,1240.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_110
+␂【Yoshino】：But we have school tomorrow. If possible, I'd like to save it for when we don't need to worry about time... I guess.␂【芳乃】：「ですが、明日も学院があるじゃないですか。できれば今度は、もっとゆっくりできるときがいいなぁ……なんて」␂【芳乃】：「但是明天不是还要上学吗，下次……最好是在有更充裕的时间的时候……」␂【芳乃】：「但是明天不是還要上學嗎，下次……最好是在有更充裕的時間的時候……」
+␂【Masaomi】：Yeah, good point.␂【将臣】：「それは確かに、そうかも」␂【将臣】：「这倒也是」␂【將臣】：「這倒也是」
+␂【Masaomi】：Th-Then... how about this coming weekend?␂【将臣】：「じゃ、じゃあ、今度の休みで、如何でしょうか？」␂【将臣】：「那、那就在这周末怎么样？」␂【將臣】：「那、那就在這週末怎麼樣？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5+芳乃A/頬>194.5,1167.5 _54,300
+voice0 ０１・芳乃/yos111_111
+␂【Yoshino】：Well............ Okay.␂【芳乃】：「それでしたら………………んっ」␂【芳乃】：「周末的话…………嗯」␂【芳乃】：「週末的話…………嗯」
+␂【Masaomi】：!!!!␂【将臣】：「ッッ！！」␂【将臣】：「！！」␂【將臣】：「！！」
+␂Hell yeah! I can't wait for the weekend!␂これは！　休みがすごく楽しみになってきた。␂突然就期待起周末了。␂突然就期待起週末了。
+␂It needs to hurry up and come already.␂早く週末にならないかな！␂时间能不能过得快点呢！␂時間能不能過得快點呢！
+␂【Masaomi】：I'm kind of worried I won't be able to hold back until the weekend.␂【将臣】：「休みまで我慢するのが、ちょっと大変そうだなぁ」␂【将臣】：「忍到周末好像有点不容易」␂【將臣】：「忍到週末好像有點不容易」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb考える2e笑顔1m>167,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>172,1252.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>162.5,1248+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_112
+␂【Yoshino】：It's only for a little while. Besides, you won't be the only one holding back. I will be too.␂【芳乃】：「少しだけの我慢です。それに、我慢は将臣さんだけじゃなく、私も……我慢するんですから」␂【芳乃】：「只不过忍几天而已。而且不只是你在忍，我……也要忍的」␂【芳乃】：「只不過忍幾天而已。而且不只是你在忍，我……也要忍的」
+␂【Masaomi】：Yeah, good point.␂【将臣】：「そうだね、わかった」␂【将臣】：「也是，好我知道了」␂【將臣】：「也是，好我知道了」
+bustshot0 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b悲しいe笑顔3m>109.5,1248+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b笑顔4e笑顔4m>107.5,1239+芳乃B/前髪>111.5,1265.5
+voice0 ０１・芳乃/yos111_113
+␂【Yoshino】：Until then... you'll have to make do with holding hands and kissing.␂【芳乃】：「それまでは……この手の温もりと、キスだけで我慢です」␂【芳乃】：「在那之前……就只用你温暖的手和亲吻来忍耐」␂【芳乃】：「在那之前……就只用你溫暖的手和親吻來忍耐」
+␂【Masaomi】：We can still kiss?␂【将臣】：「キスしていいの？」␂【将臣】：「可以接吻吗？」␂【將臣】：「可以接吻嗎？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情/表情>163.5,1249.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情/笑顔1>165.5,1247.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>165,1236.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_114
+␂【Yoshino】：Of course. I'll get angry if you ever stop. Though, we still have to save it for when there aren't people around.␂【芳乃】：「むしろ、キスしてくれないと怒ります。と言っても、人の目のないところで、ですが」␂【芳乃】：「不接吻我反而会生气的。当然了，要在没有其他人的地方才行」␂【芳乃】：「不如說不接吻我反而會生氣。當然了，要在沒有其他人的地方才行」
+␂【Masaomi】：In that case... I guess our rooms are best?␂【将臣】：「なら……お互いの部屋が、一番いいかな？」␂【将臣】：「那么……我们俩的房间是最好的地方了吧？」␂【將臣】：「那麼……我們的房間是最好的地方了吧？」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>169,1243.5+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>165.5,1243+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>169,1243.5+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_115
+␂【Yoshino】：Yes, that does sound like the safest choice.␂【芳乃】：「そうですね。それが、一番安全だと思います」␂【芳乃】：「是啊，那里是最安全的」␂【芳乃】：「是啊，那裡是安全」
+bustshot0 芳乃A/制服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>171.5,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+bustshot0 change 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう1b悲しいe笑顔3m>109.5,1248+芳乃B/前髪>111.5,1265.5 芳乃B/制服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>113,1248+芳乃B/前髪>111.5,1265.5 芳乃A/制服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>165.5,1248+芳乃A/髪かぶせ>169,1262.5 芳乃A/制服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>163.5,1241+芳乃A/髪かぶせ>169,1262.5
+voice0 ０１・芳乃/yos111_116
+␂【Yoshino】：So, umm... would it be alright if I came to your room tonight?␂【芳乃】：「ですから、あの……夜、家に戻ってから部屋にお邪魔しても……いいですか？」␂【芳乃】：「所以，那个……晚上回到家后，我能去你屋里打扰你吗？」␂【芳乃】：「所以，那個……晚上回到家後，我能去你房間打擾你嗎？」
+␂【Masaomi】：I'll be waiting.␂【将臣】：「待ってる」␂【将臣】：「我等着你来」␂【將臣】：「我等著妳來」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+@DisableWindow
+execute
+␂Man, I wanna kiss her already.␂……ああ、早くキスをしたい。␂……啊啊，好想尽快接吻。␂……啊啊，好想快點接吻。
+scene 画面_黒 TIME:1000 MASK:rule_3
+@SetLight 0,0,256
+scene 空_青空 TIME:2000
+␂I spend the rest of the day anticipating our next kiss.␂そうして、俺たちはキスをお預けにしたまま、残りの時間を過ごした。␂就这样，我们把吻留到了晚上，度过了剩余的时间。␂就這樣，我們把吻留到了晚上，度過了剩餘的時間。
+␂After class, I head to my daily training with Grandpa.␂授業も終わり、放課後になってからは祖父ちゃんとのトレーニングに。␂上完课后，我先去外公那里锻炼。␂上完課後，我先去外公那裡鍛鍊。
+␂And Yoshino has left to practice her dance.␂芳乃は日課の舞の奉納。␂芳乃则是去做每天必做的献舞。␂芳乃則是去做每天必做的獻舞。
+␂She doesn't have to practice daily now that the curse is gone, but it's become a ritual for her at this point.␂呪いがない今は、毎日行わなくてもいいのだが、今もずっと続けている。␂虽然现在已经没了诅咒，完全不用每天都献舞了，但是她依旧没有中断过。␂雖然現在已經沒了詛咒，已經不用每天都獻舞了，但是她依舊沒有中斷過。
+bgm0 fadeout TIME:3000
+scene 空_夕空 TIME:2000
+wait 1000 CLICK:True
+scene 空_夜空 TIME:2000
+␂And now, finally, it's dinnertime.␂そして、夕食の時間――␂然后是晚饭时间——␂然後是晚餐時間——
+streamse0 ■食事中 TIME:1000
+scene 朝武_リビングD TIME:2000
+bgm0 bgm05
+␂【Masaomi】：*munch* *munch*␂【将臣】：「はむはむっ」␂【将臣】：「（狼吞虎咽）」␂【將臣】：「（狼吞虎咽）」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/表情b呆れeきょとんm>46,1267+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>47.5,1266.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_117
+␂【Yoshino】：*munch* ...... *munch*␂【芳乃】：「あむっ……あむっ」␂【芳乃】：「（大快朵颐）」␂【芳乃】：「（大快朵頤）」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Yoshino and I silently eat our dinner.␂俺と芳乃は静かに食事を取っていた。␂我和芳乃默默吃着晚饭。␂我和芳乃默默吃著晚餐。
+␂Yasuharu-san and Hitachi-san are watching us with bewildered expressions on their faces.␂そんな俺たちを、奇妙な表情で見つめる安晴さんと常陸さん。␂安晴叔叔和常陆用不可思议的表情看着我们。␂安晴叔叔和常陸用不可思議的表情看著我們。
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5
+voice0 １０・安晴/yas111_006
+␂【Yasuharu】：You two don't have to eat that fast, you know? It's not good for your stomach.␂【安晴】：「２人とも……もう少しゆっくり食べたらどうだい？　消化に悪いよ？」␂【安晴】：「你们俩……最好还是吃慢点吧？这样不容易消化」␂【安晴】：「你們……最好還是吃慢點吧？這樣不容易消化」
+␂【Masaomi】：Huh? We're not *munch* eating that fast, are we? *chew* *chew*␂【将臣】：「え？　そんなに、急いで、食べてますか？　んぐ、んぐ」␂【将臣】：「哎？吃得有那么快吗？（大吃）」␂【將臣】：「咦？吃得有那麼快嗎？（大吃）」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>47.5,1266.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>47,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>47.5,1266.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_118
+␂【Yoshino】：I'm not *chew* eating particularly fast. *munch* *munch*␂【芳乃】：「別に、急いでる、わけでは、もぐもぐ」␂【芳乃】：「并没有……急着吃……（特吃）」␂【芳乃】：「並沒有……急著吃……（特吃）」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500 ORDER:-2
+execute
+voice0 ０２・茉子/mak111_021
+␂【Mako】：You should at least stop eating when you're talking.␂【茉子】：「喋る時ぐらいは箸を休めた方が……」␂【茉子】：「至少在说话时停下筷子吧……」␂【茉子】：「至少在說話時停下筷子吧……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/1通常b1通常e10呆れ顔m>-73,1573.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas111_007
+␂【Yasuharu】：Why're you in such a hurry? Do you have plans after this?␂【安晴】：「どうしたんだい？　この後、何か用事でも？」␂【安晴】：「怎么了？之后有什么急事吗？」␂【安晴】：「怎麼了？之後有什麼急事嗎？」
+␂【Masaomi】：Perish the thought! We don't have any plans at all!␂【将臣】：「まさか！　用事なんてありません！」␂【将臣】：「怎么可能！当然没有急事了！」␂【將臣】：「怎麼可能！當然沒有急事了！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/焦る1>50.5,1259+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>45.5,1267.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>47.5,1266.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_119
+␂【Yoshino】：E-Exactly! We're not planning anything! At all!␂【芳乃】：「え、ええ。用事なんてない！　ですね！」␂【芳乃】：「对、对啊。没有急事！对吧！」␂【芳乃】：「對、對啊。沒有急事！對吧！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 茉子A/私服1>0,0+茉子A/表情/呆れ2>34.5,1236.5+茉子A/髪かぶせ>32,1261.5 Z:81.62332 Y:2378 X:-578 TIME:500 ORDER:-2
+.bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:81.62332 Y:2711 X:593 TIME:500
+execute
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/呆れ>37.5,1239.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak111_022
+␂【Mako】：...These two are an open book.␂【茉子】：「……なんてわかりやすい、お２人」␂【茉子】：「……两人心里想的事情真是容易懂」␂【茉子】：「……兩人心裡想的事情真是容易懂」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:81.62332 Y:2711 X:593 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5
+voice0 １０・安晴/yas111_008
+␂【Yasuharu】：Well, as long as they're happy.␂【安晴】：「まあ幸せなのなら、それでいいんだけどね」␂【安晴】：「只要他们能幸福就行」␂【安晴】：「只要他們能幸福就行」
+.bustshot1 安晴A/私服>0,0+安晴A/表情/2通常2>-73.5,1571 Z:81.62332 Y:2711 X:593 TIME:300
+.bustshot0 茉子A/私服1>0,0+茉子A/表情/きょとん>34.5,1249+茉子A/髪かぶせ>32,1261.5 Z:81.62332 Y:2378 X:-578 TIME:300 ORDER:-2
+execute
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5
+voice0 １０・安晴/yas111_009
+␂【Yasuharu】：I suppose it is hard to keep things in moderation when you first start dating.␂【安晴】：「付き合い始めてっていうのは、どうしても自制が効かなくなるものだろうしね」␂【安晴】：「刚开始交往时，肯定会克制不住自己的」␂【安晴】：「剛開始交往時，終究會克制不住自己啊」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 Z:81.62332 Y:2378 X:-578 TIME:300 ORDER:-2
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>67,1257.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak111_023
+␂【Mako】：Really?␂【茉子】：「そういうものですか……？」␂【茉子】：「是这样吗……？」␂【茉子】：「是這樣嗎……？」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:81.62332 Y:2711 X:593 TIME:300
+voice0 １０・安晴/yas111_010
+␂【Yasuharu】：Really.␂【安晴】：「そりゃそうだよ」␂【安晴】：「可不是吗」␂【安晴】：「當然囉」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/11考える>-72,1572.5 安晴A/私服>0,0+安晴A/表情（追加）/1通常b1通常e10呆れ顔m>-73,1573.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5
+voice0 １０・安晴/yas111_011
+␂【Yasuharu】：Once you find a loving partner, your head becomes filled with all the things you want to do together.␂【安晴】：「恋人になったら、あんなことがしたい、こんなことがしたい、ってずっと考えてるものだからね」␂【安晴】：「成为情侣之后，脑子里就会一直想做各种事情」␂【安晴】：「成為情侶之後，腦子裡就會一直想做各種事情」
+bustshot1 安晴A/私服>0,0+安晴A/表情/4真面目>-72.5,1570 Z:0 Y:2686 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5
+voice0 １０・安晴/yas111_012
+␂【Yasuharu】：And all those things hit you at once, so you end up stumbling a lot along the way.␂【安晴】：「それが一気に爆発するようなものだ。そうして、失敗もしながら、２人の空気が出来上がるんだよ」␂【安晴】：「这些想法会一口气全爆发出来。于是就会伴随着失败，逐渐培养出两人之间的感情」␂【安晴】：「這些想法會一口氣全爆發出來。於是就會伴隨著失敗，逐漸培養出兩人之間的感情」
+bustshot1 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 Z:0 Y:2686 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5
+voice0 １０・安晴/yas111_013
+␂【Yasuharu】：That was how it was for Akiho and me, too... Thinking back on it now, those were some embarrassing times.␂【安晴】：「かくいう僕もね、秋穂とは色々あったなぁ……今思い出すと、恥ずかしい事ばかりだよ」␂【安晴】：「想当年，我也和秋穗发生过很多事情……现在回想起来，也都挺难为情的」␂【安晴】：「想當年，我也和秋穗發生過很多事情……現在回想起來，也都很難為情啊」
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 茉子B/私服1>0,0+茉子B/表情/ベース>61.5,1261.5+茉子B/髪かぶせ>61.5,1262.5 Z:81.62332 Y:2378 X:-578 TIME:500 ORDER:-2
+.bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:81.62332 Y:2711 X:593 TIME:500
+execute
+@SetSpeakerThumbnail 300,False,茉子B/私服1>0:0+茉子B/表情/ベース>61.5:1261.5+茉子B/髪かぶせ>61.5:1262.5
+voice0 ０２・茉子/mak111_024
+␂【Mako】：What kind of things did you two do?␂【茉子】：「どんなことがあったんですか？」␂【茉子】：「究竟都发生过什么事呢？」␂【茉子】：「究竟都發生過什麼事呢？」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5 Z:81.62332 Y:2711 X:593 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5
+voice0 １０・安晴/yas111_014
+␂【Yasuharu】：Let me think. For example...␂【安晴】：「そうだね、例えば――」␂【安晴】：「这个嘛，比如说——」␂【安晴】：「這個嘛，比如說——」
+.bustshot0 erase TIME:500
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I feel kind of bad for Yasuharu-san, but I'm not paying attention to his stories in the slightest.␂と、折角安晴さんが話してくれている思い出も、申し訳ないことに俺の耳には入っていなかった。␂难得安晴叔叔开始讲述自己的回忆，遗憾的是我完全没听进去。␂難得安晴叔叔開始講述自己的回憶，遺憾的是我完全沒聽進去。
+streamse0 fadeout TIME:3000
+bgm0 fadeout TIME:5000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_自室D TIME:1000 MASK:rule_3
+␂Finally, dinner ends, and I go back to my room.␂そして、夕食を終えた俺は、一度自分の部屋に戻った。␂然后吃完晚饭后，我回到了自己房间。␂然後吃完晚餐後，我回到了自己房間。
+␂But there's no time to relax.␂とはいえ、ゆっくりと落ち着いていられる心境ではない。␂但是内心却根本静不下来。␂但是內心卻根本靜不下來。
+␂I pace around my room, cleaning up a bit just to have something to do.␂部屋の中をウロウロし、何となく部屋の中を掃除。␂我在房间里转来转去，不知怎的开始打扫屋子了。␂我在房間裡轉來轉去，不知怎的開始打掃房間了。
+␂At some point, I remember I need to keep myself clean too, so I go and brush my teeth too.␂その途中、部屋だけでなく、自分も綺麗にしておかないと！　ということで歯磨きも完了。␂扫到一半，突然想到不仅是房屋，也要把自己弄干净，于是又刷了下牙。␂掃到一半，突然想到不僅是房間，也要把自己弄乾淨，於是又刷了一下牙。
+␂【Masaomi】：What else, what else...␂【将臣】：「あとは、あとは、あとは……」␂【将臣】：「然后，然后，然后……」␂【將臣】：「然後，然後，然後……」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/呆れ>-34.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 IZ:229.12201 IY:2137 IX:302 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+bgm0 bgm25
+voice0 ０３・ムラサメ/mur111_009
+␂【Murasame】：Why not try calming down for a change, Master?␂【ムラサメ】：「少しは落ち着いたらどうなのだ、ご主人」␂【丛雨】：「就不能冷静一下吗，主人」␂【叢雨】：「就不能冷靜一下嗎，主人」
+␂【Masaomi】：Whoa!? Y-You scared me!␂【将臣】：「うわぁ！？　び、ビックリした！？」␂【将臣】：「哇啊！？吓、吓我一跳！」␂【將臣】：「哇啊！？嚇、嚇我一跳！」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情/真面目な顔>-22,1104.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_010
+␂【Murasame】：What are you acting so startled for? This is hardly the first time I've entered your room unannounced.␂【ムラサメ】：「何をそんなに驚くことがある？　今さらではないか」␂【丛雨】：「为什么要如此吃惊？都打了这么长时间交道了」␂【叢雨】：「為什麼要如此吃驚？都打了這麼長時間的交道了」
+␂【Masaomi】：I know, but...␂【将臣】：「そうなんだけど」␂【将臣】：「话是这么说」␂【將臣】：「話是這麼說」
+␂Shit, I totally forgot about Murasame-chan!␂しまった！　ムラサメちゃんの存在を忘れてた！␂糟糕！我把小雨给忘了！␂糟糕！我把小雨給忘了！
+␂【Masaomi】：A-Anyway... are you doing anything tonight, Murasame-chan?␂【将臣】：「そ、それよりも……ムラサメちゃんは、今日はもう用事はないのか？」␂【将臣】：「先、先不说这了……小雨，你今天没别的事了吗？」␂【將臣】：「先、先不說這了……小雨，妳今天沒別的事了嗎？」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+voice0 ０３・ムラサメ/mur111_011
+␂【Murasame】：Why do you ask?␂【ムラサメ】：「なぜそんなことを確認するのだ？」␂【丛雨】：「为什么要问这种问题？」␂【叢雨】：「為什麼要問這種問題？」
+␂【Masaomi】：Oh, I was just thinking the moon's really pretty tonight, so maybe you'd like to go take a look at it or something.␂【将臣】：「いや、月が綺麗だから、ちょっと見てきたらどうだろう？　なんて」␂【将臣】：「你看，今天月亮挺漂亮的，你要不要出去赏赏月？」␂【將臣】：「妳看，今天月亮挺漂亮的，妳要不要出去賞賞月？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/訝しむbきょとんeきょとんm>-25.5,1108+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:500
+execute
+voice0 ０３・ムラサメ/mur111_012
+␂【Murasame】：It's a new moon tonight.␂【ムラサメ】：「今夜は新月だぞ」␂【丛雨】：「今晚可是新月」␂【叢雨】：「今晚可是新月」
+␂【Masaomi】：O-Oh...␂【将臣】：「そ、そうか……」␂【将臣】：「是、是吗……」␂【將臣】：「是、是嗎……」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:0 Y:2175 X:2 TIME:300
+bustshot0 change _27,noret,500_27,500 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/呆れ>-34.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/訝しむ>-31,1106+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_013
+␂【Murasame】：Haah... You really need better excuses, Master.␂【ムラサメ】：「……はぁ……理由が雑すぎるぞ、ご主人」␂【丛雨】：「……哎……你的借口也太蹩脚了，主人」␂【叢雨】：「……唉……你的理由也太廢了吧，主人」
+␂【Masaomi】：Ugh... Sorry. I swear I'm not just trying to get rid of you.␂【将臣】：「うっ……すまん。決して、ムラサメちゃんを邪魔者扱いしてるわけではないんだが」␂【将臣】：「唔……抱歉。我绝对没觉得你碍事」␂【將臣】：「嗚……抱歉。我絕對不是覺得妳礙事」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/ベースb笑顔1eベースm>-31.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_014
+␂【Murasame】：Spare me. But if you wish to tactfully ask me to give you some space, you need to get better at coming up with excuses.␂【ムラサメ】：「辛気くさいのはよせ。吾輩は、誤魔化したいならもっと上手く誤魔化せと言っておるだけだ」␂【丛雨】：「别忙着辩解了，本座的意思是，要想糊弄过去的话就糊弄得更好一些」␂【叢雨】：「別忙著辯解了，本座的意思是，要想呼嚨過去的話就呼嚨得更好一點」
+␂【Masaomi】：Sorry.␂【将臣】：「悪いな」␂【将臣】：「抱歉啊」␂【將臣】：「抱歉啊」
+bustshot0 ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったbベースeベースm>-22,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服腕差分>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服腕差分>0,0+ムラサメA/表情/ベース>-25.5,1111+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/驚きbベースe上目使いm>-1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/ベースb悲しいeベースm>1,1113.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/笑顔2bジト目eベースm>-1,1107+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur111_015
+␂【Murasame】：No matter. So, how long should I make myself scarce for? Two hours? Or all night?␂【ムラサメ】：「まあよい。で、吾輩はどれぐらい帰って来ぬ方がいいのだ？　２時間程か？　それとも、一晩か？」␂【丛雨】：「算了没事。那么，本座应该过多久再回来呢？两小时左右？还是说一整晚？」␂【叢雨】：「算了沒事。那麼，本座應該過多久再回來呢？兩小時左右？還是說一整晚？」
+␂【Masaomi】：Uh, it doesn't have to be for that long... Ten minutes should be enough?␂【将臣】：「いや、そこまででは……多分、１０分もあれば……？」␂【将臣】：「不，不用那么久……估计有个１０分钟就够了吧……？」␂【將臣】：「不，不用那麼久……估計有個１０分鐘就夠了吧……？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情/目を見開き驚く>0.5,1100.5+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/焦る>-23.5,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_016
+␂【Murasame】：What!? Master, don't you think that's a little too fast?␂【ムラサメ】：「なんと！？　ご主人、いくらなんでも早すぎではないか？」␂【丛雨】：「什么！？主人，再怎么说这也太快了吧」␂【叢雨】：「什麼！？主人，再怎麼說這也太快了吧」
+␂【Masaomi】：That stings...␂【将臣】：「その一言は傷つくわー……」␂【将臣】：「你这话很伤人啊……」␂【將臣】：「妳這話很傷人啊……」
+␂I mean, I know I don't exactly have godlike stamina or anything, but still...␂確かに、我慢強い方ではないけれども。␂不过我确实不擅长忍耐。␂不過我確實不擅長忍耐。
+␂You don't have to rub it in.␂ハッキリとは言わないで欲しい。␂但是不要这么直截了当地说出来啊。␂但是不要這麼直截了當地說出來啊。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb照れる2e照れる2m>-23,1100+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:500
+execute
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情（追加）/寂しいb寂しいe照れる2m>-29,1103.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_017
+␂【Murasame】：Well, I suppose it is inevitable that you'd be this fast at this stage.␂【ムラサメ】：「いや、ご主人が早いのはこの際仕方ないとして」␂【丛雨】：「哎，都这时候了，快也没办法」␂【叢雨】：「唉，都這時候了，快也沒辦法」
+␂【Masaomi】：Can we please not make baseless assumptions?␂【将臣】：「早い前提で進めないでくれ」␂【将臣】：「不要以快为前提推进对话啊」␂【將臣】：「不要以快為前提推進對話啊」
+bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb拗ねるe上目使いm>-1,1117+ムラサメB/かぶせ>-10.5,1134.5 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情（追加）/悲しいb恥ずかしいe真剣m>-4,1119.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメA/刀服>0,0+ムラサメA/表情/寂しい>-29,1101.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情/困った>-29.5,1099+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_018
+␂【Murasame】：I humbly recommend that you at least engage in plenty of foreplay, young one.␂【ムラサメ】：「せめて前戯は長めにとった方がよいと、吾輩思ひ候」␂【丛雨】：「至少前戏要尽量长一点，此乃本座之谏言也」␂【叢雨】：「至少前戲要儘量長一點，此乃本座之諫言也」
+␂【Masaomi】：Since when have you ever called me "young one"!? Are you just trying to make me feel worse!?␂【将臣】：「今までそんな語尾使ってないだろ！？　俺を傷つけるためだけのキャラ付けはやめろぉぅ！」␂【将臣】：「你之前从没用过这种语气的吧！？不要为了伤我的心还特地改变性格好不好！」␂【將臣】：「妳之前從沒用過這種語氣的吧！？不要為了傷我的心還特地改變性格好不好！」
+␂【Masaomi】：Anyway, we're not even doing it today! That's why you don't have to be gone that long! I swear I'm not some selfish one-pump chump!␂【将臣】：「っていうか、今日はしないんだよ！　だから短いの！　決して俺が自分の事だけ考えてるからじゃないの！」␂【将臣】：「再说了，今天不会做那种事的！所以才很快！我可没有只顾着自己！」␂【將臣】：「再說了，今天不會做那種事的！所以才很快！我可沒有只顧著自己！」
+bustshot0 ムラサメA/刀服>0,0+ムラサメA/表情/きょとん>-24.5,1109.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 Z:229.12201 Y:2137 X:2 TIME:300
+bustshot0 change ムラサメA/刀服>0,0+ムラサメA/表情/考える>-28.5,1108.5+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb呆れe照れるm>-32.5,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128 ムラサメA/刀服>0,0+ムラサメA/表情（追加）/困ったb笑顔1e照れるm>-26,1097+ムラサメA/髪かぶせ(刀服用)>-24.5,1128
+voice0 ０３・ムラサメ/mur111_019
+␂【Murasame】：I see. If you say so... Well, then. I shall go take a walk.␂【ムラサメ】：「そうか。ならばよいが……ではまあ、適当にふらふらして来よう」␂【丛雨】：「是吗。那就好……那么本座就出去随意闲逛一番」␂【叢雨】：「是嗎。那就好……那麼本座就出去隨意閒逛一番」
+bgm0 fadeout TIME:5000
+bustshot0 erase X:>@300 TIME:300
+␂With that, Murasame-chan vanishes.␂それだけ言って、ムラサメちゃんは部屋から出て行った。␂说完这话，小雨就离开了房间。␂說完這話，小雨就離開了房間。
+␂【Masaomi】：...Murasame-chan does have a point, though.␂【将臣】：「………。とはいえ、ムラサメちゃんの言う通りだな」␂【将臣】：「……不过小雨说得也对」␂【將臣】：「……不過小雨說得也對」
+␂I got ahead of myself our first time.␂初めてということもあって、俺もテンパってたから。␂因为是第一次，我也没顾上太多。␂因為是第一次，我也沒顧上太多。
+␂Next time, I'll need to pay more attention to how Yoshino's feeling too.␂今度はちゃんと、芳乃の気持ちも考えないと……。␂下次一定要好好考虑芳乃的感受……␂下次一定要好好考慮芳乃的感受……
+␂Just as I'm thinking that, I hear a voice outside my door.␂と思ったところで、ついに廊下のきしむ音が聞こえてきた。␂就在想着这些事时，我终于听到走廊里传来了脚步声。␂就在想著這些事時，我終於聽到走廊裡傳來了腳步聲。
+bustshot0 芳乃A/私服>0,0+芳乃A/表情/表情>46,1266+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:5000 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_120
+␂【Yoshino】：Masaomi-san, is now a good time?␂【芳乃】：「将臣さん、今いいですか……？」␂【芳乃】：「将臣，我现在能进去吗……？」␂【芳乃】：「將臣，我現在能進去嗎……？」
+␂【Masaomi】：Y-Yeah, come in.␂【将臣】：「ど、どうぞ」␂【将臣】：「请、请进」␂【將臣】：「請、請進」
+se0 ▽ドア開ける／客間
+wait 500 CLICK:True
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:229.12201 Y:2348 X:-26 IZ:229.12201 IY:2348 IX:-326 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>46,1257.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+bgm0 bgm51
+voice0 ０１・芳乃/yos111_121
+␂【Yoshino】：Here I am...␂【芳乃】：「……来ちゃいました」␂【芳乃】：「……我来了」␂【芳乃】：「……我來了」
+␂Yoshino's face is bright red.␂恥ずかしそうにそう口にする芳乃の顔は真っ赤。␂脸红得像红苹果一样的芳乃羞涩地说道。␂臉紅得像紅蘋果一樣的芳乃羞澀地說道。
+␂And she's fidgeting.␂身体をもじもじとさせていた。␂同时还扭捏着身体。␂同時還扭捏著身體。
+␂Holy shit, she's too cute.␂そんな姿が、また可愛く見えてしまってしょうがない。␂她的模样真是可爱极了。␂她的模樣真是可愛極了。
+␂【Masaomi】：I've been waiting for you.␂【将臣】：「お待ちしておりました」␂【将臣】：「我等着你呢」␂【將臣】：「我等著妳呢」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 芳乃B/私服>0,0+芳乃B/表情/ベース>-21.5,1265+芳乃B/前髪>-6,1282 芳乃B/私服>0,0+芳乃B/表情（追加）/目を見開くb驚きe寝ぼけ眼m>-10,1267+芳乃B/前髪>-6,1282
+voice0 ０１・芳乃/yos111_122
+␂【Yoshino】：I-I know. By the way, umm... where's Murasame-sama?␂【芳乃】：「は、はい。それで、あの……ムラサメ様は？」␂【芳乃】：「是、是吗。那么，那个……丛雨大人呢？」␂【芳乃】：「是、是嗎。那麼，那個……叢雨大人呢？」
+␂【Masaomi】：She went out for a walk, so she'll be gone for a bit.␂【将臣】：「今は外に出てる。しばらくは戻ってこないよ」␂【将臣】：「现在她出去了，暂时不会回来」␂【將臣】：「現在她出去了，暫時不會回來」
+bustshot0 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>-4.5,1264.5+芳乃B/前髪>-6,1282 Z:229.12201 Y:2348 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>48,1259.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_123
+␂【Yoshino】：I see. I suppose that means we're alone.␂【芳乃】：「そうですか。では、２人っきりなんですね」␂【芳乃】：「是吗，也就是说这里只有我们俩了」␂【芳乃】：「是嗎，也就是說這裡只有我們了」
+␂【Masaomi】：Yep, we sure are.␂【将臣】：「うん。２人っきりだ」␂【将臣】：「嗯，只有我们」␂【將臣】：「嗯，只有我們」
+␂Reassured, Yoshino sidles over to me.␂確認を取った芳乃は、トコトコと俺の方に近づいて来る。␂确认完毕后，芳乃快步走到我身旁。␂確認完畢後，芳乃快步走到我身旁。
+␂Then, without any hesitation, throws herself into my arms.␂そして、飛びつくようにして、俺の身体に抱きついてきた。␂然后扑上来抱住我的身体。␂然後撲上來抱住我的身體。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_124
+␂【Yoshino】：You really are warm, Masaomi-san♪␂【芳乃】：「やっぱりあったかいですね。将臣さん♪」␂【芳乃】：「果然很温暖，将臣♪」␂【芳乃】：「果然很溫暖，將臣♪」
+␂【Masaomi】：You're bold today... jumping into my arms like that.␂【将臣】：「いきなり抱きついてくるとは……今日は大胆だね」␂【将臣】：「突然就抱了过来……今天真积极啊」␂【將臣】：「突然就抱了過來……今天真積極啊」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>54,1264.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_125
+␂【Yoshino】：I've been holding back since lunch, so...␂【芳乃】：「ずっと我慢してましたから。お昼からずっと……」␂【芳乃】：「因为一直在忍着嘛，从中午忍到现在了……」␂【芳乃】：「因為一直在忍著嘛，從中午忍到現在了……」
+␂【Masaomi】：Yeah, same here. I've been wanting to hug you all day.␂【将臣】：「俺も、ずっと我慢してた。手だけじゃなくて、こうしてぎゅってしたいと思ってた」␂【将臣】：「我也一直忍着。我不仅想握住你的手，还想像这样紧紧抱着你」␂【將臣】：「我也一直忍著。我不僅想握住妳的手，還想像這樣緊緊抱著妳」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>54,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos111_126
+␂【Yoshino】：But... that's not all, right?␂【芳乃】：「でも……それだけじゃないですよね？」␂【芳乃】：「不过……还有别的吧？」␂【芳乃】：「不過……還有別的吧？」
+␂【Masaomi】：Yeah, we can finally kiss.␂【将臣】：「ようやくキスできるね」␂【将臣】：「终于能吻你了」␂【將臣】：「終於能吻妳了」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>46,1257.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>54,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos111_127
+␂【Yoshino】：Y-Yes... I've been waiting all this time.␂【芳乃】：「……は、はい……私も、ずっと我慢してました。だから」␂【芳乃】：「……是、是的……我也一直忍着。所以——」␂【芳乃】：「……是、是的……我也一直忍著。所以——」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos111_128
+␂【Yoshino】：So... let's hurry up and kiss.␂【芳乃】：「早く……キス、しましょう」␂【芳乃】：「快点……来接吻吧」␂【芳乃】：「快點……來接吻吧」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+␂Yoshino closes her eyes and leans in.␂俺が顔を近づけると、芳乃も静かに目を閉じた。␂我把脸靠近芳乃，芳乃默默闭上了眼睛。␂我把臉靠近芳乃，芳乃默默閉上了眼睛。
+␂Her soft lips cover mine.␂そして、また柔らかな唇と重なり合う。␂于是我再次和她柔软嘴唇重合在了一起。␂於是我再次和她柔軟嘴唇重合在了一起。
+.bustshot0 erase TIME:1000
+.bg enlarge MAG:256 TIME:1000 BGOX:0 BGOY:0 BLUR:0
+@OpenArchive ev107a
+@DisableWindow
+.sprite0 ev107a/Fa+ev107a/Fb>-245.5,-7 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+@DisableWindow
+execute
+@SetBackgroundMoan loop/芳乃/yoshino_loop_403
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_129
+␂【Yoshino】：Mmph... Mmm! *kiss* *slurp*␂【芳乃】：「んっ、んんぅぅ～～……ちゅっちゅっ、んっ、んん～～……ッ」␂【芳乃】：「唔、唔唔唔唔～～……啾啾、唔、唔唔～～……！」␂【芳乃】：「嗚、嗚嗚嗚嗚～～……啾啾、嗚、嗚嗚～～……！」
+␂My kisses are rough and sloppy, but then again, so are Yoshino's.␂我慢していた分、俺のキスは激しくなるが、芳乃も熱烈なキスで応えてくれる。␂忍了许久的我激烈地吻着，芳乃也热情地回应着我。␂忍了許久的我激烈地吻著，芳乃也熱情地回應著我。
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_130
+␂【Yoshino】：Mmpah, mmpah... Mmph, mm... *kiss* Mm, mmm!␂【芳乃】：「んちゅ、ちゅ、ちゅぅ……くちゅくちゅ……んっ、んっ、んんっ」␂【芳乃】：「唔啾、啾、啾……唔啾唔啾……唔、唔、唔唔！」␂【芳乃】：「嗚啾、啾、啾……嗚啾嗚啾……嗚、嗚、嗚嗚！」
+␂【Masaomi】：Mm... Mmpwah... Yoshino, open your mouth a little.␂【将臣】：「んっ……んぁ、芳乃、もう少し口を開けて」␂【将臣】：「唔……唔，芳乃，嘴再张开一点」␂【將臣】：「嗚……嗚，芳乃，嘴再張開一點」
+sprite0 ev107a/Fa+ev107a/Fc>-245.5,-3.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+sprite0 change ev107a/Fa+ev107a/Fd>-27,-79
+@SetBackgroundMoan loop/芳乃/yoshino_loop_404
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_131
+␂【Yoshino】：Mm, okay... Ahh, mmph! *kiss* *slurp* *lick*␂【芳乃】：「んん……ふぁい、あっ、んっ、ちゅ、ちゅるれろ……ちゅ、ちゅ、ちゅぅ……れろん、れろ、れろ」␂【芳乃】：「唔唔……呼啊、啊、唔、啾、啾……啾、啾、啾唔……啾、啾、啾」␂【芳乃】：「嗚嗚……呼啊、啊、嗚、啾、啾……啾、啾、啾嗚……啾、啾、啾」
+␂I slide my tongue into Yoshino's mouth, and she wraps her tongue around mine.␂俺が舌を滑り込ませると、芳乃も舌で応戦してくる。␂我把舌头伸进芳乃嘴里，芳乃也用自己的舌头迎接我。␂我把舌頭伸進芳乃嘴裡，芳乃也用自己的舌頭迎接我。
+␂We're both inexperienced at making out, so our tongue play is kinda stiff.␂そうは言っても初心者同士のディープキスだ。まだまだぎこちない。␂但是毕竟是新手之间的深吻，动作还很生硬。␂但是畢竟是新手之間的深吻，動作還很生硬。
+␂But we're too caught up in the moment to care.␂でも嫌がることはなく、むしろ俺の舌に必死に応えようとしているのが伝わってきた。␂不过我感到芳乃完全没有讨厌，而是拼命回应着我舌头的动作。␂不過我感到芳乃完全沒有討厭，而是拚命回應著我舌頭的動作。
+sprite0 ev107a/Fa+ev107a/Fe>-244.5,-7 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_132
+␂【Yoshino】：Nhaah, mm, mmph... *kiss* I love you... *kiss* I love you sho much... *slurp*␂【芳乃】：「んぁ、んんっ……ちゅっ、ちゅば、んっ、はぁぁっ、だいすき……ちゅっちゅっ、らいしゅき……んじゅる」␂【芳乃】：「唔啊、唔唔……啾、啾唔、唔、呼、喜欢你……啾啾、最喜欢你……啾噜」␂【芳乃】：「嗚啊、嗚嗚……啾、啾嗚、嗚、呼、喜歡你……啾啾、最喜歡你……啾嚕」
+␂【Masaomi】：I love you too.␂【将臣】：「俺も好きだ、大好きだよ」␂【将臣】：「我也喜欢你，最喜欢你了」␂【將臣】：「我也喜歡妳，最喜歡妳了」
+␂Kissing feels so good, and Yoshino's mouth tastes so delicious... Shit, I won't be able to stop myself at this rate.␂キスはとっても気持ちよくて、美味しくて……ダメだ。自分を止められない。␂接吻的感觉舒服极了，香甜极了……不行，我已经控制不住自己了。␂接吻的感覺舒服極了，十分香甜……不行，我已經控制不住自己了。
+␂But we can't have sex today.␂今日はセックスはしない。␂今天不做进一步的事情。␂今天不做進一步的事情。
+␂So I need to make these sure kisses are as good as possible.␂そう決めたからこそ、その代わりになるぐらい、濃いキスを求めてしまう。␂因为这么决定过，所以我无比贪婪地索吻以填补这个空缺。␂因為這麼決定過，所以我無比貪婪地索吻以填補這個空缺。
+@SetBackgroundMoan loop/芳乃/yoshino_loop_405
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_133
+␂【Yoshino】：Mmpah, mm, mmph... *slurp* *slurrrp* Mm, mmph!␂【芳乃】：「ちゅ、ちゅぷぅ……んむぅ、じゅる、れろれろ……ちゅ、ちゅぅ……んんっ、んん～～～……っ」␂【芳乃】：「啾、啾噗……嗯唔、啾噜、啾……啾、啾唔……唔唔、唔唔～～～！」␂【芳乃】：「啾、啾噗……嗯嗚、啾嚕、啾……啾、啾嗚……嗚嗚、嗚嗚～～～！」
+␂Yoshino seems to be thinking the same thing.␂それは芳乃も同じなんだろう。␂而芳乃也一样吧。␂而芳乃也一樣吧。
+␂At least, that's what it feels like from her kissing.␂返ってくるキスで、それは十分に伝わってくる。␂她回应而来的吻明明白白地传达着她的心情。␂她回應而來的吻明明白白地傳達著她的心情。
+␂【Masaomi】：Mm... Mmm.␂【将臣】：「んっ……んんっ」␂【将臣】：「唔……唔唔！」␂【將臣】：「嗚……嗚嗚！」
+␂I poke at the inside of her cheek with my tongue.␂俺が舌先でツンツンと口内をつつく。␂我用舌尖在她口内抵来抵去。␂我用舌尖在她口內抵來抵去。
+␂And in response...␂すると芳乃も――␂于是芳乃——␂於是芳乃——
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_134
+␂【Yoshino】：Mm, mmph, mm...␂【芳乃】：「んっ、んっんっんっ」␂【芳乃】：「唔、唔唔唔」␂【芳乃】：「嗚、嗚嗚嗚」
+␂Yoshino pokes my cheek back.␂と、やはり舌先でお返しが返ってくる。␂也同样用舌尖回应我。␂也同樣用舌尖回應我。
+␂We're talking not with words, but with kisses.␂言葉ではなくディープキスでの会話。␂没有语言，只用深吻来进行对话。␂沒有語言，只用深吻來進行對話。
+␂Playing around like this is deeply satisfying.␂こんなじゃれ合いができるなんて……なんて幸せなんだろう。␂竟然能如此调情……也太幸福了吧。␂竟然能如此調情……也太幸福了吧。
+sprite0 ev107a/Fa+ev107a/Fd>-27,-79 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+sprite0 change ev107a/Fa+ev107a/Fe>-244.5,-7
+@SetBackgroundMoan loop/芳乃/yoshino_loop_404
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_135
+␂【Yoshino】：Eheheh... Mm... *kiss* Mm, mmph...␂【芳乃】：「んふっ、んっ……ちゅちゅっ、はぁむぅ……んっ、んっ、んっ～～～」␂【芳乃】：「嗯唔、唔……啾啾、哈唔……唔、唔、唔～～～」␂【芳乃】：「嗯嗚、嗚……啾啾、哈嗚……嗚、嗚、嗚～～～」
+␂【Masaomi】：*slurp* *kiss*␂【将臣】：「ちゅ、ちゅる……ちゅ、ちゅ……」␂【将臣】：「啾、啾噜……啾、啾……」␂【將臣】：「啾、啾嚕……啾、啾……」
+sprite0 change ev107a/Fa+ev107a/Ff>-244.5,-3.5 ev107a/Fa+ev107a/Fe>-244.5,-7
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_136
+␂【Yoshino】：Mm... These kisshes... Amashing... Mmm... *kiss* *slurp*␂【芳乃】：「んんっ……しゅごい、キシュしてる……んんっ、ちゅる、ちゅっ、ちゅっ、じゅるる」␂【芳乃】：「唔唔……好腻害，接吻……唔唔、啾噜、啾、啾、啾唔」␂【芳乃】：「嗚嗚……好膩害，接吻……嗚嗚、啾嚕、啾、啾、啾嗚」
+␂【Masaomi】：This is just how much I love you, Yoshino.␂【将臣】：「芳乃のこと、好きな気持ちが止まらないから」␂【将臣】：「我对你的爱意根本无法抑制」␂【將臣】：「我對妳的愛意根本無法抑制」
+sprite0 change ev107a/Fa+ev107a/Ff>-244.5,-3.5 ev107a/Fa+ev107a/Fd>-27,-79 ev107a/Fa+ev107a/Fe>-244.5,-7
+@SetBackgroundMoan loop/芳乃/yoshino_loop_405
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_137
+␂【Yoshino】：*kiss* I love you too... sho sho much. Mm, mmpah, mmph... I can't stop kisshing you.␂【芳乃】：「んっ、じゅる、わたひも、しゅき……らいしゅき、んっ、ちゅぅぅぅ……んんっ、キシュとまらない」␂【芳乃】：「唔、啾噜、我也似、喜欢……追喜欢你、唔、啾唔唔……唔唔、吻得停不下来」␂【芳乃】：「嗚、啾嚕、我也似、喜歡……追喜歡你、嗚、啾嗚嗚……嗚嗚、吻得停不下來」
+sprite0 ev107a/Fa+ev107a/Fc>-245.5,-3.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+sprite0 change ev107a/Fa+ev107a/Fe>-244.5,-7
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_138
+␂【Yoshino】：Mmpwah! I really do love you too much to stop... Mmph! *kiss* *slurp*␂【芳乃】：「ぷぁっ、好き過ぎて本当に止められない……ちゅっちゅっ、くちゅくちゅ」␂【芳乃】：「噗啊，真的喜欢得停不下来了……啾啾、唔啾」␂【芳乃】：「噗啊，真的喜歡得停不下來了……啾啾、嗚啾」
+␂【Masaomi】：I can't stop either.␂【将臣】：「俺も、止められないよ」␂【将臣】：「我也停不下来」␂【將臣】：「我也停不下來」
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_139
+␂【Yoshino】：Mm! Mm, mmph... Mmmm! Mmpah, mmm...␂【芳乃】：「んんっ！　んんっ、んっ、んっ、んぅぅぅぅ……ちゅぅぅぅぅ……ッッ！」␂【芳乃】：「唔唔！唔唔、唔、唔、唔唔唔唔唔……啾唔唔唔唔唔……！！」␂【芳乃】：「嗚嗚！嗚嗚、嗚、嗚、嗚嗚嗚嗚嗚……啾嗚嗚嗚嗚嗚……！！」
+␂Yoshino leans her entire body weight against me.␂体重を預けるように、芳乃が身体を押し付けてきた。␂芳乃压了上来，把体重靠在我身上。␂芳乃壓了上來，把體重靠在我身上。
+␂And naturally, I support her.␂勿論、俺はそれをしっかりと受け止める。␂当然，我牢牢地接住了她。␂當然，我牢牢地接住了她。
+␂Even though we're both wearing clothes this time, I can still feel her softness and warmth.␂今回は服を着ているとはいえ、それでもその温もりと柔らかな感触は十分伝わってくる。␂虽然现在穿着衣服，但依旧能清楚地感受到她身体的温度和柔软。␂雖然現在穿著衣服，但依舊能清楚地感受到她身體的溫度和柔軟。
+␂It's like our whole bodies are kissing.␂まるで全身でキスをしてるみたいだ。␂就好像在用全身接吻一样。␂就好像在用全身接吻一樣。
+@StopBackgroundMoan
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_140
+␂【Yoshino】：Mmm! Mm, mmph!␂【芳乃】：「んんんっ、んん――んぱぁぁ」␂【芳乃】：「唔唔唔、唔唔——唔噗」␂【芳乃】：「嗚嗚嗚、嗚嗚——嗚噗」
+.sprite0 erase ORDER:100 TIME:1000 TP:0
+@CloseArchive ev107a
+.scene 朝武_自室D TIME:1000
+.bg enlarge MAG:512 TIME:1000 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/呆れ>55.5,1255.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:1000
+@DisableWindow
+execute
+bustshot0 change _54,300 _90,400 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情/呆れ>55.5,1255.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 _27,noret,500_27,500
+voice0 ０１・芳乃/yos111_141
+␂【Yoshino】：Haah... Haah... Haah... Ahh...␂【芳乃】：「……はぁ……はぁ……はぁ……はぁ……」␂【芳乃】：「……呼……呼……呼……呼……」␂【芳乃】：「……呼……呼……呼……呼……」
+␂【Masaomi】：Haah... Haah...␂【将臣】：「はぁー……はぁー……」␂【将臣】：「呼……呼……」␂【將臣】：「呼……呼……」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb照れるe笑顔2m>54,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos111_142
+␂【Yoshino】：That was even better than our usual kisses.␂【芳乃】：「いつものキスよりも、なんだか凄かったです」␂【芳乃】：「比平常的吻要厉害得多啊」␂【芳乃】：「比平常的吻要厲害得多啊」
+␂【Masaomi】：You can say that again. I'm getting really turned on.␂【将臣】：「うん、確かに。自分でも驚くぐらい、興奮してた」␂【将臣】：「嗯，是啊、我兴奋得自己都吃了一惊」␂【將臣】：「嗯，是啊、我興奮得自己都吃了一驚」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos111_143
+␂【Yoshino】：Me too... I don't think I can stop myself.␂【芳乃】：「私も……また、自分が止められなくなってました……」␂【芳乃】：「我也是……又控制不住自己了……」␂【芳乃】：「我也是……又控制不住自己了……」
+␂【Masaomi】：I guess holding back in front of other people put a lot of stress on us both.␂【将臣】：「人前で控えてたことが、思った以上にストレスになってたのかも」␂【将臣】：「看来在有人的地方一直忍着，积压的欲望比预想的还要多」␂【將臣】：「看來在有人的地方一直忍著，積壓的慾望比預想的還要多」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情/照れる>48.5,1255.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+voice0 ０１・芳乃/yos111_144
+␂【Yoshino】：......␂【芳乃】：「………」␂【芳乃】：「……」␂【芳乃】：「……」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/焦る1>50.5,1259+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃B/私服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>-22,1262.5+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>-7,1262+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197 芳乃B/私服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>-6,1262+芳乃B/前髪>-6,1282+芳乃B/頬>5.5,1197
+voice0 ０１・芳乃/yos111_145
+␂【Yoshino】：Umm, we won't be able to kiss tomorrow afternoon either, so can we get in as many kisses as possible now?␂【芳乃】：「あっ、あのっ、明日のお昼もキスできませんから。その分を、今のうちにしておきませんか……？」␂【芳乃】：「那、那个，明天白天也不能接吻，所以能不能趁现在，把明天的份也吻了呢……？」␂【芳乃】：「那、那個，明天白天也不能接吻，所以能不能趁現在，把明天的份也吻了呢……？」
+␂【Masaomi】：That's a brilliant idea.␂【将臣】：「それはいい案だ」␂【将臣】：「这是个好主意」␂【將臣】：「這是個好主意」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>47.5,1253+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>51.5,1260+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos111_146
+␂【Yoshino】：Alright, then... Go ahead.␂【芳乃】：「それじゃあ……はい、どうぞ」␂【芳乃】：「那就……好的，来吧」␂【芳乃】：「那就……好的，來吧」
+␂【Masaomi】：Mmph...␂【将臣】：「……ん」␂【将臣】：「……唔」␂【將臣】：「……嗚」
+␂Yoshino closes her eyes, and this time, I initiate things.␂目を閉じた芳乃に、俺はもう一度唇を重ねる。␂我再次把自己的嘴唇靠近闭上眼的芳乃。␂我再次把自己的嘴唇靠近閉上眼的芳乃。
+.bustshot0 erase TIME:1000
+.bg enlarge MAG:256 TIME:1000 BGOX:0 BGOY:0 BLUR:0
+@OpenArchive ev107a
+.sprite0 ev107a/Fa+ev107a/Fe>-244.5,-7 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+@DisableWindow
+execute
+@SuppressSpeakerThumbnail
+voice0 ０１・芳乃/yos111_147
+␂【Yoshino】：*kiss* *kiss* Mm, mmph, mmm...␂【芳乃】：「ちゅっ、ちゅっ……んっ、んんん……ッ」␂【芳乃】：「啾、啾……唔、唔唔唔……！」␂【芳乃】：「啾、啾……嗚、嗚嗚嗚……！」
+␂We're conveying our love for each other through our kissing.␂互いの気持ちを感じ合えるほどのキス。␂吻得甚至能互相感受到对方的爱意。␂吻到甚至能互相感受到對方的愛意。
+␂I don't think anything else can quite match this feeling.␂この気持ちよさは、他では決して味わえない。␂在别的事情上，绝不可能品味到如此舒适的感觉。␂在別的事情上，絕不可能品味到如此舒適的感覺。
+␂We continue kissing over and over, long after any normal person would've grown tired of it.␂そうして俺たちは飽きるまで、キスで気持ちの確認をし合った。␂于是我们一直接着吻，确认着对方的爱意，直至心满意足为止。␂於是我們一直接著吻，確認著對方的愛意，直至心滿意足為止。
+.sprite0 erase ORDER:100 TIME:1000 TP:0
+@CloseArchive ev107a
+.scene 空_夜空 TIME:1000
+@DisableWindow
+execute
+␂In the end, we went for far longer than the ten minutes Murasame-chan said she'd be gone for.␂結局、ムラサメちゃんに告げた１０分など軽くオーバーするぐらい、ひたすらキスし続けた。␂结果吻的时间稍微超过了告诉小雨的１０分钟。␂結果吻的時間稍微超過了告訴小雨的１０分鐘。
+␂We're just that hopelessly in love.␂完全にバカップルだな、これ。␂我们完全沉醉于爱情之中不能自拔。␂我們完全沉醉於愛情之中不能自拔。
+␂But since these kisses help deepen our relationship, I can't help but want them to continue.␂でもそこまで仲が深まったことが、嬉しくて嬉しくて仕方なかった。␂不过我和芳乃的关系能亲密到这种程度，也让我高兴得无法自已。␂不過我和芳乃的關係能親密到這種程度，也讓我高興得無法自已。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:2000
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチ芳乃1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチ芳乃2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/1/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+jump 112・芳乃－２回目ver1.01.ks

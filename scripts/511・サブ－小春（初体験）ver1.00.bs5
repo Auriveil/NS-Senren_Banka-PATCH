@@ -1,0 +1,2463 @@
+﻿koh_part_1:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 8-1
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+scene 街_通学路A TIME:1000 MASK:rule_3
+wait 500 CLICK:True
+bgm0 bgm45
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-33.5,1211 Z:0 Y:2346 X:42 TIME:500
+execute
+voice0 ０５・小春/koh511_001
+␂【Koharu】：Ehehehe...␂【小春】：「えへへ～……」␂【小春】：「嘿嘿……」␂【小春】：「嘿嘿……」
+␂Koharu is grinning like an idiot.␂顔をニヘラと緩ませる小春。␂小春傻笑道。␂小春傻笑道。
+␂It's fine since I'm here with her, but who knows what kind of weirdos she'd attract if I weren't.␂俺がいるからいいけど……こんな顔のまま１人で歩いてたら、不審者一直線だな。␂现在我陪在她身边倒好……要是她一个人走路的时候这样笑，肯定会被当成个怪人。␂現在我陪在她身邊倒好……要是她一個人走路的時候這樣笑，肯定會被當成怪人。
+␂Then again, she IS super cute when she smiles. Nothing weird about being attracted to that.␂いや、でも笑ってる小春も可愛いから、流石に不審者は言いすぎか。␂不过……笑起来的小春这么可爱，应该也不会引得别人起疑心的。␂不過……笑起來的小春這麼可愛，應該也不會讓別人起疑心。
+␂Still...␂にしても――␂说来——␂說來——
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-33.5,1211 Z:229.12201 Y:2350 X:42 TIME:500
+execute
+␂【Masaomi】：You sure seem happy.␂【将臣】：「なんだか上機嫌だな」␂【将臣】：「你怎么这么开心啊」␂【將臣】：「妳怎麼這麼開心啊」
+bustshot0 小春A/制服腕差分>0,0+小春A/表情/きょとん>-24,1214.5 Z:229.12201 Y:2350 X:42 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-51.5,1207 小春B/制服>0,0+小春B/差分表情/ベース表情>-52.5,1199 小春B/制服>0,0+小春B/表情（追加）/さびしいb笑顔2e笑顔2m>-50,1193.5
+voice0 ０５・小春/koh511_002
+␂【Koharu】：Huh? Well, you know... Ehehe.␂【小春】：「……え？　それはもう……えへへ」␂【小春】：「……哎？这当然是因为……嘿嘿……」␂【小春】：「……咦？這當然是因為……嘿嘿……」
+␂【Masaomi】：Oh? Did something good happen?␂【将臣】：「へー……そんなにいいことがあったのか？」␂【将臣】：「呃……有什么好事让你乐成这样？」␂【將臣】：「呃……有碰上什麼好事嗎？」
+bustshot0 小春B/制服>0,0+小春B/差分表情/ジト目>-53,1195.5 Z:229.12201 Y:2350 X:42 TIME:300
+voice0 ０５・小春/koh511_003
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+␂Koharu's smile leaves her lips the moment I ask that question.␂俺がそう訪ねた瞬間、アレだけにこやかだった小春の表情が突如として不満げな物となった。␂就在我这么问之后，刚还在傻笑的小春突然就露出一副不满的表情。␂就在我這麼問之後，剛還在傻笑的小春突然就露出一副不滿的表情。
+␂【Masaomi】：H-Huh? Koharu...san? Are you angry? What's wrong?␂【将臣】：「あ、あれ？　小春……さん、怒ってる？　どうか、されましたか？」␂【将臣】：「怎、怎么？小春……你生气了？发、发生了什么？」␂【將臣】：「怎、怎麼？小春……妳生氣了？發、發生了什麼事？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5 Z:0 Y:2346 X:42 TIME:500
+execute
+voice0 ０５・小春/koh511_004
+␂【Koharu】：That was a rude thing to ask, Onii-chan.␂【小春】：「お兄ちゃんが失礼な質問をするからだよ」␂【小春】：「都怪哥哥你问这种没礼貌的问题啊」␂【小春】：「都怪哥哥你問這種沒禮貌的問題啊」
+␂【Masaomi】：What!? I-I'm not allowed to ask questions?␂【将臣】：「ええ！？　だ、ダメだったのか？」␂【将臣】：「啊！？不、不可以问吗？」␂【將臣】：「啊！？不、不可以問嗎？」
+bustshot0 小春A/制服>0,0+小春A/表情/困った>-33.5,1212 Z:0 Y:2346 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-27.5,1214.5
+voice0 ０５・小春/koh511_005
+␂【Koharu】：You are, but why would you ask THAT?␂【小春】：「ダメとかじゃなくって、どうしてそんな質問をしちゃうかな……」␂【小春】：「不是不能问，是你为什么要这么问啊……」␂【小春】：「不是不能問，是你為什麼要這麼問啊……」
+bustshot0 小春A/制服>0,0+小春A/表情/不満げ>-43,1209.5 Z:0 Y:2346 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5
+voice0 ０５・小春/koh511_006
+␂【Koharu】：The reason I'm so happy should be obvious...␂【小春】：「私が嬉しい理由なんて……決まってるのに」␂【小春】：「你自己想想……还能有什么原因会让我这么开心啊」␂【小春】：「你自己想想……還會有什麼原因會讓我這麼開心啊」
+␂【Masaomi】：And that reason is...?␂【将臣】：「それって……」␂【将臣】：「这……」␂【將臣】：「這……」
+bustshot0 小春B/制服>0,0+小春B/表情（追加）/真剣bベースe真剣m>-51.5,1198 Z:0 Y:2346 X:42 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/差分表情/真剣>-51.5,1198
+voice0 ０５・小春/koh511_007
+␂【Koharu】：Because I get to be together with the boy I love, OBVIOUSLY.␂【小春】：「大好きな人と……こうして一緒にいられるからに決まってるのに」␂【小春】：「那当然是因为……能和喜欢的人在一起啊」␂【小春】：「那當然是因為……能和喜歡的人在一起啊」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Oh yeah.␂なるほど。␂原来如此。␂原來如此。
+␂I guess it is like something out of a teen manga, walking to school with the guy or girl of your dreams.␂確かに、好きな人と一緒に登校だなんて青春漫画みたいだもんな。␂和喜欢的人一起上学确实是有点像青春漫画中才有的剧情。␂和喜歡的人一起上學的確是有點像青春漫畫中才有的劇情。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春B/制服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-51.5,1207 Z:229.12201 Y:2350 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5
+voice0 ０５・小春/koh511_008
+␂【Koharu】：Do you not feel the same, Onii-chan?␂【小春】：「お兄ちゃんは、そういう風に思ったりしないの？」␂【小春】：「哥哥你都没有这样想过吗？」␂【小春】：「哥哥你都沒有這樣想過嗎？」
+␂【Masaomi】：Of course, I'm super happy when I'm with you.␂【将臣】：「そりゃ、小春と一緒にいられるのは幸せだ」␂【将臣】：「这个嘛，能和你在一起我当然感到很幸福」␂【將臣】：「這個嘛，能和妳在一起我當然感到很幸福」
+␂【Masaomi】：Since I'm with the girl I love too.␂【将臣】：「大好きな人なのは俺だって同じなんだから」␂【将臣】：「你是我最喜欢的人，这一点我们都一样」␂【將臣】：「妳是我最喜歡的人，這一點我們都一樣」
+bustshot0 小春A/制服>0,0+小春A/表情/訝しむ>-36,1197 Z:229.12201 Y:2350 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-27.5,1214.5
+voice0 ０５・小春/koh511_009
+␂【Koharu】：Then why don't you really look that happy...?␂【小春】：「そのわりには……あんまり喜んでる風には見えないかも？」␂【小春】：「你嘴上是这么说……但我怎么没见你有多高兴呢？」␂【小春】：「你嘴上是這麼說……但我怎麼沒看你有多高興呢？」
+␂【Masaomi】：Think about it for a sec.␂【将臣】：「だってさ、よく考えてみろ」␂【将臣】：「那你好好想想」␂【將臣】：「那妳好好想想」
+bustshot0 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5 Z:229.12201 Y:2350 X:42 TIME:300
+␂【Masaomi】：It's fine if you do it since you're cute, but imagine if a guy like me went around with a big old grin on his face.␂【将臣】：「小春は可愛いからいいけどさ、俺みたいな男がニヤつきながら歩いてたらどう思う？」␂【将臣】：「你确实很可爱，但我这样的男的要是一边走路一边傻笑的话……」␂【將臣】：「妳確實很可愛，但我這樣的男的要是一邊走路一邊傻笑的話……」
+␂【Masaomi】：Someone would call the police, and it'd become a whole thing.␂【将臣】：「警察に報告されて、事案発生になるに決まってるじゃないか」␂【将臣】：「路人肯定会报警，弄得像是发生了什么案件一样的吧」␂【將臣】：「路人肯定會報警，弄得像是發生了什麼案件一樣的吧」
+bustshot0 小春A/制服>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-27.5,1198 Z:229.12201 Y:2350 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情/困った>-33.5,1212 小春A/制服>0,0+小春A/表情（追加）/恥ずかしいb脇見e悲しいm>-25,1210
+voice0 ０５・小春/koh511_010
+␂【Koharu】：I don't think it'd go that far. Besides, I'm sure you'd be fine.␂【小春】：「警察はさすがにないと思うけど……それに、大丈夫じゃないかな？」␂【小春】：「我觉得倒不至于会惊动警察……而且我觉得应该没什么问题吧」␂【小春】：「我是不覺得會誇張到驚動警察……而且我覺得應該沒什麼問題吧」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-27.5,1211 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-23,1205 小春A/制服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-27.5,1216.5 小春A/制服>0,0+小春A/表情/ベース表情>-27.5,1216.5 小春B/制服>0,0+小春B/差分表情/ベース表情>-52.5,1199 小春B/制服>0,0+小春B/差分表情/笑顔2>-46,1192
+voice0 ０５・小春/koh511_011
+␂【Koharu】：I mean, you're really cool, and you look super handsome whether you're serious or frowning. Ehehe.␂【小春】：「だってお兄ちゃんは、格好いいもん。格好いいから、真面目な顔も、笑ってる顔も素敵だよ、えへへ」␂【小春】：「毕竟哥哥你这么帅。你这张脸不管是认真起来还是笑起来都很好看，嘿嘿」␂【小春】：「畢竟哥哥你這麼帥。你這張臉不管是認真起來還是笑起來都很好看，嘿嘿」
+␂【Masaomi】：Thanks, Koharu.␂【将臣】：「ありがとう小春」␂【将臣】：「那还真是谢谢你夸奖了」␂【將臣】：「那還真是謝謝妳誇獎了」
+␂【Masaomi】：You're such a wonderful, adorable girl.␂【将臣】：「小春はいつでも可愛くて、とっても素敵な女の子だよ」␂【将臣】：「你也一样，不论什么时候都很可爱，都是个非常漂亮的女孩子」␂【將臣】：「妳也一樣，不論什麼時候都很可愛，都是個非常漂亮的女孩子」
+bustshot0 小春B/制服>0,0+小春B/差分表情/驚き>-51,1199.5 Z:0 Y:2346 X:42 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/表情（追加）/さびしいb笑顔2e笑顔2m>-50,1193.5 小春A/制服>0,0+小春A/表情（追加）/困ったbベースeベースm>-33.5,1212.5
+voice0 ０５・小春/koh511_012
+␂【Koharu】：A-Am I? Thanks, Onii-chan.␂【小春】：「そ、そうかな？　ありがとう、お兄ちゃん」␂【小春】：「是、是吗？谢谢夸奖啦，哥哥」␂【小春】：「是、是嗎？謝謝誇獎啦，哥哥」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:0 Y:5000 X:-77 TIME:300
+voice0 ０８・廉太郎/ren511_001
+␂【Rentarou】：Must be nice to be you...␂【廉太郎】：「お子様は気楽だなぁ……」␂【廉太郎】：「小孩子就是好逗啊……」␂【廉太郎】：「小孩子就是無憂無慮啊……」
+bustshot0 Z:0 Y:2346 X:42 TIME:300
+wait 250 CLICK:True
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:229.12201 Y:2632 X:-797 TIME:500
+execute
+bustshot0 小春A/制服>0,0+小春A/表情/わたわた>-25,1190.5+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:762 IZ:229.12201 IY:2350 IX:1062 TIME:300
+bustshot0 change <0 小春A/制服>0,0+小春A/表情（追加）/わたわたbわたわたe追加口>-25,1200.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_013
+␂【Koharu】：Wh-Wh-Wh-What are you doing here, Ren-nii!? Were you spying!?␂【小春】：「ななな、なにしてるの、廉兄！？　もしかして覗き！？」␂【小春】：「你你你、你在这里做什么啊，廉哥！？难不成你在偷窥！？」␂【小春】：「你你你、你在這裡做什麼啊，廉哥！？難不成你在偷窺！？」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/困った2>157,1498 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren511_002
+␂【Rentarou】：Why would I wanna spy on you? You're just slow walkers, so I caught up to you.␂【廉太郎】：「誰がそんなことするか。お前らが歩くのが遅いんだよ。ただ偶然追いついただけだ」␂【廉太郎】：「谁要偷窥你们啊。是你们走得太慢了，碰巧我就赶上你们了」␂【廉太郎】：「誰要偷窺你們啊。是你們走得太慢了，我碰巧就追上你們了」
+␂【Masaomi】：Oh... Wow, look at the time.␂【将臣】：「あっ……本当だ……もうこんな時間か」␂【将臣】：「啊……确实……时候不早了」␂【將臣】：「啊……確實……時候不早了」
+␂We'd usually have arrived at school by now.␂いつもなら教室についている時間。␂一般来说这个时候我都到教室了。␂一般來說這個時候我都到教室了。
+␂I guess I've been enjoying my time with Koharu so much that I unconsciously slowed down.␂小春と一緒に過ごしたくて、どうやらゆっくり歩き過ぎたらしい。␂看来我是想要和小春呆在一起，下意识地就放慢了脚步。␂看來我是想要和小春待在一起，下意識地就放慢了腳步。
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5 Z:0 Y:2346 X:42 TIME:500
+execute
+␂【Masaomi】：We should get a move on, or we're gonna be late.␂【将臣】：「少し急ごう、小春。このままだと、遅刻しそうだ」␂【将臣】：「小春，我们走快点吧。再这样下去就要迟到了」␂【將臣】：「小春，我們走快點吧。再這樣下去就要遲到了」
+bustshot0 小春A/制服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-27.5,1216.5 Z:0 Y:2346 X:42 TIME:300
+voice0 ０５・小春/koh511_014
+␂【Koharu】：Yeah, okay.␂【小春】：「うん。わかった」␂【小春】：「嗯。好的」␂【小春】：「嗯。好的」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren511_003
+␂【Rentarou】：You know, you two aren't kids. Maybe you should consider acting more like a real couple.␂【廉太郎】：「にしても……お前ら、いい歳なんだから、もうちょっと恋人って関係について、考えてみたらどうだ？」␂【廉太郎】：「话说回来……你们都这个岁数了，不如再好好考虑一下“情侣”这层关系的意义？」␂【廉太郎】：「話說回來……你們都這個歲數了，不如再好好考慮一下“情侶”這層關係的意義？」
+␂【Masaomi】：What do you mean?␂【将臣】：「どういう意味だよ？」␂【将臣】：「你想表达什么？」␂【將臣】：「什麼意思？」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/真剣beきょとんm>150,1490 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 廉太郎A/制服>0,0+廉太郎A/表情/笑顔1>156,1485.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren511_004
+␂【Rentarou】：If you think it's enough to just go around calling each other "cute" and "handsome," then lemme tell you, a breakup's in the cards.␂【廉太郎】：「お互いに“可愛い”“格好いい”なんて褒め合って満足してるだけのお子様だと、すぐに破局するぞ？」␂【廉太郎】：「再像个孩子一样满足于“可爱”啊“好帅”啊之类的褒奖，这关系可维持不了多久哦」␂【廉太郎】：「再像個孩子一樣滿足於“可愛”啊“好帥”啊之類的褒獎，這關係可維持不了多久哦」
+␂【Masaomi】：Hey! That's uncalled for.␂【将臣】：「お前なぁ」␂【将臣】：「你小子啊」␂【將臣】：「你這小子啊」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren511_005
+␂【Rentarou】：I'm not trying to be mean or piss you off. I'm serious, man.␂【廉太郎】：「別に煽ってるとか、意地悪で言ってるわけじゃないぞ。結構マジな話だから」␂【廉太郎】：「我没有挑拨你们的关系的意思，也没有想刁难你们。只是实话实说罢了」␂【廉太郎】：「我沒有挑撥你們的關係的意思，也沒有想刁難你們。只是實話實說罷了」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493
+voice0 ０８・廉太郎/ren511_006
+␂【Rentarou】：I know you're Koharu's first boyfriend, and she's your first girlfriend too, right?␂【廉太郎】：「小春は言わずもがな、将臣だって恋人を作るなんて初めてなんだろ？」␂【廉太郎】：「小春就不提了，将臣你也是第一次有女朋友吧？」␂【廉太郎】：「小春就不提了，將臣你也是第一次有女朋友吧？」
+␂【Masaomi】：Well, yeah. But so what?␂【将臣】：「それは……そうだけど、それがなんだよ？」␂【将臣】：「这……确实是，但又如何？」␂【將臣】：「這……確實是，但又如何？」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/真剣beきょとんm>150,1490 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/真剣>150,1491.5
+voice0 ０８・廉太郎/ren511_007
+␂【Rentarou】：So, because it's the first time for both of you, neither of you really know how to take the next step.␂【廉太郎】：「初めて同士の場合、付き合いの深め方もわかんないだろ？」␂【廉太郎】：「你们都是第一次，所以不懂怎么样加深感情吧？」␂【廉太郎】：「你們都是第一次，所以不懂怎麼樣加深感情吧？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/焦る>-23.5,1210+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/困った>-33.5,1212+小春A/頬染め>-32,1158.5 小春A/制服>0,0+小春A/表情/わたわた>-25,1190.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_015
+␂【Koharu】：F-First time... Y-You can't bring stuff like that up first thing in the morning, you perv!␂【小春】：「はっ、初めて同士って……あっ、朝から何を変な事言ってるの、このエロ兄は！」␂【小春】：「都、都是第一次……你、你这不要脸的哥哥一大清早在说什么呢！」␂【小春】：「都、都是第一次……你、你這不要臉的哥哥一大清早在說什麼呢！」
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 Z:81.62332 Y:2607 X:-617 TIME:500
+.bustshot0 小春A/制服>0,0+小春A/表情（追加）/わたわたbわたわたe追加口>-25,1200.5+小春A/頬染め>-32,1158.5 Z:81.62332 Y:2347 X:582 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren511_008
+␂【Rentarou】：Huh? I'm talking about your relationship. It's not like I was making innuendos on purpose.␂【廉太郎】：「はぁ？　俺は付き合いの深め方って言ったんだよ。ワザと誤解させるような言い回しでもないのに」␂【廉太郎】：「啊？我只是在说加深感情的方法罢了。我又没有刻意说得容易让人误解」␂【廉太郎】：「啊？我只是在說加深感情的方法罷了。我又沒有刻意說得容易讓人誤解」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490 Z:81.62332 Y:2607 X:-617 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/にやにや>149.5,1493.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5
+voice0 ０８・廉太郎/ren511_009
+␂【Rentarou】：I can't believe your mind went to the gutter already. Who's the real perv here? Pffft!␂【廉太郎】：「朝っぱらから何を想像してるのか……エロいのはどっちなんだろうなー、ぷぷぷっ」␂【廉太郎】：「一大清早的你都在想什么呢……到底是谁不要脸啊，嘿嘿」␂【廉太郎】：「一大清早的妳都在想什麼呢……到底是誰不要臉啊，嘿嘿」
+bustshot0 小春A/制服>0,0+小春A/表情/焦る>-23.5,1210+小春A/頬染め>-32,1158.5 Z:81.62332 Y:2347 X:582 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_016
+␂【Koharu】：～～～～!␂【小春】：「ッッ、～～～～～～ッッ」␂【小春】：「唔唔…………………………」␂【小春】：「唔唔…………………………」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren511_010
+␂【Rentarou】：Really, though, I'm not trying to get a rise out of you.␂【廉太郎】：「まっ、マジで茶化すつもりはないんだけどな」␂【廉太郎】：「不过，我可没有开玩笑的意思」␂【廉太郎】：「不過，我可沒有開玩笑的意思」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb困った2eベースm>156.5,1495
+voice0 ０８・廉太郎/ren511_011
+␂【Rentarou】：I bet you're both worried about whether you should hold hands, link arms, or kiss, or whatever.␂【廉太郎】：「手を繋いだり、腕を組んだり、キスしたりってだけでも、どうすればいいのか悩むだろ、お前ら」␂【廉太郎】：「你们肯定是在想到底怎么才能拉手，怎么挽起对方的胳膊，怎么接吻吧」␂【廉太郎】：「你們肯定是在想到底怎麼才能牽手，怎麼挽起對方的手臂，怎麼接吻吧」
+␂【Masaomi】：Well...␂【将臣】：「それは……」␂【将臣】：「这……」␂【將臣】：「這……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情/恥ずかしい>-30,1212+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+voice0 ０５・小春/koh511_017
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+␂He's... not wrong.␂確かに……ちょっと悩むな。␂这确实挺棘手的……␂這確實挺棘手的……
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb困った2eベースm>156.5,1495 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb考えるe考えるm>150.5,1489.5
+voice0 ０８・廉太郎/ren511_012
+␂【Rentarou】：Since you're cousins, you already know one another as family, so it's probably even more difficult shifting to a romantic relationship.␂【廉太郎】：「元々、従兄妹だからな。親類として相手のことをよく知っている分、恋人に変化するのが普通よりも難しいと思うんだ」␂【廉太郎】：「谁叫你们是表兄妹呢。作为亲戚都知根知底的，要做情侣可比起一般的男女要难」␂【廉太郎】：「誰叫你們是表兄妹呢。作為親戚都很熟悉對方了，要當情侶可比起一般的男女要困難」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492
+voice0 ０８・廉太郎/ren511_013
+␂【Rentarou】：Ya know, most couples would probably hold hands on their way to school.␂【廉太郎】：「仲のいい恋人なら、こうして一緒に登校する時点で、手を繋いだりするもんだぞ？」␂【廉太郎】：「关系好的情侣可是会手拉手一起上学的」␂【廉太郎】：「關係好的情侶可是會手牽手一起上學的」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情（追加）/悲しいb脇見2e恥ずかしいm>-26,1203+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+voice0 ０５・小春/koh511_018
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/制服腕差分>0,0+小春A/表情（追加）/悲しいb脇見2e恥ずかしいm>-26,1203+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:42 TIME:500
+execute
+␂【Masaomi】：D-Do you wanna hold hands?␂【将臣】：「つ……繋いでみる……か？」␂【将臣】：「要……要拉手……吗？」␂【將臣】：「要……要牽手……嗎？」
+bustshot0 小春B/制服>0,0+小春B/差分表情/驚き>-51,1199.5+小春B/頬染め>-51.5,1153.5 Z:229.12201 Y:2350 X:42 TIME:300
+bustshot0 change 小春B/制服>0,0+小春B/差分表情/さびしい>-51.5,1195+小春B/頬染め>-51.5,1153.5 小春B/制服>0,0+小春B/差分表情/考える2>-44.5,1182.5+小春B/頬染め>-51.5,1153.5 小春B/制服>0,0+小春B/差分表情/考える>-50,1195+小春B/頬染め>-51.5,1153.5
+voice0 ０５・小春/koh511_019
+␂【Koharu】：Th-That's child's play! Right?␂【小春】：「そ、それぐらい、ラクショー……だよ？」␂【小春】：「这、这还不、简单……吗？」␂【小春】：「這、這還不、簡單……嗎？」
+␂【Masaomi】：O-Okay then... Ngh.␂【将臣】：「じゃ、じゃあ……んっ」␂【将臣】：「那、那……唔」␂【將臣】：「那、那……唔」
+␂I hold out my hand.␂俺は手を差し出す。␂我伸出了手。␂我伸出了手。
+bustshot0 小春A/制服>0,0+小春A/表情/恥ずかしい>-30,1212+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/悲しいbしょんぼりe恥ずかしいm>-26,1203+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_020
+␂【Koharu】：O-Okay...␂【小春】：「う、うん……」␂【小春】：「嗯，好……」␂【小春】：「嗯，好……」
+bustshot0 小春A/制服>0,0+小春A/表情/恥ずかしい>-30,1212+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:42 TIME:300
+␂Koharu reaches out to take my hand... but jerks back just as she touches it.␂小春は手を伸ばし、そのまま手を握ろうとして……ビクンッ！　と小春の手が跳ねた。␂小春也伸出手想要握住我的手……就在这时她的手抖了一下。␂小春也伸出手想要握住我的手……就在這時她的手抖了一下。
+␂It's like she's received a static shock, even though I know there wasn't any.␂まるで静電気が発生したときみたいだったけど、決してそんなことはない。␂就像是触电了一样，不过我知道并不是这回事。␂就像是觸電了一樣，不過我知道並不是這回事。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 Z:0 Y:2594 X:-77 TIME:500
+execute
+voice0 ０８・廉太郎/ren511_014
+␂【Rentarou】：Staaare...␂【廉太郎】：「……ジー……」␂【廉太郎】：「……我盯……」␂【廉太郎】：「……我盯……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/制服>0,0+小春A/表情/困った>-33.5,1212+小春A/頬染め>-32,1158.5 Z:81.62332 Y:2347 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/ふんっ>-27,1196.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_021
+␂【Koharu】：Nnnngh!␂【小春】：「～～～ッッ、んん！」␂【小春】：「………………嗯嗯！」␂【小春】：「………………嗯嗯！」
+␂Koharu musters up the courage to grasp my hand.␂意を決したように、小春が俺の手をぎゅっと握る。␂小春像是下定了决心似的握住了我的手。␂小春像是下定了決心一樣握住了我的手。
+␂【Masaomi】：Oooh...␂【将臣】：「おっ、おお……」␂【将臣】：「噢，噢……」␂【將臣】：「喔，喔……」
+␂Her soft, warm palm is smaller than I'd expected.␂温かで、柔らかな手の平は思っていたよりも小さかった。␂她的手比我想象中的还要小，不过却是如此温暖、柔软。␂她的手比我想像中的還要小，不過卻是如此溫暖、柔軟。
+␂Even though she's grown up, this part of her hasn't changed.␂成長したっていっても……ここら辺は変わらないんだな。␂哪怕她已经长大了……但她的手还是和以前一样。␂即便她已經長大了……但她的手還是和以前一樣。
+␂Or maybe I've just grown even more?␂いや、成長度合いが俺の方が大きいってことなんだろうか？␂不，应该是我长大之后变化比较大吧？␂不，應該是我長大之後變化比較大吧？
+bustshot0 小春A/制服>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-27.5,1198+小春A/頬染め>-32,1158.5 Z:81.62332 Y:2347 X:42 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-33.5,1211+小春A/頬染め>-32,1158.5 小春A/制服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-25,1208.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_022
+␂【Koharu】：Th-This is kinda... embarrassing...␂【小春】：「な……なんか、照れるね……」␂【小春】：「感……感觉有点害羞啊……」␂【小春】：「感……感覺有點害羞啊……」
+␂【Masaomi】：Y-Yeah, it is.␂【将臣】：「お、おう……そうだな」␂【将臣】：「哦、哦……是啊……」␂【將臣】：「哦、哦……是啊……」
+␂Back when we were just regular cousins, we wouldn't have thought anything of holding hands.␂ただの従兄妹だった頃は……もっと普通に手を繋げていたはずなのに。␂还是表兄妹的时候……我们明明可以毫无顾虑地牵起对方的手。␂還是表兄妹的時候……我們明明可以毫無顧慮地牽起對方的手。
+␂But now that we're a couple, it's become this nervewracking thing...␂改めて、恋人として手を繋ごうとすると、こんなにも緊張するものだったのか……。␂可为什么如今我们成为情侣之后却那么紧张呢……␂但為什麼如今我們成為情侶之後卻那麼緊張呢……
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 Z:288.16605 Y:2643 X:-797 IZ:288.16605 IY:2643 IX:-1077 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+bustshot0 change 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5+小春A/頬染め>-32,1158.5
+execute WAIT:False
+@SetSpeakerThumbnail 300,False,廉太郎A/制服>0:0+廉太郎A/表情/訝しむ>151:1492
+voice0 ０８・廉太郎/ren511_015
+␂【Rentarou】：If that's how you feel just from holding hands, what're you gonna be like when it comes to sex?␂【廉太郎】：「手を繋ぐだけでそんなこと言ってたら、セックスの時にはもっと大変なことになるぞ？」␂【廉太郎】：「牵个手就这样了，那到时候可就更了不得了吧」␂【廉太郎】：「牽個手就這樣了，那做愛的時候可就更了不得了吧」
+bustshot0 小春A/制服>0,0+小春A/表情（追加）/わたわたbわたわたe追加口>-25,1200.5+小春A/頬染め>-32,1158.5 Z:81.62332 Y:2347 X:42 TIME:300
+voice0 ０５・小春/koh511_023
+␂【Koharu】：Se―␂【小春】：「せっ――」␂【小春】：「做……」␂【小春】：「做……」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/不満げ2>-23,1194+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/わたわた>-25,1190.5+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_024
+␂【Koharu】：You ARE trying to turn this into a dirty conversation! Perv!␂【小春】：「やっぱり変な意味で言ってるんじゃん！　このエロ兄！」␂【小春】：「你还不是在往这个方向上说！你这个下流哥哥！」␂【小春】：「你還不是在往這個方向上說！你這個下流哥哥！」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/制服>0,0+小春A/表情（追加）/不満げ2bベースeふんっm>-23,1204.5+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:762 TIME:500
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 Z:229.12201 Y:2632 X:-797 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493
+voice0 ０８・廉太郎/ren511_016
+␂【Rentarou】：Say what you like―if you mess up your first time, you're never gonna live it down.␂【廉太郎】：「そうは言うがな、初体験で失敗すると結構なトラウマになるんだぞ？」␂【廉太郎】：「话虽这么说，但要是第一次没发挥好，日后可是会有阴影的啊」␂【廉太郎】：「話雖這麼說，但要是第一次沒做好，日後可是會有陰影的啊」
+bustshot0 小春A/制服>0,0+小春A/表情/焦る>-23.5,1210+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:762 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5+小春A/頬染め>-32,1158.5 小春A/制服>0,0+小春A/表情/困った>-33.5,1212+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_025
+␂【Koharu】：Huh? R-Really?␂【小春】：「えっ……そ、そうなの……？」␂【小春】：「哎……会、会的吗……？」␂【小春】：「咦……會、會的嗎……？」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/真剣beきょとんm>150,1490 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/真剣>150,1491.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren511_017
+␂【Rentarou】：Your first time only happens once, so you want it to be a happy memory, right?␂【廉太郎】：「人生で一度きりのことなんだ。できることなら、幸せな思い出にしたいだろ？」␂【廉太郎】：「一生只有一次。你肯定也想留个美好的回忆吧？」␂【廉太郎】：「一生只有一次初夜。妳一定也想留個美好的回憶吧？」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren511_018
+␂【Rentarou】：Your loving older brother is telling you this out of the kindness of his heart, dear sister.␂【廉太郎】：「そういう兄の優しさで、心配してやってるんだぞ、妹よ」␂【廉太郎】：「作为你哥，我只是在替你担心罢了，妹妹啊」␂【廉太郎】：「作為妳哥，我只是在替你擔心罷了，妹妹啊」
+bustshot0 小春A/制服>0,0+小春A/表情（追加）/わたわたbわたわたe追加口>-25,1200.5+小春A/頬染め>-32,1158.5 Z:229.12201 Y:2350 X:762 TIME:300
+bustshot0 change 小春A/制服>0,0+小春A/表情/わたわた>-25,1190.5+小春A/頬染め>-32,1158.5 小春A/制服>0,0+小春A/表情/呆れ>-30,1199+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_026
+␂【Koharu】：L-Liar! You're just teasing me, as usual!␂【小春】：「う、嘘だ嘘だー！　私のことからかってるだけの癖に！」␂【小春】：「骗、骗人骗人！你明明只是在拿我开玩笑！」␂【小春】：「騙、騙人騙人！你明明只是在拿我開玩笑！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5
+voice0 ０８・廉太郎/ren511_019
+␂【Rentarou】：Well, maybe a bit.␂【廉太郎】：「まっ、それもあるけどな」␂【廉太郎】：「哎呀，虽然这也没错」␂【廉太郎】：「哎呀，雖然這也沒錯」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/不満げ>-43,1209.5+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情/不満げ2>-23,1194+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_027
+␂【Koharu】：GRRRR!␂【小春】：「ムッカーーー！」␂【小春】：「气死我了——！」␂【小春】：「氣死我了——！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5 廉太郎A/制服>0,0+廉太郎A/表情/真剣>150,1491.5
+voice0 ０８・廉太郎/ren511_020
+␂【Rentarou】：But I mean it when I say you don't wanna mess up. Trust me.␂【廉太郎】：「けど、失敗はしない方がいいってのは本当だぞ、マジで」␂【廉太郎】：「不过那件事还是不要出错为妙，真的」␂【廉太郎】：「不過那件事還是不要出錯為妙，真的」
+␂【Masaomi】：...Did you mess up?␂【将臣】：「………。もしかしてお前、何か失敗したのか？」␂【将臣】：「……难不成你小子在这方面出过什么岔？」␂【將臣】：「……難不成你這小子在這方面出過什麼岔？」
+voice0 ０８・廉太郎/ren511_021
+␂【Rentarou】：At first I had no clue what I was doing, but I was so turned on that I didn't even get far enough to call it premature... Ugh.␂【廉太郎】：「最初は慣れてなくて、でも興奮はしまくりで……みこすり半どころか、挿れる前に……くっ」␂【廉太郎】：「一开始没做过这种事，兴奋过头了……连前功尽弃都不算，甚至还没开始就……唉」␂【廉太郎】：「一開始沒做過這種事，興奮過頭了……連前功盡棄都不算，甚至還沒開始就……唉」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春B/制服>0,0+小春B/差分表情/驚き>-51,1199.5+小春B/頬染め>-51.5,1153.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春B/制服>0,0+小春B/差分表情/照れる>-55.5,1193+小春B/頬染め>-51.5,1153.5 小春B/制服>0,0+小春B/差分表情/考える>-50,1195+小春B/頬染め>-51.5,1153.5
+voice0 ０５・小春/koh511_028
+␂【Koharu】：P-Premature...␂【小春】：「み、みこす――ッ」␂【小春】：「前、前功尽弃……」␂【小春】：「早、早洩……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい2>154,1493 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+voice0 ０８・廉太郎/ren511_022
+␂【Rentarou】：It took a lot to get my confidence back to full mast.␂【廉太郎】：「あんときはタチ直るのに苦労したぜ」␂【廉太郎】：「当时我信心严重受挫，过了好久才重振旗鼓」␂【廉太郎】：「當時我信心嚴重受挫，過了好久才重振旗鼓」
+␂【Masaomi】：I take it you mean that in more ways than one?␂【将臣】：「もしかして……ダブルミーニング？」␂【将臣】：「难不成……这其中有两层意思？」␂【將臣】：「難不成……這其中有兩層意思？」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren511_023
+␂【Rentarou】：You're not bad with the locker room talk, huh.␂【廉太郎】：「お前意外と下ネタに食いつくな」␂【廉太郎】：「没想到你听黄段子还挺上道的嘛」␂【廉太郎】：「沒想到你聽黃色笑話還挺上道的嘛」
+␂【Masaomi】：Well, I am a guy.␂【将臣】：「だって男の子だもの」␂【将臣】：「毕竟是男的嘛」␂【將臣】：「畢竟是男的嘛」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/呆れ>-30,1199+小春A/頬染め>-32,1158.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/わたわたb不満げ2e不満げm>-28,1202.5+小春A/頬染め>-32,1158.5 小春A/制服>0,0+小春A/表情/不満げ2>-23,1194+小春A/頬染め>-32,1158.5
+voice0 ０５・小春/koh511_029
+␂【Koharu】：Onii-chan! Don't encourage him! You'll just make him worse!␂【小春】：「お兄ちゃんも！　変な話題に食いつかないで！　廉兄が調子に乗っちゃうから！」␂【小春】：「哥哥！你别再和廉哥聊这种奇怪的话题了！他会得寸进尺的！」␂【小春】：「哥哥！你別再和廉哥聊這種奇怪的話題了！他會得寸進尺的！」
+␂【Masaomi】：Sorry, my bad.␂【将臣】：「ああ、悪い悪い」␂【将臣】：「好吧，抱歉抱歉」␂【將臣】：「好吧，抱歉抱歉」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+␂But he's piqued my interest. I do wanna learn from someone more experienced.␂けど気になる……。経験者の意見と言うものを、ちゃんと聞いておきたい。␂不过我确实挺在意的……我想听听有经验的人的意见。␂不過我確實挺在意的……我想聽聽有經驗的人的意見。
+␂Hang on, this means Rentarou isn't a virgin...␂というか、やっぱりこいつは童貞じゃなかったのか……。␂话说，这家伙果然不是处男了……␂話說，這傢伙果然不是處男了……
+␂Damn, talk about a blow to my ego.␂なんか悔しい……。␂感觉有点不甘心……␂感覺有點不甘心……
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 廉太郎A/制服>0,0+廉太郎A/表情（追加）/真剣beきょとんm>150,1490 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495
+voice0 ０８・廉太郎/ren511_024
+␂【Rentarou】：Anyway, you know each other well enough already. But being a couple is totally different from being cousins.␂【廉太郎】：「とにかくだな。お互いをよく知ってる分、内面も良くわかってるからな。でも、従兄妹と恋人は全然違う」␂【廉太郎】：「哎呀总之我想说的就是，你们认识这么久了，肯定也足够了解对方了。但是表兄妹和情侣又是完全不同的两回事」␂【廉太郎】：「哎呀總之我想說的就是，你們認識這麼久了，肯定也足夠了解對方了。但是表兄妹和情侶又是完全不同的兩回事」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ>151,1492 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/真剣>150,1491.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren511_025
+␂【Rentarou】：I just wanted to warn you that if you keep acting like you're only cousins, you'll never grow any closer.␂【廉太郎】：「従兄妹で満足してたら、恋人としては手遅れになるぞ、って忠告だよ」␂【廉太郎】：「要是你们满足于“表兄妹”，那你们的关系可就岌岌可危了，这是忠告」␂【廉太郎】：「要是你們滿足於“表兄妹”，那你們的關係可就岌岌可危了，這是忠告」
+␂【Masaomi】：That's a pretty earnest warning, coming from you.␂【将臣】：「案外、真面目な忠告だな」␂【将臣】：「想不到你的忠告还挺正经的嘛」␂【將臣】：「想不到你的忠告還真正經」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/困った>150.5,1489.5 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b考えるeベースm>152.5,1495 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb困った2eベースm>156.5,1495
+voice0 ０８・廉太郎/ren511_026
+␂【Rentarou】：Well, yeah. You're both family, so I want things to go well for you.␂【廉太郎】：「そりゃな。どっちのことも知ってるのに、不幸になれとは思えないだろ、普通」␂【廉太郎】：「那当然。谁都不希望自己的兄弟姐妹过上不幸福的生活啊」␂【廉太郎】：「那當然。誰都不希望自己的兄弟姊妹過上不幸福的生活啊」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5 Z:0 Y:2346 X:42 TIME:500
+execute
+voice0 ０５・小春/koh511_030
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんb考えるeきょとんm>150,1493 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492
+voice0 ０８・廉太郎/ren511_027
+␂【Rentarou】：Well, I don't wanna stick my nose in too far. Actually, I'm not really interested in the love life of my cousin and little sister.␂【廉太郎】：「まっ、俺も深く首を突っ込むつもりはない。っていうか、従兄と妹の恋愛なんて大して興味もないよ」␂【廉太郎】：「哎，反正我也没打算多管闲事。而且我对表兄妹之间的爱情也没什么兴趣」␂【廉太郎】：「算啦，反正我也沒打算多管閒事。而且我對表兄妹之間的愛情也沒什麼興趣」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:0 Y:2594 X:-77 TIME:300
+bustshot0 change <0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+voice0 ０８・廉太郎/ren511_028
+␂【Rentarou】：For the time being, just think about what you want from your relationship.␂【廉太郎】：「とりあえず、恋人って関係について、真面目に考えた方がいいぞ」␂【廉太郎】：「总之我劝你们认真考虑考虑“情侣”这层关系的意义」␂【廉太郎】：「總之我勸你們認真考慮考慮“情侶”這層關係的意義」
+␂【Masaomi】：Yeah. Thanks, Rentarou.␂【将臣】：「ああ、ありがとうな、廉太郎」␂【将臣】：「嗯，谢谢提醒，廉太郎」␂【將臣】：「嗯，謝謝提醒，廉太郎」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 小春A/制服>0,0+小春A/表情/困った>-33.5,1212 Z:229.12201 Y:2350 X:762 TIME:500
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 Z:229.12201 Y:2632 X:-797 TIME:500
+execute
+bustshot1 change 小春A/制服>0,0+小春A/表情/悲しい>-26,1201 小春A/制服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-27.5,1214.5
+voice0 ０５・小春/koh511_031
+␂【Koharu】：Th-Thanks... for your concern, Ren-nii.␂【小春】：「あっ……ありがとう、廉兄……心配してくれて」␂【小春】：「谢……谢谢你替我们操心啦……廉哥……」␂【小春】：「謝……謝謝你替我們操心啦……廉哥……」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-797 TIME:300
+voice0 ０８・廉太郎/ren511_029
+␂【Rentarou】：......␂【廉太郎】：「………」␂【廉太郎】：「……」␂【廉太郎】：「……」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/呆れ顔>149.5,1494 Z:229.12201 Y:2632 X:-797 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 廉太郎A/制服>0,0+廉太郎A/表情/笑顔1>156,1485.5
+voice0 ０８・廉太郎/ren511_030
+␂【Rentarou】：Ugh, you're thanking me? Maybe pigs will fly next. Hahaha!␂【廉太郎】：「気持ち悪い。今日は雪がふるかもなー、はっはっはー」␂【廉太郎】：「哇真恶心。我怀疑今天要下雪喔，哈哈哈!」␂【廉太郎】：「哇真噁心。我懷疑今天要下雪喔，哈哈哈!」
+se0 →→走る／道／靴（男）
+se0 fadeout TIME:3000
+bustshot0 erase X:<@300 TIME:300
+␂With a wry smile, Rentarou dashes off.␂廉太郎は苦笑いのようなものを浮かべて、逃げるように走って行く。␂廉太郎似笑非笑，飞一般地逃走了。␂廉太郎似笑非笑，飛也似地逃走了。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 小春A/制服>0,0+小春A/表情/わたわた>-25,1190.5 Z:0 Y:2346 X:42 TIME:500
+execute
+bustshot1 change 小春A/制服>0,0+小春A/表情（追加）/わたわたb不満げ2e不満げm>-28,1202.5
+voice0 ０５・小春/koh511_032
+␂【Koharu】：Hey! Come back here, you idiot!␂【小春】：「なぁっ！　あのバカ兄めぇ！」␂【小春】：「什么！你这笨蛋哥哥！」␂【小春】：「什麼！你這笨蛋哥哥！」
+␂【Masaomi】：Sorry, but if we waste any more time, we really are gonna be late.␂【将臣】：「ストップストップ。これ以上は時間を潰してると遅刻するから」␂【将臣】：「停停停。再闹下去真要迟到了」␂【將臣】：「停停停。再鬧下去真的要遲到了」
+␂【Masaomi】：Come on, let's go.␂【将臣】：「ほら、行こう」␂【将臣】：「行了，我们走吧」␂【將臣】：「好了，我們走吧」
+␂I tug Koharu's hand.␂そう言って、俺は小春の手を引っ張った。␂说完我便扯了扯小春的手。␂說完我便拉了拉小春的手。
+bustshot1 小春A/制服>0,0+小春A/表情/きょとん>-24,1214.5 Z:0 Y:2346 X:42 TIME:300
+bustshot1 change 小春A/制服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-23,1205 _54,300
+voice0 ０５・小春/koh511_033
+␂【Koharu】：Oh... Right.␂【小春】：「あっ……うんっ」␂【小春】：「啊……嗯」␂【小春】：「啊……嗯」
+␂Koharu looks as happy as a clam to be walking beside me.␂そうして俺の隣に並ぶ小春の顔は、とても嬉しそうだった。␂结果我身边的小春露出了欣喜的神情。␂結果我身邊的小春露出了欣喜的神情。
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Seeing her so happy puts me totally at ease too.␂そんな風に喜んでもらえると……俺としても、ホッと心が安らいだ。␂看她这番反应……我不知怎的松了一口气。␂看她這番反應……我不知怎的鬆了一口氣。
+bgm0 fadeout TIME:5000
+scene 画面_黒 TIME:1000 MASK:rule_3
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチ小春1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチ小春2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/5/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+chapter82koh:
+@SetChapterName 8-2
+@SetLight 0,0,256
+scene 空_夜空 TIME:2000
+bustshot0 小春A/店服>0,0+小春A/表情/笑顔1>-0.5,1198.5 Z:0 Y:5000 X:25 TIME:300
+voice0 ０５・小春/koh511_034
+␂【Koharu】：Thank you!␂【小春】：「ありがとうございましたー」␂【小春】：「谢谢啦！」␂【小春】：「謝謝惠顧！」
+scene 街_甘味処D TIME:2000
+bgm0 bgm37
+bustshot1 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 IZ:229.12201 IY:2391 IX:-874 TIME:300
+bustshot1 change 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5 芦花B/甘味処服>0,0+芦花B/表情（追加）/笑顔2bベースe笑顔2m>27.5,1367.5+芦花B/髪かぶせ>39.5,1383 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383
+voice0 ０６・芦花/rok511_001
+␂【Roka】：Okay, it's just about closing time. Koharu-chan, could you take care of the sign?␂【芦花】：「さてと、それじゃあ閉めちゃいますか。小春ちゃん、看板をよろしくね」␂【芦花】：「好了，是时候关门了。小春，麻烦你把广告板收一下」␂【蘆花】：「好了，是時候關門了。小春，麻煩你把看板收一下」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/ベースb笑顔2eベースm>-30,1198 Z:229.12201 Y:2349 X:565 IZ:229.12201 IY:2349 IX:265 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+voice0 ０５・小春/koh511_035
+␂【Koharu】：'Kay!␂【小春】：「はーい」␂【小春】：「好」␂【小春】：「好」
+bustshot0 erase X:>@300 TIME:300
+bustshot1 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot1 change 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_002
+␂【Roka】：And Ma-bou, you can help clean the kitchen, like usual.␂【芦花】：「で、まー坊はいつものように厨房の片付けと掃除を手伝って」␂【芦花】：「然后阿将，麻烦你今天也帮忙收拾下厨房，打扫下卫生吧」␂【蘆花】：「然後阿將，麻煩你今天也幫忙收拾下廚房，打掃一下吧」
+␂【Masaomi】：On it.␂【将臣】：「了解」␂【将臣】：「好的」␂【將臣】：「好的」
+bustshot1 erase X:>@300 TIME:300
+scene 空_夜空 TIME:2000
+␂I do as I'm told and set about cleaning the kitchen.␂言われた通り、俺は厨房の片付けを始める。␂我照芦花姐吩咐开始打扫厨房。␂我照蘆花姊吩咐開始打掃廚房。
+␂I wash the dishes and the utensils, and then clean the floors.␂皿を洗い、調理器具を洗い、床の掃除をして……。␂我洗了餐具厨具，又扫净了地面……␂我洗了餐具廚具，又打掃了地面……
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc511_001
+␂【Roka's Dad】：That should do it. Good work.␂【芦花の父親】：「こんなものか、お疲れさん」␂【芦花的父亲】：「差不多了，辛苦你们了」␂【蘆花的父親】：「差不多了，辛苦你們了」
+␂【Masaomi】：Thanks. Um, sorry to ask this just after we've cleaned everything, but I have a favor to ask.␂【将臣】：「お疲れ様です。あの……掃除の後で言い出すのもなんですが、一つお願いがあります」␂【将臣】：「辛苦您了。那个……虽然刚刚打扫完就这么说不太妥，不过我有一事相求」␂【將臣】：「辛苦您了。那個……雖然剛剛打掃完就這麼說不太妥，不過我有一事相求」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc511_002
+␂【Roka's Dad】：Hm? What is it?␂【芦花の父親】：「ん？　なんだ？」␂【芦花的父亲】：「嗯？什么事？」␂【蘆花的父親】：「嗯？什麼事？」
+␂【Masaomi】：Could I use the kitchen to practice making rice crackers? Just for a little while?␂【将臣】：「少しでいいので、煎餅を焼く練習をさせてもらえませんか？」␂【将臣】：「能不能让我稍微练一下烤仙贝呢」␂【將臣】：「能不能讓我稍微練一下烤仙貝呢」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc511_003
+␂【Roka's Dad】：Right now?␂【芦花の父親】：「今からか？」␂【芦花的父亲】：「现在？」␂【蘆花的父親】：「現在？」
+␂【Masaomi】：I know I'm asking a lot, but please?␂【将臣】：「ワガママなのはわかっていますが、お願いできないでしょうか？」␂【将臣】：「可能这个请求有点任性，不知您可否答应？」␂【將臣】：「可能這個請求有點任性，不知您可否答應？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc511_004
+␂【Roka's Dad】：Hmm. If it's just rice crackers, then I guess it's fine. We have some leftover ingredients.␂【芦花の父親】：「そうだな……触るのが煎餅だけなら、まあいいだろう。タネも少し余ってるからな」␂【芦花的父亲】：「这个嘛……如果只烤仙贝的话应该可以。毕竟还剩了些料」␂【蘆花的父親】：「這個嘛……如果只烤仙貝的話應該可以。畢竟還有剩一點料」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc511_005
+␂【Roka's Dad】：You'll need permission from the boss too, though.␂【芦花の父親】：「あとは、社長の判断に任せる」␂【芦花的父亲】：「然后就看社长同不同意了」␂【蘆花的父親】：「然後就看社長同不同意了」
+␂【Masaomi】：Thank you.␂【将臣】：「ありがとうございます」␂【将臣】：「谢谢您」␂【將臣】：「謝謝您」
+scene 街_甘味処D TIME:2000
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>59.5,1382.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+␂【Masaomi】：Boss! I have a favor to ask.␂【将臣】：「社長！　お願いがあるのですが！」␂【将臣】：「社长！我有一事相求！」␂【將臣】：「社長！我有一事相求！」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/不満げ>52.5,1388+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/不満げb解説的なe不満げm>56.5,1388+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_003
+␂【Roka】：I'll hear you out as soon as you stop calling me that.␂【芦花】：「とりあえず、その呼び方を止めたら話を聞いたげる」␂【芦花】：「等你什么时候不用这个称谓叫我了我再听你说」␂【蘆花】：「等你什麼時候不用這個稱謂叫我了我再聽你說」
+␂【Masaomi】：I want to practice cooking rice crackers, Roka-nee.␂【将臣】：「実はさ、煎餅を焼く練習をさせて欲しいんだ、芦花姉」␂【将臣】：「芦花姐……其实我想练习一下烤仙贝，」␂【將臣】：「蘆花姊……其實我想練習一下烤仙貝，」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+voice0 ０６・芦花/rok511_004
+␂【Roka】：The rice crackers?␂【芦花】：「お煎餅を？」␂【芦花】：「仙贝？」␂【蘆花】：「仙貝？」
+␂【Masaomi】：It won't take that long, and I'll only use your leftovers. So, could I?␂【将臣】：「そんなに長くはしないから。タネも余ってた分を使うだけ。だから、頼めないかな？」␂【将臣】：「我不会练多久的。我只是用剩下的料来做。可以吗？」␂【將臣】：「我不會練多久的。我只是用剩下的料來做。可以嗎？」
+bustshot0 芦花A/甘味処服腕差分>0,0+芦花A/表情/考える>56.5,1266.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/困ったb考えるe気まずそうm>52,1249+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_005
+␂【Roka】：Hmm... Well, I don't have any problem with you practicing.␂【芦花】：「んー……まあ、練習するのは別にいいんだけど」␂【芦花】：「唔……你只是练手的话倒可以」␂【蘆花】：「唔……你只是練習的話倒可以」
+bustshot0 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_006
+␂【Roka】：Fine. I guess I'll stay behind, too.␂【芦花】：「仕方ない。アタシも残るか……」␂【芦花】：「没办法。那我也留下来吧……」␂【蘆花】：「沒辦法。那我也留下來吧……」
+␂【Masaomi】：Huh? But aren't you tired? You can go home ahead of me.␂【将臣】：「え？　いや、芦花姉は疲れてるだろうしさ、帰ってくれていいよ」␂【将臣】：「哎？不用了吧，芦花姐你应该也累了，还是先回去吧」␂【將臣】：「咦？不用啦，蘆花姊妳應該也累了，還是先回去吧」
+bustshot0 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>60,1364.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_007
+␂【Roka】：It's not that I don't trust you, but I can't leave a part-time employee here on their own.␂【芦花】：「まさかアルバイトを１人残して帰るわけにはいかないでしょう。まー坊を信用してないわけじゃないけど」␂【芦花】：「我怎么可能把员工留下来，自己一个人先回去呢。我也不是不信任你……」␂【蘆花】：「我怎麼可能把員工留下來，自己一個人先回去呢。我也不是不信任你……」
+␂【Masaomi】：But...␂【将臣】：「それは……」␂【将臣】：「那……」␂【將臣】：「那……」
+␂Well, she has a point.␂まあ、そうか。␂对哦，说来也是。␂對哦，說來也是。
+bustshot0 芦花A/甘味処服腕差分>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服腕差分>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5 芦花B/甘味処服>0,0+芦花B/表情（追加）/笑顔2bベースe笑顔2m>27.5,1367.5+芦花B/髪かぶせ>39.5,1383 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383
+voice0 ０６・芦花/rok511_008
+␂【Roka】：I have some work of my own to do, anyway. Come on, if you're gonna do this, then get to it.␂【芦花】：「どうせ、事務作業が残ってるしね。ほら、やるならちゃっちゃとやる」␂【芦花】：「反正我还有点资料要整理。你去吧，要做的话就赶紧咯」␂【蘆花】：「反正我還有點資料要整理。好啦，要做的話就趕快去吧」
+␂【Masaomi】：Thanks, Roka-nee.␂【将臣】：「ありがとう、芦花姉！」␂【将臣】：「谢谢芦花姐！」␂【將臣】：「謝謝蘆花姊！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh511_036
+␂【Koharu】：Hm? What was that about?␂【小春】：「？？　何の話？」␂【小春】：「嗯？你们在说什么？」␂【小春】：「嗯？你們在說什麼？」
+␂【Masaomi】：Oh, Koharu, good timing. Would you mind staying a bit later too? I wanna hear your thoughts on my rice crackers!␂【将臣】：「ああ、小春。小春もこの後少し残ってくれないかな？　俺が焼いた煎餅の感想を聞かせて欲しいんだ！」␂【将臣】：「哎呀，小春。小春你待会也能稍微晚点回去吗？我想让你尝尝我做的仙贝，看看你觉得怎么样」␂【將臣】：「哎呀，小春。小春妳待會也能稍微晚點回去嗎？我想讓妳嚐嚐我做的仙貝，看看妳覺得怎麼樣」
+bustshot0 小春B/店服>0,0+小春B/差分表情/ベース表情>-30,1198 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+voice0 ０５・小春/koh511_037
+␂【Koharu】：You're cooking more rice crackers!? I'll try them, I'll try them!␂【小春】：「お煎餅！？　食べる食べる！」␂【小春】：「仙贝!？我要吃我要吃！」␂【小春】：「仙貝!？我要吃我要吃！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>59.5,1382.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:500
+execute
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_009
+␂【Roka】：...Okay, I'll be working in the back office.␂【芦花】：「………。さてと、それじゃあアタシは奥で仕事をしてるから」␂【芦花】：「……行，那我就回店里做事了」␂【蘆花】：「……好，那我就先回店裡做事了」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/笑顔1>62.5,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>51.5,1365.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok511_010
+␂【Roka】：Let me know when you're done. And try not to be too long.␂【芦花】：「終わったら呼んでね。あと、あんまり遅くならないように」␂【芦花】：「你们弄完了就叫我一声。还有，注意别弄太晚哦」␂【蘆花】：「你們弄完了就叫我一聲。還有，注意別弄太晚哦」
+bustshot1 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191 Z:229.12201 Y:2349 X:565 IZ:229.12201 IY:2349 IX:865 TIME:300
+bustshot1 change 小春B/店服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-27,1191
+voice0 ０５・小春/koh511_038
+␂【Koharu】：Okay! Thanks, Onee-chan.␂【小春】：「うん！　ありがとう、お姉ちゃん」␂【小春】：「嗯！谢谢姐姐」␂【小春】：「嗯！謝謝姊姊」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/笑顔1>62.5,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:300
+voice0 ０６・芦花/rok511_011
+␂【Roka】：Oh, don't worry about it.␂【芦花】：「これぐらい気にしないでいいから」␂【芦花】：「这种小事不用在意啦」␂【蘆花】：「這種小事不用在意啦」
+bustshot0 erase X:>@300 TIME:300
+␂With a slight wave of her hand, Roka-nee disappears into the back.␂軽く手を振って、暖簾の奥へと下がっていく芦花姉。␂芦花姐挥挥手，消失在了门帘之后。␂蘆花姊揮揮手，消失在了門簾之後。
+␂【Masaomi】：(Is she leaving us alone on purpose?)␂【将臣】：「（もしかして……気を遣ってくれたのかな？）」␂【将臣】：「（难道……她在故意给我们留相处的空间？）」␂【將臣】：「（難道……她故意留給我們相處的空間？）」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot1 小春A/店服>0,0+小春A/表情/頬笑み>-2.5,1200.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot1 change 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5
+voice0 ０５・小春/koh511_039
+␂【Koharu】：Thank you... Onee-chan...␂【小春】：「本当にありがとう……お姉ちゃん……」␂【小春】：「真的太谢谢你了……姐姐……」␂【小春】：「真的太謝謝妳了……姊姊……」
+␂【Masaomi】：...?␂【将臣】：「………？」␂【将臣】：「……？」␂【將臣】：「……？」
+␂What was that about?␂何だろう……？␂她在说什么呢？␂她在說什麼呢？
+␂The way Koharu whispered those words seemed strangely sincere...␂その一言を呟いた時だけ、小春が妙に大人に見えた……。␂小春嘀咕这话的时候感觉看上去莫名有些成熟……␂小春嘀咕這話的時候感覺看起來莫名有些成熟……
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 小春B/店服>0,0+小春B/差分表情/ベース表情>-30,1198 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot1 change 小春B/店服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-27,1191
+voice0 ０５・小春/koh511_040
+␂【Koharu】：Now then, Onii-chan, what kind of rice crackers are you making?␂【小春】：「さてとお兄ちゃん、なんのお煎餅を焼くの？」␂【小春】：「来吧哥哥，你要做什么样的仙贝呢？」␂【小春】：「來吧哥哥，你要做什麼樣的仙貝呢？」
+␂【Masaomi】：You'll have to wait and see.␂【将臣】：「それはできてからの楽しみだ」␂【将臣】：「等我做完你就知道了」␂【將臣】：「等我做完妳就知道了」
+bustshot1 erase TIME:300
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 街_甘味処D TIME:1500 MASK:rule_16
+@OpenArchive ev501a
+@DisableWindow
+sprite0 ev501a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bgm0 bgm45
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/ベースb笑顔2eベースm>-30,1198 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+voice0 ０５・小春/koh511_041
+␂【Koharu】：Yaaay!␂【小春】：「いただきまーす」␂【小春】：「我开动啦」␂【小春】：「我開動啦」
+␂Koharu picks up one of the freshly-baked rice crackers with a delighted cry.␂出来立ての煎餅を、小春は嬉しそうに手に取った。␂小春开心地捧着我刚做好的仙贝。␂小春開心地捧著我剛做好的仙貝。
+␂Since I'm just practicing, I've had a go at using dried seaweed instead of the usual soy sauce.␂折角練習するのだから、いつもの醤油味ではなく、海苔を使ってみた。␂难得有机会练习，我就没有做以往的酱油味，而是用了海苔来做。␂難得有機會練習，我就沒有做以往的醬油味，而是用了海苔來做。
+se0 煎餅／噛じる VOL:64
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 Z:229.12201 Y:5000 X:25 TIME:300
+sprite0 change ev501a/Ba+ev501a/Bf>199.5,182
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210
+execute WAIT:False
+sprite0 change <0 ev501a/Ba+ev501a/Bi>200,182
+bustshot0 change <0 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204
+execute WAIT:False
+bustshot0 Z:229.12201 Y:5000 X:25 TIME:300
+voice0 ０５・小春/koh511_042
+␂【Koharu】：Omm... Mmm! The seaweed flavor tastes amaaazing!␂【小春】：「はぁむっ……んー！　海苔の風味が素晴らしいー……」␂【小春】：「哈唔……嗯！海苔味好香啊……」␂【小春】：「哈唔……嗯！海苔味好香啊……」
+␂【Masaomi】：It's good?␂【将臣】：「美味いか？」␂【将臣】：「好吃吗？」␂【將臣】：「好吃嗎？」
+sprite0 ev501a/Ba+ev501a/Bf>199.5,182 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/ベース表情>-30,1198
+voice0 ０５・小春/koh511_043
+␂【Koharu】：Yep! Of course it is, Onii-chan!␂【小春】：「うん！　もちろんだよ、お兄ちゃん！」␂【小春】：「嗯！那当然了！」␂【小春】：「嗯！那當然了！」
+sprite0 ev501a/Ba+ev501a/Bi>200,182 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5
+voice0 ０５・小春/koh511_044
+␂【Koharu】：Haah... Your rice crackers are always so yummy.␂【小春】：「はぁ～……お兄ちゃんの焼くお煎餅は美味しい」␂【小春】：「啊……哥哥做的仙贝真好吃」␂【小春】：「啊……哥哥做的仙貝真好吃」
+␂【Masaomi】：That's good to hear.␂【将臣】：「ならよかった」␂【将臣】：「你喜欢就好」␂【將臣】：「妳喜歡就好」
+␂【Masaomi】：Now, could you try this one too?␂【将臣】：「あと、こっちも食べてみてくれないか？」␂【将臣】：「对了，这个你也试吃看看？」␂【將臣】：「對了，這個妳也試吃看看？」
+sprite0 ev501a/Ga+ev501a/Gd>202.5,199 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情/焦る>-1,1209 Z:229.12201 Y:5000 X:25 TIME:300
+sprite0 change ev501a/Ga+ev501a/Gh>201,198.5
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211
+execute WAIT:False
+bustshot0 change <0 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194
+voice0 ０５・小春/koh511_045
+␂【Koharu】：Ooh!? This is a crazy color. Did something go wrong?␂【小春】：「わっ！？　なんだかすごい色だね、これ……失敗作？」␂【小春】：「哇！？怎么会有这种颜色，这……是失败品？」␂【小春】：「哇！？怎麼會有這種顏色，這……是失敗品？」
+␂【Masaomi】：I don't think so. It's on purpose―I used matcha.␂【将臣】：「ではないと思ってる。実は抹茶味にしてみたんだよ」␂【将臣】：「我觉得不是。其实这是我尝试做的抹茶口味」␂【將臣】：「我覺得不是。其實這是我嘗試做的抹茶口味」
+sprite0 ev501a/Ga+ev501a/Gd>202.5,199 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+sprite0 change <0 ev501a/Ga+ev501a/Gb>202,203.5
+execute WAIT:False
+voice0 ０５・小春/koh511_046
+␂【Koharu】：Huh, matcha flavor? I've seen it before, but I've never tried one.␂【小春】：「へー、抹茶のお煎餅……見たことはあるけど、食べるのは初めてだよ」␂【小春】：「哇……抹茶味的仙贝……见倒是见过，但我还没吃过呢」␂【小春】：「哇……抹茶味的仙貝……見倒是見過，但我還沒吃過呢」
+␂【Masaomi】：I'd love to hear your thoughts!␂【将臣】：「是非、感想を聞かせてくれ！」␂【将臣】：「那还请你评价评价！」␂【將臣】：「那還請妳評價評價！」
+sprite0 ev501a/Ga+ev501a/Gf>199.5,182 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/笑顔1>-0.5,1198.5
+sprite0 change ev501a/Ga+ev501a/Gc>202.5,212.5
+execute WAIT:False
+bustshot0 change <0 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5
+voice0 ０５・小春/koh511_047
+␂【Koharu】：Okay! Here goes... Omm.␂【小春】：「うん！　それじゃあ……あーむっ」␂【小春】：「嗯！那我试试……啊唔」␂【小春】：「嗯！那我試試……啊唔」
+se0 煎餅／噛じる VOL:64
+sprite0 ev501a/Ha+ev501a/Hf>199.5,182 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 Z:229.12201 Y:5000 X:25 TIME:300
+voice0 ０５・小春/koh511_048
+␂【Koharu】：Nom... Nom...␂【小春】：「……もぐ……もぐ……」␂【小春】：「……唔……唔……」␂【小春】：「……唔……唔……」
+␂【Masaomi】：H-How is it?␂【将臣】：「ど……どうだ？」␂【将臣】：「怎……怎么样？」␂【將臣】：「怎……怎麼樣？」
+sprite0 ev501a/Ha+ev501a/He>206,202.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情/恥ずかしい>-7.5,1211 Z:229.12201 Y:5000 X:25 TIME:300
+voice0 ０５・小春/koh511_049
+␂【Koharu】：Kinda bitter...␂【小春】：「……ちょっと、にがい……」␂【小春】：「……有点苦……」␂【小春】：「……有點苦……」
+␂【Masaomi】：It's not good?␂【将臣】：「美味しくないか？」␂【将臣】：「不好吃吗？」␂【將臣】：「不好吃嗎？」
+sprite0 ev501a/Ha+ev501a/Hh>201,198.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+bustshot0 小春A/店服>0,0+小春A/表情/ふんっ>-4.5,1195.5 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5
+voice0 ０５・小春/koh511_050
+␂【Koharu】：Hmm. I think maybe it needs a bit more research?␂【小春】：「んー……要研究、かな」␂【小春】：「唔……感觉……还需要改进」␂【小春】：「唔……感覺……還需要改進」
+␂【Masaomi】：Huh, okay... That one fails, then. I thought the bitterness could be its selling point...␂【将臣】：「そうかぁ～……ダメかぁ……この苦さが癖になるんじゃないかと思ったんだけど」␂【将臣】：「是吗……还不行啊……我还在想这苦味能不能作为它的特点之一呢」␂【將臣】：「是嗎……還不行啊……我還在想這苦味能不能作為它的特點之一呢」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194 Z:229.12201 Y:5000 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194
+voice0 ０５・小春/koh511_051
+␂【Koharu】：I think there are some people out there who'd like it, but... maybe not that many?␂【小春】：「そういうのが好きな人もいるとは思うけど……多くはないんじゃないかな？」␂【小春】：「我觉得也会有人好这一口……不过并不多吧？」␂【小春】：「我覺得也會有人喜歡這口味……不過並不多吧？」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+@DisableWindow
+sprite0 erase ORDER:100 TIME:300 TP:0
+@CloseArchive ev501a
+␂Well, it was only a first attempt.␂まあ、初めて作ったものだしな。␂唉，反正这也是第一次做。␂唉，反正這也是第一次做。
+␂I can't expect to get everything right on the first try.␂最初からすべてが上手くいくわけはないか。␂不可能什么事都一开始就做得很完美。␂不可能什麼事都一開始就做得很完美。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh511_052
+␂【Koharu】：But what's with the sudden urge to try new flavors?␂【小春】：「でも、急にどうしたの？」␂【小春】：「不过为什么突然要做仙贝呢？」␂【小春】：「不過為什麼突然要做仙貝呢？」
+␂【Masaomi】：If the cafe is turning rice crackers into a major product, then I wanna help somehow.␂【将臣】：「煎餅を、これから本格的に商品にするなら、少しでも力になれたらなって思ってさ」␂【将臣】：「我在想要是真的把仙贝作为商品销售的话，我多少能帮上一些忙吧」␂【將臣】：「我在想要是真的把仙貝作為商品銷售的話，我多少能幫上一些忙吧」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh511_053
+␂【Koharu】：I see. You really care about the cafe, don't you?␂【小春】：「そうなんだ……お兄ちゃん、そんなにお店のことを考えてたんだね」␂【小春】：「这样啊……哥哥，你这么替我们店着想啊」␂【小春】：「這樣啊……哥哥，你這麼替我們店著想啊」
+␂【Masaomi】：Hmm. Well, that is part of it, but...␂【将臣】：「んー……まあ、この店の事を考えてっていうのもあるにはあるけど……」␂【将臣】：「唔……怎么说呢，也确实是在为咱们店考虑，但这只是一方面……」␂【將臣】：「唔……怎麼說呢，也確實是在為我們店考慮，但這只是一方面……」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh511_054
+␂【Koharu】：...? There's another reason?␂【小春】：「………？　もっと違う理由なの？」␂【小春】：「嗯？还有别的主要原因吗？」␂【小春】：「嗯？還有別的主要原因嗎？」
+␂【Masaomi】：Because it'll make you happy.␂【将臣】：「俺が煎餅にこだわるのはな、小春が笑ってくれるからだ」␂【将臣】：「因为每次有仙贝的时候你都很开心，所以我才执着于仙贝的」␂【將臣】：「因為每次有仙貝的時候妳都很開心，所以我才這麼執著仙貝」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5+小春B/頬染め>-29,1152.5 Z:0 Y:2345 X:25 TIME:500
+execute
+voice0 ０５・小春/koh511_055
+␂【Koharu】：...Huh?␂【小春】：「……え？」␂【小春】：「……哎？」␂【小春】：「……咦？」
+␂【Masaomi】：You're always cheerful, but you look especially happy whenever you're eating rice crackers.␂【将臣】：「小春はいつでも明るいけどさ、煎餅を食べてるときは本当に幸せそうなんだ」␂【将臣】：「虽然你一直都很开朗，但是你吃仙贝的时候看上去真的很幸福」␂【將臣】：「雖然妳一直都很開朗，但是妳吃仙貝的時候看起來真的很幸福」
+␂【Masaomi】：I love seeing you smile like that. And if my cooking can bring that smile to your face, then that makes me super happy too!␂【将臣】：「俺はそんな小春の笑顔が好きで……俺が焼いた煎餅で、小春を笑顔にすることができたら、凄く嬉しい！」␂【将臣】：「我喜欢你笑起来的样子……如果我做出的仙贝能让你露出笑容，那我就更高兴了！」␂【將臣】：「我喜歡妳笑起來的樣子……如果我做出的仙貝能讓妳露出笑容，那我就更高興了！」
+␂【Masaomi】：So I wanna get really good at making rice crackers, for your sake.␂【将臣】：「だから俺は、小春の笑顔のために、煎餅を上手に焼けるようになりたいんだよ」␂【将臣】：「所以为了你的笑容，我无论如何也想把仙贝做好」␂【將臣】：「所以為了妳的笑容，我無論如何也想把仙貝做好」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5 小春B/店服>0,0+小春B/表情（追加）/さびしいb笑顔2e笑顔2m>-27.5,1192.5+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_056
+␂【Koharu】：R-Really? Heh, ehehe... You're making me blush.␂【小春】：「そ、そうなんだ……えへ、えへへ……なんか恥ずかしいね」␂【小春】：「是、是吗……嘿、嘿嘿……感觉有点害羞呀」␂【小春】：「是、是嗎……嘿、嘿嘿……感覺有點害羞呀」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5+小春B/頬染め>-29,1152.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/ベース表情>-30,1198+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-27,1191+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_057
+␂【Koharu】：I just like eating... But I'm so happy you'd do that for me.␂【小春】：「食い意地張ってるだけなのに……でも嬉しい、お兄ちゃんがそんな風に考えてくれてて」␂【小春】：「我只是贪吃而已……不过我好高兴哥哥能这样为我着想」␂【小春】：「我只是貪吃而已……不過我好高興哥哥能這樣為我著想」
+␂【Masaomi】：I want to make you even happier. That's what inspired me to come up with new flavors.␂【将臣】：「小春にはもっと笑顔になって欲しいから。新しい味も考えたいと思ったのが、きっかけだよ」␂【将臣】：「因为我希望你能笑容常在，所以我才会想尝试做一些新的口味」␂【將臣】：「因為我希望妳能笑容常在，所以我才會想嘗試做一些新的口味」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5+小春A/頬染め>-9.5,1157.5 _54,300 小春A/店服>0,0+小春A/表情/頬笑み>-2.5,1200.5+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_058
+␂【Koharu】：I see... I'm so happy you feel that way.␂【小春】：「そっか……うん、お兄ちゃんの気持ち、とっても嬉しい……」␂【小春】：「是吗……嗯，哥哥你的心意让我好高兴……」␂【小春】：「是嗎……嗯，哥哥你的心意讓我好高興……」
+␂It's pretty embarrassing being so open about my feelings.␂自分の正直な気持ちを話すのは……かなり恥ずかしい。␂把自己的想法诚实地说出来……还挺羞人的。␂把自己的想法誠實地說出來……還滿害羞的。
+␂But at the same time, there's a pure joy that comes with sharing them honestly like this.␂でも、こうしてちゃんと伝わったことは、純粋に嬉しくもある。␂不过这样告诉她，也让我感到很高兴。␂不過這樣告訴她，也讓我感到很高興。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/店服腕差分>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_059
+␂【Koharu】：Haah... Even though you've called me cute and stuff before...␂【小春】：「はぁぁ……なんだろ、今までにもお兄ちゃんに可愛いとか言われたことがあったはずなのに……」␂【小春】：「唉……不知道为什么，虽然你之前就时不时说我很可爱，但是……」␂【小春】：「唉……不知道為什麼，雖然你之前就三不五時說我很可愛，但是……」
+bustshot0 小春A/店服腕差分>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_060
+␂【Koharu】：What you said just now is the best compliment I could ask for. I'm so happy... My heart's pounding.␂【小春】：「今、言われたのが……一番嬉しい。嬉しくって……ドキドキするよ」␂【小春】：「刚才你说的那句话……最让我高兴。我开心得……心怦怦直跳」␂【小春】：「剛才你說的那句話……最讓我高興。我開心得……心噗通噗通地跳」
+␂【Masaomi】：Maybe this is the difference between being cousins and being a couple that Rentarou was talking about?␂【将臣】：「もしかしてそれが、廉太郎の言ってた従兄妹と恋人の違いなのかも」␂【将臣】：「说不定这就是廉太郎所说的表兄妹和情侣的不同之处吧」␂【將臣】：「說不定這就是廉太郎所說的表兄妹和情侶的不同之處吧」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e悲しいm>-2.5,1209 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5 小春A/店服>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204
+voice0 ０５・小春/koh511_061
+␂【Koharu】：Hmm. I guess even that idiot can say some smart stuff occasionally.␂【小春】：「そっか……まあ、あのバカ兄もたまーには、ちゃんとしたこと言うんだね」␂【小春】：「是吗……哎，那个蠢蛋哥哥偶尔也会说一点正经话嘛」␂【小春】：「是嗎……哎，那個蠢蛋哥哥偶爾也會說一點正經話嘛」
+␂【Masaomi】：Very occasionally.␂【将臣】：「本当、たまーにな」␂【将臣】：「确实，也只是偶尔罢了」␂【將臣】：「確實，也只是偶爾罷了」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191 ^63,150^63,150
+voice0 ０５・小春/koh511_062
+␂【Koharu】：Aha, ahahaha!␂【小春】：「……あは、あははは！」␂【小春】：「……哈哈，哈哈哈哈！」␂【小春】：「……哈哈，哈哈哈哈！」
+␂【Masaomi】：Hahahaha!␂【将臣】：「はははは！」␂【将臣】：「哈哈哈！」␂【將臣】：「哈哈哈！」
+␂The two of us share a laugh.␂俺と小春が笑い合ったその時だった。␂就在我和小春相视而笑之时……␂就在我和小春相視而笑之時……
+␂But we suddenly hear a shout from the back room, interrupting us.␂暖簾の奥から、今までに聞いたことのないような叫び声が上がったのは。␂一阵我从未听见过的叫声从门帘后传来。␂一陣我從未聽見過的叫聲從門簾後傳來。
+bgm0 fadeout TIME:3000
+bustshot1 芦花A/私服>0,0+芦花A/表情/焦る>126,1362.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:5000 X:-627 TIME:300
+voice0 ０６・芦花/rok511_012
+␂【Roka】：WHAAAAAAAAAAAAT!?␂【芦花】：「えええええぇぇぇぇぇぇぇぇぇぇぇ！？」␂【芦花】：「哎哎哎！？」␂【蘆花】：「咦咦咦咦咦咦！？」
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:25 TIME:300
+voice0 ０５・小春/koh511_063
+␂【Koharu】：Huh!?␂【小春】：「――ッ！？」␂【小春】：「——嗯！？」␂【小春】：「——嗯！？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194
+voice0 ０５・小春/koh511_064
+␂【Koharu】：That was Onee-chan just now, wasn't it?␂【小春】：「今の……お姉ちゃん、だよね？」␂【小春】：「刚才……是姐姐在叫？」␂【小春】：「剛才……是姊姊在叫？」
+␂【Masaomi】：I think so. What was that about?␂【将臣】：「そのはずだけど……どうしたんだろ？」␂【将臣】：「应该是……发生什么了？」␂【將臣】：「應該是……發生什麼事了？」
+streamse0 →→走る／木床／靴♂ TIME:2000
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂As the two of us are standing there in confusion, Roka-nee comes hurtling out from the back room.␂２人で首を傾げていると、バタバタと慌てた様子で芦花姉が飛び出して来る。␂我们疑惑地歪了歪头，而芦花姐也慌慌张张地冲了出来。␂我們疑惑地歪了歪頭，而蘆花姊也慌慌張張地衝了出來。
+streamse0 fadeout TIME:200
+bustshot1 芦花A/私服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>122,1365.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-627 IZ:229.12201 IY:2402 IX:-327 TIME:300
+wait 500 CLICK:True
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:565 IZ:229.12201 IY:2349 IX:265 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/焦る>-1,1209
+voice0 ０５・小春/koh511_065
+␂【Koharu】：Onee-chan, what happened?␂【小春】：「お姉ちゃん、どうかしたの？」␂【小春】：「姐姐，怎么了？」␂【小春】：「姊姊，怎麼了？」
+bustshot1 芦花A/私服>0,0+芦花A/表情/焦る>126,1362.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-627 TIME:300
+voice0 ０６・芦花/rok511_013
+␂【Roka】：There's some sort of problem at one of our suppliers.␂【芦花】：「ちょっと仕入れ先の方でトラブルがあったみたいで」␂【芦花】：「原料商那边似乎有点麻烦事」␂【蘆花】：「原料商那邊似乎有點麻煩事」
+bustshot1 芦花A/私服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>122,1365.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-627 TIME:300
+voice0 ０６・芦花/rok511_014
+␂【Roka】：I'm gonna go sort things out!␂【芦花】：「今からちょっと調整に行ってくる！」␂【芦花】：「我现在去协调一下！」␂【蘆花】：「我現在去協調一下！」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194 Z:229.12201 Y:2349 X:565 TIME:300
+voice0 ０５・小春/koh511_066
+␂【Koharu】：This late?␂【小春】：「こんな時間から？」␂【小春】：「现在去？」␂【小春】：「現在去？」
+bustshot1 芦花B/私服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>98,1371+芦花B/髪かぶせ>110,1383 Z:229.12201 Y:2402 X:-627 TIME:300
+bustshot1 change 芦花B/私服>0,0+芦花B/表情（追加）/寂しいb納得e納得m>98,1375.5+芦花B/髪かぶせ>110,1383 芦花A/私服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>122,1365.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok511_015
+␂【Roka】：If I don't go now, it'll cause problems tomorrow. Okay, I'm off!␂【芦花】：「行かないと、明日のお店に差支えが出ちゃうのっ。じゃあ行ってくるから」␂【芦花】：「不去的话会影响明天开店的。我现在就出发」␂【蘆花】：「不去的話會影響明天開店的。我現在就出發」
+␂【Masaomi】：Ahh, alright then. Take care.␂【将臣】：「ああ、いってらっしゃい。気を付けて」␂【将臣】：「嗯，一路顺风，注意安全」␂【將臣】：「嗯，一路順風，注意安全」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot1 芦花B/私服>0,0+芦花B/表情/驚き>102.5,1376.5+芦花B/髪かぶせ>110,1383 Z:0 Y:2410 X:-87 TIME:500
+execute
+bustshot1 change 芦花B/私服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>98,1371+芦花B/髪かぶせ>110,1383 芦花A/私服>0,0+芦花A/表情/きょとん>127.5,1383+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok511_016
+␂【Roka】：Oh, right. I might be a while, so I'll leave closing up the store to you.␂【芦花】：「っとそうだそうだ。ちょっと時間がかかりそうだから、戸締りは任せる」␂【芦花】：「对了对了。我可能会晚点回来，你们负责锁门吧」␂【蘆花】：「對了對了。我可能會晚點回來，你們就負責鎖門吧」
+se0 カギ束
+␂She tosses me the key.␂芦花姉は鍵を俺に放り投げる。␂芦花姐将大门钥匙抛给了我。␂蘆花姊將大門鑰匙拋給了我。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot1 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-627 TIME:500
+.bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:565 TIME:500
+execute
+bustshot1 change 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>122,1365.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok511_017
+␂【Roka】：This is the spare key. Make sure you lock up before you leave. Sorry about this.␂【芦花】：「それ、スペアキーね。２人でしっかりと、戸締りをしてから帰ってね。悪いけど、よろしく」␂【芦花】：「这把是备用钥匙。你们记得把门关好了再回去。麻烦你们了，我先走了」␂【蘆花】：「這把是備用鑰匙。你們記得把門關好了再回去。麻煩你們了，我先走了」
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:565 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh511_067
+␂【Koharu】：Okay, got it.␂【小春】：「うん。わかった」␂【小春】：「嗯，我们会的」␂【小春】：「嗯，我們會的」
+bustshot1 erase X:<@300 TIME:300
+se0 ▽ドア閉める／甘味処
+␂Roka-nee bustles out, still in a fluster.␂慌ただしく、勢いそのまま店から出て行く芦花姉。␂芦花姐急急忙忙地离开了店里。␂蘆花姊急急忙忙地離開了店裡。
+␂Koharu and I watch her leave in silence.␂俺と小春はその背中をぽかーんと眺めていた。␂我和小春呆呆地望着她离去的背影。␂我和小春呆呆地望著她離去的背影。
+␂【Masaomi】：Being the boss seems tough...␂【将臣】：「大変そうだなー……社長って」␂【将臣】：「当个老板还真是麻烦啊……」␂【將臣】：「當社長還真是麻煩啊……」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:565 TIME:300
+voice0 ０５・小春/koh511_068
+␂【Koharu】：Sure does...␂【小春】：「そうだねー……」␂【小春】：「是啊……」␂【小春】：「是啊……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5 Z:229.12201 Y:2349 X:565 TIME:300
+voice0 ０５・小春/koh511_069
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bgm0 bgm05 TIME:3000
+voice0 ０５・小春/koh511_070
+␂【Koharu, Masaomi】："Ehehe."\n"Ahaha."␂【小春・将臣】：「えへへ」\n「あはは」␂【小春・将臣】：「嘿嘿嘿」\n「啊哈哈」␂【小春・將臣】：「嘿嘿嘿」\n「啊哈哈」
+␂We both break into giggles.␂お互いに、照れ笑いを浮かべる俺たち。␂我们都害羞地笑了。␂我們都害羞地笑了。
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_071
+␂【Koharu】：I-I'm gonna eat every single cracker you make, 'kay?␂【小春】：「お、お煎餅、全部食べちゃうね」␂【小春】：「我、我要把仙贝都吃完了哦」␂【小春】：「我、我要把仙貝都吃完了哦」
+␂【Masaomi】：Please, go ahead.␂【将臣】：「ああ、頼む」␂【将臣】：「嗯，请吧」␂【將臣】：「嗯，請吧」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂This relaxed time spent together is blissful.␂こういうまったりとした時間が……とても幸せに思える。␂这样悠闲的时光对我来说……是无比的幸福。␂這樣悠閒的時光對我來說……是無比的幸福。
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 街_甘味処D TIME:1500 MASK:rule_16
+wait 500 CLICK:True
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 Z:0 Y:2345 X:25 TIME:500
+execute
+voice0 ０５・小春/koh511_072
+␂【Koharu】：Thank you for the food!␂【小春】：「ご馳走様でした」␂【小春】：「我吃饱啦」␂【小春】：「我吃飽啦」
+␂【Masaomi】：Whoa, you really did eat them all.␂【将臣】：「お、全部食べてくれたんだな」␂【将臣】：「哦，你都吃完了啊」␂【將臣】：「哦，妳都吃完了啊」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh511_073
+␂【Koharu】：Yep, 'cause you made them for me!␂【小春】：「うん、お兄ちゃんが焼いてくれたんだから」␂【小春】：「嗯，毕竟是哥哥做的嘛」␂【小春】：「嗯，畢竟是哥哥做的嘛」
+␂【Masaomi】：I thought you said the matcha one was bitter?␂【将臣】：「でも抹茶は苦いって言ってたから」␂【将臣】：「不过你不是说抹茶味的比较苦吗」␂【將臣】：「不過妳不是說抹茶味的比較苦嗎」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e悲しいm>-2.5,1209 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh511_074
+␂【Koharu】：It was, but not too bitter to eat.␂【小春】：「苦いけど、別に食べられないほどじゃなかったよ」␂【小春】：「苦是苦，但也没有到吃不下去的程度啦」␂【小春】：「苦是苦，但也沒有到吃不下去的程度啦」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/ベース表情>-30,1198 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+voice0 ０５・小春/koh511_075
+␂【Koharu】：If you just adjust the flavoring slightly, I think maybe you could make it really tasty?␂【小春】：「もうちょっと味を調節すれば……もしかしたら、美味しくなるかも？」␂【小春】：「只要再调整一下口味……可能就会变得很好吃的样子」␂【小春】：「只要再調整一下口味……可能就會變得很好吃的樣子」
+␂【Masaomi】：I still heard a "maybe" in there.␂【将臣】：「それでも、もしかしたらなんだな」␂【将臣】：「不过这也只是假设罢了」␂【將臣】：「不過這也只是假設罷了」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e悲しいm>-2.5,1209 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210
+voice0 ０５・小春/koh511_076
+␂【Koharu】：I guess I just prefer regular old soy sauce... Ehehe.␂【小春】：「私は、普通のお醤油の方が好きかなーって……えへへ」␂【小春】：「尝来尝去我还是喜欢普通的酱油味啊……嘿嘿」␂【小春】：「吃來吃去我還是喜歡普通的醬油味啊……嘿嘿」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh511_077
+␂【Koharu】：Anyway, we should probably head home before it gets too late.␂【小春】：「それじゃあ、遅くならないうちに帰る？」␂【小春】：「那我们趁早回去吧？」␂【小春】：「那我們趁早回去吧？」
+␂【Masaomi】：Hmm. If you're okay with it, why don't we hang out here a bit longer?␂【将臣】：「んー……小春さえよければ、もう少しここでゆっくりしないか？」␂【将臣】：「唔……如果不介意的话，我们能不能再在这里慢慢呆一会儿呢？」␂【將臣】：「唔……如果不介意的話，我們能不能再在這裡慢慢待一會呢？」
+bgm0 bgm07 TIME:5000
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:25 TIME:300
+voice0 ０５・小春/koh511_078
+␂【Koharu】：Huh?␂【小春】：「え？」␂【小春】：「哎？」␂【小春】：「咦？」
+␂【Masaomi】：Think about it―we don't get many chances to hang out with just the two of us.␂【将臣】：「ほら、こうして２人っきりでゆっくり過ごせる機会は……なかなかないから」␂【将臣】：「那个，毕竟很少能有像现在这样……悠哉悠哉两个人独处的机会」␂【將臣】：「那個，畢竟很少能有像現在這樣……悠悠哉哉兩個人獨處的機會」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206+小春B/頬染め>-29,1152.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_079
+␂【Koharu】：Oh... Y-Yeah.␂【小春】：「……あっ……う、うん」␂【小春】：「……啊……嗯、嗯」␂【小春】：「……啊……嗯、嗯」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_080
+␂【Koharu】：R-Right... It's just the two of us...␂【小春】：「そ、そっか……２人きり、なんだね……」␂【小春】：「是、是吗……两个人独处啊……」␂【小春】：「是、是嗎……兩個人獨處啊……」
+␂【Masaomi】：Yeah...␂【将臣】：「……だな……」␂【将臣】：「……是啊……」␂【將臣】：「……是啊……」
+␂We've been alone together before.␂今までにも２人きりになることはあった。␂在这之前我们也有过二人独处的经历。␂在這之前我們也有過二人獨處的經歷。
+␂I mean, we walk to school together every day now.␂例えば、最近は学院に行くときは２人一緒に登校している。␂比如最近我们两个人开始一起上学。␂比如最近我們兩個人開始一起上學。
+␂But there's something different about this―a certain tension hanging in the air.␂でもなんだろう……そういう時の感覚とは全然違って、なんか緊張してしまう。␂不知怎的……现在感觉与那时完全不一样，有些紧张。␂不知怎的……現在感覺與那時完全不一樣，有些緊張。
+␂Maybe because we're indoors together, at night?␂今が夜で、ここが部屋の中……だからだろうか？␂难不成……是因为现在是晚上，而我们在屋内独处？␂難不成……是因為現在是晚上，而我們在屋內獨處？
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5 Z:0 Y:2345 X:25 TIME:500
+execute
+.bustshot0 <45>45 TIME:300 WAIT:False
+voice0 ０５・小春/koh511_081
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Silence fills over the room.␂部屋の中に沈黙が訪れる。␂屋内一片沉寂。␂屋內一片沉寂。
+␂The quiet makes me uncomfortably aware of the sound of our breathing. I've gotta keep it down.␂こうなってしまうとお互いの息の音すら気になってしまって……なるべく静かに息をしなければ。␂在这种环境下，我们几乎能听见对方的气息声……而我们在屏息一阵之后……␂在這種環境下，我們幾乎能聽見對方的氣息聲……而我們在屏息一陣之後……
+␂【Masaomi】：Haah... Haah...␂【将臣】：「……すぅ……はぁ……すぅ……はぁ……」␂【将臣】：「……呼……哈……呼……哈……」␂【將臣】：「……呼……哈……呼……哈……」
+␂H-Huh? How does breathing work again?␂あ、あれ？　息ってどうやってしてたっけ？␂怎、怎么办？我是怎么呼吸的来着？␂怎、怎麼辦？我是怎麼呼吸的來著？
+␂Does it usually make this much noise?␂普段からこんなに大きな音をさせてたっけ？␂我以前呼吸有那么大声吗？␂我以前呼吸有那麼大聲嗎？
+bustshot0 小春A/店服>0,0+小春A/表情/ふんっ>-4.5,1195.5 Z:0 Y:5000 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/悲しいbしょんぼりe恥ずかしいm>-3.5,1202
+voice0 ０５・小春/koh511_082
+␂【Koharu】：Nnn... Nnnngh...␂【小春】：「んんっ……んんーーっ……」␂【小春】：「嗯唔……嗯唔……」␂【小春】：「嗯唔……嗯唔……」
+␂【Masaomi】：Hm...? Koharu?␂【将臣】：「ん……？　小春？」␂【将臣】：「嗯？小春？」␂【將臣】：「嗯？小春？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情/ふんっ>-4.5,1195.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情/しょんぼり>-5,1196.5 _54,300 _54,300
+voice0 ０５・小春/koh511_083
+␂【Koharu】：Nnnnnghh... Pwah! Haah, haah!␂【小春】：「んんんーーーーっ……ぷはっ！　はぁーっ、はぁーっ」␂【小春】：「嗯嗯…………唔……噗哈！哈……哈……」␂【小春】：「嗯嗯…………唔……噗哈！哈……哈……」
+␂【Masaomi】：Wh-What's wrong?␂【将臣】：「ど、どうした……？」␂【将臣】：「怎、怎么了……？」␂【將臣】：「怎、怎麼了……？」
+bustshot0 小春A/店服>0,0+小春A/表情/呆れ>-7.5,1198+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/悲しいbしょんぼりe恥ずかしいm>-3.5,1202+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_084
+␂【Koharu】：I, um... felt like I was breathing really loudly, and I didn't know what else to do...␂【小春】：「なんか、その……自分の息の音が気になって……どうすればいいのか、よくわからなくなっちゃって……」␂【小春】：「就是，那个……感觉我的气息声太明显了……就不知道该怎么办才好……」␂【小春】：「就是，那個……感覺我的氣息聲太明顯了……就不知道該怎麼辦才好……」
+␂【Masaomi】：So you... decided to stop breathing?␂【将臣】：「それで……まさか息を止めてたのか？」␂【将臣】：「所以……你就决定要屏住呼吸？」␂【將臣】：「所以……妳就決定要屏住呼吸？」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/悲しいb脇見2e恥ずかしいm>-3.5,1202+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/悲しいbしょんぼりe恥ずかしいm>-3.5,1202+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_085
+␂【Koharu】：Y-Yeah.␂【小春】：「……う……うん」␂【小春】：「……唔……嗯」␂【小春】：「……唔……嗯」
+␂【Masaomi】：Ahahaha!␂【将臣】：「あはははは」␂【将臣】：「哈哈哈哈」␂【將臣】：「哈哈哈哈」
+bustshot0 小春A/店服>0,0+小春A/表情/呆れ>-7.5,1198+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_086
+␂【Koharu】：Don't laugh! Don't laugh at me, Onii-chan!␂【小春】：「笑わないで、笑わないでよ、お兄ちゃん！」␂【小春】：「不要笑，不要笑我啊，哥哥！」␂【小春】：「不要笑，不要笑我啊，哥哥！」
+␂【Masaomi】：Sorry, sorry! I wasn't making fun of you.␂【将臣】：「いやー、悪い悪い。別に小春のことをバカにしたわけじゃないんだ」␂【将臣】：「没，抱歉抱歉。我没有在嘲笑你」␂【將臣】：「沒，抱歉抱歉。我沒有在嘲笑妳」
+␂【Masaomi】：It's just I was thinking the exact same thing.␂【将臣】：「俺も同じことを考えちゃったからさ」␂【将臣】：「只是因为我想的和你一样」␂【將臣】：「只是因為我想的和你一樣」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh511_087
+␂【Koharu】：You were? You held your breath too?␂【小春】：「お兄ちゃんも？　息を止めてたの？」␂【小春】：「哥哥，你也屏住了呼吸？」␂【小春】：「哥哥，你也屏住了呼吸？」
+␂【Masaomi】：I didn't go that far, but I was totally obsessing about my breathing too.␂【将臣】：「さすがに息は止めてないけど、自分の息が気になってた」␂【将臣】：「也没有到那个地步，不过就是很在意自己的气息声」␂【將臣】：「也沒有到那個地步，不過就是很在意自己的氣息聲」
+bustshot0 小春B/店服>0,0+小春B/差分表情/さびしい>-29,1194+小春B/頬染め>-29,1152.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_088
+␂【Koharu】：Oh... So you were thinking about that too.␂【小春】：「そ、そっか……お兄ちゃんもなんだ……」␂【小春】：「是、是吗……哥哥也是啊……」␂【小春】：「是、是嗎……哥哥也是啊……」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_089
+␂【Koharu】：What do people usually talk about in these situations?␂【小春】：「普通はこういう時、どんな話をするんだろうね？」␂【小春】：「一般人在这种时候都会说些什么啊？」␂【小春】：「一般人在這種時候都會說些什麼啊？」
+␂【Masaomi】：Who knows? I've never been in a relationship before, either...␂【将臣】：「さあ？　なにせ俺も初めてだからな、恋人ができたのなんて……」␂【将臣】：「谁知道呢。怎么说我也是第一次交到女朋友……」␂【將臣】：「誰知道呢。怎麼說我也是第一次交到女朋友……」
+␂When we were just cousins, this silence wouldn't have bothered us.␂従兄妹という関係の時は、こういう無言があっても、そんな気にすることもなかった。␂在我们还只是表兄妹的时候，这样的沉默对我们来说不痛不痒。␂在我們還只是表兄妹的時候，這樣的沉默對我們來說不痛不癢。
+␂But now that we're a couple, we're floundering trying to fill it with words.␂なのに恋人となると、何か話さなくちゃと、焦ってしまう。␂但当我们成为了情侣之后就觉得要说些什么，感觉很焦躁。␂但當我們成為了情侶之後就覺得要說些什麼，感覺很焦躁。
+␂...Well, I'll be damned. Rentarou was actually right.␂……本当に廉太郎の言う通りなんだな。␂真的就像廉太郎说的一样……␂真的就像廉太郎說的一樣……
+bustshot0 小春A/店服>0,0+小春A/表情/恥ずかしい>-7.5,1211+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_090
+␂【Koharu】：Couple... Yeah, we're a couple.␂【小春】：「……恋人……恋人、なんだよね」␂【小春】：「……情侣……情侣，我们是情侣啊」␂【小春】：「……情侶……情侶，我們是情侶啊」
+bustshot0 小春A/店服>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_091
+␂【Koharu】：Wh-What do you think couples do together, Onii-chan?␂【小春】：「お、お兄ちゃんは……恋人って、何をするものだと思う？」␂【小春】：「哥、哥哥……你、你觉得情侣都会做些什么？」␂【小春】：「哥、哥哥……你、你覺得情侶都會做些什麼？」
+␂【Masaomi】：What do they do...?␂【将臣】：「何をするって……」␂【将臣】：「做什么……」␂【將臣】：「做什麼……」
+␂【Masaomi】：Go on dates, I guess? Eat together? Hold hands?␂【将臣】：「デートするだろ？　一緒にご飯食べるだろ？　手を繋ぐだろ？」␂【将臣】：「比如约会吧？还可以一起吃饭吧？还要牵手吧？」␂【將臣】：「像是約會吧？還可以一起吃飯吧？還有牽手吧？」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206+小春B/頬染め>-29,1152.5 Z:229.12201 Y:2349 X:25 TIME:300
+voice0 ０５・小春/koh511_092
+␂【Koharu】：Is that all...?␂【小春】：「それだけ……？」␂【小春】：「只有这些？」␂【小春】：「只有這些？」
+␂【Masaomi】：And I guess they... kiss and have s-s-sex, and stuff...?␂【将臣】：「あとは……だから、キス……とか……せ、せ、性行為、とか……？」␂【将臣】：「还有……就是，接吻……之类……性、性、〇〇，之类的？」␂【將臣】：「還有……就是，接吻……之類……性、性、性行為，之類的？」
+bustshot0 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5 Z:229.12201 Y:2349 X:25 TIME:300
+voice0 ０５・小春/koh511_093
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+␂Koharu's face flushes bright red.␂俺の言葉に、顔を真っ赤にする小春。␂小春听了我的话之后红透了脸。␂小春聽了我的話之後紅透了臉。
+␂She looks down at the ground in embarrassment.␂そのまま恥ずかしそうに俯いてしまった。␂随后她便羞涩地低下了头。␂隨後她便羞澀地低下了頭。
+␂【Masaomi】：Uh, I'm not saying I wanna do it right now or anything. You asked a question, so I was just answering it, that's all.␂【将臣】：「いや、別に今すぐどうこうって話じゃなくてさ、あくまで小春が質問をしてきたから、その返答をしただけであって――」␂【将臣】：「呃，我也不是说现在就要怎样怎样。我只是在回答你的问题罢了……」␂【將臣】：「呃，我也不是說現在就要怎樣怎樣。我只是在回答你的問題罷了……」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5+小春B/頬染め>-29,1152.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/考える2>-22,1181.5+小春B/頬染め>-29,1152.5 小春A/店服>0,0+小春A/表情/呆れ>-7.5,1198+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_094
+␂【Koharu】：But you've thought about it, haven't you? That's why you brought it up.␂【小春】：「でも……気になってるんだよね？　だから、質問の答えとして出てきたんだよね？」␂【小春】：「可是……你也很在意这个吧？所以你才会做出这样的回答的啊」␂【小春】：「可是……你也很在意這個吧？所以你才會做出這樣的回答的啊」
+␂【Masaomi】：Well, uh...␂【将臣】：「それは、まあ……」␂【将臣】：「这个嘛……确实」␂【將臣】：「這個嘛……確實」
+␂【Masaomi】：You're really cute, and I really love you. You've grown into the most attractive woman in the world to me.␂【将臣】：「小春は可愛いし、俺は小春のことが大好きだし。何より、魅力的な女の子に成長してるんだから」␂【将臣】：「你很可爱，我也很喜欢你。最重要的是你已经长成有魅力的女孩子了」␂【將臣】：「妳很可愛，我也很喜歡妳。最重要的是妳已經長成有魅力的女孩子了」
+␂【Masaomi】：So to be totally honest... Yeah, I've thought about it.␂【将臣】：「正直に言えば、そりゃ……気にはなってる」␂【将臣】：「实话实说，那个……我确实挺在意那个」␂【將臣】：「說實話，那個……我的確滿在意那個」
+bustshot0 小春A/店服>0,0+小春A/表情/恥ずかしい>-7.5,1211+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+voice0 ０５・小春/koh511_095
+␂【Koharu】：...Yeah.␂【小春】：「……うん……」␂【小春】：「……嗯……」␂【小春】：「……嗯……」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情/恥ずかしい>-7.5,1211+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情（追加）/わたわたbわたわたe追加口>-2.5,1199.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_096
+␂【Koharu】：T-T-T... T-T-T-T-To tell the truth, I-I-I've thought about it t-t-too.␂【小春】：「じ、じじっじじじっじじじじじじ実はね、わわわわたしもももきになってるっ」␂【小春】：「其、其其其其其其其实，我我我我我我也在意那个」␂【小春】：「其、其其其其其其其實，我我我我我我也在意那個」
+␂【Masaomi】：T-Take it easy, Koharu. Your voice is shaking so much I can barely understand you.␂【将臣】：「お、落ち着け小春。声が震えすぎてて聞き取りづらい」␂【将臣】：「冷、冷静一点。你的声音抖得让我听不清了」␂【將臣】：「冷、冷靜一點。妳的聲音抖得讓我聽不清了」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 小春A/店服>0,0+小春A/表情/焦る>-1,1209+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春A/店服>0,0+小春A/表情/しょんぼり>-5,1196.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_097
+␂【Koharu】：R-Right. Sorry.␂【小春】：「う、うん……ごめんなさい……」␂【小春】：「嗯、嗯……抱歉……」␂【小春】：「嗯、嗯……抱歉……」
+␂【Masaomi】：You don't need to apologize. Just take a deep breath and try again.␂【将臣】：「謝らなくてもいいよ、落ち着いてくれたなら。それで？」␂【将臣】：「不用道歉，你冷静下来就好。你刚才想说什么？」␂【將臣】：「不用道歉，你冷靜下來就好。你剛才想說什麼？」
+bustshot0 小春A/店服腕差分>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情/恥ずかしい>-7.5,1211+小春A/頬染め>-9.5,1157.5 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/差分表情/さびしい>-29,1194+小春B/頬染め>-29,1152.5 小春A/店服腕差分>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/悲しいbしょんぼりe恥ずかしいm>-3.5,1202+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_098
+␂【Koharu】：Um, well... I've thought about it too. About, um, kissing, and... s-sex and stuff...␂【小春】：「あの、あの……私もね、気になってるの。キスとか、その……せ、性行為……とか……」␂【小春】：「那个，那个……我也在意那个。包括接吻啊，还有……性、〇〇……之类……」␂【小春】：「那個，那個……我也在意那個。包括接吻啊，還有……性、性行為……之類……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：Well, you're a healthy young woman. It makes sense...␂【将臣】：「まっ、まあ小春も年頃の健康的な女の子だもんな。それぐらいは、まあ……」␂【将臣】：「也、也是，你也是个健康的适龄女子了。这很正常，嗯……」␂【將臣】：「也、也是，你也是個健康的適齡女子了。這很正常，嗯……」
+bustshot0 小春A/店服腕差分>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/悲しいb脇見2e恥ずかしいm>-3.5,1202+小春A/頬染め>-9.5,1157.5 小春B/店服>0,0+小春B/差分表情/さびしい>-29,1194+小春B/頬染め>-29,1152.5 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_099
+␂【Koharu】：B-But I don't have any experience with that stuff, so I'm scared...␂【小春】：「で、でもね、私……そういう知識が全然なくて……だから、不安なの……」␂【小春】：「可、可是啊，我……我完全不了解那些……所以有点担心……」␂【小春】：「可、可是啊，我……我完全不了解那些……所以有點擔心……」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194+小春B/頬染め>-29,1152.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/差分表情/さびしい>-29,1194+小春B/頬染め>-29,1152.5 小春A/店服腕差分>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_100
+␂【Koharu】：Scared that when the time comes, I won't be able to do it right, and you won't like me anymore...␂【小春】：「もしそういう時が来たときに、ちゃんとできなかったら、お兄ちゃんに嫌われちゃうんじゃないかって……」␂【小春】：「要是真的到了要做的时候做不好，被哥哥你讨厌了该怎么办……」␂【小春】：「要是真的到了要做的時候做不好，被哥哥你討厭了該怎麼辦……」
+␂【Masaomi】：I wouldn't stop liking you over something like that.␂【将臣】：「そんなことで嫌いになったりはしない」␂【将臣】：「我怎么会因为这种事情讨厌你」␂【將臣】：「我怎麼會因為這種事情討厭妳」
+bustshot0 小春A/店服腕差分>0,0+小春A/表情/呆れ>-7.5,1198+小春A/頬染め>-9.5,1157.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情/困った>-11,1211+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情/悲しい>-3.5,1200+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_101
+␂【Koharu】：But remember what Ren-nii said... about never living it down?␂【小春】：「でも、ほら、廉兄だって……トラウマがどうとか言ってたから」␂【小春】：「可是，你想啊，廉哥他都说……会留下心理阴影之类的了」␂【小春】：「可是，你想啊，廉哥他都說……會留下心理陰影之類的了」
+␂【Masaomi】：Right, yeah, he did say something like that.␂【将臣】：「あー……言ってたな」␂【将臣】：「啊……他确实说过」␂【將臣】：「啊……他確實說過」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 小春A/店服腕差分>0,0+小春A/表情/不満げ>-20.5,1208.5+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:500
+execute
+bustshot0 change 小春A/店服腕差分>0,0+小春A/表情（追加）/わたわたb不満げ2e不満げm>-5.5,1201.5+小春A/頬染め>-9.5,1157.5 小春A/店服腕差分>0,0+小春A/表情（追加）/不満げ2bベースeふんっm>-0.5,1203.5+小春A/頬染め>-9.5,1157.5
+voice0 ０５・小春/koh511_102
+␂【Koharu】：Th-That's why, Onii-chan!␂【小春】：「だ、だからね、お兄ちゃん！」␂【小春】：「所、所以呀，哥哥！」␂【小春】：「所、所以呀，哥哥！」
+␂【Masaomi】：Y-Yes!?␂【将臣】：「はっ、はい！」␂【将臣】：「怎、怎么了？！」␂【將臣】：「怎、怎麼了？！」
+bustshot0 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194+小春B/頬染め>-29,1152.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5+小春B/頬染め>-29,1152.5
+voice0 ０５・小春/koh511_103
+␂【Koharu】：Would you let me... study in advance?␂【小春】：「事前に……勉強させてもらえないかな？」␂【小春】：「能不能……提前教教我呢？」␂【小春】：「能不能……提前教教我呢？」
+␂【Masaomi】：Study, you say?␂【将臣】：「勉強……と、おっしゃいますと？」␂【将臣】：「你说……要我教你？」␂【將臣】：「你說……要我教妳？」
+chapterH1koh:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.bustshot0 erase TIME:300
+execute
+voice0 ０５・小春/koh511_104
+␂【Koharu】：N-Now, if you'll excuse me.␂【小春】：「じゃ、じゃあ……失礼します」␂【小春】：「那、那就……麻烦哥哥了」␂【小春】：「那、那就……麻煩哥哥了」
+␂【Masaomi】：Oh, yes, by all means.␂【将臣】：「あ、はい。よろしくお願いします」␂【将臣】：「啊、好的。还请多多指教」␂【將臣】：「啊、好的。還請多多指教」
+␂After this bewildering exchange, Koharu reaches toward my trousers.␂よくわからない挨拶を交わしてから、小春が俺のズボンに手をかける。␂我们毫无逻辑地打过招呼后，小春将手放在了我的裤裆上。␂我們毫無邏輯地打過招呼後，小春將手放在了我的褲襠上。
+@OpenArchive ev502a
+␂And then...␂そして――␂然后……␂然後……
+@DisableWindow
+.sprite0 ev502a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０５・小春/koh511_105
+␂【Koharu】：Hyah!?␂【小春】：「ひゃっ！？」␂【小春】：「呀！？」␂【小春】：「呀！？」
+␂My penis is exposed to the open air.␂ペニスが外気に触れる。␂我的阴茎暴露在了外边。␂我的陰莖暴露在了外面。
+␂Koharu stares mutely at the organ before her.␂そしてそれを目の前で見せられた小春が……絶句していた。␂而将此收入眼帘的小春……哑口无言。␂而將此收入眼簾的小春……啞口無言。
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_106
+␂【Koharu】：......␂【小春】：「………………」␂【小春】：「……」␂【小春】：「……」
+␂So this is what she was talking about.␂これが、小春の言い出したこと。␂这就是小春刚才所说的……␂這就是小春剛才所說的……
+␂She was looking for some hands-on studying by seeing the thing in the flesh.␂実物を見てみるという、勉強。␂百闻不如一见的“教学”。␂百聞不如一見的“教學”。
+␂【Masaomi】：K-Koharu? You okay?␂【将臣】：「こ……小春？　大丈夫か？」␂【将臣】：「小……小春。你没事吧？」␂【將臣】：「小……小春。妳沒事吧？」
+sprite0 change ev502a/Aa
+execute
+voice0 ０５・小春/koh511_107
+␂【Koharu】：Hah!? Y-Yes, I'm fine, this is no big deal.␂【小春】：「――ハッ！？　う、うん、平気だよ、これぐらいなんでもないっ」␂【小春】：「……哎呀！？没、没事，没关系的。这怎么可能吓得到我」␂【小春】：「……哎呀！？沒、沒事，沒關係的。這怎麼可能嚇得到我」
+sprite0 change ev502a/Aa+ev502a/Ab>-101,140
+execute
+voice0 ０５・小春/koh511_108
+␂【Koharu】：H-Hello... Nice to meet you.␂【小春】：「は、はじめまして……こんばんは」␂【小春】：「初、初次见面……你好啊」␂【小春】：「初、初次見面……你好啊」
+␂【Masaomi】：You know it's not gonna respond, right?␂【将臣】：「いや、挨拶されても、返事とかできないから」␂【将臣】：「呃，你和它打招呼它也不会回应你的啊」␂【將臣】：「呃，妳和它打招呼它也不會回應你的喔」
+sprite0 change ev502a/Aa
+execute
+voice0 ０５・小春/koh511_109
+␂【Koharu】：R-Right, of course... Hyahn!?␂【小春】：「そ、そうだよね……ひゃんっ！？」␂【小春】：「对、对啊……呀！？」␂【小春】：「對、對啊……呀！？」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_110
+␂【Koharu】：O-O-O-O-Onii-chan! It just responded! It twitched in response!␂【小春】：「おおおおお兄ちゃん！　今返事したよ！？　ビクンって、返事した！」␂【小春】：「哥哥哥哥哥哥哥！它回应我了啊！他跳了一下回应我了！」␂【小春】：「哥哥哥哥哥哥哥！它回應我了啊！它跳了一下回應我了！」
+␂【Masaomi】：That wasn't a response. I just tensed up, that's all.␂【将臣】：「それ、返事じゃないから。俺がちょっと力を入れちゃっただけだから」␂【将臣】：「这才不是回应呢。只是我稍微用了点力罢了」␂【將臣】：「這才不是回應呢。只是我稍微用了點力罷了」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_111
+␂【Koharu】：O-Oh... I see.␂【小春】：「そ、そっか……そうなんだ……」␂【小春】：「是、是吗……原来是这样……」␂【小春】：「是、是嗎……原來是這樣……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_112
+␂【Koharu】：Fwah... Wow... Is it always this hard?␂【小春】：「ふっ、ふわぁ……すごい、これって……普段からいつもこんなに硬いの？」␂【小春】：「哇、哇啊……好厉害。它……平常也是这么硬的吗？」␂【小春】：「哇、哇啊……好厲害。它……平常也是這麼硬的嗎？」
+␂【Masaomi】：No, it's usually much softer. It's hard because I'm... really aroused right now.␂【将臣】：「いや、普段はもっと萎んでる。今はなんていうか……すごく興奮してるから」␂【将臣】：「没，一般情况下它要更小。现在怎么说呢……毕竟我很兴奋嘛」␂【將臣】：「沒，一般情況下它會更小。現在怎麼說呢……畢竟現在我很興奮嘛」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_113
+␂【Koharu】：Oh... I see...␂【小春】：「そ、そっか……そうなんだ……」␂【小春】：「是、是吗……原来是这样……」␂【小春】：「是、是嗎……原來是這樣……」
+sprite0 change ev502a/Aa+ev502a/Ab>-101,140
+execute
+voice0 ０５・小春/koh511_114
+␂【Koharu】：It's so hard and... b-b-b-b-b-big... Huh? It is big, right?␂【小春】：「硬い、それに……お、おおおお大きい……え？　大きいんだよね、コレ」␂【小春】：「它硬硬的，而且……好、好好好好好好大……哎？它怎么这么大」␂【小春】：「它硬硬的，而且……好、好好好好好好大……咦？它怎麼這麼大」
+␂【Masaomi】：Well, I dunno. I've never compared it to anyone else's before.␂【将臣】：「いや、どうだろ……俺も他人と比べるなんてことはしないからなぁ……」␂【将臣】：「呃，我也不清楚……毕竟我又没和别人对比过……」␂【將臣】：「呃，我也不清楚……畢竟我又沒和別人對比過……」
+␂【Masaomi】：B-But I'm at least confident in saying it's not small.␂【将臣】：「で、でもまあ、小さくはないと自負してるよ」␂【将臣】：「可、可是我自认还是不小的」␂【將臣】：「可、可是我自認還是不小的」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_115
+␂【Koharu】：I-I see... You're a real man, Onii-chan...␂【小春】：「そ、そっか……やっぱりお兄ちゃんはオトナなんだね……」␂【小春】：「是、是吗……哥哥果然很成熟啊……」␂【小春】：「是、是嗎……哥哥果然很成熟啊……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Sorry, Koharu, but I may have been showing off a bit there.␂すまん、小春。俺は今、見栄を張ってしまったよ……。␂抱歉，小春。我刚才只是在虚张声势罢了……␂抱歉，小春。我剛才只是在虛張聲勢罷了……
+␂While it's true I've never compared myself to anyone, I'm pretty sure I'm not anything to write home about.␂誰かと比較したことはないけれど、少なくとも驚くほど大きくはないんだよ、多分。␂虽然我没和别人对比过，但应该也没有大到吓人的地步。␂雖然我沒和別人對比過，但應該也沒有大到嚇人的地步。
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_116
+␂【Koharu】：So... this is the hole your pee... and your s-semen come from, right?␂【小春】：「じゃあ……この穴からおしっこが出たり……せっ、精液が出たり……するんだね」␂【小春】：「那……小便和精、精子……就是从这个洞里……射出来的吗」␂【小春】：「那……小便和精、精子……就是從這個洞裡……射出來的嗎」
+␂【Masaomi】：K-Koharu-san!?␂【将臣】：「――こっ、小春さん！？」␂【将臣】：「……小、小春同学！？」␂【將臣】：「……小、小春妹妹！？」
+sprite0 change ev502a/Aa
+execute
+voice0 ０５・小春/koh511_117
+␂【Koharu】：Hyah! Wh-What? What's wrong?␂【小春】：「ひぇ！？　な、なに？　どうかしたの？」␂【小春】：「呀！？怎、怎么？怎么了呀？」␂【小春】：「呀！？怎、怎麼？怎麼了呀？」
+␂【Masaomi】：Uh, did you just say 'semen'...?␂【将臣】：「いや、お前今……精液って……」␂【将臣】：「没，你刚才……说“精液”……」␂【將臣】：「沒，妳剛才……說“精液”……」
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_118
+␂【Koharu】：W-Well, yeah! We learn about that kinda stuff in sex ed... And I've done some of my own research too...␂【小春】：「そ、そりゃあ、保健体育の授業も受けたし……私だって多少は、そういう知識を調べたり……」␂【小春】：「是、是啊，保健体育课的时候学过啊……而且我也会多多少少查过一点这方面的知识啊……」␂【小春】：「是、是啊，保健體育課的時候學過啊……而且我也會多多少少查過一點這方面的知識……」
+␂【Masaomi】：You researched it? How so?␂【将臣】：「調べるって……どうやって？」␂【将臣】：「你……是怎么查的？」␂【將臣】：「妳……是怎麼查的？」
+voice0 ０５・小春/koh511_119
+␂【Koharu】：Like, on the internet... and listening to stories from my friends...␂【小春】：「インターネットとか……他にも、友達から噂で聞いたりとか……」␂【小春】：「用网络啊……还有从朋友那里听说啊……」␂【小春】：「用網路啊……還有從朋友那裡聽說……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Koharu really has grown up...␂小春も本当に、成長したんだなぁ……。␂小春也是真的长大了啊……␂小春也是真的長大了啊……
+␂I'd thought she was this pure, innocent girl... but now here she is with my dick in her hand...␂あんなに無邪気な女の子だと思っていたのに……今では俺のペニスを握りしめているんだから……。␂我以为她是那么的天真无邪……结果现在她却握着我的阴茎……␂我以為她是那麼的天真無邪……結果現在她卻握著我的陰莖……
+␂While my mind is awhirl with such thoughts, Koharu continues to examine my penis intently.␂と、意味不明な感慨にふけっている間も、小春はマジマジと俺のペニスを観察し続けていた。␂她直勾勾地观察我的阴茎，发出了我无法理解的感慨。␂她直直地觀察我的陰莖，發出了我無法理解的感慨。
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_120
+␂【Koharu】：Hmm. It's bright red and rock hard... Oh, but the tip is kinda squishy.␂【小春】：「ふーん……真っ赤で、こんなにカチカチで……あっ、でも先っぽは少しフニフニしてる」␂【小春】：「唔……它红彤彤的，又这么硬……啊，不过它的尖端有点软绵绵的感觉」␂【小春】：「唔……它紅紅的，又這麼硬……啊，不過它的尖端有點軟綿綿的感覺」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_121
+␂【Koharu】：Is this the part they call the glans?␂【小春】：「これが、亀頭っていう部分？」␂【小春】：「这就是龟头？」␂【小春】：「這就是龜頭？」
+␂【Masaomi】：Ngh. Th-That's right.␂【将臣】：「ん……そ、そうだな」␂【将臣】：「嗯……是、是啊」␂【將臣】：「嗯……是、是啊」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_122
+␂【Koharu】：And this is the edge of the glans.␂【小春】：「じゃあ、コッチがカリなんだ……」␂【小春】：「那这里就是冠状沟啰……」␂【小春】：「那這裡就是冠狀溝囉……」
+␂She explores my penis as though she's legitimately studying it.␂まるで勉強するように、俺のペニスを確かめる小春。␂小春就像是在学习一样捣鼓我的阴茎。␂小春就像是在學習一樣弄我的陰莖。
+␂It's like I'm unknowingly harassing a naive girl... Feels kinda immoral.␂無知な女の子に、それと知らせずにセクハラをしているみたいで……なんか、背徳感があるな、コレ。␂简直就像是我在性骚扰无知的女孩子，而她却不自知……有种背德感在我心头萦绕。␂簡直就像是我在性騷擾無知的女孩子，而她卻不自知……有種背德感在我心頭縈繞。
+voice0 ０５・小春/koh511_123
+␂【Koharu】：This is... Onii-chan's cock...␂【小春】：「これが……お兄ちゃんの、おち●ちん……」␂【小春】：「这就是……哥哥的肉棒……」␂【小春】：「這就是……哥哥的小雞雞……」
+␂【Masaomi】：――!?!?␂【将臣】：「――ッ！？！？」␂【将臣】：「唔！？！？」␂【將臣】：「嗚！？！？」
+voice0 ０５・小春/koh511_124
+␂【Koharu】：It's totally different from when we were kids. This is a real, adult cock...␂【小春】：「やっぱり子供の頃とは全然違う……オトナのおち●ちん……」␂【小春】：「这个大人的肉棒……和小时候好不一样啊……」␂【小春】：「這個大人的小雞雞……和小時候差好多啊……」
+␂【Masaomi】：Wh-When we were kids?␂【将臣】：「こ、子供の頃？」␂【将臣】：「小、小时候？」␂【將臣】：「小、小時候？」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_125
+␂【Koharu】：You don't remember? We used to take baths together.␂【小春】：「覚えてない？　一緒にお風呂とか入ったのに」␂【小春】：「你不记得了吗？我们小时候还一起泡过澡呢」␂【小春】：「你不記得了嗎？我們小時候還一起泡過澡呢」
+␂【Masaomi】：Oh... Did we?␂【将臣】：「あー……そんなこともあったっけ？」␂【将臣】：「噢……还有过这种事？」␂【將臣】：「喔……還有過這種事？」
+␂That must have been before I even started elementary school.␂多分、俺が小学校に上がる前の年頃だろう。␂那八成是在我上小学之前发生的事吧。␂那八成是在我上小學之前發生的事吧。
+␂Which means Koharu was even younger...␂ってなると、小春はさらに小さかった計算になる。␂也就是说那时候小春要更加年幼。␂也就是說那時候小春要更加年幼。
+␂【Masaomi】：You have a good memory.␂【将臣】：「よく覚えてるな、そんな昔の事」␂【将臣】：「亏你还记得那么久以前的东西啊」␂【將臣】：「虧妳還記得那麼久以前的東西啊」
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_126
+␂【Koharu】：Oh, it's not like I remember it vividly. But, um...␂【小春】：「あっ！　そこまで鮮明に覚えてるわけじゃないよ？　でも、あの……」␂【小春】：「啊！我也没有记得那么清楚哦。只是，那个……」␂【小春】：「啊！我也沒有記得那麼清楚哦。只是，那個……」
+voice0 ０５・小春/koh511_127
+␂【Koharu】：I remember thinking you had this part I didn't, but that it wasn't like my dad's at all. Something like that.␂【小春】：「私にはついてないものがついてるなーって。でも、お父さんとは全然違うなーって……そういう印象があって」␂【小春】：「印象中……我只是觉得这是我没有的东西，不过它和爸爸的又完全不一样」␂【小春】：「印象中……我只是覺得這是我沒有的東西，不過它和爸爸的又完全不一樣」
+␂【Masaomi】：Ah, I see...␂【将臣】：「ああ……なるほど」␂【将臣】：「噢……原来如此」␂【將臣】：「喔……原來如此」
+sprite0 change ev502a/Aa+ev502a/Ad>-101.5,140
+execute
+voice0 ０５・小春/koh511_128
+␂【Koharu】：Haah... I'm glad I got to take a look in advance.␂【小春】：「はぁぁぁ……予め確認させてもらってよかった」␂【小春】：「唉……还好我提前确认了一下」␂【小春】：「唉……還好我提前確認了一下」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_129
+␂【Koharu】：It's exciting to think that this is gonna go inside me...␂【小春】：「これが……私の中に入る……ドキドキするね……」␂【小春】：「这个玩意儿……就要进到我的身体里了……好紧张啊……」␂【小春】：「這個東西……就要進到我的身體裡了……好緊張啊……」
+␂【Masaomi】：I-If you're done looking, can I put it away now?␂【将臣】：「か、確認が終わったのなら、そろそろいいかな？」␂【将臣】：「你看够了的话，我差不多就收起来了哦」␂【將臣】：「妳看夠了的話，我差不多就收起來了哦」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_130
+␂【Koharu】：Hold your horses, Onii-chan. I mean, i-it can't be good for you to stay hard like this.␂【小春】：「まだ駄目だよ、お兄ちゃん。だって……こ、こんなに硬いままじゃ大変でしょう？」␂【小春】：「还不行哦，哥哥。因为……它、它硬成这样，你也很为难的吧?」␂【小春】：「還不行哦，哥哥。因為……它、它硬成這樣，你也很辛苦吧?」
+␂【Masaomi】：It's not really a problem.␂【将臣】：「大変ってことはないけど」␂【将臣】：「也没有多为难」␂【將臣】：「也沒有多辛苦啦」
+␂I wouldn't make it far in society if I couldn't control this part of me.␂さすがにそれぐらいの自制が出来なきゃ社会で生きていけないと思う。␂如果这点自制都做不到的话还怎么在这个社会上生存。␂如果這點自制都做不到的話還怎麼在這個社會上生存。
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_131
+␂【Koharu】：B-But! When it gets like this... d-doesn't it want release?␂【小春】：「で、でも！　こんな風になったら……す、スッキリしたい物なんじゃないの？」␂【小春】：「可、可是啊！它变成这样了……也、也就是说它想要得到一点释放吧」␂【小春】：「可、可是啊！它變成這樣了……也、也就是說它想要得到一點釋放吧」
+␂【Masaomi】：Well, uh... I guess.␂【将臣】：「それは、まあ……な」␂【将臣】：「这……可以这么说吧」␂【將臣】：「這……可以這麼說」
+voice0 ０５・小春/koh511_132
+␂【Koharu】：Th-Then I'll... um... do it for you.␂【小春】：「……じゃ、じゃあ……その……私が、してあげる」␂【小春】：「……那、那……那就……我来帮你吧」␂【小春】：「……那、那……那就……我來幫你吧」
+␂【Masaomi】：Huh?␂【将臣】：「え？」␂【将臣】：「哎？」␂【將臣】：「咦？」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_133
+␂【Koharu】：I want to, so... Just stay still, okay, Onii-chan?␂【小春】：「してあげたいから……ジッとしててね、お兄ちゃん」␂【小春】：「是我自己想要这么做的……哥哥你不要动哦」␂【小春】：「是我自己想要這麼做的……哥哥你不要動哦」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_134
+␂【Koharu】：Mm... *lick* ␂【小春】：「ん……れろ……れろ……」␂【小春】：「嗯……哧溜……哧溜……」␂【小春】：「嗯……哧溜……哧溜……」
+␂【Masaomi】：―――!?!?␂【将臣】：「―――ッ！？」␂【将臣】：「唔！？」␂【將臣】：「唔！？」
+␂With my cock still in her hand, Koharu's cute little tongue brushes the tip.␂握ったペニスの先っぽに、小春の可愛い舌先が触れる。␂小春握着我的阴茎，可爱的舌尖触碰到了我的龟头。␂小春握著我的陰莖，可愛的舌尖觸碰到了我的龜頭。
+␂She seems nervous, but certainly not unwilling.␂おっかなびっくりといった様子ながらも、それは決して嫌そうな雰囲気ではない。␂她有点畏畏缩缩又惊诧，但却没有一丝嫌弃。␂她有點畏畏縮縮又驚詫，但卻沒有一絲嫌棄。
+voice0 ０５・小春/koh511_135
+␂【Koharu】：Mmwah, mmph... *lick* *slurp* ␂【小春】：「れろ……れるんっ、ちゅっ……ちゅっ……れろれろれろれろ」␂【小春】：「哧溜……哧溜嗯，啾……啾……哧溜哧溜哧溜哧溜」␂【小春】：「哧溜……哧溜嗯，啾……啾……哧溜哧溜哧溜哧溜」
+␂【Masaomi】：K-Koharu!? Do you know what you're doing!?␂【将臣】：「こっ、小春！？　自分が何してるのか、わかってるのか！？」␂【将臣】：「小、小春！？你知道你在做什么吗！？」␂【將臣】：「小、小春！？你知道妳在做什麼嗎！？」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_136
+␂【Koharu】：Yep, I do. This is called a blowjob, right?␂【小春】：「うん……知ってるよ、フェラチオ……って言うんだよね、こういうの……」␂【小春】：「嗯……知道啊，这就是……口交嘛……」␂【小春】：「嗯……知道啊，這就是……口交嘛……」
+␂【Masaomi】：Where did you learn that?␂【将臣】：「どこでそんなこと……」␂【将臣】：「你从哪里学来的……」␂【將臣】：「妳從哪裡學來的……」
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_137
+␂【Koharu】：When I was looking online... I found a lot of things...␂【小春】：「インターネットで調べたときに、ちょっと……色々と……」␂【小春】：「上网查的时候……学到了一点……」␂【小春】：「上網查的時候……學到了一點……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_138
+␂【Koharu】：Mmph... *slurp* Mm, omm, mmph... *lick* *slurp* You don't like it? Want me to stop?␂【小春】：「れるんっ、れろれろ……ちゅぅぅぅ……れろっ、れろっ、れろっ、れろっ、嫌かな？　止めて欲しい？」␂【小春】：「哧溜，哧溜哧溜……啾……哧溜，哧溜，哧溜，哧溜，你不喜欢吗？要我停下来吗？」␂【小春】：「哧溜，哧溜哧溜……啾……哧溜，哧溜，哧溜，哧溜，你不喜歡嗎？要我停下來嗎？」
+␂【Masaomi】：Hell no. But you're not forcing yourself to do this, are you?␂【将臣】：「そんなことは決してないが……無理してないか？」␂【将臣】：「我当然喜欢……但是你没有勉强自己吧？」␂【將臣】：「我當然喜歡……但是妳沒有勉強自己吧？」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_139
+␂【Koharu】：Nope. Maybe it's because it's you, but it feels... really natural. Mmph... *slurp*␂【小春】：「うん、してない。お兄ちゃんのだからかな？　あんまり……気にならないの……ちゅっ、れろれろっ」␂【小春】：「没，一点都没。或许因为这是哥哥的阴茎吧，我似乎……并不是很介意……啾，哧溜」␂【小春】：「沒，一點都沒有。或許因為這是哥哥的陰莖吧，我似乎……並不是很介意……啾，哧溜」
+␂Koharu moves her tongue over my dick like a cat or dog lapping at water.␂小春はぺろぺろと、まるで水を舐める犬か猫みたいに、俺のペニスに舌を這わせていた。␂小春像是一只挑动舌头喝水的小狗或是小猫一样用舌头舔舐我的阴茎。␂小春像是一隻挑動舌頭喝水的小狗或是小貓一樣用舌頭舔舐我的陰莖。
+␂I can't believe she's doing this...␂まさか小春がこんなことをしてくれるなんて……。␂我没想到小春竟会帮我这样做……␂我沒想到小春竟會幫我這樣做……
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_140
+␂【Koharu】：Nngh... I'm doing something really naughty, aren't I...␂【小春】：「うっ、うー……私、なんだか凄いことをしてるよね……」␂【小春】：「唔、唔……我好像在做什么很了不得的事情……」␂【小春】：「唔、唔……我好像在做什麼很不得了的事情……」
+␂【Masaomi】：Yeah, really naughty.␂【将臣】：「ああ、すごいことをしてるな」␂【将臣】：「嗯，非常了不得」␂【將臣】：「嗯，非常不得了」
+voice0 ０５・小春/koh511_141
+␂【Koharu】：Don't tell anyone else, okay? It'll be our little secret.␂【小春】：「こんなこと……他の人には言わないでね。絶対にナイショだよ？」␂【小春】：「不要和别人说这件事哦。一定要保密哦」␂【小春】：「不要和別人說這件事哦。一定要保密哦」
+␂【Masaomi】：I would never.␂【将臣】：「言うわけないだろ、他の奴に」␂【将臣】：「这怎么可能会说得出口啊」␂【將臣】：「這怎麼可能會說得出口啊」
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_142
+␂【Koharu】：Okay. Then I'll keep going.␂【小春】：「うん……じゃあ、続けるね」␂【小春】：「嗯……那我继续做哦」␂【小春】：「嗯……那我繼續做哦」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_143
+␂【Koharu】：Mmph, mm, mm... *slurp* Mm, mmph...␂【小春】：「れるっ、れろっ……れろれろ、ちゅっ、ちゅぅぅぅ……れろれろれろれろ」␂【小春】：「哧溜，哧溜……哧溜哧溜，啾，啾……哧溜哧溜哧溜哧溜」␂【小春】：「哧溜，哧溜……哧溜哧溜，啾，啾……哧溜哧溜哧溜哧溜」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_144
+␂【Koharu】：Onii-chan, this is how you give a blowjob, isn't it? Am I doing it right?␂【小春】：「お兄ちゃん、フェラチオってこういうのでいいんだよね？　私、ちゃんとできてる？」␂【小春】：「哥哥，口交就是要这样做的吧？我做得怎么样啊？」␂【小春】：「哥哥，口交就是要這樣做的吧？我做得怎麼樣啊？」
+␂【Masaomi】：Yeah... No complaints here.␂【将臣】：「ああ……できてる、文句ない」␂【将臣】：「嗯……做得很好，无可挑剔」␂【將臣】：「嗯……做得很好，無可挑剔」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_145
+␂【Koharu】：Really? Good. Ehehe... Mmph... *lick* *slurp* *smack*␂【小春】：「本当？　そっか……よかった。えへへ……れるん、ちゅっ、ちゅっ、ちゅぅぅぅぅ……れろれろれろれろ」␂【小春】：「真的？是吗……那太好了。嘿嘿嘿……哧溜，啾，啾，啾……哧溜哧溜哧溜哧溜」␂【小春】：「真的？是嗎……那太好了。嘿嘿嘿……哧溜，啾，啾，啾……哧溜哧溜哧溜哧溜」
+␂【Masaomi】：...!␂【将臣】：「―――ッ」␂【将臣】：「——」␂【將臣】：「——」
+␂Looking pleased, she picks up the pace of her tongue's movements.␂小春は嬉しそうに、舌を動かすペースを上げる。␂小春似乎出于欣喜，舌头运动得更快了。␂小春似乎出於欣喜，舌頭運動得更快了。
+␂Although she seems a little embarrassed, there's no trace of revulsion. She's licking my cock as though she's genuinely into it.␂羞恥心はあっても、嫌悪感は全くないらしい。␂她虽有些羞涩，但是却毫不嫌弃我的阴茎。␂她雖有些羞澀，但是卻毫不嫌棄我的陰莖。
+␂As she does so, the end is getting wet and shiny with her saliva.␂小春は本当に嬉しそうにペニスを舐め……先っぽは見る間に小春の唾液でベトベトになっていた。␂她开心地舔舐我的阴茎……而我的龟头也在不经意间被她舔得湿润。␂她開心地舔舐我的陰莖……而我的龜頭也在不經意間被她舔得濕潤。
+sprite0 change ev502a/Ba+ev502a/Bf>-100,140
+execute
+voice0 ０５・小春/koh511_146
+␂【Koharu】：Mmph, mm, mm... Is it okay if I do it a bit harder? Mmph...␂【小春】：「れるっ、れろれろ……んんっ、もうちょっと強めにしても、大丈夫そう？　れるれる」␂【小春】：「哧溜，哧溜哧溜……嗯，我可以再用力一点吗？哧溜哧溜」␂【小春】：「哧溜，哧溜哧溜……嗯，我可以再用力一點嗎？哧溜哧溜」
+␂The tip of her tongue traces around the rim of the glans where it joins to the shaft, like she's learning the feel of it.␂その感触を確かめるように、小春は舌先でペニスをツンツンとつつき、カリの付け根あたりを舐めとっていく。␂他就像是在摸索我阴茎的触感一样用舌尖轻戳它，又用舌头来回舔冠状沟根部。␂他就像是在摸索我陰莖的觸感一樣用舌尖輕戳它，又用舌頭來回舔冠狀溝根部。
+voice0 ０５・小春/koh511_147
+␂【Koharu】：I've read that it feels really good here... Is that true? If I lick it like this... Mm... *smack* *slurp* ␂【小春】：「ここ、気持ちいいって書いてあったけど……本当？　こんな、風に……れるっ、じゅるんっ、れりょれりょ……れるるる」␂【小春】：「我看的资料里说弄这里会很舒服……是真的吗？像这样……哧溜，哧溜哧溜……哧溜溜」␂【小春】：「我看的資料裡說弄這裡會很舒服……是真的嗎？像這樣……哧溜，哧溜哧溜……哧溜溜」
+␂【Masaomi】：Ngh! Ah...!␂【将臣】：「ぅっ！　ぁっ……！」␂【将臣】：「唔！啊……！」␂【將臣】：「唔！啊……！」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_148
+␂【Koharu】：Haah, haah... Onii-chan, you totally just moaned. Wow, it's really true.␂【小春】：「んぁぁ、はぁぁ……お兄ちゃん、今、声を漏らしてた……すごい……本当だったんだ」␂【小春】：「嗯啊啊，哈啊啊……哥哥你刚才都叫出声了……好厉害……是真的啊」␂【小春】：「嗯啊啊，哈啊啊……哥哥你剛才都叫出聲了……好厲害……是真的啊」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+␂Koharu seems even more delighted by my reaction.␂俺の反応を見た小春はさらに嬉しそうに、俺のペニスを舐めていった。␂小春见到我的反应之后似乎更加高兴了，开始更加卖力地舔我的阴茎。␂小春見到我的反應之後似乎更加高興了，開始更加賣力地舔我的陰莖。
+␂The pleasure assailing me grows in proportion with the intensity of her licking.␂小春のフェラが激しくなるほど、俺を襲う快感も当然増して……さらに小春の舌が激しく動く。␂她动作越是激烈，我承受的快感也越是强烈……而她的舌头又会因此运动地更加猛烈。␂她動作越是激烈，我承受的快感也越是強烈……而她的舌頭又會因此運動地更加猛烈。
+␂【Masaomi】：K-Koharu, holy crap...␂【将臣】：「こっ、小春っ、さすがにっ」␂【将臣】：「小、小春，太……」␂【將臣】：「小、小春，太……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_149
+␂【Koharu】：Mm? Does it hurt?␂【小春】：「んんぅ？　痛かったかな？」␂【小春】：「嗯嗯？疼吗？」␂【小春】：「嗯嗯？痛嗎？」
+␂【Masaomi】：N-No, um... Totally the opposite. It feels TOO good.␂【将臣】：「い、いや……その……気持ちよすぎるって言いたくて」␂【将臣】：「没、不疼……只是……我想说你弄得我舒服过头了」␂【將臣】：「沒、不痛……只是……我想說妳弄得我太舒服了」
+sprite0 change ev502a/Aa+ev502a/Ab>-101,140
+execute
+voice0 ０５・小春/koh511_150
+␂【Koharu】：Ehehe... It feels good to be praised, even for something embarrassing like this.␂【小春】：「え、えへへ……こんな恥ずかしい事でも、褒められるとやっぱり嬉しいね……」␂【小春】：「嘿、嘿嘿嘿……哪怕我是在做那么羞耻的事，被表扬也还是会高兴啊……」␂【小春】：「嘿、嘿嘿嘿……就算我是在做那麼羞恥的事，被表揚也還是會高興呢……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_151
+␂【Koharu】：I'll make it feel even better for you, Onii-chan.␂【小春】：「もっとしてあげるからね、お兄ちゃん」␂【小春】：「那我再帮你做多一些，哥哥」␂【小春】：「那我再幫你做多一些，哥哥」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_152
+␂【Koharu】：Mmph, *lick* *lick* Mm, mmph, mm... *slurp* *smack* Mmph...␂【小春】：「れるれろれるれろ……んんっ、ちゅっ、ちゅっ……んんっ、れるれろれるれろ、れるん……ちゅっ、ちゅぅぅ」␂【小春】：「哧溜哧溜哧溜哧溜……嗯，啾，啾……嗯，哧溜哧溜哧溜哧溜，哧溜……啾，啾」␂【小春】：「哧溜哧溜哧溜哧溜……嗯，啾，啾……嗯，哧溜哧溜哧溜哧溜，哧溜……啾，啾」
+␂【Masaomi】：...!␂【将臣】：「―――ッ」␂【将臣】：「唔——」␂【將臣】：「唔——」
+␂Having fully tensed up, I find myself unable to move.␂思わず俺は、身体を硬直させ、動けなくなってしまう。␂我全身不自主地僵住，动弹不得。␂我全身不自主地僵住，動彈不得。
+␂Koharu's blowjob is just that good. It's totally different from my hand.␂それぐらい小春のフェラは気持ちよくて……オナニーとは、全然違っていた。␂小春的口交居然舒服到了这个地步……自慰和这完全没得比。␂小春的口交居然舒服到了這個地步……自慰和這完全沒得比。
+voice0 ０５・小春/koh511_153
+␂【Koharu】：Nn... Mmph... *lick* *slurp* *slurp* ␂【小春】：「んっ、れろれろれろ……ちゅっ、ちゅぅぅぅ……れちゃれちゃ……」␂【小春】：「嗯，哧溜哧溜哧溜……啾，啾……唔啾唔啾……」␂【小春】：「嗯，哧溜哧溜哧溜……啾，啾……唔啾唔啾……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_154
+␂【Koharu】：It's cute how turned on you're getting, Onii-chan.␂【小春】：「感じてるお兄ちゃん、可愛い」␂【小春】：「被我弄舒服的哥哥好可爱啊」␂【小春】：「被我弄舒服的哥哥好可愛啊」
+␂【Masaomi】：You look so sexy licking my dick, Koharu...␂【将臣】：「ち●ぽを舐めてる小春はエロい……」␂【将臣】：「舔肉棒的你还很色呢……」␂【將臣】：「舔肉棒的妳好色啊……」
+sprite0 change ev502a/Aa+ev502a/Ac>-101,140
+execute
+voice0 ０５・小春/koh511_155
+␂【Koharu】：You don't need to say that...␂【小春】：「そういうこと、わざわざ口にしないでいいのに……」␂【小春】：「你明明可以不用专门说给我听的……」␂【小春】：「你明明可以不用特地說給我聽的……」
+voice0 ０５・小春/koh511_156
+␂【Koharu】：Besides, just licking it like this isn't a proper blowjob.␂【小春】：「それに……舐めるだけが、フェラチオじゃないよ？」␂【小春】：「而且……口交不单单只是舔那么简单哦」␂【小春】：「而且……口交不單單只是舔那麼簡單哦」
+␂【Masaomi】：A-Are you―␂【将臣】：「ま、まさか――」␂【将臣】：「难、难道说……」␂【將臣】：「難、難道說……」
+sprite0 change ev502a/Ca+ev502a/Cd>-101.5,140
+execute
+voice0 ０５・小春/koh511_157
+␂【Koharu】：Ahh... Ommph! Mm, mmph... *slurp* *suck*␂【小春】：「はぁむ……はむっ……んっ、くちゅ……くちゅくちゅ、ちゅっ、ちゅぅぅぅ……ちゅば、ちゅばっ」␂【小春】：「哈唔……哈唔……嗯，啾……啾啾，啾，啾……啾噗，啾噗」␂【小春】：「哈唔……哈唔……嗯，啾……啾啾，啾，啾……啾噗，啾噗」
+␂【Masaomi】：Ah, aaahh! K-Koharu!?␂【将臣】：「あっ……ぅぅぁあ！　こ、小春……！？」␂【将臣】：「啊……唔啊！小、小春……！？」␂【將臣】：「啊……唔啊！小、小春……！？」
+␂My dick suddenly disappears into her mouth, and an unexpected jolt of pleasure shoots through me.␂いきなりペニスが小春の口に呑み込まれ、予想外の刺激に俺は身体を震わせる。␂小春突然将我的阴茎含入口中，我被这意想不到的刺激惹得浑身震颤。␂小春突然將我的陰莖含入口中，我被這意想不到的刺激惹得渾身震顫。
+␂Seeing my reaction seems to spur her on.␂そんな俺を見て、小春はさらに嬉しそうにしていた。␂小春看到我如此反应，更加高兴了。␂小春看到我如此反應，更加高興了。
+sprite0 change ev502a/Aa+ev502a/Ad>-101.5,140
+execute
+voice0 ０５・小春/koh511_158
+␂【Koharu】：Mwah... Mm, mmph... *slurp* *slurrrrp* Mm, mm! Mmmph! Haah!␂【小春】：「ちゅ、ちゅぱ、れるれる……んじゅる、ちゅぱちゅぱっ……じゅるるるっ……んっ、んんーーーーーっ、ぱぁ」␂【小春】：「啾，啾噗，哧溜哧溜……哧溜，啾噗啾噗……哧溜溜……嗯，嗯嗯…………噗啊」␂【小春】：「啾，啾噗，哧溜哧溜……哧溜，啾噗啾噗……哧溜溜……嗯，嗯嗯…………噗啊」
+sprite0 change ev502a/Aa+ev502a/Ae>-101,140
+execute
+voice0 ０５・小春/koh511_159
+␂【Koharu】：You react more to me sucking it.␂【小春】：「お兄ちゃん、咥えた方が反応が大きいね」␂【小春】：「哥哥，我吃你肉棒的时候你的反应好剧烈哦」␂【小春】：「哥哥，我吃你小雞雞的時候，你的反應好劇烈哦」
+␂【Masaomi】：Y-Yeah... Well, I wasn't expecting that...␂【将臣】：「あ、ああ……うん。まさか、そこまでしてくれるとは思ってなかったから……」␂【将臣】：「啊、嗯……是。因为我没想到你会为我做到这个地步……」␂【將臣】：「啊、嗯……是。因為我沒想到妳會為我做到這個地步……」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_160
+␂【Koharu】：Onii-chan... *lick* *slurp* Do you prefer it when I lick it like this...?␂【小春】：「お兄ちゃんは……れろれろれろ、ちゅ、ちゅぅ……れるんっ、ぁ……こうして舐めるのと」␂【小春】：「哥哥你啊……哧溜哧溜哧溜，啾，啾……哧溜，啊……你喜欢被我这样舔」␂【小春】：「哥哥你啊……哧溜哧溜哧溜，啾，啾……哧溜，啊……你喜歡被我這樣舔」
+voice0 ０５・小春/koh511_161
+␂【Koharu】：Hahmm, mm, mmph... Or when I suck it... like this?␂【小春】：「はぁむ……んっ、んぽっ、んぽっ、くわえられるの……ちゅるちゅる、じゅるる……どっちがすき？」␂【小春】：「哈唔……嗯，嗯噗，嗯噗，还是喜欢这样……啾啾，哧溜……被我含？」␂【小春】：「哈唔……嗯，嗯噗，嗯噗，還是喜歡這樣……啾啾，哧溜……被我含？」
+␂【Masaomi】：Nnn! Well...␂【将臣】：「んんっ、それは――」␂【将臣】：「嗯唔，这个……」␂【將臣】：「嗯唔，這個……」
+@CloseArchive ev502a
+koh_part_1_sel:
+@OpenArchive ev502a
+␅select 0:"I like it when you suck it" 1:"I like it when you lick it"␅select 0:"咥えられる方" 1:"舐められる方"␅select 0:"被含" 1:"被舔"␅select 0:"被含" 1:"被舔"
+if lwrk[0] == 0
+	jump :511_01A
+endif
+if lwrk[0] == 1
+	jump :511_01B
+endif
+511_01A:
+.sprite0 ev502a/Aa+ev502a/Af>-100,140 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：I guess I prefer it when you suck it...␂【将臣】：「咥えてもらう方が、好きかも……」␂【将臣】：「我似乎更喜欢你含住它……」␂【將臣】：「我似乎更喜歡妳含住它……」
+@DisableWindow
+.sprite0 ev502a/Ca+ev502a/Cd>-101.5,140 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０５・小春/koh511_162
+␂【Koharu】：Mm... Got it... Mmph, mm *slurp* *suck*␂【小春】：「んっ……わかった……んぐっ、ちゅむ……じゅるっ、じゅるる……じゅぽじゅぽ、じゅるるるっ」␂【小春】：「嗯……我知道了……嗯唔，啾……哧溜，哧溜溜……哧噗哧噗，哧溜溜」␂【小春】：「嗯……我知道了……嗯唔，啾……哧溜，哧溜溜……哧噗哧噗，哧溜溜」
+␂【Masaomi】：―――!␂【将臣】：「―――ッ！」␂【将臣】：「——！」␂【將臣】：「——！」
+voice0 ０５・小春/koh511_163
+␂【Koharu】：I'll make you feel good, Onii-chan... *slurp* *smack* Mm, mmmph!␂【小春】：「気持ちよく、してあげるね、お兄ちゃん……ちゅぱちゅぱ、ちゅるるる……んんんーーーー……ッッ」␂【小春】：「我来让你爽爽吧，哥哥……啾噗啾噗，啾溜溜……嗯嗯……」␂【小春】：「我來讓你爽爽吧，哥哥……啾噗啾噗，啾溜溜……嗯嗯……」
+␂I-Is Koharu treating this like we're playing doctor or something?␂な、何だろう……もしかして小春からすると、これはお医者さんごっこ的な感覚なんだろうか？␂怎、怎么说呢……难不成在小春看来我们像在做医患游戏一样？␂怎、怎麼說呢……難不成在小春看來我們像在玩看醫生遊戲一樣？
+␂She's sucking on my cock like she's having the time of her life.␂楽しげに小春は俺のペニスをしゃぶり続ける。␂小春饶有兴趣地继续含我的阴茎。␂小春饒有興趣地繼續含我的陰莖。
+␂But her expression is a little different from her usual girlish one... There's a mature, seductive shade to it I've never seen on her before.␂でもその顔は、いつもの歳相応の表情とは少し違う……俺も見たことのないような、女の顔だった。␂但现在她脸上挂着一副与以往的她不同、与年龄不符地表情……我没见过的、女人的表情。␂但現在她臉上掛著一副與以往的她不同、與年齡不符的表情……我沒見過的、女人的表情。
+␂【Masaomi】：Koharu... Ah, aah... K-Koharu!␂【将臣】：「小春……あ、ああ……っ、こ、小春っ」␂【将臣】：「小春……啊，啊啊……唔，小、小春」␂【將臣】：「小春……啊，啊啊……嗚，小、小春」
+voice0 ０５・小春/koh511_164
+␂【Koharu】：Mm... *slurp* *suck* *slurp* Mmph!␂【小春】：「んっ、じゅるっ、ちゅぱちゅぱっ、んじゅるるる……んっ」␂【小春】：「嗯，哧溜，啾噗啾噗，哧溜溜溜……嗯」␂【小春】：「嗯，哧溜，啾噗啾噗，哧溜溜溜……嗯」
+␂【Masaomi】：You're too good at this... Did you really just learn about it online?␂【将臣】：「小春のフェラ……気持ちよすぎる。本当に、インターネットで調べただけなのか？」␂【将臣】：「小春你……舔得我太舒服了。你真的只是上网查了查而已？」␂【將臣】：「小春妳……舔得我太舒服了。妳真的只是上網查了資料而已？」
+sprite0 change ev502a/Ca+ev502a/Ce>-101,140
+execute
+voice0 ０５・小春/koh511_165
+␂【Koharu】：*slurp* I did. Where else would I learn? Mmph... *slurp*␂【小春】：「じゅるじゅる、そうだよ。当たり前だよ……んじゅ、ちゅぽちゅぽ……」␂【小春】：「哧溜哧溜，是啊。这不是肯定的嘛……嗯啾，啾噗啾噗……」␂【小春】：「哧溜哧溜，是啊。這不是當然的嘛……嗯啾，啾噗啾噗……」
+␂【Masaomi】：But then how are you so good at it?␂【将臣】：「なんか、上手くないか？」␂【将臣】：「我怎么觉得你那么熟练呢？」␂【將臣】：「我怎麼感覺妳很熟練？」
+sprite0 change ev502a/Ca+ev502a/Cd>-101.5,140
+execute
+voice0 ０５・小春/koh511_166
+␂【Koharu】：Because I love you. *slurp* And I want to do it... Mmph... *lick*␂【小春】：「お兄ちゃんのこと、好きだから……ちゅぱちゅぱっ、抵抗があんまりないから……んじゅるっ、じゅるっ、じゅるっ」␂【小春】：「因为我喜欢哥哥你啊……啾噗啾噗，所以我并不介意这么做……哧溜，哧溜，哧溜」␂【小春】：「因為我喜歡哥哥你啊……啾噗啾噗，所以我並不介意這麼做……哧溜，哧溜，哧溜」
+␂【Masaomi】：Nn!␂【将臣】：「―――ッ」␂【将臣】：「唔——」␂【將臣】：「唔——」
+␂Is that how it works?␂そういうものなのか……。␂是这样吗……␂是這樣嗎……
+␂No, I don't think Koharu's the only one responsible for it.␂いやきっと、小春だけの問題じゃない。␂不，这并不只是小春一个人造成的结果。␂不，這並不只是小春一個人造成的結果。
+␂I'm way more sensitive than usual because of how turned on I am.␂俺もこんなに興奮しているから……いつもよりも敏感になってしまってるんだ。␂毕竟我兴奋成这样……都变得比以往敏感好多了。␂畢竟我興奮成這樣……都變得比以往敏感好多了。
+sprite0 change ev502a/Ca+ev502a/Ch>-101,140
+execute
+voice0 ０５・小春/koh511_167
+␂【Koharu】：Mmph, mmm... *slurp* *suck*␂【小春】：「んっ、んちゅっ、ちゅぽちゅぽ……じゅるっ、じゅるるるっ」␂【小春】：「嗯，嗯啾，啾噗啾噗……哧溜，哧溜溜」␂【小春】：「嗯，嗯啾，啾噗啾噗……哧溜，哧溜溜」
+␂【Masaomi】：Ah, aagh!␂【将臣】：「あ、ああ……」␂【将臣】：「啊，啊啊……」␂【將臣】：「啊，啊啊……」
+␂Koharu's lips tighten around my girth as she sucks on my cock.␂小春が唇を引き締め、ペニスを吸い付ける。␂小春收紧了嘴唇，紧紧吸附上了我的阴茎。␂小春收緊了嘴唇，緊緊吸附上了我的陰莖。
+␂The pressure squeezes a moan from my lips.␂その度に、耐えきれずに俺は声を漏らしていた。␂而我也难以克制住自己，发出了声音。␂而我也難以克制住自己，發出了聲音。
+sprite0 change ev502a/Ca+ev502a/Cd>-101.5,140
+execute
+voice0 ０５・小春/koh511_168
+␂【Koharu】：Onii-chan... Mm, mmph, mm... *slurp*␂【小春】：「お兄ちゃん……じゅる、んちゅ、じゅぽじゅぽ、ちゅっちゅっ、ちゅるるる……」␂【小春】：「哥哥……哧溜，嗯啾，哧噗哧噗，啾啾，啾溜溜……」␂【小春】：「哥哥……哧溜，嗯啾，哧噗哧噗，啾啾，啾溜溜……」
+␂【Masaomi】：Whoa! H-Hold up! Koharu!␂【将臣】：「うぁっ！　ちょ、まった！　小春っ」␂【将臣】：「唔啊！等、等一下！小春」␂【將臣】：「唔啊！等、等一下！小春」
+voice0 ０５・小春/koh511_169
+␂【Koharu】：Mm, mmm! *lick* *slurp* *slurp* Mm, mmph!␂【小春】：「んっ、んんーーーっ……れるれろれるれろれろれろ……ぢゅっ、ぢゅぽぢゅぽっ！」␂【小春】：「嗯，嗯嗯……哧溜哧溜哧溜哧溜哧溜哧溜……哧，哧噗哧噗！」␂【小春】：「嗯，嗯嗯……哧溜哧溜哧溜哧溜哧溜哧溜……哧，哧噗哧噗！」
+␂【Masaomi】：S-Seriously, I'm about to blow!␂【将臣】：「本当にマズイ、で、出るんだって！」␂【将臣】：「真的忍不住了，要、要射了！」␂【將臣】：「真的忍不住了，要、要射了！」
+voice0 ０５・小春/koh511_170
+␂【Koharu】：Mm, okay... Let it out. *suck* *slurp*␂【小春】：「んっ、うん……んちゅ、だしていいからね……んっ、んんっ、んんんっ」␂【小春】：「嗯，嗯……嗯啾，射出来吧……嗯，嗯嗯，嗯嗯嗯」␂【小春】：「嗯，嗯……嗯啾，射出來吧……嗯，嗯嗯，嗯嗯嗯」
+␂【Masaomi】：But it'll go in your mouth...␂【将臣】：「けどこのままだと」␂【将臣】：「可是再这样下去……」␂【將臣】：「可是再這樣下去……」
+voice0 ０５・小春/koh511_171
+␂【Koharu】：I don't care if it's yours... *slurp* *lick* *suck* Mm, mmph... *slurp*␂【小春】：「お兄ちゃんだからへいき……じゅぽじゅぽっ、じゅるっ、じゅぷぷぷ……んんっ、ちゅむちゅむ、じゅぷぷぷ」␂【小春】：「我不介意哥哥你射的……哧噗哧噗，哧溜，哧噗噗……嗯嗯，啾唔啾唔，啾噗噗」␂【小春】：「我不介意哥哥你射的……哧噗哧噗，哧溜，哧噗噗……嗯嗯，啾唔啾唔，啾噗噗」
+␂Koharu doesn't seem all too concerned about the impending ejaculation.␂小春は悩む素振りすら見せずに、俺のペニスにしゃぶりついたまま。␂小春丝毫没有犹豫，一个劲地吮吸我的阴茎。␂小春絲毫沒有猶豫，只是不斷地吮吸我的陰莖。
+␂She just keeps on sucking my cock, pushing me right to the brink.␂さらに俺を限界へと押し上げていく。␂而我也到了忍耐的极限。␂而我也到了忍耐的極限。
+␂【Masaomi】：Wait a―Ngh!␂【将臣】：「ちょっ、まっ、んっ！」␂【将臣】：「等、等一下，嗯！」␂【將臣】：「等、等一下，嗯！」
+sprite0 change ev502a/Ca+ev502a/Ch>-101,140
+execute
+voice0 ０５・小春/koh511_172
+␂【Koharu】：Onii-chan, are you gonna cum? Go ahead and do it... Mm, mm, mmgh... *slurp* *suck* ␂【小春】：「お兄ちゃん、イっちゃお？　ね、イっちゃおうよ……ちゅ、ちゅ、ぢゅるぢゅる、ぢゅっぽぢゅっぽ……ぢゅるる」␂【小春】：「哥哥你要射了？来吧，射吧……啾，啾，哧溜哧溜，哧噗哧噗……哧溜溜」␂【小春】：「哥哥你要射了？來吧，射吧……啾，啾，哧溜哧溜，哧噗哧噗……哧溜溜」
+␂I can't resist the pleasure any longer. A surge of heat rushes up from the base of my cock.␂その刺激に逆らい切れず、一気にペニスに熱い物が駆け上ってきた。␂我无法承受住这样强烈的刺激，一股炽热的洪流从我的阴茎内涌出。␂我無法承受住這樣強烈的刺激，一股熾熱的洪流從我的陰莖內湧出。
+␂【Masaomi】：K-Koharu!␂【将臣】：「こ、小春っ」␂【将臣】：「小、小春」␂【將臣】：「小、小春」
+sprite0 change ev502a/Da
+execute
+voice0 ０５・小春/koh511_173
+␂【Koharu】：Mmph!? Mm, mm, mmmm!?␂【小春】：「んぶっ！？　んっ、んっ、んんんんーーーーーーっっ！？」␂【小春】：「嗯唔！？嗯，嗯，嗯嗯嗯嗯……！？」␂【小春】：「嗯唔！？嗯，嗯，嗯嗯嗯嗯……！？」
+sprite0 change ev502a/Da+ev502a/Dg>-96,138
+execute
+voice0 ０５・小春/koh511_174
+␂【Koharu】：Mmmgh! Mm, mmph, mm...␂【小春】：「んんんっ、んっ、んぅぅぅ……ふぅーっ……ふぅーっ……んんっ」␂【小春】：「嗯嗯嗯，嗯，嗯唔……呼……呼……嗯嗯」␂【小春】：「嗯嗯嗯，嗯，嗯唔……呼……呼……嗯嗯」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂I spurt load after load into Koharu's waiting mouth.␂何度も何度も、小春の口内に俺は精液を放出していく。␂我不知道我在小春的嘴里射了多少次。␂我不知道我在小春的嘴裡射了多少次。
+␂I don't have the wits to worry about how her tiny mouth is going to take it all.␂その小さな口から溢れ出す心配なんてする暇もない。␂我甚至无暇担心她娇小的嘴能不能容下那么多的精液。␂我甚至無暇擔心她嬌小的嘴能不能容下那麼多的精液。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂My mind goes blank as I give myself up to my orgasm.␂目の前を真っ白にしながら、俺は射精に身を任せていった。␂我的眼前一片空白，放任自己尽情射精。␂我的眼前一片空白，放任自己盡情射精。
+sprite0 change ev502a/Da+ev502a/Dd>-101.5,140
+execute
+voice0 ０５・小春/koh511_175
+␂【Koharu】：Ngh... Nn, mm, mmph... Mm, mm! *suck*␂【小春】：「んぐっ……んっ、んっ……んふぅーっ……ふーっ、んん……んー……ゴクッ、ゴクッ……」␂【小春】：「嗯唔……嗯，嗯……嗯呼……呼，嗯嗯……嗯……咕嘟，咕嘟……」␂【小春】：「嗯唔……嗯，嗯……嗯呼……呼，嗯嗯……嗯……咕嘟，咕嘟……」
+sprite0 change ev502a/Ea+ev502a/Eh>-101,140
+execute
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_176
+␂【Koharu】：Pwah! Haah, haah... Haah... *cough* *cough* Ugh...␂【小春】：「ぷぁっ！　はっ、はぁー……はぁー……けほっけほっ、うぇぇぇ……」␂【小春】：「噗啊！哈，哈啊……哈啊……咳咳，呜啊……」␂【小春】：「噗啊！哈，哈啊……哈啊……咳咳，嗚啊……」
+␂【Masaomi】：K-Koharu? You okay?␂【将臣】：「こ、小春？　大丈夫か？」␂【将臣】：「小、小春？你没事吧？」␂【將臣】：「小、小春？妳沒事吧？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_177
+␂【Koharu】：It may be yours, but this is still kinda... *cough*␂【小春】：「これは……さすがにお兄ちゃんのでも……けほっ」␂【小春】：「这味道……就算是哥哥的也……咳咳」␂【小春】：「這味道……就算是哥哥的也……咳咳」
+␂【Masaomi】：I-it's okay, you don't need to force it. I'm sorry I let it out in your mouth. I just couldn't hold back...␂【将臣】：「あ、ああ。無理はしなくていいから。それよりも、スマン。我慢しきれず、口に……」␂【将臣】：「啊，嗯。不用勉强自己的。抱歉啊，我忍不住就射在你嘴里了……」␂【將臣】：「啊，嗯。不用勉強自己的。抱歉啊，我忍不住就射在妳嘴裡了……」
+sprite0 change ev502a/Ea+ev502a/Eb>-101,140
+execute
+voice0 ０５・小春/koh511_178
+␂【Koharu】：No, that actually makes me happy. Ehehe. I got Onii-chan off.␂【小春】：「ううん、それは嬉しかったから……えへへ……お兄ちゃんに、気持ちよくなってもらえた」␂【小春】：「没事，哥哥你能这么舒服就好……嘿嘿嘿……我很高兴」␂【小春】：「沒事，哥哥你能這麼舒服就好……嘿嘿嘿……我很高興」
+	.sprite0 ev502a/Ea+ev502a/Eb>-101,140 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：It felt incredible. In fact, I don't think you even needed any practice.␂【将臣】：「本当にきもちよかった。練習なんて必要ないぐらいだ……」␂【将臣】：「我真的很舒服。简直都不需要练习了……」␂【將臣】：「我真的很舒服。根本都不需要練習了……」
+	.sprite0 ev502a/Ea+ev502a/Ef>-100,140 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０５・小春/koh511_197
+␂【Koharu】：Th-That's not true. I only did so well because I was thinking of it as practice.␂【小春】：「そ、そんなことないよ。今日のは練習って思ってたから、これだけできただけで」␂【小春】：「没、没这么夸张啊。我今天就是想着要练习，所以就做成这样了」␂【小春】：「沒、沒有這麼誇張啊。我今天只是想著要練習，所以就做成這樣了」
+@DisableWindow
+	sprite0 change ev502a/Ea+ev502a/Ec>-101,140
+execute
+voice0 ０５・小春/koh511_198
+␂【Koharu】：I think it would've been different if we jumped to the real thing right off the bat.␂【小春】：「いきなり本番だと、やっぱり違ってたと思う」␂【小春】：「如果突然要来真的，可能还是会和现在有出入」␂【小春】：「如果突然要來真的，可能還是會和現在有出入」
+␂【Masaomi】：You think so?␂【将臣】：「そういうものか……？」␂【将臣】：「会吗？」␂【將臣】：「會嗎？」
+␂I guess it makes sense. If you're treating something as practice, you probably don't get so nervous about it.␂まあ、そうか。練習だと思ってると、そこまで気負わずに済むだろうしな。␂哎，说来也是。只要想着这只是练习，心里就会没有那么多负担。␂是啊，說來也是。只要想著這只是練習，心裡就會沒有那麼多負擔。
+␂But if that's the case, then...␂でも……そういうことなら……。␂不过……照这么说……␂不過……照這麼說……
+	sprite0 change ev502a/Ea+ev502a/Eb>-101,140
+execute
+voice0 ０５・小春/koh511_199
+␂【Koharu】：Haah, haah. Thanks, Onii-chan.␂【小春】：「はぁ……はぁ……ありがとう、お兄ちゃん」␂【小春】：「哈啊……哈啊……谢谢你，哥哥」␂【小春】：「哈啊……哈啊……謝謝你，哥哥」
+␂【Masaomi】：Hey, Koharu, I've got a favor to ask.␂【将臣】：「なあ、小春、頼みがあるんだけど」␂【将臣】：「那个，小春，我有一事相求」␂【將臣】：「那個，小春，我有一事相求」
+	sprite0 change ev502a/Ea+ev502a/Ef>-100,140
+execute
+voice0 ０５・小春/koh511_200
+␂【Koharu】：What is it?␂【小春】：「……なに？」␂【小春】：「……什么呀？」␂【小春】：「……什麼呀？」
+␂【Masaomi】：There's... s-something I want to practice too.␂【将臣】：「俺も……れ、練習が、してみたいんだ」␂【将臣】：「我也……想、想要练习一下」␂【將臣】：「我也……想、想要練習一下」
+voice0 ０５・小春/koh511_201
+␂【Koharu】：...Huh? Huh???␂【小春】：「……え……ええ？」␂【小春】：「……哎……哎？」␂【小春】：「……咦……咦？」
+@DisableWindow
+jump :511_01com
+511_01B:
+.sprite0 ev502a/Aa+ev502a/Af>-100,140 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Would you lick it for me, Koharu?␂【将臣】：「舐めてくれるか、小春？」␂【将臣】：「你能帮我舔舔吗，小春？」␂【將臣】：「妳能幫我舔舔嗎，小春？」
+.sprite0 ev502a/Aa+ev502a/Ab>-101,140 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０５・小春/koh511_179
+␂【Koharu】：Yeah, of course.␂【小春】：「……うん。もちろんいいよ……」␂【小春】：「……嗯，当然……」␂【小春】：「……嗯，當然……」
+@DisableWindow
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_180
+␂【Koharu】：Mmwah... *lick* *lick* Mmm! *lick* Mwah...␂【小春】：「れる、れろれろ……んじゅる、ちゅる、ちゅる……んんーー……れちゃれちゃ、ちゅぅ……」␂【小春】：「哧溜，哧溜哧溜……嗯哧溜，啾溜，啾溜……嗯嗯……哧溜哧溜，啾……」␂【小春】：「哧溜，哧溜哧溜……嗯哧溜，啾溜，啾溜……嗯嗯……哧溜哧溜，啾……」
+␂Koharu licks happily at my dick like it's some kind of ice cream or her favorite sweet.␂嬉しそうにペニスを舐める小春の姿は……まるで、好きな飴か、アイスでも舐めているようだった。␂小春舔舐我的阴茎时那副愉快的样子……简直就像是在舔食喜爱的糖果或是冰淇淋一样。␂小春舔舐我的陰莖時那副愉快的樣子……簡直就像是在舔食喜愛的糖果或是冰淇淋一樣。
+␂【Masaomi】：D-Does it... taste good?␂【将臣】：「もしかして……お、美味しい物なのか？」␂【将臣】：「难不成……它、它挺好吃的？」␂【將臣】：「難不成……它、它挺好吃的？」
+sprite0 change ev502a/Ba+ev502a/Bc>-101,140
+execute
+voice0 ０５・小春/koh511_181
+␂【Koharu】：Hmm? *lick* It doesn't taste like much... *lick* Maybe a little salty?␂【小春】：「んぅ？　れちゃれちゃ……あんまり味は……れるんっ、ちょっとだけしょっぱいかも」␂【小春】：「嗯？哧溜哧溜……没什么味道……哧溜，只是有点咸」␂【小春】：「嗯？哧溜哧溜……沒什麼味道……哧溜，只是有點鹹」
+␂【Masaomi】：Huh, really?␂【将臣】：「そういうものか」␂【将臣】：「是这样吗」␂【將臣】：「是這樣嗎」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_182
+␂【Koharu】：But... It has a smell... *lick* *slurp* Mmph...␂【小春】：「でもね……んっ、この匂いが……れるん、れろれろっ、ちゅ、ちゅぅぅぅ……んはぁぁ」␂【小春】：「可是啊……嗯，这味道……哧溜，哧溜哧溜，啾，啾……嗯哈啊啊」␂【小春】：「可是啊……嗯，這味道……哧溜，哧溜哧溜，啾，啾……嗯哈啊啊」
+sprite0 change ev502a/Aa+ev502a/Af>-100,140
+execute
+voice0 ０５・小春/koh511_183
+␂【Koharu】：Your cock smells so naughty... It makes my head go all fuzzy... Haah, haah... I think I like it.␂【小春】：「おち●ちんからエッチな匂いがしてきて……頭がぽーっとするの……はぁ、はぁ……この匂いは、好きかも……」␂【小春】：「哥哥的小●丁有一股色色的味道……弄得我脑子发白……哈啊、哈啊……我似乎挺喜欢这味道的……」␂【小春】：「哥哥的小雞雞有一股色色的味道……弄得我腦子一片空白……哈啊、哈啊……我似乎很喜歡這味道……」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_184
+␂【Koharu】：Mmph... *slurp* I love your scent, Onii-chan... *lick* *slurp*␂【小春】：「ちゅっ、ちゅっ、れるれるれる……お兄ちゃんの匂い、大好き……れろれろ、れるんっ、れるるる」␂【小春】：「啾，啾，哧溜哧溜哧溜……我喜欢哥哥的味道……哧溜哧溜，哧溜，哧溜溜」␂【小春】：「啾，啾，哧溜哧溜哧溜……我喜歡哥哥的味道……哧溜哧溜，哧溜，哧溜溜」
+␂She looks completely enraptured as she speaks.␂そう口にした小春の顔は……なんだかすっかり蕩けているように思えた。␂小春如此说道……表情已经沉醉了。␂小春如此說道……表情已經沉醉了。
+␂But it's not just her.␂でもそれは、小春だけじゃない。␂但并非小春一人如此。␂但並非小春一人如此。
+␂My mind is going blank from the pleasure too.␂俺の頭の中も……すっかり蕩けきっている。␂我的脑子……也已经融化了一样。␂我的腦子……也像是已經融化了一樣。
+voice0 ０５・小春/koh511_185
+␂【Koharu】：Mmph, mmm... Ahh, haah... *lick* *slurp* *slurrrrp*!␂【小春】：「ちゅ、ちゅ、れろれろ……れるんっ、れろっ、れろっ、れろれろれろれろれろれろ」␂【小春】：「啾，啾，哧溜哧溜……哧溜，哧溜，哧溜，哧溜哧溜哧溜哧溜哧溜哧溜」␂【小春】：「啾，啾，哧溜哧溜……哧溜，哧溜，哧溜，哧溜哧溜哧溜哧溜哧溜哧溜」
+␂【Masaomi】：Whoa! K-Koharu!␂【将臣】：「ぅぅあ！　こ、小春っ」␂【将臣】：「呜啊！小、小春」␂【將臣】：「嗚啊！小、小春」
+␂In this state, there's no way I can hold out much longer.␂蕩けた理性で、この刺激に耐えられるはずもない。␂我怎么可能用已经模糊得一塌糊涂的理性去抵抗这刺激。␂我怎麼可能用已經模糊得一塌糊塗的理性去抵抗這刺激。
+sprite0 change ev502a/Ba+ev502a/Bf>-100,140
+execute
+voice0 ０５・小春/koh511_186
+␂【Koharu】：Mm, mmmph! *slurp* Mm, mmph... *lick* Mm, mmm!␂【小春】：「んーーーちゅるっ、れちゃれろ……れるれるっ、れるれうるれるれるっ」␂【小春】：「嗯……啾溜，哧溜……哧溜哧溜，哧溜哧溜哧溜」␂【小春】：「嗯……啾溜，哧溜……哧溜哧溜，哧溜哧溜哧溜」
+␂【Masaomi】：I-I'm gonna cum soon, so...␂【将臣】：「も、もう、出そうだから……」␂【将臣】：「快、快要射了……」␂【將臣】：「快、快要射了……」
+sprite0 change ev502a/Aa+ev502a/Ab>-101,140
+execute
+voice0 ０５・小春/koh511_187
+␂【Koharu】：Yeah, okay. I'll get you there.␂【小春】：「うん、わかった。じゃあ、出させてあげるね」␂【小春】：「嗯，我知道了。那我帮你弄，让你射出来」␂【小春】：「嗯，我知道了。那我幫你弄，讓你射出來」
+␂【Masaomi】：No, I meant you can sto―␂【将臣】：「いやそうじゃなくてっ、中断を――」␂【将臣】：「不，我不是这个意思，等……」␂【將臣】：「不，我不是這個意思，等……」
+sprite0 change ev502a/Ba+ev502a/Bc>-101,140
+execute
+voice0 ０５・小春/koh511_188
+␂【Koharu】：*lick* Mm, mmph... *slurp* That naughty smell's getting stronger. *lick*␂【小春】：「んちゅる、れろれろれろれろれろ……はぁぁ、えっちな匂い、濃くなってる……れろれろ」␂【小春】：「嗯啾，哧溜哧溜哧溜哧溜哧溜……哈啊啊，色色的味道越来越浓了……哧溜哧溜」␂【小春】：「嗯啾，哧溜哧溜哧溜哧溜哧溜……哈啊啊，色色的味道越來越濃了……哧溜哧溜」
+sprite0 change ev502a/Ba+ev502a/Bd>-101.5,140
+execute
+voice0 ０５・小春/koh511_189
+␂【Koharu】：It's okay. Go ahead and let it out, Onii-chan... Mmph. *lick* *lick*␂【小春】：「いいよ、出しちゃっていいからね、お兄ちゃん……れるん、れろれろれろれろ」␂【小春】：「来吧，射出来吧，哥哥……哧溜，哧溜哧溜哧溜哧溜」␂【小春】：「來吧，射出來吧，哥哥……哧溜，哧溜哧溜哧溜哧溜」
+␂【Masaomi】：Ah... I-I'm gonna... Koharu!␂【将臣】：「ぅあっ……も、もう、もう……小春ッ！」␂【将臣】：「咕啊……已、已经不行了……小春！」␂【將臣】：「咕啊……已、已經不行了……小春！」
+␂Her tongue dances all around my cock, quickly bringing me to climax.␂裏筋をくすぐるような舌づかいを受けながら、ついに俺は限界を迎える。␂在小春的舌头那灵活的攻击下，我的忍耐到达了极限。␂在小春的舌頭那靈活的攻擊下，我的忍耐到達了極限。
+sprite0 change ev502a/Fa+ev502a/Fh>-101,140 TIME:300
+execute
+voice0 ０５・小春/koh511_190
+␂【Koharu】：Mmph!? Mm, mmmgh! Mm, mmmm! Mmmmm!␂【小春】：「んぶっ！？　んっ、んんんーーーーーーー……ッ！？」␂【小春】：「嗯咕！？嗯，嗯嗯嗯……！？」␂【小春】：「嗯咕！？嗯，嗯嗯嗯……！？」
+␂Semen spurts out of the end of my cock.␂どぴゅどぴゅっ！　と、勢いよく放たれた精液。␂我的精液像是喷泉一般猛烈射出。␂我的精液像是噴泉一般猛烈射出。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂Koharu stays right where she is and accepts my load with her face.␂小春は逃げることもなく、その全てを受け止めてしまう。␂小春没有退缩，而是承受住了我的所有精液。␂小春沒有退縮，而是承受住了我的所有精液。
+sprite0 change ev502a/Fa+ev502a/Fd>-101.5,140 TIME:300
+execute
+voice0 ０５・小春/koh511_191
+␂【Koharu】：Nn! Mm, mmgh... Haah, haah... Mm, nnngh!␂【小春】：「んふぅ……んんんっ、んぁ、はぁ、はぁ、んっ、\nんんん……ッ！」␂【小春】：「嗯呼……嗯嗯嗯，嗯啊，哈啊，哈啊，嗯，\n嗯嗯嗯……！」␂【小春】：「嗯呼……嗯嗯嗯，嗯啊，哈啊，哈啊，嗯，\n嗯嗯嗯……！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂I don't think I've ever cum so much before.␂こんなに出すなんて初めてなんじゃないだろうか？␂我八成是第一次射得这么猛吧？␂我八成是第一次射得這麼猛吧？
+␂I watch on as my cock paints Koharu's face white with the torrent of semen it's unleashing.␂そう思うぐらい大量の精液を吐き出しながら、白く汚れていく小春の顔を眺めつづけた。␂我看着小春被我的纯白体液沾污的脸，想象不出自己竟能射这么多。␂我看著小春被我的純白體液沾汙的臉，想像不出自己竟能射這麼多。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_192
+␂【Koharu】：Nhaah, haah, haah... Your cum is so hot... And that naughty smell is even stronger... Mm! *lick* *lick*␂【小春】：「んぁっ、はぁ……はぁ……あつい、精液……それに匂いも……エッチな匂い、濃くなってる……んんっ、れるっ、れろれろ、んっ」␂【小春】：「嗯啊，哈啊……哈啊……精液好热……还有一股……浓郁的色情味道……嗯嗯，哧溜，哧溜哧溜，嗯」␂【小春】：「嗯啊，哈啊……哈啊……精液好熱……還有一股……濃郁的色情味道……嗯嗯，哧溜，哧溜哧溜，嗯」
+␂Koharu gets to work lapping up my cum, but my cock continues shooting out more.␂舌で精液を舐めとる小春だが、綺麗になった場所を再び俺の精液が汚す。␂小春企图用舌头舔走我的精液，然而方才清理干净的地方又沾上了新的精液。␂小春企圖用舌頭舔走我的精液，然而方才清理乾淨的地方又沾上了新的精液。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂This lasts for a short while longer until my orgasm finally comes to an end.␂そんなことを繰り返しながら、ようやく俺の射精が止まった。␂眼前这番景象不断重复，而我也终于停止了射精。␂眼前這番景象不斷重複，而我也終於停止了射精。
+sprite0 change ev502a/Fa+ev502a/Fh>-101,140 TIME:300
+execute
+voice0 ０５・小春/koh511_193
+␂【Koharu】：Haah, haah, haah... Wow... This is Onii-chan's semen.␂【小春】：「はぁ、はぁ、はぁ……んっ、ぁっ、はぁーー……本当にすごい……これがお兄ちゃんの精液」␂【小春】：「哈啊，哈啊，哈啊……嗯，啊，哈啊……好厉害……这就是哥哥的精液」␂【小春】：「哈啊，哈啊，哈啊……嗯，啊，哈啊……好厲害……這就是哥哥的精液」
+voice0 ０５・小春/koh511_194
+␂【Koharu】：It's so sticky and smelly... Haaahh...␂【小春】：「ドロドロで、匂いも……はぁぁぁぁ……」␂【小春】：「粘嗒嗒的，味道又浓……哈啊……」␂【小春】：「黏嗒嗒的，味道又濃……哈啊……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂【Masaomi】：You okay, Koharu?␂【将臣】：「小春……大丈夫か？」␂【将臣】：「小春……没事吧？」␂【將臣】：「小春……沒事吧？」
+sprite0 change ev502a/Fa+ev502a/Fb>-101,140 TIME:300
+execute
+voice0 ０５・小春/koh511_195
+␂【Koharu】：Yeah. I'm all dirty, but I'm fine.␂【小春】：「うん。ドロドロだけど、平気だよ」␂【小春】：「嗯。虽然很黏，但是没关系」␂【小春】：「嗯。雖然很黏，但是沒關係」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂【Masaomi】：Sorry about getting it all over your face...␂【将臣】：「ゴメンな、つい、顔に……」␂【将臣】：「抱歉啊，一不小心就射你脸上了……」␂【將臣】：「抱歉啊，一不小心就射在妳臉上了……」
+voice0 ０５・小春/koh511_196
+␂【Koharu】：Not at all. I'm super happy I could get you off. Ehehe.␂【小春】：「ううん。お兄ちゃんに気持ちよくなってもらえたことは、凄く嬉しいから……えへへ」␂【小春】：「没事。只要哥哥你舒服，我就很开心……嘿嘿嘿」␂【小春】：「沒事。只要哥哥你舒服，我就開心了……嘿嘿嘿」
+	.sprite0 ev502a/Fa+ev502a/Fb>-101,140 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：It felt incredible. In fact, I don't think you even needed any practice.␂【将臣】：「本当にきもちよかった。練習なんて必要ないぐらいだ……」␂【将臣】：「我真的很舒服。简直都不需要练习了……」␂【將臣】：「我真的很舒服。根本都不需要練習了……」
+	.sprite0 ev502a/Fa+ev502a/Ff>-100,140 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０５・小春/koh511_197
+␂【Koharu】：Th-That's not true. I only did so well because I was thinking of it as practice.␂【小春】：「そ、そんなことないよ。今日のは練習って思ってたから、これだけできただけで」␂【小春】：「没、没这么夸张啊。我今天就是想着要练习，所以就做成这样了」␂【小春】：「沒、沒有這麼誇張啊。我今天只是想著要練習，所以就做成這樣了」
+@DisableWindow
+	sprite0 change ev502a/Fa+ev502a/Fc>-101,140 TIME:300
+execute
+voice0 ０５・小春/koh511_198
+␂【Koharu】：I think it would've been different if we jumped to the real thing right off the bat.␂【小春】：「いきなり本番だと、やっぱり違ってたと思う」␂【小春】：「如果突然要来真的，可能还是会和现在有出入」␂【小春】：「如果突然要來真的，可能還是會和現在有出入」
+␂【Masaomi】：You think so?␂【将臣】：「そういうものか……？」␂【将臣】：「会吗？」␂【將臣】：「會嗎？」
+␂I guess it makes sense. If you're treating something as practice, you probably don't get so nervous about it.␂まあ、そうか。練習だと思ってると、そこまで気負わずに済むだろうしな。␂哎，说来也是。只要想着这只是练习，心里就会没有那么多负担。␂是啊，說來也是。只要想著這只是練習，心裡就會沒有那麼多負擔。
+␂But if that's the case, then...␂でも……そういうことなら……。␂不过……照这么说……␂不過……照這麼說……
+	sprite0 change ev502a/Fa+ev502a/Fb>-101,140 TIME:300
+execute
+voice0 ０５・小春/koh511_199
+␂【Koharu】：Haah, haah. Thanks, Onii-chan.␂【小春】：「はぁ……はぁ……ありがとう、お兄ちゃん」␂【小春】：「哈啊……哈啊……谢谢你，哥哥」␂【小春】：「哈啊……哈啊……謝謝你，哥哥」
+␂【Masaomi】：Hey, Koharu, I've got a favor to ask.␂【将臣】：「なあ、小春、頼みがあるんだけど」␂【将臣】：「那个，小春，我有一事相求」␂【將臣】：「那個，小春，我有一事相求」
+	sprite0 change ev502a/Fa+ev502a/Ff>-100,140 TIME:300
+execute
+voice0 ０５・小春/koh511_200
+␂【Koharu】：What is it?␂【小春】：「……なに？」␂【小春】：「……什么呀？」␂【小春】：「……什麼呀？」
+␂【Masaomi】：There's... s-something I want to practice too.␂【将臣】：「俺も……れ、練習が、してみたいんだ」␂【将臣】：「我也……想、想要练习一下」␂【將臣】：「我也……想、想要練習一下」
+voice0 ０５・小春/koh511_201
+␂【Koharu】：...Huh? Huh???␂【小春】：「……え……ええ？」␂【小春】：「……哎……哎？」␂【小春】：「……咦……咦？」
+@DisableWindow
+jump :511_01com
+511_01com:
+@CloseArchive ev502a
+@OpenArchive ev503a
+.sprite0 ev503a/Ba X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０５・小春/koh511_202
+␂【Koharu】：Oh my god, this position is so embarrassing...␂【小春】：「ちょ、やだもう、こんな格好……恥ずかしすぎるよ、お兄ちゃん」␂【小春】：「等、等一下，这个姿势……太羞人了啊，哥哥」␂【小春】：「等、等一下，這個姿勢……太羞人了啊，哥哥」
+␂【Masaomi】：I was in the exact same position until just now, remember? All we did was switch places.␂【将臣】：「さっきまでの俺も、そんな気持ちだったんだ。立場が逆になっただけ」␂【将臣】：「刚才我也是这么觉得的。现在只不过是位置对换了一下罢了」␂【將臣】：「剛才我也是這麼覺得的。現在只不過是位置對換了一下罷了」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_203
+␂【Koharu】：Ugh. Okay, maybe, but...␂【小春】：「うー……それは……そうかもしれないけど……」␂【小春】：「呜……这……虽然是这样没错……」␂【小春】：「嗚……這……雖然是這樣沒錯……」
+voice0 ０５・小春/koh511_204
+␂【Koharu】：Right, it's not just me... It's mutual...␂【小春】：「お互い様なんだよね……お互い様……」␂【小春】：「彼此彼此啊……彼此彼此……」␂【小春】：「彼此彼此啊……彼此彼此……」
+␂Koharu mutters to herself, desperately trying to calm herself down.␂小春はそんなことを呟きながら、必死に自分を落ちつけようとしている。␂小春嘀咕道，企图让自己冷静下来。␂小春嘀咕道，企圖讓自己冷靜下來。
+␂But the part in front of me right now is far from calm.␂でも……俺の目の前の股間は、全然落ち着いていなかった。␂不过……呈现在我眼前的胯部可并不冷静。␂不過……呈現在我眼前的陰部可並不冷靜。
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Before my eyes is Koharu's dripping wet crotch.␂俺の目の前には……びっしょりと濡れた小春の股間がある。␂眼前……小春的胯部已经湿成了一片。␂眼前……小春的陰部已經濕成了一片。
+␂【Masaomi】：(She must've got wet from going down on me a minute ago.)␂【将臣】：「（きっと……さっきのフェラで濡らしてたんだろうな……）」␂【将臣】：「（这……肯定是在她刚才给我口交的时候湿的……）」␂【將臣】：「（這……絕對是在她剛才幫我口交的時候濕的……）」
+␂She'd looked like she was enjoying licking my dick, but to think she was actually getting turned on too...␂嬉しそうにペニスを舐めているように思ってたけど……本当は小春も興奮していたんだ……。␂看她舔我阴茎时愉悦的样子……原来她确实是兴奋了……␂看她舔我陰莖時愉悅的樣子……原來她真的是興奮了……
+␂And that's led to this sopping scene before me.␂だから、股間がこんなに濡れてるんだ。␂所以她的胯部才会湿成这样。␂所以她的下面才會濕成這樣。
+␂【Masaomi】：You're so naughty, Koharu.␂【将臣】：「エッチなんだな、小春は」␂【将臣】：「小春你好色啊」␂【將臣】：「小春妳好色啊」
+sprite0 change ev503a/Aa+ev503a/Af>445,35
+execute
+voice0 ０５・小春/koh511_205
+␂【Koharu】：～～～～!␂【小春】：「～～～～～～ッ！」␂【小春】：「呜！」␂【小春】：「嗚！」
+voice0 ０５・小春/koh511_206
+␂【Koharu】：I'm not! I don't know what you're talking about!␂【小春】：「知らないっ、そんなの知らないっ」␂【小春】：「我不知道怎么回事，我也不懂」␂【小春】：「我不知道怎麼回事，我也不懂」
+␂She covers her face and tries to deny it, but my words have only caused her to gush even more.␂顔を覆って否定する小春だが……今の言葉だけでも、さらに溢れ出していた。␂小春用手遮住了脸否定道……但就连她这么说时，更多的甘泉又涌了出来。␂小春用手遮住了臉否定道……但就連她這麼說時，更多的甘泉又湧了出來。
+␂【Masaomi】：There's no need to be embarrassed. I'm really happy.␂【将臣】：「そんなに恥ずかしがらなくていいのに。俺は嬉しいんだから」␂【将臣】：「不用那么害羞的呀。我很高兴你会这样」␂【將臣】：「不用那麼害羞的呀。我很高興妳會這樣」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_207
+␂【Koharu】：Y-You are?␂【小春】：「う……嬉しいの……？」␂【小春】：「高……高兴吗……？」␂【小春】：「高……高興嗎……？」
+␂【Masaomi】：You got this wet because of how much you love me, right?␂【将臣】：「小春がこんなに濡らしてるのは、それだけ俺の事が好きってことだろ？」␂【将臣】：「你是因为喜欢我，所以才会湿成这样的吧？」␂【將臣】：「妳是因為喜歡我，所以才會濕成這樣的吧？」
+␂【Masaomi】：Just like I got hard because of you.␂【将臣】：「さっき俺が、小春を見て硬くしてたみたいにさ」␂【将臣】：「这就和我刚才看见你，阴茎就变硬了一样」␂【將臣】：「這就和我剛才看見妳，陰莖就變硬了一樣」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_208
+␂【Koharu】：Th-That's, well... Yeah...␂【小春】：「そっ、それは……その………………うん……」␂【小春】：「这、这个……那个……嗯……」␂【小春】：「這、這個……那個……嗯……」
+␂【Masaomi】：So I'm happy. Truly.␂【将臣】：「だから俺は嬉しいよ、本当に」␂【将臣】：「所以我真的很高兴」␂【將臣】：「所以我真的很高興」
+sprite0 change ev503a/Ba+ev503a/Bb>446.5,36.5
+execute
+voice0 ０５・小春/koh511_209
+␂【Koharu】：Ugh... I'm happy you said that, but I'm still not happy with this position...␂【小春】：「うっ、うぅー……そう言われて嬉しいような……でも、こんな格好じゃ、嬉しくないような……」␂【小春】：「呜、呜……听你这么说我好像很高兴……不过在这个姿势下，又好像高兴不起来……」␂【小春】：「嗚、嗚……聽你這麼說我好像很高興……不過在這個姿勢下，又好像高興不起來……」
+␂Koharu's wet pussy is right before me.␂濡れた小春の性器。␂眼前是小春湿润的性器官。␂眼前是小春濕潤的性器官。
+␂I find myself unable to look away.␂俺はマジマジと見つめ続ける。␂我直勾勾地盯着它看。␂我直直地盯著它看。
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_210
+␂【Koharu】：Ah, ah... Nn...␂【小春】：「……ぅ……ぅ……ぅぅ……」␂【小春】：「……唔……唔……呜呜……」␂【小春】：「……唔……唔……嗚嗚……」
+␂Koharu's skin is gradually flushing a dark shade of pink.␂そうすると、小春の肌がどんどん赤く染まり始めていた。␂结果小春的肌肤开始变得越来越红。␂結果小春的肌膚開始變得越來越紅。
+voice0 ０５・小春/koh511_211
+␂【Koharu】：Ah, ah, nnngh... Q-Quit staring like that, Onii-chan...␂【小春】：「ぁっ、ぁっ、んんぅぅぅ……そ、そんな無言で見つめないでよ、お兄ちゃん……」␂【小春】：「啊，啊，嗯嗯……别、别这样不说话盯着看啊，哥哥……」␂【小春】：「啊，啊，嗯嗯……別、別這樣不說話盯著看啊，哥哥……」
+␂【Masaomi】：S-Sorry... It's just so captivating.␂【将臣】：「あ、ああ……あんまりにも魅力的だったから」␂【将臣】：「啊，好……没办法，你这里太有魅力了」␂【將臣】：「啊，好……沒辦法，妳這裡太有魅力了」
+␂【Masaomi】：Okay, I'm gonna do more than just stare now.␂【将臣】：「それじゃあ、見る以上の事をするぞ？」␂【将臣】：「那我接下来可就不止光看你了哦？」␂【將臣】：「那我接下來可就不只光看妳了哦？」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_212
+␂【Koharu】：Ngh, nngh...␂【小春】：「んっ、んんん……」␂【小春】：「嗯，唔……」␂【小春】：「嗯，唔……」
+␂Koharu's response is a bit difficult to read.␂微妙な返事だった。␂这是个模棱两可的回答。␂這是個模稜兩可的回答。
+␂I ever so gently trace a finger over her lower lips.␂軽く、本当に軽～く指でなぞってみる。␂我小心翼翼地用手指轻轻触摸那里。␂我小心翼翼地用手指輕輕觸摸那裡。
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_213
+␂【Koharu】：Ahh! Ah! Haahh!␂【小春】：「んぁっ、あっ！　はぁぁぁぁぁ～～～～……ッ」␂【小春】：「嗯啊，啊！哈啊啊啊啊啊……」␂【小春】：「嗯啊，啊！哈啊啊啊啊啊……」
+␂The scent of Koharu wafts up to my nose.␂むわっと立ち昇る小春の匂い。␂一股小春的味道立刻扑面而来。␂一股小春的味道立刻撲面而來。
+␂The musky scent is somewhat sweet, and it turns my brain to mush.␂濃い匂いはどこか甘く、それだけで俺の意識は溶けてしまいそうだった。␂这份味道中带有一丝甘甜，仅是如此就已经足以将我的意识瓦解。␂這份味道中帶有一絲甘甜，僅是如此就已經足以將我的意識瓦解。
+␂But what's really driving me wild right now is the view in front of me.␂だが今は、匂い以上の衝撃を与えるものが、目の前にある。␂但我接收到的最大的冲击源自于视觉。␂但我接收到的最大的衝擊源自於視覺。
+sprite0 change ev503a/Ba+ev503a/Bc>446.5,36.5
+execute
+voice0 ０５・小春/koh511_214
+␂【Koharu】：Haah, haah! Mmnn. Nnhaah! Haah, haah...␂【小春】：「はぁ、はぁ、んっ、んんん………んぁ、はぁ、はぁ、はぁ……」␂【小春】：「哈啊，哈啊，嗯，嗯嗯嗯………嗯啊，哈啊，哈啊，哈啊……」␂【小春】：「哈啊，哈啊，嗯，嗯嗯嗯………嗯啊，哈啊，哈啊，哈啊……」
+␂【Masaomi】：You're so pretty down here, Koharu.␂【将臣】：「綺麗で魅力的だよ、小春のココ……」␂【将臣】：「你的这里又漂亮，又有魅力……」␂【將臣】：「妳的這裡又漂亮，又有魅力……」
+␂Her dripping wet pussy is so beautiful.␂濡れ濡れの小春の股間。␂这是泛滥着洪水的小春的胯间。␂這是泛濫著洪水的小春的胯間。
+␂Without even thinking, I lean in and kiss it.␂本当に綺麗で可愛くて……考えることなく、反射的に俺はそのままキスをしていた。␂这里真的又美丽又可爱……我没有经过任何思考就反射性地亲了上去。␂這裡真的又美麗又可愛……我沒有經過任何思考就反射性地親了上去。
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_215
+␂【Koharu】：Nnnnnhhh!␂【小春】：「んんんんんーーーーーーーーーッッ！！」␂【小春】：「嗯唔————————！」␂【小春】：「嗯唔————————！」
+␂A shudder runs through her the moment my lips touch her lower ones.␂ちゅっ、と唇で触れた瞬間、小春は身体を震わせる。␂就在我的唇轻轻碰到了花园的瞬间，小春的身躯一颤。␂就在我的唇輕輕碰到了花園的瞬間，小春的身軀一顫。
+␂【Masaomi】：Whoa!?␂【将臣】：「うわっ！？」␂【将臣】：「哇！？」␂【將臣】：「哇！？」
+␂The intensity of her spasm takes me by surprise.␂予想外の反応に、思わず俺は口をはなす。␂我被这意想不到的反应吓得赶紧松开了嘴。␂我被這意想不到的反應嚇得趕緊鬆開了嘴。
+␂Startled by the unexpected reaction, I pull back.␂それぐらい大きな震えだった。␂她竟然抖得这么厉害。␂她竟然抖得這麼厲害。
+␂【Masaomi】：K-Koharu? You okay? Was that... bad?␂【将臣】：「こ、小春？　大丈夫か？　もしかして……マズかったか？」␂【将臣】：「小、小春，没事吧？难道……你感觉不舒服？」␂【將臣】：「小、小春，沒事吧？難道……妳感覺不舒服？」
+sprite0 change ev503a/Ba+ev503a/Bc>446.5,36.5
+execute
+voice0 ０５・小春/koh511_216
+␂【Koharu】：No, it wasn't... I-It was, like... really, really good... Haah, haah...␂【小春】：「んっ、ううん、違うの、はぁ……はぁ……な、なんだか……とっても気持ちよくて……はぁ、はぁ……」␂【小春】：「嗯，没有，不是的。哈啊……哈啊……感、感觉……太舒服了……哈啊，哈啊」␂【小春】：「嗯，沒有，不是的。哈啊……哈啊……感、感覺……太舒服了……哈啊，哈啊」
+␂【Masaomi】：I-It was? Well, if you say so...␂【将臣】：「そ、そうか。それならいいんだけど……」␂【将臣】：「是、是吗。那就好……」␂【將臣】：「是、是嗎。那就好……」
+␂I drink in an eyeful of her nether regions once again.␂俺は改めて、小春の性器を観察する。␂我继续仔细观察她的性器官。␂我繼續仔細觀察她的性器官。
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_217
+␂【Koharu】：But are you okay, Onii-chan? Do you want to do this?␂【小春】：「それよりも……お兄ちゃんは大丈夫？　無理、してない？」␂【小春】：「不过……哥哥你不介意吗？没有勉强自己吧？」␂【小春】：「不過……哥哥你不介意嗎？沒有勉強自己吧？」
+␂【Masaomi】：Of course I do. You really are beautiful down here. So beautiful that I just had to kiss it.␂【将臣】：「してないよ。小春のココは本当に綺麗で……思わず自然にキスしちゃったぐらいなんだから」␂【将臣】：「当然没有。你的这里真的很美……美到我情不自禁亲上去」␂【將臣】：「當然沒有。妳的這裡真的很美……美到我情不自禁親上去」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_218
+␂【Koharu】：R-Really?␂【小春】：「そ、そうなんだ……？」␂【小春】：「有、有这么夸张……？」␂【小春】：「有、有這麼誇張……？」
+␂【Masaomi】：I feel the same as you... I want to do it, because it's you.␂【将臣】：「俺も小春と一緒だ。小春のだから……全然気にならない……」␂【将臣】：「我和你一样。这是你的性器官……所以我完全不介意……」␂【將臣】：「我和妳一樣。這是妳的性器官……所以我完全不介意……」
+␂The plump, luscious lips are a pretty pink color.␂ピンク色で、肌の張り艶も素晴らしい。␂她富有光泽的粉嫩性器官有着紧致的肌肤。␂她富有光澤的粉嫩性器官有著緊緻的肌膚。
+␂And they're moist and glistening... It's incredibly erotic.␂そしてなによりも、ねっとりと湿っていて……それがとてもエッチだ。␂而且最重要的是它还蒙着一层湿滑的液体……这让它显得格外撩人。␂而且最重要的是它還塗上了一層濕滑的液體……這讓它顯得格外撩人。
+␂【Masaomi】：It's so gorgeous I could just stare at it forever.␂【将臣】：「こんなに綺麗なんだから……ずっと見ていられそうだよ」␂【将臣】：「美得无与伦比……我一直盯着它看也不会腻」␂【將臣】：「美得無與倫比……我一直盯著它看也不會膩」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_219
+␂【Koharu】：D-Don't do that...␂【小春】：「そ、そんな、ジッと見つめられても……困る……」␂【小春】：「就、就算哥哥要一直看……我也很为难呀……」␂【小春】：「就、就算哥哥要一直看……我也很為難呀……」
+␂【Masaomi】：You're right. Sorry. I won't just look―this time I'll be the one to make you feel good.␂【将臣】：「そうだな、ゴメン。見てるだけじゃなくて……今度は俺が、小春の事を気持ちよくするからな」␂【将臣】：「说的也是，抱歉。现在可不只是看了……接下来轮到我来让你舒服」␂【將臣】：「說的也是，抱歉。現在可不只是看了……接下來輪到我來讓妳舒服」
+sprite0 change ev503a/Ba
+execute
+voice0 ０５・小春/koh511_220
+␂【Koharu】：Huh!? Huh!? No, that's not what I―␂【小春】：「え！？　え！？　ちがっ、そういう意味じゃなくて――」␂【小春】：「哎！？哎！？等一下，我不是那个意意思」␂【小春】：「咦！？咦！？等一下，我不是那個意意思」
+␂Before she can resist, I press my lips between her legs again.␂驚いた小春が暴れる前に、俺はもう一度、小春のソコに唇をつける。␂我趁着惊讶的小春还没来得及做出反抗，我立刻就重新将双唇抵上她的花园。␂我趁著驚訝的小春還沒來得及做出反抗，我立刻就重新將雙唇抵上她的花園。
+␂【Masaomi】：Mmph, mmph...␂【将臣】：「ちゅっ、ちゅぅぅ……」␂【将臣】：「啾，啾……」␂【將臣】：「啾，啾……」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_221
+␂【Koharu】：Nnnnnnghhh!␂【小春】：「んんんんんーーーーーーーーーーーーーッッ！」␂【小春】：「嗯嗯嗯嗯嗯！」␂【小春】：「嗯嗯嗯嗯嗯！」
+␂Koharu spasms again, her back coming off the ground.␂再び、小春の身体が大きく震え、軽く宙に浮く。␂小春的身躯又再次震颤，轻轻挺起了腰。␂小春的身軀又再次震顫，輕輕挺起了腰。
+␂【Masaomi】：Mmph, mwah, mm... Omnom... *kiss* *lick* ␂【将臣】：「ちゅっ、ちゅっ、ちゅっ……はむ、はむ……ちゅっ、ちゅっ、ちゅっ……」␂【将臣】：「啾，啾，啾……哈唔，哈唔……啾，啾，啾……」␂【將臣】：「啾，啾，啾……哈唔，哈唔……啾，啾，啾……」
+voice0 ０５・小春/koh511_222
+␂【Koharu】：Wait, wait, Onii-chan! Mmgh! Nnnhh!␂【小春】：「まって、まってお兄ちゃ……んっ、んんんーーーーーッ！」␂【小春】：「等、等等，哥哥……嗯，嗯嗯嗯——！」␂【小春】：「等、等等，哥哥……嗯，嗯嗯嗯——！」
+sprite0 change ev503a/Ba+ev503a/Bb>446.5,36.5
+execute
+voice0 ０５・小春/koh511_223
+␂【Koharu】：N-No, don't lick me theeere!␂【小春】：「やっ、やだぁ、そんなところ、舐めちゃやだぁ」␂【小春】：「不、不要，不要舔这里呀」␂【小春】：「不、不要，不要舔這裡呀」
+␂【Masaomi】：You just licked my dick, didn't you? So it's only fair I do the same for you. Mm... *lick*␂【将臣】：「さっきは俺のち●ぽを舐めてくれただろ？　だから……これはそのお返しだ。ん、れろれろ……」␂【将臣】：「你刚才不是舔了我的肉棒了吗？所以……这次轮到我了。嗯，哧溜哧溜……」␂【將臣】：「妳剛才不是舔了我的肉棒了嗎？所以……這次輪到我了。嗯，哧溜哧溜……」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_224
+␂【Koharu】：Hyah! Nnn! Ah, ah, ah, ah! Onii-chan... Onii-chan! Ah, ah, ah!␂【小春】：「ひっ！　んんんっ！　あ、あ、あ、あっ！　お兄ちゃ――お兄ちゃんっ、んぁ！　あっあっあっ」␂【小春】：「呀！嗯嗯嗯！啊，啊，啊，啊！哥、哥哥，嗯啊！啊啊啊」␂【小春】：「呀！嗯嗯嗯！啊，啊，啊，啊！哥、哥哥，嗯啊！啊啊啊」
+␂I suck up some of her juices with my kisses and then trace my tongue along her slit, spreading the lips apart.␂キスで軽く粘液を吸い、ワレメを広げるように舌先で強くなぞっていく。␂我轻轻吸食她的粘液，用舌头使劲按压她的花园，企图将其拨开。␂我輕輕吸食她的黏液，用舌頭用力按壓她的花園，企圖將其撥開。
+␂Even just running my tongue up and down has Koharu trembling violently.␂上から下に、下から上に。そんな単純な動きで舌を移動させるだけでも、小春の身体はビクビクと震え続けた。␂我只是简单地将舌头上上下下，小春就已经连连震颤。␂我只是簡單地將舌頭上上下下，小春就已經連連震顫。
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_225
+␂【Koharu】：Haah, hnngh! Nnn! No, don't lick... Ah, ahh!␂【小春】：「はっ！　ひっ！　んっ、んんーーーっ！　あっあっあっ、そんな、舐めないで……あ、あーーっ！」␂【小春】：「哈！呀！嗯，嗯嗯——！啊啊啊，不要、这样舔……啊，啊！」␂【小春】：「哈！呀！嗯，嗯嗯——！啊啊啊，不要、這樣舔……啊，啊！」
+␂【Masaomi】：*lick* Mm... Then I'll kiss it instead. *smooch*␂【将臣】：「れろれろ、ん……じゃあ、キスにする。ちゅぅぅぅぅ」␂【将臣】：「哧溜哧溜，嗯……那我就亲。啾」␂【將臣】：「哧溜哧溜，嗯……那我就親。啾」
+voice0 ０５・小春/koh511_226
+␂【Koharu】：Hyaaaahhh! No kissing either... Not on my pussy... Ah, ah, ah, ah... No, no, no, no!␂【小春】：「ひぁぁあああーーーーー……っ！　キスも、ダメ……おま●こ、ダメなの……あっあっあっあっダメダメダメダメ」␂【小春】：「哈呀啊啊啊……！也不能、亲……小穴，不要啊……啊啊啊啊，不要不要不要不要」␂【小春】：「哈呀啊啊啊……！也不能、親……小穴，不要啊……啊啊啊啊，不要不要不要不要」
+␂She sounds like she's on the brink of tears.␂小春の声が、今にも泣き出しそうな声になってしまう。␂小春快要哭了似的发出了声音。␂小春快要哭了似的發出了聲音。
+␂It must feel really good...␂それだけ気持ちいいってことなんだ……。␂也就是说她很舒服……␂也就是說她很舒服……
+␂The woman I love is getting off. That thought makes me incredibly happy... and incredibly aroused.␂好きな人が感じてくれている。それはとても嬉しいことで……激しく俺を興奮させた。␂心上人因自己而起了反应。这是多么喜人……让我情欲高涨。␂心上人因自己而起了反應。這是多麼讓人開心……讓我情慾高漲。
+␂【Masaomi】：Your juices are dripping out... Mmm! *slurp*␂【将臣】：「トロトロが、垂れてきてる……んっ、ちゅ、ちゅぅ」␂【将臣】：「粘稠的液体都垂了下来……嗯，啾，啾」␂【將臣】：「黏稠的液體都垂了下來……嗯，啾，啾」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_227
+␂【Koharu】：Ah, ah... No... Ah, ah, ah! If you lap at it like that... Nnnnghh!␂【小春】：「あ、あ、あっ……やっ、あっ、あっあっあっ！　そんな、ぺろぺろされたら……んっ、んんんーーーーッッ」␂【小春】：「啊，啊，啊……不要，啊，啊啊啊！这样、舔来舔去的话……嗯，嗯嗯嗯——」␂【小春】：「啊，啊，啊……不要，啊，啊啊啊！這樣、舔來舔去的話……嗯，嗯嗯嗯——」
+␂【Masaomi】：You don't need to hold back with me. Just enjoy it.␂【将臣】：「小春も、俺には遠慮せずに気持ちよくなっていいからな」␂【将臣】：「你也不用在意我，尽情享受就是了」␂【將臣】：「妳也不用在意我，盡情享受就是了」
+voice0 ０５・小春/koh511_228
+␂【Koharu】：Ah, ah, ah... No, no... You're sucking on my pussy... You're gonna suck it all up. Nnn!␂【小春】：「あっあっあっ！　だめ、だめぇ……おま●こ吸われてる……ぁっ、あああっ、おま●こ全部吸われちゃう……んんっ！！」␂【小春】：「啊、啊、啊！不行，不行……我的小穴被这样吸……啊，啊啊啊，小穴都被吸了啊……嗯嗯！！」␂【小春】：「啊、啊、啊！不行，不行……我的小穴被這樣吸……啊，啊啊啊，小穴都被吸了啊……嗯嗯！！」
+voice0 ０５・小春/koh511_229
+␂【Koharu】：Haah, haah, haah... Nnngh! Ah, aaahh... I'm tingling all over. Aaaahh!␂【小春】：「はぁ、はぁ、はぁ、んんんっ！　あっ、あー……ああーー……からだが、しびれっ、るぅぅ……あああああっ」␂【小春】：「哈啊，哈啊，哈啊，嗯嗯嗯！啊，啊……啊啊……身体都、麻了……啊啊啊啊啊」␂【小春】：「哈啊，哈啊，哈啊，嗯嗯嗯！啊，啊……啊啊……身體都、麻了……啊啊啊啊啊」
+␂Koharu writhes below me.␂激しく身悶える小春。␂小春全身都剧烈摇晃着。␂小春全身都劇烈搖晃著。
+␂Her voice is approaching a wail.␂その声が、どんどん泣き声に近くなっていった。␂她的声音也逐渐接近哭声。␂她的聲音也逐漸接近哭聲。
+voice0 ０５・小春/koh511_230
+␂【Koharu】：Aaahhh! Haah, haah! O-Onii-chan, your kisses... on my pussy feel too good. Ah, ah, ahh!␂【小春】：「ああーーーーーっ！　はぁ、はぁ、お、お兄ちゃんのキス……おま●このキス、気持ち良過ぎて……あっあっあっ」␂【小春】：「啊啊！哈啊，哈啊，哥、哥哥……亲我的小穴，亲得太舒服了……啊啊啊」␂【小春】：「啊啊！哈啊，哈啊，哥、哥哥……親我的小穴，親得太舒服了……啊啊啊」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_231
+␂【Koharu】：I feel weird... Ah, ah, aaahh!␂【小春】：「私、変だよぉ……あっあっあーーーーーーっ！」␂【小春】：「我感觉，自己变得好奇怪……啊、啊、啊——」␂【小春】：「我感覺，自己變得好奇怪……啊、啊、啊——」
+␂【Masaomi】：Weird how?␂【将臣】：「変って、なにが？」␂【将臣】：「你是指什么奇怪？」␂【將臣】：「妳是指什麼奇怪？」
+sprite0 change ev503a/Ba+ev503a/Bb>446.5,36.5
+execute
+voice0 ０５・小春/koh511_232
+␂【Koharu】：My body is like, tingly... Haah, haah, mm! Like electricity is... No, no, what is this!?␂【小春】：「身体がね、しびれて……はぁーっ、はぁーっ、んんっ！　ビリビリってして……やだっ、やだぁ、なにこれぇ」␂【小春】：「全身麻酥酥的……哈啊，哈啊，嗯嗯！像触电一样……不要，不要啊，这是什么感觉」␂【小春】：「全身麻酥酥的……哈啊，哈啊，嗯嗯！像觸電一樣……不要，不要啊，這是什麼感覺」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_233
+␂【Koharu】：When you lick my pussy, I get all tinglyyy... Nhaah! Ah, ah, aaaahh!␂【小春】：「おま●こ舐められると、からだがびりびりしゅるぅ……んぁぁあ！　あ、あ、あ、ああああぁぁぁぁ……」␂【小春】：「小穴被舔的话，全身都会像触电一样……嗯啊啊！啊，啊，啊，啊啊啊啊啊啊啊啊……」␂【小春】：「小穴被舔的話，全身都會像觸電一樣……嗯啊啊！啊，啊，啊，啊啊啊啊啊啊啊啊……」
+␂【Masaomi】：Koharu, are you about to cum?␂【将臣】：「もしかして小春……イきそう？」␂【将臣】：「难道说你……要去了？」␂【將臣】：「難道說妳……要去了？」
+voice0 ０５・小春/koh511_234
+␂【Koharu】：I dunno, I dunno! How should I know!? But, but... Nn, nnhaah!␂【小春】：「わかんない、わかんにゃいっ。そんなの知らないよぉ……でも、でも……んんぁぁぁぁあっ！」␂【小春】：「不知道，我不知道。我弄不明白啊……可是，可是……嗯啊啊啊！」␂【小春】：「不知道，我不知道。我不明白啊……可是，可是……嗯啊啊啊！」
+␂【Masaomi】：Your face is so cute right now.␂【将臣】：「小春の顔……可愛い」␂【将臣】：「小春……你的表情真可爱」␂【將臣】：「小春……妳的表情真可愛」
+sprite0 change ev503a/Aa+ev503a/Af>445,35
+execute
+voice0 ０５・小春/koh511_235
+␂【Koharu】：Don't look, don't looook!␂【小春】：「見ないで、見ないでぇぇッ！」␂【小春】：「不要看，不要要看啊！」␂【小春】：「不要看，不要要看啊！」
+␂Koharu hides her face with her hands.␂顔を隠してしまう小春。␂小春遮住了脸。␂小春遮住了臉。
+␂But I don't let up with my tongue.␂それでも俺は、舌の動きを緩めたりしない。␂但我并不会因此放缓舌头运动的速度。␂但我並不會因此放緩舌頭運動的速度。
+␂In fact, I press on even more aggressively than before, lapping up her sticky fluids and driving Koharu's pleasure higher.␂むしろさらに強く、小春を追い詰めるように舐め続け、粘液を吸い上げた。␂不如说我舔舐得更加剧烈、吮吸得越来越大声，以此将小春逼上快感的高峰。␂不如說我舔舐得更加劇烈、吮吸得越來越大聲，以此將小春逼上快感的高峰。
+voice0 ０５・小春/koh511_236
+␂【Koharu】：Hyaaahh! Nn, nngh! Ah, ahh, ahh... I-I'm really... Nngh, nnn!␂【小春】：「ひぃぃぃぅぅぅぅぅ……んんっ！　あ、あ、あ、あ、あ……もう、もう本当に……んっ、んんーーーーっ」␂【小春】：「呀呜……嗯嗯！啊，啊，啊，啊，啊……真的、真的不行了……嗯，嗯嗯……」␂【小春】：「呀嗚……嗯嗯！啊，啊，啊，啊，啊……真的、真的不行了……嗯，嗯嗯……」
+voice0 ０５・小春/koh511_237
+␂【Koharu】：Onii-chan, Onii-chan... Aahh! Nnngh! Oh no... It's coming, it's coming! Something's coming!␂【小春】：「お兄ちゃんっ、お兄ちゃんっ……あぁぁ、んんんっ！　だめぇ、だめぇ……でちゃうっ、でちゃうっ、なにかでちゃうの」␂【小春】：「哥哥，哥哥……啊啊，嗯嗯嗯！不要，不要……出来了，出来了，有什么要出来了」␂【小春】：「哥哥，哥哥……啊啊，嗯嗯嗯！不要，不要……出來了，出來了，有什麼要出來了」
+voice0 ０５・小春/koh511_238
+␂【Koharu】：Aaahhh! Ah, ahh! Aaaaaahhh!␂【小春】：「あーーーっ！　あーーーっ！　あああああーーーーー……ぁぁぁ……ッッ！」␂【小春】：「啊——！啊——！啊啊啊啊……啊啊啊……！」␂【小春】：「啊——！啊——！啊啊啊啊……啊啊啊……！」
+sprite0 change ev503a/Ca+ev503a/Cf>445,35
+execute
+␂Her back arches as she spasms violently.␂身体を大きくのけ反らせながら、小春の身体が痙攣を起こす。␂小春的腰弯成了弓形，浑身都在痉挛。␂小春的腰彎成了弓形，渾身都在痙攣。
+␂Her tiny, pale body trembles from head to toe.␂ビクッ！　ビクッ！　と、震える白く小さな身体。␂她白皙的身躯一上一下。␂她白皙的身軀一上一下。
+␂Then a clear liquid squirts out from between her legs like it's being forced out of a hose.␂そして、身体から押し出されるように、透明な液体が噴き上がった。␂而她甚至将身体挺出，喷出透明的体液。␂而她甚至將身體挺出，噴出透明的體液。
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_239
+␂【Koharu】：Ah, ahhnnnn! No, oh no!␂【小春】：「んっ、んんーーー……ぁぁっ、ぁぁぁ……やぁ、やだぁ、やだぁ……」␂【小春】：「嗯，嗯嗯……啊啊，啊啊啊……不要，不要啊，不要啊……」␂【小春】：「嗯，嗯嗯……啊啊，啊啊啊……不要，不要啊，不要啊……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂Seemingly unable to move, Koharu stares up at me and her gushing nether regions with mortification written all over her features.␂液体が噴出している間は動けないのか、小春は恥辱にまみれた顔で、俺と、お漏らししたような自分の股間を眺めていた。␂在下体喷出液体的时候小春似乎无法活动身体，她用布满羞耻的表情看着我和她自己正在喷水的下体。␂在下體噴出液體的時候小春似乎無法活動身體，她用滿臉羞恥的表情看著我和她自己正在噴水的下體。
+␂When the spray finally stops... she glares reproachfully at me.␂そしてようやく液体が止まる頃……俺を恨めしそうに睨みつけてくる。␂就在她的泉眼终于停止喷水的时候，她用一种幽怨的眼神盯着我。␂就在她的泉眼終於停止噴水的時候，她用一種幽怨的眼神盯著我。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_240
+␂【Koharu】：Stupid Onii-chan. I TOLD you...␂【小春】：「お兄ちゃんのばかぁ……だから、言ったのにぃ……」␂【小春】：「哥哥这个笨蛋……我都说了不可以了……」␂【小春】：「哥哥這個笨蛋……我都說了不可以了……」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_241
+␂【Koharu】：I can't believe you made me pee myself...␂【小春】：「こんな、お漏らしなんて……」␂【小春】：「结果还弄得我尿裤子了……」␂【小春】：「結果還弄得我尿褲子了……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂【Masaomi】：No, but... I don't think this is pee. I mean, it doesn't smell like it, and... *lick*␂【将臣】：「いやでも……これは、おしっことは違うんじゃないかな？　そういう匂いじゃないし……ペロ……」␂【将臣】：「呃这个……这和尿裤子有区别吧？闻起来也不像小便啊……舔……」␂【將臣】：「呃這個……這和尿褲子有區別吧？聞起來也不像小便啊……舔……」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_242
+␂【Koharu】：Hyah!?␂【小春】：「――ひぃっ！？」␂【小春】：「呀！？」␂【小春】：「呀！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂【Masaomi】：Yeah, definitely not pee.␂【将臣】：「うん、やっぱり違うと思う」␂【将臣】：「嗯，确实不一样」␂【將臣】：「嗯，確實不一樣」
+␂Not that I've actually tasted pee before, but I doubt it tastes like this.␂別におしっこを飲んだことがあるわけじゃないけど、そんな風には思えない。␂虽然我并没有尝过小便，不过我觉得这味道应该不是小便。␂雖然我並沒有嚐過小便，不過我覺得這味道應該不是小便。
+␂Is this the so-called female ejaculation I've heard tell of?␂いわゆる潮噴き……なんじゃないだろうか？␂这就是所谓的……潮吹？␂這就是所謂的……潮吹？
+␂【Masaomi】：I'm really happy it felt so good for you.␂【将臣】：「小春にそんなに気持ちよくなってもらえて、俺も嬉しい……」␂【将臣】：「我很高兴你能这么舒服……」␂【將臣】：「我很高興妳能這麼舒服……」
+␂【Masaomi】：But I think you deserve to feel even better. *lick* *lick*␂【将臣】：「もっと気持ちよくなっていいから……れろ、れろれろ」␂【将臣】：「你就放轻松，好好感受这份快乐吧……舔，舔舔」␂【將臣】：「妳就放輕鬆，好好感受這份快樂吧……舔，舔舔」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_243
+␂【Koharu】：Mm, mm, mmnngh! N-No, not again!?␂【小春】：「んっ、んっ、んぃぃぃぃ！？　や、やだっ、そんな、またぁぁっ！？」␂【小春】：「嗯，嗯，嗯！？不，不要，这样，我又要啊啊！？」␂【小春】：「嗯，嗯，嗯！？不，不要，這樣，我又要啊啊！？」
+␂【Masaomi】：Mm, mwah! *lick* *kiss*␂【将臣】：「ん、ちゅ、ちゅ……れろれろ、ちゅぅぅぅ」␂【将臣】：「嗯，啾，啾……哧溜哧溜，啾」␂【將臣】：「嗯，啾，啾……哧溜哧溜，啾」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_244
+␂【Koharu】：Wait! If you lick me again now... Nn, nnngh!␂【小春】：「ダメだよぉ、今舐めたりしたら……んっ、んっ、んんーーーーッッ」␂【小春】：「不可以呀，现在舔那里的话……嗯，嗯，嗯嗯」␂【小春】：「不可以呀，現在舔那裡的話……嗯，嗯，嗯嗯」
+␂【Masaomi】：I'll clean you up.␂【将臣】：「俺が綺麗にするから」␂【将臣】：「我来帮你舔干净」␂【將臣】：「我來幫妳舔乾淨」
+voice0 ０５・小春/koh511_245
+␂【Koharu】：Nooo... Nnn! Aah! Enough with the licking!␂【小春】：「そんな……んんぁ！　あーっ！　ぺろぺろしちゃダメなのぉっ」␂【小春】：「不要……嗯嗯啊！啊！不可以这样舔呀」␂【小春】：「不要……嗯嗯啊！啊！不可以這樣舔呀」
+␂Despite her protests, she's not making any move to get away from me.␂そう言いながらも、小春がそこから逃げるような気配はない。␂她嘴上是这么说，但她却并没有任何想要逃跑的迹象。␂她嘴上是這麼說，但她卻並沒有任何想要逃跑的跡象。
+␂Although maybe she CAN'T move right now...?␂いや、もしかしたら身体が動かないだけかもしれないけど……。␂不，或许是她浑身无法动弹了呢？␂不，或許是她渾身無法動彈了呢？
+␂At any rate, I focus on moving my tongue and lapping up her juices.␂とにかく俺は、小春の漏らした粘液を舐めとるように、ひたすら舌を動かしていった。␂结果我一股脑地动着舌头，将她流出的粘液卷入口中。␂結果我一股腦地動著舌頭，將她流出的黏液捲入口中。
+voice0 ０５・小春/koh511_246
+␂【Koharu】：Mmm! Nnhaaaah! Ah, ah, ah... I-I'm feeling weird again... Mm!␂【小春】：「んっ、んーっ！　んぁぁぁぁーっ！　あっあっあっ！　私、変になってる……んんっ！」␂【小春】：「嗯，嗯！嗯啊啊啊啊！啊啊啊！我变得好奇怪……嗯嗯！」␂【小春】：「嗯，嗯！嗯啊啊啊啊！啊啊啊！我變得好奇怪……嗯嗯！」
+␂【Masaomi】：Weird how?␂【将臣】：「変って、なにが？」␂【将臣】：「什么奇怪？」␂【將臣】：「什麼奇怪？」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_247
+␂【Koharu】：I-It feels good... Even better than before... Ahh! Aaahhh! Ah!␂【小春】：「き、気持ちいいの……なんだかさっきよりっ、気持ちよくてぇ……あっ、ああああーー……ぁぁッ！」␂【小春】：「好、好舒服……好像比刚才还要、舒服……啊，啊啊啊啊……啊啊！」␂【小春】：「好、好舒服……好像比剛才還要、舒服……啊，啊啊啊啊……啊啊！」
+voice0 ０５・小春/koh511_248
+␂【Koharu】：It's tingly! Ah, ah, ah... My body's tingling agaiiin... Haah, haah... Nnngh!␂【小春】：「しびれるっ……あっあっあっ、身体が、またしびれちゃぅよぉ……はぁ、はぁ、んんんっ」␂【小春】：「麻了……啊、啊、啊，身子全都麻了……哈啊，哈啊，嗯嗯嗯」␂【小春】：「麻了……啊、啊、啊，身子全都麻了……哈啊，哈啊，嗯嗯嗯」
+␂【Masaomi】：*lick* That's fine. Just enjoy it.␂【将臣】：「れろ、れろ。いいよ、また気持ちよくなっていいから」␂【将臣】：「哧溜，哧溜。放心，尽情变得舒服吧」␂【將臣】：「哧溜，哧溜。放心，盡情變得舒服吧」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_249
+␂【Koharu】：No, but I... I, I! Nn, nnnngh!␂【小春】：「私が、いやなのっ……だってっ、だってっ、んんっ、んーーーーー……ッッ！」␂【小春】：「我不要这样……因为、因为，嗯嗯，嗯——」␂【小春】：「我不要這樣……因為、因為，嗯嗯，嗯——」
+␂【Masaomi】：It's okay. Lemme see your face as you get off.␂【将臣】：「いいよ、小春の気持ちいい顔、もっと見せて」␂【将臣】：「可以的，让我再多看看你舒服的表情」␂【將臣】：「可以的，讓我再多看看妳舒服的表情」
+sprite0 change ev503a/Aa+ev503a/Ad>446.5,35
+execute
+voice0 ０５・小春/koh511_250
+␂【Koharu】：Oh god, no... Nn, nhaah! Nn, nnngh!␂【小春】：「そんなっ、そんなっ……んっ、んぁ！　んぁ！　んっ、んんーーーー！！」␂【小春】：「这样、这样……嗯，嗯啊！嗯啊！嗯，嗯嗯！！！」␂【小春】：「這樣、這樣……嗯，嗯啊！嗯啊！嗯，嗯嗯！！！」
+␂Contrary to my request, she covers her face with her hands again.␂俺の望みとは逆に、小春は自分の顔を再び覆ってしまう。␂事与愿违，小春主动挡住了自己的脸。␂事與願違，小春主動擋住了自己的臉。
+␂I continue eating her out, like I'm trying to open her up with my tongue.␂俺はその岩戸を舐め開けようと、丹念にクンニを続けていく。␂而我则是专心致志地将脸埋在她双腿间，企图推开她的花园大门。␂而我則是專心致志地將臉埋在她雙腿間，企圖推開她的花園大門。
+␂【Masaomi】：Mwah, mmph! *slurrrrp*!␂【将臣】：「ちゅっ、ちゅっ、ちゅぅぅうぅぅ……！」␂【将臣】：「啾，啾，啾……！」␂【將臣】：「啾，啾，啾……！」
+voice0 ０５・小春/koh511_251
+␂【Koharu】：Ah, ah, ah, ah, no! When you suck like that... Aaahh! I-I feel like I'm losing my mind again!␂【小春】：「あ、あ、あ、あっ、だめ……そんなっ、吸ったら……あああああ、また、また変になっちゃうっ」␂【小春】：「啊，啊，啊，啊，不要……这样吸的话……啊啊啊啊啊，又、又会变得奇怪的」␂【小春】：「啊，啊，啊，啊，不要……這樣吸的話……啊啊啊啊啊，又、又會變得奇怪的」
+␂【Masaomi】：I'd love it if my tongue drove you crazy.␂【将臣】：「俺の舌で変になってくれたら、嬉しいよ」␂【将臣】：「如果我的舌头能让你变得奇怪的话我到很高兴」␂【將臣】：「如果我的舌頭能讓妳變得奇怪的話我到很高興」
+voice0 ０５・小春/koh511_252
+␂【Koharu】：Ah, ahn! Nn, nngh, ah! Haah, nnngh!␂【小春】：「あっ、あんっ！　あんっ！　あっ、はぁぁ……んぅぅッ！」␂【小春】：「啊，啊嗯！啊嗯！啊，哈啊啊……嗯唔！」␂【小春】：「啊，啊嗯！啊嗯！啊，哈啊啊……嗯唔！」
+voice0 ０５・小春/koh511_253
+␂【Koharu】：Hyah, hyah... Nn, nngh... Aaaah! Ah, ah, ah... Ah, ah, ahh, aaahh, aaaahhh!␂【小春】：「はひっ、はひっ……んっ、んんーーーーー……！　あっ、あっ、あっ、あっあっあっあっあっ、あーっ！　あーーーっ！！」␂【小春】：「呀，呀……嗯，嗯嗯——！啊，啊，啊，啊啊啊啊啊，啊！啊——！！」␂【小春】：「呀，呀……嗯，嗯嗯——！啊，啊，啊，啊啊啊啊啊，啊！啊——！！」
+sprite0 change ev503a/Aa+ev503a/Af>445,35
+execute
+voice0 ０５・小春/koh511_254
+␂【Koharu】：Nnnhaaaaaaaahhh!␂【小春】：「んんぁぁぁぁぁぁぁああああああーーーーーーーーーーーーーーーーーーーーーーー……ッッ！」␂【小春】：「嗯嗯啊啊啊啊啊啊啊啊啊啊啊啊啊————！」␂【小春】：「嗯嗯啊啊啊啊啊啊啊啊啊啊啊啊啊————！」
+␂Koharu jerks around violently.␂ビクンビクン！　と、小春の身体が大きく跳ねる。␂小春的身躯颤动得比先前还要剧烈。␂小春的身軀顫動得比先前還要劇烈。
+␂She's thrashing about even more wildly than last time. It's as though something inside her has snapped.␂中で何かが弾けたように、先ほどよりも大きく暴れ回る。␂简直就像她的体内有什么东西在乱窜一样。␂簡直就像她的體內有什麼東西在亂竄一樣。
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_255
+␂【Koharu】：Haah, haah... Gh, ahh... Haah, haah, haah... Nngh!␂【小春】：「はっ、はひぁ……ッッ、ぅぁ……はぁ、はぁ、はぁぁぁ………………んんっ……」␂【小春】：「哈，哈呀……呜，啊……哈啊，哈啊，哈啊啊啊………………嗯嗯……」␂【小春】：「哈，哈呀……嗚，啊……哈啊，哈啊，哈啊啊啊………………嗯嗯……」
+␂【Masaomi】：You've finally opened up. You're so cute, Koharu. *lick*␂【将臣】：「やっと開いた……可愛いよ、小春、れろれろ」␂【将臣】：「终于肯打开了啊……你真可爱，哧溜哧溜」␂【將臣】：「終於肯打開了啊……妳真可愛，哧溜哧溜」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_256
+␂【Koharu】：Mm, nnngh! No way, not again! I... Ah! Ah! Ah!␂【小春】：「んっ、んんんんーーーーーっ！？　やっ、うそっ、またぁ、わたし……ぁっ！　ぁっ！　あっ！」␂【小春】：「嗯，嗯嗯嗯嗯——！？讨厌，怎么会。又来了，我……啊！啊！啊！」␂【小春】：「嗯，嗯嗯嗯嗯——！？討厭，怎麼會。又來了，我……啊！啊！啊！」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_257
+␂【Koharu】：Wait, wait! Hyaaaah! Ah, ah, ah, ahh... O-Onii-chan!␂【小春】：「まってまってっ……ひぁぁああぁぁ……あ、あ、あ、あ……お、お兄ちゃん……っ」␂【小春】：「等一下等一下……哈呀啊啊啊啊啊……啊，啊，啊，啊……哥、哥哥……」␂【小春】：「等一下等一下……哈呀啊啊啊啊啊……啊，啊，啊，啊……哥、哥哥……」
+␂【Masaomi】：Your pussy tastes too good for me to stop. Besides, I wanna see just how cute you can get.␂【将臣】：「小春のココ、美味しくて……止まらないんだ……それにもっと可愛いところも見たい」␂【将臣】：「你的这里真美味……我完全停不下来……我还想看看你更可爱的样子」␂【將臣】：「妳的這裡真美味……我完全停不下來……我還想看看妳更可愛的樣子」
+voice0 ０５・小春/koh511_258
+␂【Koharu】：Oh god! Nn, nn, nnhaah... Haah, haah... Nn, nnnnhh!␂【小春】：「そんなっ、んっ、んぁ、んぁ……はぁ、はぁ、んっ、んんーーーーー……ッッ！」␂【小春】：「哥哥好坏，嗯，嗯啊，嗯啊……哈啊，哈啊，嗯，嗯嗯——！」␂【小春】：「哥哥好壞，嗯，嗯啊，嗯啊……哈啊，哈啊，嗯，嗯嗯——！」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+voice0 ０５・小春/koh511_259
+␂【Koharu】：Aaaaaahh! It's coming... Ah, ah, ah... That weird feeling is coming agaiiinn!␂【小春】：「ああああーーーー……またくる……あ、あ、あ、あ、へんなのくるぅぅぅぅ……」␂【小春】：「啊啊啊啊——又来了……啊，啊，啊，啊，奇怪的感觉又来了……」␂【小春】：「啊啊啊啊——又來了……啊，啊，啊，啊，奇怪的感覺又來了……」
+voice0 ０５・小春/koh511_260
+␂【Koharu】：Hahh! Hahh! Hyaaaaaaaaahhh!␂【小春】：「ひっ、ひっ、ひぃぃぃぃぁぁぁぁぁあああぁあぁぁぁぁーーーーーーーーーーー……ッ！」␂【小春】：「呀，呀，呀啊啊啊啊啊啊啊啊啊啊啊啊——！」␂【小春】：「呀，呀，呀啊啊啊啊啊啊啊啊啊啊啊啊——！」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_261
+␂【Koharu】：Haah, haah, haah... What's happening to me... Haah, haah... I can't think straight anymore...␂【小春】：「はひっ、はっ、はぁーっ、はぁーっ……なにこれ、どうなってるのぉ……はぁ、はぁ……さっきから、頭の中まっしろぉ……」␂【小春】：「哈，哈，哈啊，哈啊……到底发生了什么……哈啊，哈啊……刚才我的脑子一片空白……」␂【小春】：「哈，哈，哈啊，哈啊……到底發生了什麼事……哈啊，哈啊……剛才我的腦子一片空白……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂Overcome with the intensity of multiple orgasms, Koharu doesn't seem to know left from right.␂立て続けに絶頂を迎えた小春は、わけがわからなくなっているのかもしれない。␂接连高潮的小春似乎已经意识模糊了。␂接連高潮的小春似乎已經意識模糊了。
+␂Her face is slack with pleasure as she gazes vacantly up at me. ␂その顔は、だらしなく歪みながら、茫然と俺を見つめていた。␂她的表情已经沉醉地不成样子，茫然地望着我。␂她的表情已經沉醉地不成樣子，茫然地望著我。
+sprite0 change ev503a/Ba
+execute
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_262
+␂【Koharu】：Haah, hyah... Haah, haah... Huh? Huuuh?␂【小春】：「はひっ、はひっ……はぁ、はぁ……え、えぇぇっ！？」␂【小春】：「哈呀，哈呀……哈啊，哈啊……哎、哎！？」␂【小春】：「哈呀，哈呀……哈啊，哈啊……哎、哎！？」
+␂【Masaomi】：Mm, mwah.␂【将臣】：「んっ、ちゅぅぅ……」␂【将臣】：「嗯，啾……」␂【將臣】：「嗯，啾……」
+sprite0 change ev503a/Ba+ev503a/Bb>446.5,36.5
+execute
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_263
+␂【Koharu】：Not again! Haah, haah, haah, haah! I can't take it anymore! It's too much!␂【小春】：「そんな、またっ……はぁ、はぁ、はぁ、はぁ、もうだめ、気持ちよくなりすぎるからだめっ」␂【小春】：「怎么，又来……哈啊，哈啊，哈啊，哈啊。不行，太舒服了，不可以」␂【小春】：「怎麼，又來……哈啊，哈啊，哈啊，哈啊。不行，太舒服了，不可以」
+sprite0 change ev503a/Ba+ev503a/Bd>445,35
+execute
+voice0 ０５・小春/koh511_264
+␂【Koharu】：Please, Onii-chan, my... my head's spinning. Nn, nn, nngh... Nnnnhh!␂【小春】：「おねがいおにいちゃん、わたし……頭の中、くらくらしちゃう……ん、んんーーーーーー……ッ！」␂【小春】：「求求你了哥哥，我的……脑子、已经不清醒了……嗯，嗯嗯……！」␂【小春】：「求求你了哥哥，我的……腦子、已經不清醒了……嗯，嗯嗯……！」
+sprite0 change ev503a/Ba+ev503a/Bf>445,35
+execute
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_265
+␂【Koharu】：Nnnhaaaaaahhh! Aaaahh!␂【小春】：「んぅぅぅぅぅぅーーーー……はっ、はぁぁぁ……」␂【小春】：「嗯唔……哈、哈啊……」␂【小春】：「嗯唔……哈、哈啊……」
+sprite0 change ev503a/Ba+ev503a/Bc>446.5,36.5
+execute
+voice0 ０５・小春/koh511_266
+␂【Koharu】：Ah... Haah, haah, haah... I can't, I really can't... Please, Onii-chan!␂【小春】：「あはぁ……はぁ、はぁ、はぁぁぁぁ……もうだめ、本当にダメぇ……ゆるして、お兄ちゃん……」␂【小春】：「哈啊……哈啊，哈啊，哈啊啊啊啊……不行了，真的不行了……放我过吧，哥哥……」␂【小春】：「哈啊……哈啊，哈啊，哈啊啊啊啊……不行了，真的不行了……放過我吧，哥哥……」
+␂Her contorted expression is utterly captivating, but... she's clearly out of it.␂トロトロの歪みきった小春の顔が、俺にはとても魅力的に見えたが……すっかり放心状態に陥ってしまっている。␂在我看来小春陶醉的表情有着无比的魅力……她已经完全瘫软下来。␂在我看來小春陶醉的表情有著無比的魅力……她已經完全癱軟下來。
+␂I guess I went a little wild with the excitement of going down on a girl for the first time. D-Did I go too far?␂初めての女性器に触れた興奮でちょっと暴走してしまったけど……や、やりすぎたかな？␂我似乎处于第一次触碰到女性性器官而过度兴奋失去理智了……是、是不是做得有点过了？␂我似乎處於第一次觸碰到女性性器官而過度興奮失去理智了……是、是不是做得有點過了？
+␂【Masaomi】：Sorry, Koharu. I got a bit carried away there.␂【将臣】：「ゴメン、小春。ちょっと調子に乗り過ぎた……」␂【将臣】：「抱歉，小春。我太得意忘形了……」␂【將臣】：「抱歉，小春。我太得意忘形了……」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_267
+␂【Koharu】：M-More than a bit... I thought I was gonna die. Haah...␂【小春】：「ほ、本当だよ……私、死んじゃうかと思っちゃった……はぁぁぁ……」␂【小春】：「真、真的……我以为我要死了……哈啊……」␂【小春】：「真、真的……我以為我要死了……哈啊……」
+␂【Masaomi】：...Did I do okay?␂【将臣】：「……うまく、できたかな？」␂【将臣】：「……我做得还好吧？」␂【將臣】：「……我做得還好吧？」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+voice0 ０５・小春/koh511_268
+␂【Koharu】：Onii-chan, are you sure this was YOUR first time? That was incredible.␂【小春】：「お兄ちゃんの方こそ……本当に初めて？　すごくきもちよかった……」␂【小春】：「哥哥你……真的第一次做？舒服过头了啊……」␂【小春】：「哥哥你……真的第一次做？舒服過頭了啊……」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_269
+␂【Koharu】：It was so good, haah, haah, I almost fainted.␂【小春】：「きもちよすぎて……はぁ、はぁ……くらくらしちゃってるよぉ」␂【小春】：「舒服得我……哈啊，哈啊……脑子都不清醒了」␂【小春】：「舒服得我……哈啊，哈啊……腦子都不清醒了」
+␂【Masaomi】：Of course it was my first time. That's why I got so carried away.␂【将臣】：「もちろん初めてだよ。初めてだから、こんなに\n暴走をしちゃったんだ」␂【将臣】：「我当然是第一次做。\n就因为是第一次所以才会控制不住自己」␂【將臣】：「我當然是第一次做。\n就因為是第一次所以才會控制不住自己」
+␂The smoldering lust inside me has flared up once again upon me seeing the dazed look on her face and hearing her say how good I made her feel.␂放心している小春の顔と、『きもちよかった』という感想に、俺の中のムラムラとした欲望が再燃してくる。␂小春放松的表情和她口中说出的“舒服”二字再次点燃了我胸中的情欲。␂小春放鬆的表情和她口中說出的“舒服”二字再次點燃了我胸中的情慾。
+voice0 ０５・小春/koh511_270
+␂【Koharu】：Haah... Haah... Haah... Haah...␂【小春】：「はぁ……はぁ……はぁ……はぁ……」␂【小春】：「哈啊……哈啊……哈啊……哈啊……」␂【小春】：「哈啊……哈啊……哈啊……哈啊……」
+␂【Masaomi】：Koharu... since our practice went so well...␂【将臣】：「小春……練習でこんなに上手くいったんだ……」␂【将臣】：「小春……我们练习都能做成这样……」␂【將臣】：「小春……我們練習都能做成這樣……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂【Masaomi】：I wonder if we could move onto the real thing right now?␂【将臣】：「このまま、本番にいっちゃ……ダメかな？」␂【将臣】：「不如就这样，直奔主题……你觉得呢？」␂【將臣】：「不如就這樣，直奔本壘……妳覺得呢？」
+voice0 ０５・小春/koh511_271
+␂【Koharu】：The real thing? You mean... Ah, you're hard again.␂【小春】：「本番って……それって……あっ……お兄ちゃんの、また硬くなってる」␂【小春】：「直奔主题……意思是……啊……哥哥的那个又硬起来了」␂【小春】：「直奔本壘……意思是……啊……哥哥的那個又硬起來了」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂【Masaomi】：And you're still sopping wet down there.␂【将臣】：「小春のここは、もうドロドロに濡れてる」␂【将臣】：「你的这里也开始泛洪水了」␂【將臣】：「妳的這裡也開始泛洪水了」
+␂【Masaomi】：So...␂【将臣】：「だから……」␂【将臣】：「所以……」␂【將臣】：「所以……」
+sprite0 change ev503a/Ba+ev503a/Be>446.5,36
+execute
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_272
+␂【Koharu】：Haah, haah, haah... You won't torment me this time?␂【小春】：「はぁ……はぁ……はぁ……もう、意地悪しない？」␂【小春】：「哈啊……哈啊……哈啊……没有在捉弄我？」␂【小春】：「哈啊……哈啊……哈啊……沒有在捉弄我？」
+␂【Masaomi】：I never meant to in the first place.␂【将臣】：「最初から意地悪してるつもりはないんだけど」␂【将臣】：「我从一开始就没有要捉弄你的意思」␂【將臣】：「我從一開始就沒有要捉弄妳的意思」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_273
+␂【Koharu】：But you really seemed to enjoy toying with me a moment ago.␂【小春】：「でもさっきのは、私に意地悪をして楽しんでるみたいだったもん」␂【小春】：「但你刚才好像很享受捉弄我的过程」␂【小春】：「但你剛才好像很享受捉弄我的過程」
+␂【Masaomi】：Yeah, but... Okay, my bad. I got carried away.␂【将臣】：「それは……ゴメン。ちょっと暴走してた」␂【将臣】：「这……抱歉。那时我不能自已」␂【將臣】：「這……抱歉。那時我不能控制自已」
+␂【Masaomi】：I'll be more careful this time. I'll be gentle.␂【将臣】：「今度はちゃんと気を付ける。意地悪しないように気を付けるから」␂【将臣】：「这次我会注意的。我会注意不要使坏招的」␂【將臣】：「這次我會注意的。我會注意不要那樣欺負妳了」
+sprite0 change ev503a/Ba+ev503a/Bg>446.5,42
+execute
+voice0 ０５・小春/koh511_274
+␂【Koharu】：Then... o-okay...␂【小春】：「それなら……い、いいよ……」␂【小春】：「那就……可、可以啊……」␂【小春】：「那就……可、可以啊……」
+@DisableWindow
+@CloseArchive ev503a
+@OpenArchive ev504a
+.sprite0 ev504a/Fa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０５・小春/koh511_275
+␂【Koharu】：Haah, haah... Onii-chan...␂【小春】：「はぁ……はぁ……お兄ちゃん……」␂【小春】：「哈啊……哈啊……哥哥……」␂【小春】：「哈啊……哈啊……哥哥……」
+␂【Masaomi】：Koharu...␂【将臣】：「小春……」␂【将臣】：「小春……」␂【將臣】：「小春……」
+␂We join hands, savoring one another's warmth.␂俺たちは手を繋いで、お互いの温もりを確かめ合う。␂我们牵起了手，相互感受对方的温度。␂我們牽起了手，相互感受對方的溫度。
+␂I can feel Koharu's tiny hand trembling slightly in mine.␂小春の小さな手の平は、少し震えているように思えた。␂我感觉到小春那小小的手似乎有些颤抖。␂我感覺到小春那小小的手似乎有些顫抖。
+voice0 ０５・小春/koh511_276
+␂【Koharu】：Keep hold of my hands, Onii-chan. Don't let me go, okay?␂【小春】：「お兄ちゃん……ちゃんと手を握っててね。私のこと、離したりしないでね？」␂【小春】：「哥哥……要拉好我的手哦，不要放开我哦」␂【小春】：「哥哥……要拉好我的手哦，不要放開我哦」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂【Masaomi】：Don't worry, I won't.␂【将臣】：「ああ。離したりするもんか」␂【将臣】：「嗯，我怎么可能会放开你呢」␂【將臣】：「嗯，我怎麼可能會放開妳呢」
+␂I squeeze Koharu's hands tightly.␂改めて手に力を入れて、俺は小春の手を力強く握りしめる。␂我更用力地握紧了手，而小春也用力地回应了我。␂我更用力地握緊了手，而小春也用力地回應了我。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_277
+␂【Koharu】：Okay. Then... go ahead. I want you, Onii-chan...␂【小春】：「うん……それじゃあ、いいよ……来て、お願い……お兄ちゃん……」␂【小春】：「嗯……那就好……来吧……哥哥……」␂【小春】：「嗯……那就好……來吧……哥哥……」
+␂【Masaomi】：Koharu...␂【将臣】：「小春……」␂【将臣】：「小春……」␂【將臣】：「小春……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂I push my hips forward, aiming for her entrance.␂俺は腰を動かして、小春のアソコに狙いを定める。␂我运动腰部，瞄准了小春的私处。␂我運動腰部，瞄準了小春的私處。
+␂【Masaomi】：Huh? Umm...␂【将臣】：「あれ？　あれ？」␂【将臣】：「哎呀，哎呀」␂【將臣】：「哎呀，哎呀」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_278
+␂【Koharu】：Ah, ngh... A bit lower...␂【小春】：「あっ、んんっ……もうちょっと、下かも……」␂【小春】：「嗯，嗯嗯……应该是、在更下面……」␂【小春】：「嗯，嗯嗯……應該是、在更下面……」
+␂【Masaomi】：Right. Here?␂【将臣】：「わかった。ここか？」␂【将臣】：「好的。这里吗？」␂【將臣】：「好的。這裡嗎？」
+voice0 ０５・小春/koh511_279
+␂【Koharu】：A bit further down, I think...␂【小春】：「多分、もうちょっと下……」␂【小春】：「可能还要再下去一点……」␂【小春】：「可能還要再下去一點……」
+␂【Masaomi】：Okay... There.␂【将臣】：「じゃあ……ここらヘン」␂【将臣】：「那……是这里」␂【將臣】：「那……是這裡」
+sprite0 change ev504a/Fa+ev504a/Fc>-374.5,141
+execute
+voice0 ０５・小春/koh511_280
+␂【Koharu】：Nngh!␂【小春】：「んんっ！」␂【小春】：「嗯唔！」␂【小春】：「嗯唔！」
+␂Something in her voice changes, and I freeze.␂小春の声が少し変わった箇所で、慌てて俺は腰を固定する。␂就在这时小春发出了些许奇怪的声音，而我也赶紧稳住腰身顶住这个部位。␂就在這時小春發出了些許奇怪的聲音，而我也趕緊穩住腰身頂住這個部位。
+␂There's a wet sensation at the end of my penis...␂ペニスの先っぽから、ぬるぬるとした感触が伝わってきた。␂我的阴茎尖端传来了湿漉漉的触感。␂我的陰莖尖端傳來了濕漉漉的觸感。
+␂Along with something that just feels... right. Like a key fitting into a lock.␂そして……妙に納まりがいい。␂而且……这大小真是刚刚合适。␂而且……這大小真是剛剛合適。
+␂This is Koharu's pussy...␂先っぽが凹みに丁度はまってるみたいだ……これが、小春のおま●こ……。␂那个凹陷似乎正好有我的龟头大小……这就是小春的小穴……␂那個凹陷似乎正好有我的龜頭大小……這就是小春的小穴……
+␂【Masaomi】：You're really wet already, so... are you ready?␂【将臣】：「これだけトロトロに濡れてるんだから……もう、いいかな？」␂【将臣】：「都湿成这样了……已经可以进去了吧？」␂【將臣】：「都濕成這樣了……已經可以進去了吧？」
+sprite0 change ev504a/Fa
+execute
+voice0 ０５・小春/koh511_281
+␂【Koharu】：I-I dunno, but... probably?␂【小春】：「わ、わかんないけど……多分、大丈夫……」␂【小春】：「不、不知道……但是应该没关系了……」␂【小春】：「不、不知道……但是應該沒關係了……」
+voice0 ０５・小春/koh511_282
+␂【Koharu】：I feel like I'll go crazy if we wait any longer, so please, Onii-chan, do it.␂【小春】：「これ以上ってなると、また変にされちゃいそうだし……だからおにいちゃん、きて」␂【小春】：「要再让哥哥忍耐的话，我又要被搞得乱七八糟了……哥哥，来吧」␂【小春】：「要再讓哥哥忍耐的話，我又要被搞得亂七八糟了……哥哥，來吧」
+sprite0 change ev504a/Fa+ev504a/Fg>-370,146.5
+execute
+voice0 ０５・小春/koh511_283
+␂【Koharu】：I want you...␂【小春】：「私にお兄ちゃんを……ちょうだい……」␂【小春】：「把哥哥的肉棒……插进来吧……」␂【小春】：「把哥哥的肉棒……插進來吧……」
+␂【Masaomi】：Okay. Here I go, Koharu.␂【将臣】：「ああ……いくよ、小春」␂【将臣】：「嗯……我来了，小春」␂【將臣】：「嗯……我來了，小春」
+␂I thrust my hips forward, pushing inside her.␂俺は小春の中に向け、腰をググッと押し込んでいく。␂我的腰向前挺，将阴茎慢慢埋入了她的体内。␂我的腰向前挺，將陰莖慢慢埋入了她的體內。
+␂Her pussy lips spread open to receive my cock as it forces its way through the soft flesh.␂ピッタリと閉じていたワレメを広げ、小春の柔肉を引き裂くようにして、ペニスを奥へ沈めていく。␂我拨开了她紧闭的花园大门，就像是要穿透她柔软的穴肉一样缓缓向内部挺进。␂我撥開了她緊閉的花園大門，就像是要穿透她柔軟的穴肉一樣緩緩向內部挺進。
+sprite0 change ev504a/Aa+ev504a/Ab>-374,141
+execute
+voice0 ０５・小春/koh511_284
+␂【Koharu】：Nn!? Ngh... nnnnnhhh!␂【小春】：「んっ！？　んぎぅ……んっ、んんんーーーー……！」␂【小春】：「嗯！？嗯唔……嗯，嗯嗯……！」␂【小春】：「嗯！？嗯唔……嗯，嗯嗯……！」
+␂【Masaomi】：Koharu?␂【将臣】：「小春……？」␂【将臣】：「小春……？」␂【將臣】：「小春……？」
+voice0 ０５・小春/koh511_285
+␂【Koharu】：Gh... I-I'm fine... Ngh!␂【小春】：「んぐっ……へ、へーき……んんっ！」␂【小春】：「嗯唔……没、没事……嗯嗯！」␂【小春】：「嗯唔……沒、沒事……嗯嗯！」
+sprite0 change ev504a/Aa+ev504a/Ad>-380.5,146
+execute
+voice0 ０５・小春/koh511_286
+␂【Koharu】：Agh! Wait, actually. Stop for a second!␂【小春】：「あっ！　ちょっと待って、やっぱりちょっと待って！」␂【小春】：「啊！等一下，再等一下！」␂【小春】：「啊！等一下，再等一下！」
+␂【Masaomi】：O-Okay.␂【将臣】：「わ、わかった」␂【将臣】：「好、好的」␂【將臣】：「好、好的」
+sprite0 change ev504a/Aa+ev504a/Ae>-372.5,141
+execute
+voice0 ０５・小春/koh511_287
+␂【Koharu】：Haah... Haah, haah... Mm.␂【小春】：「はぁー……はぁー……はぁー……んんっ」␂【小春】：「哈啊……哈啊……哈啊……嗯嗯」␂【小春】：「哈啊……哈啊……哈啊……嗯嗯」
+␂Once I stop pushing forward, Koharu seems to relax slightly.␂腰の動きを止めると、小春の吐息が少し楽そうなものになった。␂当我停下腰部的动作，小春的呼吸就稍微轻快了一点。␂當我停下腰部的動作，小春的呼吸就稍微舒緩了一點。
+␂【Masaomi】：Should I pull back out?␂【将臣】：「一旦抜こうか？」␂【将臣】：「先拔出来吧？」␂【將臣】：「先拔出來吧？」
+sprite0 change ev504a/Aa
+execute
+voice0 ０５・小春/koh511_288
+␂【Koharu】：Ngh... No, you don't need to. Just wait a moment until I get used to it.␂【小春】：「んっ……そこまでは、しなくていいよ。ただちょっと、慣れるまで待って」␂【小春】：「嗯……不用拔出来。只是等我缓缓就好」␂【小春】：「嗯……不用拔出來。只是等我習慣這個就好」
+␂【Masaomi】：O-Okay...␂【将臣】：「わ……わかった……」␂【将臣】：「好……好的……」␂【將臣】：「好……好的……」
+␂I'm not sure I trust myself at this point...␂あんまり自信ないけど。␂虽然我没什么信心就是了。␂雖然我沒什麼信心就是了。
+voice0 ０５・小春/koh511_289
+␂【Koharu】：Hey, Onii-chan, how much is inside?␂【小春】：「ねえ、お兄ちゃん。今ってどれぐらい入ってるの？」␂【小春】：「我说，哥哥啊。现在你插了多少进来了」␂【小春】：「我說，哥哥啊。現在你插了多少進來了」
+␂【Masaomi】：Er... Just the tip.␂【将臣】：「今は……先っぽだけだな」␂【将臣】：「现在……只进去了前边一点」␂【將臣】：「現在……只進去了前面一點」
+sprite0 change ev504a/Aa+ev504a/Ac>-374.5,141
+execute
+voice0 ０５・小春/koh511_290
+␂【Koharu】：O-Oh. So there's still a lot more to go... Haah, haah...␂【小春】：「そ、そっか……じゃあ、まだまだ奥まで入っちゃうんだ……はぁー……はぁー……」␂【小春】：「是、是吗……那还要再往里深入啊……哈啊……哈啊……」␂【小春】：「是、是嗎……那還要再往裡深入啊……哈啊……哈啊……」
+␂【Masaomi】：I know this doesn't gel with what I was just doing, but... we don't have to do this right now, if you don't want.␂【将臣】：「あんなことした後で俺が言うのもなんだけど……無理はしなくていいぞ？」␂【将臣】：「虽然都做了这么多再说这些有点搞笑……不过你不用勉强自己哦」␂【將臣】：「雖然都做了這麼多再說這些有點衝突……不過妳不用勉強自己哦」
+sprite0 change ev504a/Aa
+execute
+voice0 ０５・小春/koh511_291
+␂【Koharu】：...Are you sure?␂【小春】：「……本当に、いいの？」␂【小春】：「……真的可以？」␂【小春】：「……真的可以？」
+␂【Masaomi】：Huh? Um, well... I'd be really happy if you could hold out just a little bit longer.␂【将臣】：「え？　あっ……んーと……多少、多少は我慢してもらえると……嬉しいです」␂【将臣】：「哎？啊……唔……当、当然了，你能忍忍的话……我会很高兴的」␂【將臣】：「咦？啊……唔……當、當然了，妳能忍忍的話……我會很高興的」
+sprite0 change ev504a/Aa+ev504a/Ag>-370,146.5
+execute
+voice0 ０５・小春/koh511_292
+␂【Koharu】：Heheh, just kidding. I'm really happy that I'm becoming one with you, so... it's okay. Keep going.␂【小春】：「ふふ、冗談だよ。私もね、お兄ちゃんを身体で感じられるのは……嬉しいから……いいよ、もっときて」␂【小春】：「嘻嘻，开玩笑的。我啊，很高兴能用自己的身体感受哥哥……行啦，插进来吧」␂【小春】：「嘻嘻，開玩笑啦。我啊，很高興能用自己的身體感受哥哥……好了，插進來吧」
+␂【Masaomi】：I'll go slow.␂【将臣】：「ゆっくり、挿れるからな」␂【将臣】：「我会慢慢插进去的」␂【將臣】：「我會慢慢插進去的」
+␂Bit by bit, I slowly push forward into her.␂少しずつ、グッ……グッ……と、ペニスをねじ込んでいく。␂我的阴茎一点一点、一点一点地消失在视线中。␂我的陰莖一點一點、一點一點地消失在視線中。
+␂With each thrust, Koharu moans.␂その度に小春の口からは――␂这时……␂這時……
+sprite0 change ev504a/Aa+ev504a/Ab>-374,141
+execute
+voice0 ０５・小春/koh511_293
+␂【Koharu】：Hnngh! Ah! Ngh! Nnn!␂【小春】：「ひっ！　あっ！　んっ！　……ぅぅっっ！」␂【小春】：「呀！啊！嗯！唔……！」␂【小春】：「呀！啊！嗯！唔……！」
+␂They're moans and gasps of pain.␂という、苦痛を堪える吐息が漏れていた。␂忍着疼痛的小春发出了呻吟。␂忍著疼痛的小春發出了呻吟。
+␂But she never tells me to stop.␂だが『止めて』とは決して口にしない。␂但她依然没有说出“停下”二字。␂但她依然沒有說出“停下”二字。
+␂She's desperately enduring the pain and accepting me into her.␂必死に痛みをこらえて、俺の身体を受け入れてくれている。␂她正拼命忍耐着疼痛，将我的阴茎容入她的体内。␂她正拚命忍耐著疼痛，將我的陰莖容入她的體內。
+␂【Masaomi】：Koharu, wanna take another breather?␂【将臣】：「小春……また、少し休憩するか？」␂【将臣】：「小春……要不要再休息一下？」␂【將臣】：「小春……要不要再休息一下？」
+voice0 ０５・小春/koh511_294
+␂【Koharu】：Y-You don't need to stop, ngh! But... just got a bit slower. Hyah! Ghh!␂【小春】：「きゅ、休憩は、しなくても……んんっ！　でも……\nもうちょっとゆっくり……ひぃっ！　くぅぅ……っ！」␂【小春】：「不、不用休息、也可以……嗯嗯！只是……\n再慢一点就好……呀！唔……！」␂【小春】：「不、不用休息、也可以……嗯嗯！只是……\n再慢一點就好……呀！唔……！」
+␂【Masaomi】：You got it.␂【将臣】：「わかった」␂【将臣】：「我知道了」␂【將臣】：「我知道了」
+␂Though, I feel like if I go any slower, I'll be at a dead halt.␂けど……これ以上ゆっくりにすると、腰を進ませられない気がする。␂可是……要是再慢一点，我的腰就没法往前推进了。␂可是……要是再慢一點，我的腰就沒辦法往前推進了。
+␂【Masaomi】：(Errm, what should I say? Oh, right.)␂【将臣】：「（えーっと、あ、そうだ）」␂【将臣】：「（呃……啊，有办法了）」␂【將臣】：「（呃……啊，有辦法了）」
+␂【Masaomi】：If it hurts too much, let me know. Ngh.␂【将臣】：「辛かったらちゃんと言えよ……んっ」␂【将臣】：「如果感觉难受的话就要说哦……唔」␂【將臣】：「如果感覺難受的話就要說哦……唔」
+␂I slowly push forward a little bit more, then wait for a moment.␂ゆっくりと、少しペニスを進ませては、ちょっと時間を置く。␂我慢慢将阴茎埋入她的体内，歇息片刻。␂我慢慢將陰莖埋入她的體內，歇息片刻。
+␂Then I push forward again and wait some more.␂そして再び腰を進ませて、またちょっと時間を置く。␂而后又再次挺腰，又歇息片刻。␂而後又再次挺腰，又歇息片刻。
+␂I repeat this stop-and-go process like I'm playing a game of Red Light, Green Light.␂ストップアンドゴーの繰り返し。なんか、だるまさんが転んだでもやってる気分かも。␂像这样，我展开了间歇性攻击，仿佛在玩一二三木头人似的。␂像這樣，我展開了間歇性攻擊，彷彿在玩一二三木頭人似。
+sprite0 change ev504a/Aa+ev504a/Ac>-374.5,141
+execute
+voice0 ０５・小春/koh511_295
+␂【Koharu】：Ah, mm... Yes, this is better... Mm.␂【小春】：「あっ、んっ……うん……これなら、まだ楽かも……んっ、んっ……」␂【小春】：「啊，嗯……唔嗯……这样来、似乎可以……嗯，嗯……」␂【小春】：「啊，嗯……唔嗯……這樣來、似乎可以……嗯，嗯……」
+␂【Masaomi】：Then I'll keep going like this.␂【将臣】：「じゃあ、このまま続けるからな」␂【将臣】：「那我就继续这样做」␂【將臣】：「那我就繼續這樣做」
+␂I take my time, slowly and patiently pushing my penis further inside Koharu.␂焦らず、ゆっくりと、時間をかけて小春の中を進んでいく。␂我戒骄戒躁，慢慢地将阴茎送入小春的体内。␂我抑制著躁進，慢慢地將陰莖送入小春的體內。
+␂Since her pussy is already nice and wet, it slides in fairly smoothly.␂おま●こが粘液まみれのドロドロになっているおかげで、挿入自体はスムーズに進んでいく。␂多亏了她小穴内已经充满了湿滑的粘液，我的插入动作畅通无阻。␂多虧了她小穴內已經充滿了濕滑的黏液，我的插入動作暢通無阻。
+␂It also means I can keenly feel the soft sensation of her vaginal walls across the surface of my dick.␂でもだからこそ……小春の肉を押し広げる感触が鮮明に伝わってくる。␂但也正因如此……我可以清晰地感受到我拨开她的层层肉壁传来的触感。␂但也正因如此……我可以清晰地感受到我撥開她的層層肉壁傳來的觸感。
+␂With each push, Koharu fights back a pained gasp.␂その度に小春は苦しそうな息を漏らし、慌ててそれをかみ殺していた。␂我每次挺腰都引得小春发出难受的呻吟，不过她又很快忍住不发出声。␂我每次挺腰都引得小春發出難受的呻吟，不過她又很快忍住不發出聲。
+sprite0 change ev504a/Aa+ev504a/Ab>-374,141
+execute
+voice0 ０５・小春/koh511_296
+␂【Koharu】：Hnngh, ghh... Nn, nngh...␂【小春】：「ひっ……くぅぅ……んっ、んっ、んっ……」␂【小春】：「嘶……唔……嗯、嗯、嗯」␂【小春】：「嘶……唔……嗯、嗯、嗯」
+␂【Masaomi】：Koharu...␂【将臣】：「小春……」␂【将臣】：「小春……」␂【將臣】：「小春……」
+sprite0 change ev504a/Aa+ev504a/Ad>-380.5,146
+execute
+voice0 ０５・小春/koh511_297
+␂【Koharu】：I-I'm fine with this, so don't stop. Please, Onii-chan.␂【小春】：「いっ、今ぐらいなら、へいき、だから……やめないで……お願い、お兄ちゃん」␂【小春】：「现、现在已经、没关系了，所以……不要停下来……求求你了，哥哥」␂【小春】：「現、現在已經、沒關係了，所以……不要停下來……求求你了，哥哥」
+␂【Masaomi】：...Okay.␂【将臣】：「……わかった」␂【将臣】：「……我知道了」␂【將臣】：「……我知道了」
+sprite0 change ev504a/Aa+ev504a/Ae>-372.5,141
+execute
+voice0 ０５・小春/koh511_298
+␂【Koharu】：Haah, haah... Nn, nnngh! Nghh! Haah, haah, haah...␂【小春】：「はぁ、はぁ……んっ、んんっ！　んくぅぅ……はぁ……はぁ……はぁ……」␂【小春】：「哈，哈……嗯，嗯嗯！嗯唔……哈啊……哈啊……哈啊……」␂【小春】：「哈，哈……嗯，嗯嗯！嗯唔……哈啊……哈啊……哈啊……」
+␂【Masaomi】：You can do this, Koharu. Just a little bit more, and it'll be all the way in.␂【将臣】：「頑張れ、小春。もう少しだから、あと少しで、全部入るから」␂【将臣】：「加油啊，小春。还差一点，还有一点就全部插进去了」␂【將臣】：「加油啊，小春。還差一點，還有一點就全部插進去了」
+sprite0 change ev504a/Aa
+execute
+voice0 ０５・小春/koh511_299
+␂【Koharu】：Yeah, I-I can do it. Aah, nngh... I'm fine... Onii-chan.␂【小春】：「うん、が、頑張る……ぁっぁっ、くぅぅ……お兄ちゃん、私……大丈夫だからっ」␂【小春】：「嗯，我会、加油的……啊、啊，唔……哥哥，我……没关系的」␂【小春】：「嗯，我會、加油的……啊、啊，唔……哥哥，我……沒關係的」
+sprite0 change ev504a/Aa+ev504a/Ac>-374.5,141
+execute
+voice0 ０５・小春/koh511_300
+␂【Koharu】：Nn, nngh! Haah, haah, haah... Nn, nngh!␂【小春】：「んんっ、んぃっ！　はっ、はぁ、はぁ、はぁ……\nんっんんっ！」␂【小春】：「嗯嗯，嗯！哈，哈啊，哈啊，哈啊……\n嗯嗯嗯！」␂【小春】：「嗯嗯，嗯！哈，哈啊，哈啊，哈啊……\n嗯嗯嗯！」
+␂I'm cheering her on like this is some kind of sports match.␂こうして応援してると……まるで何かスポーツでもしてるみたいだ。␂我这样给她加油鼓气的景象……仿佛就像是我们在进行什么运动一样。␂我這樣給她加油鼓氣的景象……彷彿就像是我們在進行什麼運動一樣。
+␂I guess sex is pretty physically intense, so you could kind of call it a sport.␂セックスって身体も動かすし、かなりのスポーツ要素があるのかもしれない。␂不过做爱就要活动身体，也算是充满运动要素的活动了吧。␂不過做愛就要活動身體，也算是充滿運動要素的活動了吧。
+sprite0 change ev504a/Ba+ev504a/Bc>-374.5,141
+execute
+voice0 ０５・小春/koh511_301
+␂【Koharu】：Hyah! Gh, nnngh... Haah, haah, haah... Nngh!␂【小春】：「ひっ！　くっ……んんっ……ぁっ！　はぁ、はぁ、はぁ……んぅぅっ！！」␂【小春】：「咿！唔……嗯嗯……啊！哈啊，哈啊，哈啊……嗯唔！！」␂【小春】：「咿！唔……嗯嗯……啊！哈啊，哈啊，哈啊……嗯唔！！」
+␂And then, all of a sudden, I'm fully inside her.␂そしてついに、小春の中に俺の全てが沈み込んだ。␂而我的阴茎也终于尽数埋入她的体内。␂而我的陰莖也終於盡數埋入她的體內。
+␂The feeling of her moist inner walls enveloping my cock is unbelievably good.␂ぬるぬるの粘膜に、ペニス全体が包み込まれる感覚……こんなの他に例え様がない。␂滑溜溜的粘膜正包裹着我的阴茎……这种感觉都不知道该怎么形容了。␂滑溜溜的黏膜正包裹著我的陰莖……這種感覺都不知道該怎麼形容了。
+␂So this is sex...␂これがセックスなんだ……。␂这就是做爱啊……␂這就是做愛啊……
+␂Right now, I'm one with the woman I love...␂俺は今、大好きな相手に抱きしめられてるんだ……。␂我现在正被我深爱的对象紧抱着……␂我現在正被我深愛的對象緊抱著……
+sprite0 change ev504a/Ba
+execute
+voice0 ０５・小春/koh511_302
+␂【Koharu】：Haah, haah... Haah, haah... Onii-chan?␂【小春】：「はっ、はぁ……はぁ……はぁ……お兄ちゃん？」␂【小春】：「哈，哈啊……哈啊……哈啊……哥哥？」␂【小春】：「哈，哈啊……哈啊……哈啊……哥哥？」
+␂【Masaomi】：It's all in, Koharu.␂【将臣】：「全部入ったぞ、小春」␂【将臣】：「全都插进去了哦，小春」␂【將臣】：「全都插進去了哦，小春」
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_303
+␂【Koharu】：Huh? Really?␂【小春】：「え？　本当？」␂【小春】：「哎？真的？」␂【小春】：「哎？真的？」
+␂【Masaomi】：Yeah. It feels amazing inside you. Thanks, Koharu, for sticking this out for me.␂【将臣】：「ああ。小春の中、凄く気持ちいいよ……ありがとう、小春。俺のために頑張ってくれて」␂【将臣】：「嗯。你的里边好舒服……谢谢你，小春。谢谢你为我坚持到这一步」␂【將臣】：「嗯。妳的裡面好舒服……謝謝妳，小春。謝謝妳為我堅持到這一步」
+voice0 ０５・小春/koh511_304
+␂【Koharu】：No, I'm happy we're doing this too. Haah, haah... Nngh.␂【小春】：「ううん、私も嬉しいから……はぁ、はぁ……んっ」␂【小春】：「没事，我也很高兴……哈啊，哈啊……嗯」␂【小春】：「沒事，我也很高興……哈啊，哈啊……嗯」
+sprite0 change ev504a/Ba+ev504a/Bg>-370,146.5
+execute
+voice0 ０５・小春/koh511_305
+␂【Koharu】：I'm so happy I get to feel you like this with my whole body. Haah, haah, haah... Ehehe.␂【小春】：「お兄ちゃんの事、こんなにも感じられて……本当に嬉しいよ、はぁ、はぁ、はぁぁぁ……えへへ」␂【小春】：「我好高兴，能够这样……感受哥哥，哈啊，哈啊，哈啊啊啊……嘿嘿嘿」␂【小春】：「我好高興，能夠這樣……感受哥哥，哈啊，哈啊，哈啊啊啊……嘿嘿嘿」
+␂Koharu smiles softly at me.␂優しく笑いかけてくれる小春。␂小春温柔地对我笑了。␂小春溫柔地對我笑了。
+␂Man, I really do have the best girlfriend a guy could ask for.␂ああ……俺は本当に素晴らしい彼女ができたんだな。␂啊……我真是交到了个了不起的女朋友啊。␂啊……我真是交到了個了不起的女朋友啊。
+voice0 ０５・小春/koh511_306
+␂【Koharu】：Haah, haah... Nn, ahh... I can feel you spreading me open. I can feel it.␂【小春】：「はぁ、はぁ……んんっ、はぁぁ……わかる、私の中、広げられてるの……わかる」␂【小春】：「哈啊，哈啊……嗯嗯，哈啊啊……我可以、感受到、我的里边……都被撑开了」␂【小春】：「哈啊，哈啊……嗯嗯，哈啊啊……我可以、感受到、我的裡面……都被撐開了」
+voice0 ０５・小春/koh511_307
+␂【Koharu】：Haah, haah... Ahh... It's amazing... Your cock is amazing, Onii-chan.␂【小春】：「はぁ、はぁ……んっ、ぁぁあ、素敵……お兄ちゃんのおち●ちん、とっても素敵……」␂【小春】：「哈啊，哈啊……嗯，啊啊啊，好棒啊……哥哥的肉棒，真的好棒啊……」␂【小春】：「哈啊，哈啊……嗯，啊啊啊，好棒啊……哥哥的小雞雞，真的好棒啊……」
+␂I've been doing everything I can to restrain myself.␂そんな風に言われたら、せっかく我慢してたのに……。␂我好不容易忍到这一步，结果经她这么一说……␂我好不容易忍到這一步，結果經她這麼一說……
+␂But after hearing those words from her, I don't know how much longer I can hold out.␂自分を抑えきれなくなる。␂我就抑制不住自己了。␂我就控制不住自己了。
+␂【Masaomi】：Koharu, is it okay if I start to move?␂【将臣】：「小春……動いてもいいかな？」␂【将臣】：「小春……我可以动了吗？」␂【將臣】：「小春……我可以動了嗎？」
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_308
+␂【Koharu】：Mm, sure, but... Go slow at first.␂【小春】：「んっ、いいけど……でも、まずはゆっくり……」␂【小春】：「嗯，可以是可以……不过，一开始请温柔点……」␂【小春】：「嗯，可以是可以……不過，一開始請溫柔點……」
+␂【Masaomi】：Okay. I will.␂【将臣】：「わかってる。そこはちゃんと気を付ける……」␂【将臣】：「我知道的。我会注意的……」␂【將臣】：「我知道的。我會注意的……」
+␂With her permission, I slowly start to thrust.␂断りを入れてから、俺はゆっくりと抜き差しを開始する。␂我承诺完，然后慢慢开始了抽插。␂我承諾完，然後慢慢開始了抽插。
+sprite0 change ev504a/Ba+ev504a/Bb>-374,141
+execute
+voice0 ０５・小春/koh511_309
+␂【Koharu】：Nn, nnnnngh! Ah! Haah! Haaaahhh! Nngh!␂【小春】：「んっ、んんんーーーーー……ぅぁっ！　はっ、はぁぁぁぁーーーーー……んんっ！」␂【小春】：「嗯，嗯嗯嗯……唔啊！哈，哈啊啊啊啊……嗯嗯！」␂【小春】：「嗯，嗯嗯嗯……唔啊！哈，哈啊啊啊啊……嗯嗯！」
+␂【Masaomi】：Koharu?␂【将臣】：「小春……?」␂【将臣】：「小春……？」␂【將臣】：「小春……？」
+sprite0 change ev504a/Ba+ev504a/Bc>-374.5,141
+execute
+voice0 ０５・小春/koh511_310
+␂【Koharu】：Y-Yeah... I can handle this... Haah, haah, haah... Nnnhh!␂【小春】：「う、うんっ……これぐらいなら……はぁ、はぁ、はぁ、\nんんっ！」␂【小春】：「没、没事……这没什么……哈啊，哈啊，哈啊，\n嗯嗯！」␂【小春】：「沒、沒事……這沒什麼……哈啊，哈啊，哈啊，\n嗯嗯！」
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_311
+␂【Koharu】：Haah, haah. Onii-chan... Keep holding my hands... Don't let go.␂【小春】：「はぁ、はぁ、お兄ちゃん……ちゃんと、握ってて……手、離さないで」␂【小春】：「哈啊，哈啊，哥哥……握紧我的手……不要松开」␂【小春】：「哈啊，哈啊，哥哥……握緊我的手……不要鬆開」
+␂【Masaomi】：I won't. I won't let you go.␂【将臣】：「わかってる。絶対に放したりしないから」␂【将臣】：「我会的。我绝对不会松开你的」␂【將臣】：「我會的。我絕對不會鬆開妳」
+␂With our fingers entwined, I thrust my hips.␂その繋がりを確認し合いながら、俺は腰を動かす。␂我一边感受着与她身体相连的触感，一边运动腰身。␂我一邊感受著與她身體相連的觸感，一邊運動腰身。
+␂I pull out and push in as slowly as possible, doing my best to avoid anything that might cause her further pain.␂小春の痛みが増しそうなところはなるべく避けて、ゆっくりと腰を引き、そして再び押し入れる。␂我尽量避免了会给小春带来痛苦的部位，慢慢地抽出了腰，又慢慢地顶入。␂我儘量避免了會給小春帶來痛苦的部位，慢慢地抽出了腰，又慢慢地頂入。
+voice0 ０５・小春/koh511_312
+␂【Koharu】：Nn, nnnngh! Haah, haah, haaahh... Sex is intense... Nngh!␂【小春】：「んっ、んんぃぃぃ……っ、はっ、はぁはぁはぁぁぁぁ……セックス、すごい……んんっ」␂【小春】：「嗯，嗯嗯……唔，哈，哈啊哈啊哈啊啊啊啊……做爱、好厉害……嗯嗯」␂【小春】：「嗯，嗯嗯……唔，哈，哈啊哈啊哈啊啊啊啊……做愛、好厲害……嗯嗯」
+␂【Masaomi】：Am I okay to keep going like this?␂【将臣】：「このまま続けて大丈夫か？」␂【将臣】：「就这样做没事吧？」␂【將臣】：「就這樣做沒事吧？」
+sprite0 change ev504a/Ba
+execute
+voice0 ０５・小春/koh511_313
+␂【Koharu】：Yes... Please don't stop... Ah! Ah! You know, I can feel your cock...␂【小春】：「うん……お願い、止めないで……ぁっ！　ぁっ！　あのね、感じるの、お兄ちゃんのおち●ちん……」␂【小春】：「嗯……请不要停下来……啊！啊！那个，我能感受到、哥哥的肉棒……」␂【小春】：「嗯……請不要停下來……啊！啊！那個，我能感受到、哥哥的小雞雞……」
+sprite0 change ev504a/Ba+ev504a/Bc>-374.5,141
+execute
+voice0 ０５・小春/koh511_314
+␂【Koharu】：I can feel it going in and out... Ah! Ah... I-It's pulling out!␂【小春】：「私の中、出たり入ったりしてるの……ぅあっ、あっあっ……で、でていっちゃうぅ」␂【小春】：「在我的体内进进出出……唔啊，啊啊……它出去了」␂【小春】：「在我的體內進進出出……嗚啊，啊啊……它出去了」
+␂【Masaomi】：Nngh!␂【将臣】：「……んんっ」␂【将臣】：「……嗯嗯」␂【將臣】：「……嗯嗯」
+sprite0 change ev504a/Ba+ev504a/Bb>-374,141
+execute
+voice0 ０５・小春/koh511_315
+␂【Koharu】：Nn!? Aaaahh! It's going in again! Nngh!␂【小春】：「んっ！？　ぁぁぁぁぁぁぁあああ……きた、また、入ってきてるぅ……んんっ！」␂【小春】：「嗯！？啊啊啊啊啊啊啊啊啊……来了。它又进来了……嗯嗯！」␂【小春】：「嗯！？啊啊啊啊啊啊啊啊啊……來了。它又進來了……嗯嗯！」
+sprite0 change ev504a/Ba
+execute
+voice0 ０５・小春/koh511_316
+␂【Koharu】：It's like I can feel you through my entire body... Amazing. Haah, haah... Nngh.␂【小春】：「お兄ちゃんの事、全身で感じられてるみたいで……すごい……はぁ、はぁ、んんっ」␂【小春】：「我好像在用全身感受哥哥一样……好厉害……哈啊，哈啊，嗯嗯」␂【小春】：「我好像在用全身感受哥哥一樣……好厲害……哈啊，哈啊，嗯嗯」
+␂Koharu's insides contract and relax around me.␂ひくひくっと、収縮を繰り返す小春の中。␂我感觉到小春的蜜穴在抽动。␂我感覺到小春的蜜穴在抽動。
+␂【Masaomi】：Yeah. Just feeling the warmth of you around me is like heaven.␂【将臣】：「ああ……この温もりを感じられるだけでも、凄く幸せだ」␂【将臣】：「嗯……只是感受到这份温暖我就觉得非常幸福了」␂【將臣】：「嗯……只是感受到這份溫暖我就覺得非常幸福了」
+sprite0 change ev504a/Ba+ev504a/Bg>-370,146.5
+execute
+voice0 ０５・小春/koh511_317
+␂【Koharu】：I'm in heaven too... Haah, haah, haah... I love you, Onii-chan.␂【小春】：「私も、幸せだよ……はぁ、はぁ、はぁ……ああ、お兄ちゃん、大好き」␂【小春】：「我也、很幸福哦……哈啊，哈啊，哈啊……啊，哥哥，我喜欢你」␂【小春】：「我也、很幸福哦……哈啊，哈啊，哈啊……啊，哥哥，我喜歡你」
+␂【Masaomi】：I love you too, Koharu.␂【将臣】：「俺も小春のことが、大好きだ」␂【将臣】：「我也喜欢你，小春」␂【將臣】：「我也喜歡妳，小春」
+voice0 ０５・小春/koh511_318
+␂【Koharu】：Ehehe... Thanks.␂【小春】：「えへへ……ありがとう……」␂【小春】：「嘿嘿嘿……谢谢……」␂【小春】：「嘿嘿嘿……謝謝……」
+␂Koharu's expression softens as she giggles.␂そう言って笑った小春の顔が、いつの間にか和らいでいた。␂小春笑着说道，我发现不知不觉间她的表情已经有所缓和。␂小春笑著說道，我發現不知不覺間她的表情已經有所緩和。
+sprite0 change ev504a/Ba
+execute
+voice0 ０５・小春/koh511_319
+␂【Koharu】：Nn, nngh! Haah, haah... Nn, nn... Onii-chan.␂【小春】：「んっ、んんっ……はぁ、はぁ……んっんっ、お兄ちゃん」␂【小春】：「嗯，嗯嗯……哈啊，哈啊……嗯嗯，哥哥」␂【小春】：「嗯，嗯嗯……哈啊，哈啊……嗯嗯，哥哥」
+␂【Masaomi】：Mm?␂【将臣】：「ん？」␂【将臣】：「嗯？」␂【將臣】：「嗯？」
+sprite0 change ev504a/Ba+ev504a/Bg>-370,146.5
+execute
+voice0 ０５・小春/koh511_320
+␂【Koharu】：I feel a lot calmer now. Haah, haah... I'm fine now, so you can go a bit faster.␂【小春】：「けっこう落ち着いてきたかも……はぁ、はぁ……わりと平気だから、もうちょっと動いてもいいよ」␂【小春】：「我好像已经缓过来了……哈啊，哈啊……已经没那么难受了，你可以再动快一点哦」␂【小春】：「我好像已經能習慣了……哈啊，哈啊……已經沒那麼難受了，你可以再動快一點哦」
+␂【Masaomi】：Okay...␂【将臣】：「じゃあ……」␂【将臣】：「那……」␂【將臣】：「那……」
+␂I pick up the pace of my thrusts.␂試しに俺は、腰の動きの速度を上げてみる。␂我试着提高了运动的速度。␂我試著提高了運動的速度。
+sprite0 change ev504a/Ba+ev504a/Bc>-374.5,141
+execute
+voice0 ０５・小春/koh511_321
+␂【Koharu】：Ah, ah, ahh... Haah, haah... Nnn! Haah, haah... Nn, nn... Nnngh!␂【小春】：「あ、あ、あ、あ……はぁ、はぁ、はぁぁぁ……んんっ！　はぁ、はぁ、はぁ……んっ、んっ、んんーーー……ッ」␂【小春】：「啊，啊，啊，啊……哈啊，哈啊，哈啊啊啊……嗯嗯！哈啊，哈啊，哈啊……嗯，嗯，嗯嗯……」␂【小春】：「啊，啊，啊，啊……哈啊，哈啊，哈啊啊啊……嗯嗯！哈啊，哈啊，哈啊……嗯，嗯，嗯嗯……」
+voice0 ０５・小春/koh511_322
+␂【Koharu】：I can handle this... Haah, haah... Nnn!␂【小春】：「これ、だいじょうぶ、だよ……はぁ、はぁ、はぁ……んんっ」␂【小春】：「可以、这样做哦……哈啊，哈啊，哈啊……嗯嗯」␂【小春】：「可以、這樣做哦……哈啊，哈啊，哈啊……嗯嗯」
+␂There's something different about her reactions now.␂確かに先ほどまでとは、やや様子が違う。␂她这样子与先前确实有所不同。␂她這樣子與先前確實有所不同。
+␂I start to slide my dick in and out even quicker.␂様子見を止めて、俺は奥の方を小刻みに素早く、擦ってみた。␂我停下了观察，开始顶住她的最深处小幅抽动。␂我停下了觀察，開始頂住她的最深處小幅抽動。
+voice0 ０５・小春/koh511_323
+␂【Koharu】：Hyah, ahh! Ah, ah, nn, nnnngh! Haah, ahh, nngh!␂【小春】：「ひぅっ、んっ、ぁっ！　あっ！　んっ、んっ、んんぅぅぅぅ……はっ、はぁ、はぁ、んっ、んんっ」␂【小春】：「哈唔，嗯，啊！啊！嗯，嗯，嗯嗯……哈，哈啊，哈啊，嗯，嗯嗯」␂【小春】：「哈唔，嗯，啊！啊！嗯，嗯，嗯嗯……哈，哈啊，哈啊，嗯，嗯嗯」
+␂【Masaomi】：Does it hurt?␂【将臣】：「痛くは……ないか？」␂【将臣】：「疼吗……？」␂【將臣】：「痛嗎……？」
+sprite0 change ev504a/Ba+ev504a/Be>-372.5,141
+execute
+voice0 ０５・小春/koh511_324
+␂【Koharu】：Only a bit. But, ah, it feels weird too. Like an itch deep inside... Ahh! Nn, nngh...␂【小春】：「ちょっと、だけ……でも、あっ、あっ、変な感じも……むずむずするような……あんっ、んっ、んっ……んん……っ」␂【小春】：「有一点点、而已……不过，啊，啊，也有点奇怪的感觉……有点瘙痒难耐……啊嗯，嗯，嗯……嗯嗯……」␂【小春】：「有一點點、而已……不過，啊，啊，也有點奇怪的感覺……有點搔癢難耐……啊嗯，嗯，嗯……嗯嗯……」
+␂Her eyes are half-shut, her gaze clouded over.␂小春の目が、トロンと軽くまどろみ始めた。␂小春的眼神开始变得有点迷离。␂小春的眼神開始變得有點迷離。
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_325
+␂【Koharu】：Ah, ah, ah... Haah, haah... Nngh... What is this? Am I going numb?␂【小春】：「あ、あ、あっ……はぁ、はぁ、はぁっ……んんっ、なんだろ……麻痺、しちゃったのかな？」␂【小春】：「啊，啊，啊……哈啊，哈啊，哈啊……嗯嗯，怎么回事……我麻了吗？」␂【小春】：「啊，啊，啊……哈啊，哈啊，哈啊……嗯嗯，怎麼回事……我麻掉了嗎？」
+sprite0 change ev504a/Ba+ev504a/Be>-372.5,141
+execute
+voice0 ０５・小春/koh511_326
+␂【Koharu】：There's like a tingling feeling in my tummy... Ah, ah... Like pins and needles... Ah, ah, ah!␂【小春】：「おなかのなか、痺れてるみたいで……あっ、あっ、あっ……なんだか、びりびりって……あっあっあっ！」␂【小春】：「肚子里边像是麻痹了一样……啊，啊，啊……感觉，麻酥酥的……啊啊啊！」␂【小春】：「肚子裡面像是麻痺了一樣……啊，啊，啊……感覺，酥麻麻的……啊啊啊！」
+␂Her responses have totally changed.␂小春の反応が、大分変わってきてる。␂小春的反应已经很不一样了。␂小春的反應已經很不一樣了。
+␂From her voice and her face, I can clearly tell she's not just grinning and bearing it anymore.␂その声を顔を見る限り、無理をしてないことがハッキリとわかった。␂从她的音色和表情看得出来她明显没有在勉强自己。␂從她的音色和表情看得出來她明顯沒有在勉強自己。
+␂【Masaomi】：......␂【将臣】：「……ッ……」␂【将臣】：「……唔……」␂【將臣】：「……嗚……」
+␂The moment I feel that sense of relief, a wave of pleasure suddenly rushes in to drown my brain.␂小春の様子に安心した瞬間、俺の脳みそに快感が一気に押し寄せて来る。␂在我看到她的样子放心下来的时候，快感的巨浪一下子涌上了我的大脑。␂在我看到她的樣子放心下來的時候，快感的巨浪一下子湧上了我的大腦。
+␂【Masaomi】：(This is... even better than I imagined... Nnngh!)␂【将臣】：「（これはっ……思ってた以上に……んんっ！）」␂【将臣】：「（这……比我想象中的还要……嗯嗯！）」␂【將臣】：「（這……比我想像中的還要……嗯嗯！）」
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_327
+␂【Koharu】：Haah, haah! Nnngh! Onii-chan?␂【小春】：「はっ、はーっ、はーっ、んんッ！　お、お兄ちゃん……？」␂【小春】：「哈，哈，哈，嗯嗯！哥、哥哥……？」␂【小春】：「哈，哈，哈，嗯嗯！哥、哥哥……？」
+␂【Masaomi】：You're so freaking tight...␂【将臣】：「小春の中、すごい締まってる……」␂【将臣】：「你的里边夹得好紧……」␂【將臣】：「妳的裡面夾得好緊……」
+voice0 ０５・小春/koh511_328
+␂【Koharu】：Nngh! Is that bad?␂【小春】：「んんっ！　はぁ、はぁ……締まってない方が、いいの？」␂【小春】：「嗯嗯！哈啊，哈啊……不夹紧的时候更舒服吗？」␂【小春】：「嗯嗯！哈啊，哈啊……不夾緊的時候更舒服嗎？」
+␂【Masaomi】：No, tight is good. It feels amazing.␂【将臣】：「いいや、締まってる方がいいよ……だから、気持ちいいよ」␂【将臣】：「不，夹紧更好��…我很舒服哦」␂【將臣】：「不，夾緊會更舒服……我很舒服哦」
+sprite0 change ev504a/Ba+ev504a/Bf>-373.5,141
+execute
+voice0 ０５・小春/koh511_329
+␂【Koharu】：Ehehe... Nn, nngh! Ah, ah, ah! It's okay, Onii-chan. You can do it harder... Haah, haah... Haaahhh!␂【小春】：「えへへ……んっ、んんっ……あ、あ、あっ、いいよ、お兄ちゃん、もっと強くしてもいいからね……はぁ、はぁ、はぁぁあぁぁ……ッ」␂【小春】：「嘿嘿嘿……嗯，嗯嗯……啊，啊，啊。来吧，哥哥，再剧烈一点也可以的……哈啊，哈啊，哈啊啊啊啊……」␂【小春】：「嘿嘿嘿……嗯，嗯嗯……啊，啊，啊。來吧，哥哥，再劇烈一點也可以喔……哈啊，哈啊，哈啊啊啊啊……」
+␂*squelch* *squelch*␂――にゅちゅ！　にゅちゅ！␂——扑哧！扑哧！␂——噗啾！噗啾！
+␂Wet noises issue from her nether regions with every thrust.␂俺の腰が前後する度に、小春のアソコからはそんな音が響いていた。␂我每每前后抽动腰身，粘稠的水声音就在小春的私处奏响。␂我每每前後抽動腰身，黏稠的水聲音就在小春的私處奏響。
+sprite0 change ev504a/Ba+ev504a/Bb>-374,141
+execute
+voice0 ０５・小春/koh511_330
+␂【Koharu】：Hyah! Nn, nn! Haah, haah! Haah, ahh...␂【小春】：「ひぃぃんっ！　んっ！　んっ！　んん……はぁ、はぁ、はぁ、はぁぁぁ……」␂【小春】：「呀嗯！嗯！嗯！嗯嗯……哈啊，哈啊，哈啊，哈啊啊啊……」␂【小春】：「呀嗯！嗯！嗯！嗯嗯……哈啊，哈啊，哈啊，哈啊啊啊……」
+␂【Masaomi】：K-Koharu!␂【将臣】：「こっ、小春……」␂【将臣】：「小、小春……」␂【將臣】：「小、小春……」
+voice0 ０５・小春/koh511_331
+␂【Koharu】：Onii-chan! Onii-chan! Nnngh!␂【小春】：「お兄ちゃんっ……お兄ちゃんっ……んんっ！」␂【小春】：「哥哥……哥哥……嗯嗯！」␂【小春】：「哥哥……哥哥……嗯嗯！」
+␂I change up the angle of my thrusts, eager to hear more of those obscene sounds.␂いやらしい音をもっと響かせるように、俺は色々と角度を変えてペニスの抜き差しを繰り返す。␂我换着角度抽插她的小穴，像是要故意奏响淫靡的交响曲一样。␂我換個角度抽插她的小穴，像是要故意奏響淫靡的交響曲一樣。
+␂Each time, the walls of Koharu's pussy clamp down on my penis, plunging me into a surging whirlpool of pleasure.␂その度に小春は激しく粘膜で締め付け……俺の脳みそは、快感の渦にのみ込まれていく。␂小春的粘膜总是会猛地缠上我的肉棒……我的大脑已经被卷入了快感的漩涡。␂小春的黏膜總是會猛地纏上我的肉棒……我的大腦已經被捲入了快感的漩渦。
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_332
+␂【Koharu】：Haah, haaahh! It's making weird noises... Ah, ah, ah... Onii-chan, what's happening to me?␂【小春】：「はぁ、はぁぁーぁぁ……変な音、しちゃってる……あっ、あっ、あっ、お兄ちゃん……わたし、どうなってるの？」␂【小春】：「哈啊，哈啊啊……啊啊……发出了、奇怪的声音……啊，啊，啊，哥哥……我到底、怎么了？」␂【小春】：「哈啊，哈啊啊……啊啊……發出了、奇怪的聲音……啊，啊，啊，哥哥……我到底、怎麼了？」
+␂【Masaomi】：You're just as cute as ever. And you're making me feel so fucking good.␂【将臣】：「小春はずっと可愛いままだよ。それで、俺を気持ちよくしてくれてる」␂【将臣】：「你还是那么可爱哦。而且让我很舒服」␂【將臣】：「妳還是那麼可愛哦。而且讓我很舒服」
+sprite0 change ev504a/Ba+ev504a/Bc>-374.5,141
+execute
+voice0 ０５・小春/koh511_333
+␂【Koharu】：R-Really? Good, keep it up. Keep feeling good. Haah, haah, haah... Nnn!␂【小春】：「そ、そっか……う、うん、いいよ、そのままもっと、気持ちよくなってね、はぁ、はぁ、はぁ、んんんっ」␂【小春】：「是、是吗……嗯、嗯。哥哥你可以、就这样更舒服下去哦，哈啊，哈啊，哈啊，嗯嗯嗯」␂【小春】：「是、是嗎……嗯、嗯。哥哥你可以、就這樣更舒服下去哦，哈啊，哈啊，哈啊，嗯嗯嗯」
+␂Koharu's bravery is touching.␂小春の健気さが、俺の心を打つ。␂小春的献身精神让我身心都为之一颤。␂小春的獻身精神讓我身心都為之一震。
+␂While I feel a little bad that this bravery is required in the first place, I'm also insanely turned on.␂その健気さに申し訳なさを感じると同時に……俺は恐ろしいぐらいに興奮してしまっていた。␂我觉得有点对不起她的这份精神……又兴奋得丢失了自我。␂我覺得有點對不起她的這份精神……又興奮得遺失了自我。
+sprite0 change ev504a/Ba+ev504a/Bd>-380.5,146
+execute
+voice0 ０５・小春/koh511_334
+␂【Koharu】：Nhaah, aaahh! It's tingling, nnn! My pussy's tingling!␂【小春】：「んぁ、んぁあぁぁっ……はぁ、はぁ……ッ！　ビリビリする……んっ、んんっー！　おち●ちんで、ビリビリしてる」␂【小春】：「嗯啊，嗯啊啊啊……哈啊，哈啊……！麻酥酥的……嗯，嗯嗯！肉棒弄得我麻酥酥的」␂【小春】：「嗯啊，嗯啊啊啊……哈啊，哈啊……！酥酥麻麻的……嗯，嗯嗯！小雞雞弄得我酥酥麻麻的」
+␂Koharu's increasingly wild moans reveal how much she's getting into the act.␂慣れてきたのか、さらに乱れ喘ぐ小春。␂小春似乎已经适应了，她开始了娇喘。␂小春似乎已經適應了，她開始了嬌喘。
+␂Seeing the rapturous look on her face, I...␂そんな、蕩けた顔を見せられたら、俺は――␂看到她这番陶醉的表情，我……␂看到她這番陶醉的表情，我……
+@CloseArchive ev504a
+koh_part_1_sel2:
+@OpenArchive ev504a
+␅select 0:"I want to cum inside" 1:"I want to cum outside"␅select 0:"このまま中で果てたい" 1:"身体にかけてみたい"␅select 0:"在她体内精疲力竭" 1:"想试试射在身上"␅select 0:"在她體內精疲力竭" 1:"想試試射在身上"
+if lwrk[0] == 0
+	jump :511_02A
+endif
+if lwrk[0] == 1
+	jump :511_02B
+endif
+511_02A:
+.sprite0 ev504a/Ba+ev504a/Bd>-380.5,146 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂【Masaomi】：K-Koharu, I'm gonna cum soon...␂【将臣】：「こっ、小春……もう出そうだ……」␂【将臣】：「小、小春……我要射了……」␂【將臣】：「小、小春……我要射了……」
+@DisableWindow
+voice0 ０５・小春/koh511_335
+␂【Koharu】：Nngh... Do it. Cum for me, Onii-chan.␂【小春】：「んっ……ぅぅぅっ……出して、また精液、出して、お兄ちゃん」␂【小春】：「嗯……唔唔……射吧，把精液射出来吧，哥哥」␂【小春】：「嗯……唔唔……射吧，把精液射出來吧，哥哥」
+␂【Masaomi】：Inside you?␂【将臣】：「このまま、小春の中で……」␂【将臣】：「就这样，射在你的里面……」␂【將臣】：「就這樣，射在妳的裡面……」
+voice0 ０５・小春/koh511_336
+␂【Koharu】：Yes, yes! While we're joined. Please, cum in me, Onii-chan!␂【小春】：「うんっ、うんっ、このまま繋がったまま……お願い、出して、お兄ちゃんっ」␂【小春】：「嗯，嗯，就这样一直连在一起……求求你了，射出来吧，哥哥」␂【小春】：「嗯，嗯，就這樣一直連在一起……求求你了，射出來吧，哥哥」
+␂【Masaomi】：O-Okay, I'm gonna!␂【将臣】：「あ、ああ、イくぞ」␂【将臣】：「啊、啊，去了」␂【將臣】：「啊、啊，去了」
+␂She's opened herself up to me completely.␂必死に俺を受け入れてくれる小春。␂小春用她的所有接受了我。␂小春用她的所有接受了我。
+␂I love all of her so much I can hardly stand it.␂その全てが愛おしくて仕方なかった。␂他真是令人怜惜得无与伦比。␂他真是令人憐惜得無與倫比。
+␂And I want to claim her as my own.␂そして、そんな小春を征服してしまいたくて――␂而我又想征服这样的小春……␂而我又想征服這樣的小春……
+sprite0 change ev504a/Ba+ev504a/Bf>-373.5,141
+execute
+voice0 ０５・小春/koh511_337
+␂【Koharu】：Ah, aaaahhh! Onii-chan! Ah, ah, ah! Onii-chan!␂【小春】：「あっ、ああーーーっ！　お兄ちゃん……あっ、あっ、あっ……お兄ちゃんっ！」␂【小春】：「啊，啊啊！哥哥……啊，啊，啊……哥哥！」␂【小春】：「啊，啊啊！哥哥……啊，啊，啊……哥哥！」
+␂【Masaomi】：I love you, Koharu!␂【将臣】：「好きだ、小春！」␂【将臣】：「我喜欢你，小春！」␂【將臣】：「我喜歡你，小春！」
+voice0 ０５・小春/koh511_338
+␂【Koharu】：Me too, Onii-chan! I love you too! I love you, I love you, I love youuuuu! Nnn!␂【小春】：「私も、私もお兄ちゃん、好き、好き、好き好き好き好きぃぃぃ……んんっ！」␂【小春】：「我也是，我也喜欢哥哥，我喜欢你，喜欢你，喜欢你喜欢你喜欢你……嗯嗯！」␂【小春】：「我也是，我也喜歡哥哥，我喜歡你，喜歡你，喜歡你喜歡你喜歡你……嗯嗯！」
+sprite0 change ev504a/Ca+ev504a/Cf>-373.5,141
+execute
+voice0 ０５・小春/koh511_339
+␂【Koharu】：Aaaaaaahh! Aaaaaaaaaahh!␂【小春】：「んぁぁあぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁああぁぁぁーーーーーーーーーーーッ！」␂【小春】：「嗯啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊」␂【小春】：「嗯啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊」
+␂Burying myself up to the hilt, I release my load deep inside her.␂小春に包まれたまま、その奥で思いっきり果てる。␂我的下体被小春紧紧包裹着，在其中尽情地到达了高潮。␂我的下體被小春緊緊包裹著，在其中盡情地到達了高潮。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+voice0 ０５・小春/koh511_340
+␂【Koharu】：Ahh, ahh! Nngh! Nnnhh! Nnnngh!␂【小春】：「んぁっ、んっ！　んっ！　んんぅぅぅぅ……んんっ！」␂【小春】：「嗯啊，嗯！嗯！嗯嗯……嗯嗯！」␂【小春】：「嗯啊，嗯！嗯！嗯嗯……嗯嗯！」
+␂My ejaculation is so intense my vision goes white.␂目の前が真っ白になるほどの射精。␂射精剧烈得让我眼前泛白。␂射精劇烈得讓我眼前泛白。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂It's like even the inside of my skull is being painted white with my seed.␂まるで頭の中まで精液が駆け上ったみたいだ……。␂简直就像精液都反冲到了我的大脑中一样……␂簡直就像精液都反衝到了我的大腦中一樣……
+sprite0 change ev504a/Ca+ev504a/Ce>-372.5,141
+execute
+voice0 ０５・小春/koh511_341
+␂【Koharu】：Haah, haah, haah... Ah, aaahh... Nnn!␂【小春】：「はっ、はぁ……はぁ……あっ、ああぁぁぁ………\nんん……ッ！」␂【小春】：「哈，哈啊……哈啊……啊，啊啊啊啊啊………\n嗯嗯……！」␂【小春】：「哈，哈啊……哈啊……啊，啊啊啊啊啊………\n嗯嗯……！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂Koharu smiles lovingly at me as she accepts my load.␂射ち出される精液を受け止めながら、小春は優しく俺に微笑みかけてきた。␂小春一边接受我射出的精液，一边对我温柔地微笑。␂小春一邊接受我射出的精液，一邊對我溫柔地微笑。
+sprite0 change ev504a/Ca+ev504a/Cg>-370,146.5
+execute
+voice0 ０５・小春/koh511_342
+␂【Koharu】：My tummy's twitching... I can feel it. Haah... I'm so full... Nn!␂【小春】：「お腹の中で、ビクビクしてるの……わかるよ……はぁぁ、すごい、いっぱい……んっ」␂【小春】：「我能感觉到……它在我的肚子里一跳一跳的……哈啊，好厉害，好满啊……嗯」␂【小春】：「我能感覺到……它在我的肚子裡一跳一跳的……哈啊，好厲害，好滿啊……嗯」
+	.sprite0 ev504a/Ca+ev504a/Cg>-370,146.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	.sprite1 アイキャッチ小春1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+	voice0 system/5/senren
+jump :511_02com
+511_02B:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.bustshot0 erase TIME:300
+.sprite0 ev504a/Ba+ev504a/Bd>-380.5,146 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂【Masaomi】：K-Koharu, I'm gonna cum...␂【将臣】：「こっ、小春……俺、イく……」␂【将臣】：「小、小春……我、要射了……」␂【將臣】：「小、小春……我、要射了……」
+@DisableWindow
+voice0 ０５・小春/koh511_343
+␂【Koharu】：Nn, nngh... Do it. Cum for me, Onii-chan... Spurt out lots of your cum for me again! Haah, haah, ahh!␂【小春】：「んっ……ぅぅぅっ……いいよ、イって、お兄ちゃん……んんっ、またいっぱい精液を出して……はぁ、はぁっ」␂【小春】：「嗯……唔唔……好啊，射吧，哥哥……嗯嗯，再射出好多好多精液来吧……哈啊，哈啊」␂【小春】：「嗯……唔唔……好啊，射吧，哥哥……嗯嗯，再射出好多好多精液來吧……哈啊，哈啊」
+␂【Masaomi】：Koharu... Koharu...!␂【将臣】：「小春……小春……ッ」␂【将臣】：「小春……小春……」␂【將臣】：「小春……小春……」
+sprite0 change ev504a/Ba+ev504a/Be>-372.5,141
+execute
+voice0 ０５・小春/koh511_344
+␂【Koharu】：Onii-chan... Aah, Onii-chan!␂【小春】：「お兄ちゃん……あぁぁぁ、お兄ちゃん……」␂【小春】：「哥哥……啊啊啊，哥哥……」␂【小春】：「哥哥……啊啊啊，哥哥……」
+␂We call each other's names, savoring the feeling of being joined both body and soul.␂お互いを呼び合い、意識までも一つに混ざり合わせながら、俺は目の前の絶頂をひたすら目指して腰を振る。␂我们呼唤着对方的名字，让意识都交融在了一起。我朝着不远处的快感的高峰急速攀登，运动腰身。␂我們呼喚著對方的名字，讓意識都交融在了一起。我朝著不遠處的快感的高峰急速攀登，運動腰身。
+␂I thrust fervently, rushing up to the crest of the peak before me until I reach it and let the wave of pleasure sweep me away.␂そして、押し寄せる快感の波に身を任せて――␂最后放任自己于阵阵快感的浪潮中……␂最後放任自己於陣陣快感的浪潮中……
+␂【Masaomi】：Koharu, I'm gonna cum!␂【将臣】：「小春、イく、もう出る！」␂【将臣】：「小春，我去了，要射了！」␂【將臣】：「小春，我去了，要射了！」
+sprite0 change ev504a/Ba+ev504a/Bb>-374,141
+execute
+voice0 ０５・小春/koh511_345
+␂【Koharu】：Yes, ah, ah, ah! Cum! Aah! Cum for me, Onii-chan! Haah, haah, haah... Nnn!␂【小春】：「うんっ、あっ、あっ、あっ、きて、ああっ！　きてきて、お兄ちゃん……はぁはぁはぁ……んんっ！」␂【小春】：「嗯，啊，啊，啊，来吧，啊！射吧射吧，哥哥……哈啊哈啊哈啊……嗯嗯！」␂【小春】：「嗯，啊，啊，啊，來吧，啊！射吧射吧，哥哥……哈啊哈啊哈啊……嗯嗯！」
+␂【Masaomi】：Koharu!␂【将臣】：「小春！」␂【将臣】：「小春！」␂【將臣】：「小春！」
+sprite0 change ev504a/Ba+ev504a/Bf>-373.5,141
+execute
+voice0 ０５・小春/koh511_346
+␂【Koharu】：Nnnngh! Aaahhh! Onii-chaaaan!␂【小春】：「んんんんっ、ぁぁぁああああぁぁぁああ、お兄ちゃんーーーーッ！」␂【小春】：「嗯嗯嗯嗯，啊啊啊啊啊啊啊啊啊啊啊，哥哥——！」␂【小春】：「嗯嗯嗯嗯，啊啊啊啊啊啊啊啊啊啊啊，哥哥——！」
+sprite0 change ev504a/Ea+ev504a/Ef>-373.5,141 TIME:300
+execute
+voice0 ０５・小春/koh511_347
+␂【Koharu】：Ahh! Ah, ahh! Aaaaahh! Nnngh!␂【小春】：「んぁっ、んっ、んっ、んっーーーー……んんっ！」␂【小春】：「嗯啊，嗯，嗯，嗯……嗯嗯！」␂【小春】：「嗯啊，嗯，嗯，嗯……嗯嗯！」
+␂At the last second, I pull my throbbing dick out.␂限界を迎えた俺は、慌ててペニスを引き抜く。␂迎来高潮的我急忙将阴茎拔出。␂迎來高潮的我急忙將陰莖拔出。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂And the next instant, I release a huge torrent of cum all over Koharu's belly.␂その瞬間、小春の下腹部に大量の精液が放出されていた。␂这时大量的精液都挥洒在了小春的小腹。␂這時大量的精液都揮灑在了小春的小腹。
+sprite0 change ev504a/Ea+ev504a/Ee>-372.5,141 TIME:300
+execute
+voice0 ０５・小春/koh511_348
+␂【Koharu】：Ah, haah, haah, haah! Nn, nnngh!␂【小春】：「あっ、はぁ……はぁ……はぁ……んんっ、んんーーー……」␂【小春】：「啊，哈啊……哈啊……哈啊……嗯嗯，嗯嗯……」␂【小春】：「啊，哈啊……哈啊……哈啊……嗯嗯，嗯嗯……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+wait 250 CLICK:True
+.sprite2 erase
+␂My vision blurs.␂貧血を起こしたみたいに目の前がチカチカする。␂我就像是贫血了似的，眼前直打闪。␂我就像是貧血了一樣，眼前直打閃。
+␂The orgasm is so intense I feel dizzy.␂それほどの激しい射精。␂我的射精居然剧烈到了这个地步。␂我的射精居然劇烈到了這個地步。
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+wait 100 CLICK:True
+.sprite2 erase
+␂I pour every last drop onto Koharu, painting her body white with my seed.␂そうして吐き出された全てが、小春の肌の上に降り注ぎ、その身体をさらに白く染め上げた。␂我射出的所有精液都落到了小春的肌肤上，将她洁白的身躯染得更加纯白。␂我射出的所有精液都落到了小春的肌膚上，將她潔白的身軀染得更加純白。
+sprite0 change ev504a/Ea+ev504a/Eg>-370,146.5 TIME:300
+execute
+voice0 ０５・小春/koh511_349
+␂【Koharu】：Haaahh! Wow... It's so hot... Haah, haah...␂【小春】：「はぁぁっ……すごい……お兄ちゃんの、あついよぉ……はぁ、はぁはぁ……」␂【小春】：「哈啊……好厉害……哥哥的这个好热啊……哈啊，哈啊哈啊……」␂【小春】：「哈啊……好厲害……哥哥的這個好熱啊……哈啊，哈啊哈啊……」
+	.sprite0 ev504a/Ea+ev504a/Eg>-370,146.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	.sprite1 アイキャッチ小春2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+jump :511_02com
+511_02com:
+execute
+␂【Masaomi】：Haah, haah, haah...␂【将臣】：「はぁ……はぁ……はぁ……」␂【将臣】：「哈啊……哈啊……哈啊……」␂【將臣】：「哈啊……哈啊……哈啊……」
+␂She looks down at herself, her shoulders heaving as she gasps for breath.␂何も言えず、俺は肩で大きく息をしながら、小春の身体を見下ろしていた。␂我一言不发，上下晃动肩部剧烈喘息，俯视小春的身躯。␂我一言不發，上下晃動肩部劇烈喘息，俯視小春的身軀。
+voice0 ０５・小春/koh511_350
+␂【Koharu】：Haah, haah... This means we didn't fail, right?␂【小春】：「はぁ、はぁ……これって、成功、だよね？」␂【小春】：「哈啊，哈啊……这算是、成功了吧？」␂【小春】：「哈啊，哈啊……這算是、成功了吧？」
+voice0 ０５・小春/koh511_351
+␂【Koharu】：Our first time was a success, right?␂【小春】：「私たちの初エッチ、成功したんだよね？」␂【小春】：「我们的初夜算是成功了吧？」␂【小春】：「我們的初夜算是成功了吧？」
+␂【Masaomi】：Yeah, I'd say so. This is the greatest day of my life, Koharu.␂【将臣】：「ああ、大成功だ。今日は最高の日だよ、小春」␂【将臣】：「嗯，成功了。今天真是我最美好的一天，小春」␂【將臣】：「嗯，成功了。今天真是我最美好的一天，小春」
+voice0 ０５・小春/koh511_352
+␂【Koharu】：Same for me, Onii-chan. Ehehe.␂【小春】：「私もだよ、お兄ちゃん……えへへ」␂【小春】：「对我来说也是哦，哥哥……嘿嘿嘿」␂【小春】：「對我來說也是哦，哥哥……嘿嘿嘿」
+.scene 空_夜空 TIME:1000
+bgm0 fadeout TIME:1000
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+␂We stay as we are for a while, hands still entwined as we catch our breath.␂そうして俺たちはしばらくの間、手を繋いだまま息が整うのを待っていた。␂结果我们依旧手牵着手调整呼吸了一阵子。␂結果我們依舊手牽著手調整呼吸了一陣子。
+␂Thankfully Roka-nee hasn't come back yet. We clean ourselves up and leave the cafe behind after making sure it's locked up tight.␂ありがたいことに芦花姉が戻ってくることもなく、俺たちは後始末を終え、しっかりと戸締りをしてから店を出た。␂幸好芦花姐没有回来，我们做好了善后工作，关紧了门窗，走出店内。␂幸好蘆花姊沒有回來，我們做好了善後工作，關緊了門窗，走出店內。
+@SetLight 265283ff,-32,226
+.scene 街_雰囲気C TIME:1000
+@DisableWindow
+execute
+bgm0 bgm03
+voice0 ０５・小春/koh511_353
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+bustshot0 小春A/店服腕差分>0,0+小春A/表情（追加）/しょんぼりbしょんぼりe脇見m>-5,1197+小春A/頬染め>-9.5,1157.5 Z:0 Y:2345 X:25 TIME:300
+voice0 ０５・小春/koh511_354
+␂【Koharu】：We did it...␂【小春】：「しちゃったね……」␂【小春】：「我们做了啊……」␂【小春】：「我們做了啊……」
+␂【Masaomi】：We sure did.␂【将臣】：「ああ、しちゃったな」␂【将臣】：「嗯，做了」␂【將臣】：「嗯，做了」
+␂It was fine while we were in the moment, but now that we're having a conversation about it after the fact, I feel awkward as hell...␂している最中はよかったけど……改めて会話するってなると、照れる……。␂在做的时候还好……现在再和她说话反倒会害羞……␂在做的時候還好……現在再和她說話反倒會害羞……
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5 小春A/店服>0,0+小春A/表情（追加）/困ったb笑顔1e脇見m>-11,1210
+voice0 ０５・小春/koh511_355
+␂【Koharu】：We're definitely more than just cousins now. We're a proper couple now, aren't we?␂【小春】：「こんなの従兄妹じゃしないよね。私たち……ちゃんと恋人になれたんだよね」␂【小春】：「这样一来就不是表兄妹了吧。我们……算是正经的情侣了吧」␂【小春】：「這樣一來就不是表兄妹了吧。我們……算是真正的情侶了吧」
+␂【Masaomi】：We were before.␂【将臣】：「元々恋人だったよ」␂【将臣】：「本来就是情侣嘛」␂【將臣】：「本來就是情侶嘛」
+␂【Masaomi】：But I think after today, we've become an even closer couple.␂【将臣】：「でも今日のおかげで、より深い恋人になれたのかも」␂【将臣】：「不过今天过后，我们就是感情更深的情侣了吧」␂【將臣】：「不過今天過後，我們就是感情更深的情侶了吧」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったbベースeベースm>-11,1211.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 _54,300 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh511_356
+␂【Koharu】：Yeah, you're right, Onii-chan.␂【小春】：「……うん、そうだね、お兄ちゃん」␂【小春】：「……嗯，是啊，哥哥」␂【小春】：「……嗯，是啊，哥哥」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 小春B/店服>0,0+小春B/表情（追加）/さびしいbベースe照れるm>-29,1188.5 小春B/店服>0,0+小春B/差分表情/考える>-27.5,1194
+voice0 ０５・小春/koh511_357
+␂【Koharu】：Oh, but does this mean it's weird to keep calling you Onii-chan?␂【小春】：「あ、でもどうしよう。そうなると、お兄ちゃんって呼ぶのも変かな？」␂【小春】：「啊，不过这下怎么办。这样一来叫“哥哥”不是会显得奇怪吗？」␂【小春】：「啊，不過這下怎麼辦。這樣一來叫“哥哥”不是會顯得奇怪嗎？」
+␂【Masaomi】：Nah, I'm fine with it.␂【将臣】：「これからもお兄ちゃんでいいよ」␂【将臣】：「以后也叫我哥哥就好」␂【將臣】：「以後也叫我哥哥就好」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 Z:0 Y:2345 X:25 TIME:300
+voice0 ０５・小春/koh511_358
+␂【Koharu】：Are you sure?␂【小春】：「いいの？」␂【小春】：「可以吗？」␂【小春】：「可以嗎？」
+␂【Masaomi】：Even though you're my girlfriend, you're still like a little sister to me in some ways.␂【将臣】：「小春は、妹みたいな恋人だもんな」␂【将臣】：「毕竟你是像个妹妹一样的女朋友」␂【將臣】：「畢竟妳是像個妹妹一樣的女朋友」
+␂【Masaomi】：So I think it fits.␂【将臣】：「そういうのもいいだろ」␂【将臣】：「这样挺好的」␂【將臣】：「這樣感覺也滿不賴的」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/笑顔1b笑顔1bベース表情m>-0.5,1204 Z:0 Y:2345 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbしょんぼりeベースm>-5,1215.5 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191 小春B/店服>0,0+小春B/表情（追加）/笑顔2bベースe笑顔2m>-27,1191
+voice0 ０５・小春/koh511_359
+␂【Koharu】：Okay, good... Onii-chan!␂【小春】：「うん、よかった……お兄ちゃん！」␂【小春】：「嗯，太好了……哥哥！」␂【小春】：「嗯，太好了……哥哥！」
+bustshot0 erase TIME:300
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+execute
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite2 erase
+sprite1 erase
+execute
+@CloseArchive ev504a
+jump 512・サブ－小春（その後）ver1.00.ks

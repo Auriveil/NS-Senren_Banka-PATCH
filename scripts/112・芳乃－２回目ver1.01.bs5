@@ -1,0 +1,1781 @@
+﻿yos_part_12:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+scene 画面_黒 TIME:0
+@SetChapterName 7-2
+scene 空_青空 TIME:2000
+␂Several days have gone by with us going no further than kissing.␂そうして俺たちは、キスでコミュニケーションを行うこと数日。␂就这样，接吻成为了我们日常的交流方式。␂就這樣，接吻成為了我們日常的交流方式。
+␂And now finally, the weekend is here.␂ようやく、週末を迎えることとなった。␂几天后，总算到了周末。␂幾天後，總算到了週末。
+scene 朝武_リビングA TIME:2000
+bgm0 bgm34
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/1通常b1通常e10呆れ顔m>-73,1573.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas112_001
+␂【Yasuharu】：Oh yeah, what are you two doing today?␂【安晴】：「そう言えば、２人は今日はどうするんだい？」␂【安晴】：「说来，你们两个今天有什么打算？」␂【安晴】：「說來，你們兩個今天有什麼打算？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情/焦る1>50.5,1259+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change ^45,sin,200 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情/恥ずかしい>54.5,1267+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos112_001
+␂【Yoshino】：Huh!? What do you mean...?␂【芳乃】：「――ッ！？　どう、する……とは？」␂【芳乃】：「――！？什么打算……是指？」␂【芳乃】：「――！？什麼打算……是指？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/1通常b1通常e10呆れ顔m>-73,1573.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 安晴A/私服>0,0+安晴A/表情/4真面目>-72.5,1570
+voice0 １０・安晴/yas112_002
+␂【Yasuharu】：The weekend's finally here, so I thought you'd go on a date or something...␂【安晴】：「折角のお休みだから、デートでもするのかな……と」␂【安晴】：「难得休一次假，我就想你们会不会去约个会啊什么的……」␂【安晴】：「難得休一次假，我想說你們會不會去約個會啊什麼的……」
+␂【Masaomi】：A date?␂【将臣】：「デート、ですか？」␂【将臣】：「约会，是吗？」␂【將臣】：「約會，是嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Oh yeah... We've been so focused on sex that we totally forgot to make plans for the rest of the day.␂そう言えば……セックスの事ばっかり考えていたせいで、そこら辺をどうするか全然決めてなかった。␂这么说来……由于我们满脑子只想着做爱，约会之类的事该怎么办还完全没决定。␂這麼說來……由於我們滿腦子只想著做愛，約會之類的事該怎麼辦還完全沒決定。
+␂I've been trying my best, but I don't think I'll be able to keep a lid on my horniness for much longer.␂なるべく自制するようには心がけてるんだけど……やっぱりダメだな。␂虽然我有在尽力克制自己……但还是忍不住啊。␂雖然我有在盡力克制自己……但還是忍不住啊。
+␂I'm getting too excited for sex to think of anything else.␂期待が大きくなりすぎてて、冷静さを保ててない。␂因为太过期待，我实在保持不了冷静。␂因為太過期待，我實在保持不了冷靜。
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:81.62332 Y:2358 X:-566 TIME:500
+.bustshot1 安晴A/私服>0,0+安晴A/表情/4真面目>-72.5,1570 Z:81.62332 Y:2711 X:593 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>46,1257.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos112_002
+␂【Yoshino】：We don't really have any plans...␂【芳乃】：「特に、そういった予定もありませんが……」␂【芳乃】：「并没有什么计划……」␂【芳乃】：「並沒有什麼計劃……」
+bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:81.62332 Y:2711 X:593 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5
+voice0 １０・安晴/yas112_003
+␂【Yasuharu】：Really? Then, sorry to ask so suddenly, but could you help with me something around noon?␂【安晴】：「そうなのかい？　だったら……悪いけど、お昼頃に少し手伝ってもらえないかな？」␂【安晴】：「是吗？那……不好意思，中午的时候你们能帮我一些忙吗？」␂【安晴】：「是嗎？那……不好意思，中午的時候你們能幫我一些忙嗎？」
+.bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:81.62332 Y:2711 X:593 TIME:300
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:300
+execute
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5
+voice0 １０・安晴/yas112_004
+␂【Yasuharu】：An acquaintance of mine asked for a blessing.␂【安晴】：「一件、付き合いのある人から祈祷を頼まれていてね」␂【安晴】：「有个认识的朋友拜托我进行祈祷」␂【安晴】：「有個認識的朋友拜託我進行祈禱」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos112_003
+␂【Yoshino】：Of course. That won't be a problem.␂【芳乃】：「わかりました。それぐらいなら」␂【芳乃】：「我明白了。这种小事的话没问题」␂【芳乃】：「我明白了。這種小事的話沒問題」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot1 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578 Z:0 Y:2686 X:53 TIME:500
+execute
+␂【Masaomi】：Umm... Just curious, but how long do blessings normally take?␂【将臣】：「あの……ちなみになんですが、祈祷ってどれぐらい時間がかかるんですか？」␂【将臣】：「那个……顺便问一句，祈祷要花多久时间？」␂【將臣】：「那個……順便問一句，祈禱要花多久時間？」
+␂【Masaomi】：I've never had one done before.␂【将臣】：「俺、祈祷なんてしてもらったことがないので」␂【将臣】：「毕竟我从来没有祈祷过」␂【將臣】：「畢竟我從來沒有祈禱過」
+bustshot1 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:0 Y:2686 X:53 TIME:300
+bustshot1 change 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e6きょとんm>-71.5,1588.5 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5
+voice0 １０・安晴/yas112_005
+␂【Yasuharu】：Not too long. At worst, maybe 20 to 30 minutes.␂【安晴】：「それほどかからないよ。せいぜい２、３０分といったところだね」␂【安晴】：「不需要多少时间。最多也就二三十分钟吧」␂【安晴】：「不需要多少時間。最多也就二三十分鐘吧」
+␂【Masaomi】：Huh, that's shorter than I thought.␂【将臣】：「へー、意外とかからないものなんですね」␂【将臣】：「是吗，比我想象中还短啊」␂【將臣】：「是嗎，比我想像中還短啊」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Well, better than it taking hours.␂まあ、何時間もかかってたら大変だろう。␂如果要花几个小时的话，我就头疼了。␂如果要花幾個小時的話，我就頭痛了。
+␂That should still give us enough time for a date.␂それなら、デートをするにしても、十分間に合いそうだな。␂只是几十分钟的话，就算要约会的话也完全来得及。␂只是幾十分鐘的話，就算要約會的話也完全來得及。
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb上目使いe上目使いm>67,1258+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_001
+␂【Mako】：Did you two really not plan anything for today?␂【茉子】：「お２人は、本当に今日はご予定はなかったんですか？」␂【茉子】：「你们两个今天真的没安排吗？」␂【茉子】：「你們兩個今天真的沒安排嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 安晴A/私服>0,0+安晴A/表情/10呆れ顔>84.5,1478.5 Z:0 Y:2686 X:53 TIME:500
+execute
+bustshot0 change 安晴A/私服>0,0+安晴A/表情（追加）/9困るb1通常1e2通常2m>-75,1575.5 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5 安晴A/私服>0,0+安晴A/表情/2通常2>-73.5,1571 安晴A/私服>0,0+安晴A/表情/6きょとん>-73,1578
+voice0 １０・安晴/yas112_006
+␂【Yasuharu】：Huh? You're not just saying that to be considerate, are you? If you actually do have plans, then by all means, give those priority.␂【安晴】：「え？　もしかして、こっちを優先してる？　もし予定があったなら、本当にそっちを優先でいいんだよ？」␂【安晴】：「哎？难道说你们优先我这边的事情了？如果有计划的话，优先办你们的事也可以的啊」␂【安晴】：「咦？難道說你們優先我這邊的事情了？如果有計劃的話，優先辦你們的事也可以的啊」
+␂【Masaomi】：We really don't have any plans.␂【将臣】：「いえ、予定は特に」␂【将臣】：「不，并没什么计划」␂【將臣】：「不，並沒什麼計劃」
+␂Yasuharu-san's a pretty easygoing guy, but I'm still not about to tell him to his face that we're having sex later.␂……いくら大らかな親であっても、流石に『セックスする予定です』とは言えんっ。␂……不管父母有多豁达，也总不能说“计划去做爱”吧。␂……不管父母有多豁達，也總不能說“計劃去做愛”吧。
+.bg enlarge MAG:384 TIME:500 BGOX:0 BGOY:-276 BLUR:1
+.bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:500
+.bustshot0 安晴A/私服>0,0+安晴A/表情/9困る>-75,1577.5 Z:81.62332 Y:2711 X:593 TIME:500
+execute
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情/表情>46,1266+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/真面目な顔>47.5,1263+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/表情b呆れeきょとんm>46,1267+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos112_004
+␂【Yoshino】：Father, you really don't need to worry about us. Shrine work is important too.␂【芳乃】：「お父さん、私たちのことは本当に気にしないでいいから。神社のお仕事も大切なこと」␂【芳乃】：「爸爸，你真的不用顾虑我们的。神社的工作也是很重要的」␂【芳乃】：「爸爸，你真的不用顧慮我們。神社的工作也是很重要的」
+bustshot1 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279 Z:81.62332 Y:2358 X:-566 TIME:300
+bustshot1 change 芳乃A/私服>0,0+芳乃A/表情（追加）/照れるb笑顔2e笑顔1m>46,1257.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos112_005
+␂【Yoshino】：Besides, I wouldn't want people thinking we're so infatuated with each other that we're shirking our responsibilities.␂【芳乃】：「現を抜かしていると思われるのも、それはそれで問題だから」␂【芳乃】：「而且，如果周围人觉得巫女因为谈恋爱而怠慢了本职工作，这也是一个大问题」␂【芳乃】：「而且，如果周圍人覺得巫女因為談戀愛而怠慢了本職工作，這也是一個大問題」
+bustshot0 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b1通常e1通常e>-71.5,1584.5 Z:81.62332 Y:2711 X:593 TIME:300
+bustshot0 change 安晴A/私服>0,0+安晴A/表情/2通常2>-73.5,1571 安晴A/私服>0,0+安晴A/表情/1通常1>-73,1572.5 安晴A/私服>0,0+安晴A/表情/3笑顔>-72,1568.5 安晴A/私服>0,0+安晴A/表情（追加）/10呆れ顔b3笑顔e3笑顔m>-71.5,1583.5
+voice0 １０・安晴/yas112_007
+␂【Yasuharu】：Okay. I'll be relying on your help, then. Thanks.␂【安晴】：「そうか。じゃあ、お言葉に甘えて、今日はよろしく頼むよ」␂【安晴】：「是吗。那我也不多说了，今天就拜托你了」␂【安晴】：「是嗎。那我也不多說了，今天就拜託妳了」
+.bustshot1 erase TIME:500
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_自室A TIME:1000 MASK:rule_3
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>47,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>47.5,1258+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos112_006
+␂【Yoshino】：I'm sorry, Masaomi-san. I decided everything on my own. But with the way the conversation was headed, I...␂【芳乃】：「ごめんなさい、将臣さん。私、１人で決めてしまいました。話の流れもあって、つい……」␂【芳乃】：「将臣，我一个人擅自做决定真是对不起。我也是顺水推舟不自觉就……」␂【芳乃】：「將臣，我一個人擅自做決定真是對不起。我也是順水推舟不自覺就……」
+␂【Masaomi】：Nah, don't worry about it. Everything you said was right, and I totally get how you feel.␂【将臣】：「いや、気にしないでいいよ。芳乃の言う事はもっともで、その気持ちはわかるから」␂【将臣】：「不，你别介意。你的话也很有道理，我理解你的心情」␂【將臣】：「不，妳別介意。妳的話也很有道理，我理解妳的心情」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Until now, Yoshino's carried out her duties as the Shrine Princess flawlessly.␂今まで巫女姫として、毅然とした態度を保っていた芳乃。␂身为巫女，芳乃至今为止在外人面前一直保持着坚定的态度。␂身為巫女，芳乃至今為止在外人面前一直保持著堅定的態度。
+␂But if she starts going out with me every chance she gets, a lot of the adults will start thinking she's gotten lazy, especially the ones who don't know the whole situation.␂俺とデートをしまくってたら、周りの大人……特に深くまでは事情を知らない人から、堕落したと思われるかもしれない。␂如果因为要和我约会撂下了本职工作，周围的大人……特别是不了解详细内幕的人或许会认为她堕落了。␂如果因為要和我約會撂下了本職工作，周圍的大人……特別是不了解詳細內幕的人或許會認為她墮落了。
+␂We wouldn't want that.␂それは少しマズイ。␂这有点不太妙。␂這確實不太妙。
+␂I want to be able to hold my head high and be proud of our relationship. I won't be able to do that if any unsavory rumors form.␂胸を張って芳乃と付き合っていきたい。そのためにも、誰かに後ろ指を指されるようなことは、なるべく避けないと。␂我想挺起胸膛和芳乃交往。为此，我尽可能不想让别人对我们指指点点。␂我想挺起胸膛和芳乃交往。為此，我儘可能不想讓別人對我們指指點點。
+␂【Masaomi】：You don't have to worry about me.␂【将臣】：「俺の事なら気にしないでいいから」␂【将臣】：「不用在意我」␂【將臣】：「不用在意我」
+␂【Masaomi】：Besides, this doesn't sound like a big deal at all. It won't even take an hour, right?␂【将臣】：「それに、１時間もかからないでしょ？　だったら、そこまで気にするほどじゃないよ」␂【将臣】：「而且一个小时都用不到吧？那就没什么好介意的」␂【將臣】：「而且也花不到一個小時吧？那就沒什麼好介意的」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/私服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>-22,1262.5+芳乃B/前髪>-6,1282 Z:0 Y:2363 X:-26 TIME:500
+execute
+voice0 ０１・芳乃/yos112_007
+␂【Yoshino】：I'll return as soon as possible.␂【芳乃】：「なるべく早く戻ってきますから」␂【芳乃】：「我会尽可能早点回来的」␂【芳乃】：「我會儘可能早點回來」
+␂【Masaomi】：I understand how you feel, but don't rush the blessing.␂【将臣】：「その気持ちは嬉しいけど、さすがに祈祷を焦るのはマズイよ」␂【将臣】：「虽然你的心意我很高兴，但祈祷时太过着急的话不太好」␂【將臣】：「雖然妳的心意我很高興，但祈禱時太過著急的話不太好」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>46,1257+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/表情b呆れeきょとんm>46,1267+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>46.5,1257+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>50,1263.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>47,1257+芳乃A/髪かぶせ>51.5,1279
+voice0 ０１・芳乃/yos112_008
+␂【Yoshino】：Like I said, as fast as POSSIBLE. So, umm... when I get back...␂【芳乃】：「なるべくです、なるべく。それで、帰ってきたら……その……」␂【芳乃】：「我只是说尽量，尽量。所以回来之后……那个……」␂【芳乃】：「我只是說儘量，儘量。所以回來之後……那個……」
+bustshot0 芳乃A/私服腕差分>0,0+芳乃A/表情/照れる>48.5,1255.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>50,1263.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服腕差分>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos112_009
+␂【Yoshino】：We'll... have sex, okay?␂【芳乃】：「約束通り……セックス……しましょう、ね？」␂【芳乃】：「我们按照约定……一起……做爱吧？」␂【芳乃】：「我們按照約定……一起……做愛吧？」
+␂【Masaomi】：Okay!␂【将臣】：「うんっ」␂【将臣】：「嗯」␂【將臣】：「嗯」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/私服腕差分>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>48,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:229.12201 Y:2348 X:-26 TIME:500
+execute
+␂Is there any man in the world who could turn down a girl this cute when she's pleading for sex?␂そんな可愛らしくセックスしましょうって……こんな誘いを断れる男がいるのだろうか？␂她这么可爱地邀请我做爱……真的有男人能拒绝这样的邀请吗？␂她這麼可愛地邀請我做愛……真的有男人能拒絕這樣的邀請嗎？
+␂I nod instantly.␂俺は即座に首肯していた。␂我二话不说疯狂点头。␂我二話不說瘋狂點頭。
+␂【Masaomi】：Good luck with the blessing.␂【将臣】：「じゃあ、いってらっしゃい」␂【将臣】：「那，路上小心」␂【將臣】：「那，路上小心」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/拗ねるbジトメe考える2m>48,1265.5+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:500
+execute
+voice0 ０１・芳乃/yos112_010
+␂【Yoshino】：Staaare...␂【芳乃】：「……ジー……」␂【芳乃】：「……盯……」␂【芳乃】：「……盯……」
+␂Yoshino gives me a dissatisfied glare.␂見送る俺を、芳乃は不満そうな目でジトっと見つめてきた。␂芳乃不满地斜视着目送她离开的我。␂芳乃不滿地斜視著目送她離開的我。
+␂【Masaomi】：H-Huh? Did I do something wrong?␂【将臣】：「あ、あれ……？　なにかダメだった？」␂【将臣】：「呃，啊……？我哪里做错了？」␂【將臣】：「呃，啊……？我哪裡做錯了？」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情/寂しい>48,1256+芳乃A/髪かぶせ>51.5,1279 Z:0 Y:2363 X:-26 TIME:300
+voice0 ０１・芳乃/yos112_011
+␂【Yoshino】：Not exactly, but...␂【芳乃】：「ダメと言うわけではありませんが……」␂【芳乃】：「也不是说做错了……」␂【芳乃】：「也不是說做錯了……」
+␂【Masaomi】：Ah.␂【将臣】：「………あっ」␂【将臣】：「………啊」␂【將臣】：「………啊」
+␂I almost forgot.␂思い出した。␂想起来了。␂想起來了。
+␂【Masaomi】：Here's your goodbye kiss.␂【将臣】：「いってらっしゃい。ちゅ……」␂【将臣】：「路上小心。啾……」␂【將臣】：「路上小心。啾……」
+bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b呆れe笑顔1m>51.5,1260+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 Z:0 Y:2363 X:-26 TIME:300
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279+芳乃A/頬>77,1184
+voice0 ０１・芳乃/yos112_012
+␂【Yoshino】：Mm... Eheh. I'll be going then.␂【芳乃】：「んっ……ふふ。いってきます」␂【芳乃】：「嗯……嘿嘿。我走了」␂【芳乃】：「嗯……嘿嘿。我走了」
+bustshot0 erase X:<@400 TIME:300
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Looks like all she wanted was a goodbye kiss.␂どうやら、いってらっしゃいのチューで間違いなかったらしい。␂对，看来她确实是在索要一个道别吻。␂對，看來她確實是在索要一個道別吻。
+␂Yoshino smiles happily and heads to the shrine.␂芳乃は上機嫌に笑って、神社に向かった。␂芳乃心情愉快地走向神社。␂芳乃心情愉快地走向神社。
+␂【Masaomi】：Now then, what do I do while I wait?␂【将臣】：「……さてと、待ってる間どうしようかな」␂【将臣】：「……那么，在她去忙的这段时间，我做什么好呢」␂【將臣】：「……那麼，在她去忙的這段時間，我做什麼好呢」
+␂I won't be able to calm down if I stay in my room.␂このまま部屋にいても、落ち着かない。␂我待在房间里也静不下来。␂我待在房間裡也靜不下來。
+␂I'd probably just end up fantasizing and popping a boner if I tried.␂というか、妄想ばっかりしてしまって、変に暴走してしまいそうだ。␂不，我会被满脑子的妄想弄得失控的。␂不，我會被滿腦子的妄想弄得失控的。
+␂【Masaomi】：Nnngh... Man... I need to distract myself, somehow.␂【将臣】：「～～～……ッ、はぁ……気分を紛らわそう」␂【将臣】：「～～～呼，哈……去转换下心情吧」␂【將臣】：「～～～呼，哈……去轉換一下心情吧」
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 朝武_リビングA TIME:1000 MASK:rule_3
+bgm0 bgm37
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/きょとん>34.5,1249+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+␂【Masaomi】：So yeah, you got anything I can help out with?␂【将臣】：「ということで、何か俺に手伝えることってありませんか？」␂【将臣】：「所以，有什么我能帮忙的事情吗？」␂【將臣】：「所以，有什麼我能幫忙的事情嗎？」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/考える2b>32.5,1242.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+voice0 ０２・茉子/mak112_002
+␂【Mako】：Let me think...␂【茉子】：「手伝いですか……」␂【茉子】：「帮忙啊……」␂【茉子】：「幫忙啊……」
+␂【Masaomi】：It doesn't matter what.␂【将臣】：「何でもいいですよ」␂【将臣】：「什么都可以」␂【將臣】：「什麼都可以」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb訝しむ2e上目使いm>72.5,1252.5+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/困ったb照れるe照れる2m>73,1251+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/照れる2b困ったe考えるm>16.5,1246.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_003
+␂【Mako】：Well, we already ate lunch, and I've already cleaned up...␂【茉子】：「ですが、もう昼食も終わって、片付けも終わりましたし……」␂【茉子】：「但是，午饭都吃完了，也收拾干净了……」␂【茉子】：「但是，午餐都吃完了，也收拾乾淨了……」
+␂【Masaomi】：Is there anything else you were planning on doing?␂【将臣】：「今からは何をするつもりだったんですか？」␂【将臣】：「你现在准备去做什么？」␂【將臣】：「妳現在準備去做什麼？」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>67,1257+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情/ベース>61.5,1261.5+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/ベースb笑顔2eベースm>60,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_004
+␂【Mako】：Put in a load of laundry, dry the futons, and clean the house, I suppose.␂【茉子】：「洗濯機を回して、お布団を干して、あとは掃除ですね」␂【茉子】：「用洗衣机洗衣服，晒被子，还有就是打扫了」␂【茉子】：「用洗衣機洗衣服，曬被子，還有就是打掃了」
+␂【Masaomi】：Oh, okay. I'll take care of the cleaning, then.␂【将臣】：「ああ、それなら俺が掃除しますよ」␂【将臣】：「啊，那我来打扫」␂【將臣】：「啊，那我來打掃」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+␂【Masaomi】：Please let me help. I need something to do to take my mind off things.␂【将臣】：「何かしてないと落ち着かないんです。だから手伝わせて下さい」␂【将臣】：「不做点什么我感觉静不下来。所以让我帮忙吧」␂【將臣】：「不做點什麼我感覺靜不下來。所以讓我幫忙吧」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2b考えるeベースm>62,1253+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_005
+␂【Mako】：Alright. I'll leave the cleaning to you, then.␂【茉子】：「わかりました。では、よろしくお願いします」␂【茉子】：「我知道了。那就拜托你了」␂【茉子】：「我知道了。那就拜託你了」
+␂【Masaomi】：Cool, let's do this.␂【将臣】：「さて、やりますか」␂【将臣】：「那么，开始动手吧」␂【將臣】：「那麼，開始動手吧」
+bustshot0 erase TIME:300
+scene 空_青空 TIME:2000
+␂I don't dislike cleaning, really. Or chores in general.␂掃除、というか……家事は全般的に嫌いではない。␂我并不讨厌打扫……准确来说，所有家务活都不讨厌。␂我並不討厭打掃……準確來說，所有家事都不討厭。
+␂But my mom usually took care of everything at home, like Hitachi-san does here. I have little experience with housework as a result.␂といっても実家では母さんが、ここでは常陸さんがしてくれるから、日常的にするほどではないけど。␂但老家有妈妈，这里也有常陆在，所以我并不常做。␂但老家有媽媽，這裡也有常陸在，所以也輪不到我做。
+␂I guess for now, I can at least vacuum and dust the place.␂とりあえず掃除機をかけて、乾拭きもするか。␂总之先打开吸尘器清理下地板吧。␂總之先打開吸塵器清理下地板吧。
+scene 画面_黒 TIME:2000
+scene 朝武_リビングA TIME:1500 MASK:rule_16
+␂【Masaomi】：Hmm. Hmmm... There! Got it.␂【将臣】：「んっ、んっ……よしっ！　こんなものかな」␂【将臣】：「嗯，嗯……好！大概就这样了」␂【將臣】：「嗯，嗯……好！大概就這樣了」
+␂I've cleaned the living room, bathrooms, and kitchen.␂畳や床を綺麗にして、ついでに水回りの掃除も行った。␂我把榻榻米和地板清理干净，顺便把家里用水的地方也打扫了一遍。␂我把榻榻米和地板清理乾淨，順便把家裡用水的地方也打掃了一遍。
+␂The bathrooms and kitchen are harder to clean than the rest of the house, so I feel pretty good after finishing them.␂さすがに水回りの方は、普段から丹念に行うには時間がかかり過ぎるせいか、そこそこの達成感が得られた。␂由于用水的地方要日常认真清理的话需要花很多时间，所以打扫完后我心里有了一些成就感。␂由於用水的地方，平常要認真清理的話需要花很多時間，所以打掃完後我心裡有了一些成就感。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/ベースb上目使いeベースm>60,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_006
+␂【Mako】：Good job, Arichi-san. I really appreciate your help.␂【茉子】：「お疲れ様です、有地さん。今日は本当にありがとうございました」␂【茉子】：「有地，辛苦你了。今天真的很谢谢你」␂【茉子】：「有地，辛苦你了。今天真的很謝謝你」
+␂【Masaomi】：No worries. I'm just glad I didn't get in the way.␂【将臣】：「ああ、いえ。邪魔にならなかったなら、よかったです」␂【将臣】：「啊，没事的。没碍到你的话就好」␂【將臣】：「啊，沒事的。沒礙到妳的話就好」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/困り笑いbベースe困り笑いm>71.5,1248+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/ベースb笑顔2eベースm>60,1261.5+茉子B/髪かぶせ>61.5,1262.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_007
+␂【Mako】：You were far from it. I'm impressed at how sparkling the bathrooms and kitchen are, actually.␂【茉子】：「邪魔だなんて、そんなはずありません。水回りまでピカピカにして頂いて、本当に助かりました」␂【茉子】：「怎么可能会碍到我呢。连水龙头周围都清理得这么干净，真是帮大忙了」␂【茉子】：「怎麼可能會礙到我呢。連水龍頭周圍都清理得這麼乾淨，真是幫大忙了」
+␂【Masaomi】：Glad to hear it.␂【将臣】：「そう言ってもらえると嬉しいです」␂【将臣】：「听到你这么说我很开心」␂【將臣】：「聽到妳這麼說我很開心」
+␂The only downside is how my back is killing me after bending over so much today.␂とはいえ、普段はしない姿勢を取っていたせいか、腰に負担がかかってしまった。␂但可能是由于长时间保持着不习惯的姿势，给腰部增添了一些负担。␂但可能是由於長時間保持著不習慣的姿勢，給腰部增添了一些負擔。
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_008
+␂【Mako】：Really, thank you very much.␂【茉子】：「本当にありがとうございました」␂【茉子】：「真的很谢谢你」␂【茉子】：「真的很謝謝你」
+␂【Masaomi】：Don't mention it. If anything, I should be thanking you for doing this all the time.␂【将臣】：「いや、そんな。むしろ、いつも家事をしてくれてありがとう、常陸さん」␂【将臣】：「请不要这么客气。我反倒是要感谢你给我家务活做」␂【將臣】：「請不要這麼客氣。我反倒是要感謝妳給我家事做」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/寂しい2bベースｅベースm>35,1241.5+茉子A/髪かぶせ>32,1261.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>35.5,1244.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_009
+␂【Mako】：I enjoy doing the chores around here. Besides, this is my duty.␂【茉子】：「ワタシは家事が好きですし、これがお務めでもありますから」␂【茉子】：「我喜欢做家务，而且这也是我的本分」␂【茉子】：「我喜歡做家事，而且這也是我的本分」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/笑顔1>95,1262+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-781 IZ:229.12201 IY:2344 IX:-1081 TIME:300
+voice0 ０１・芳乃/yos112_013
+␂【Yoshino】：I'm home.␂【芳乃】：「ただいま」␂【芳乃】：「我回来了」␂【芳乃】：「我回來了」
+bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 IZ:229.12201 IY:2373 IX:981 TIME:300
+bustshot1 change 茉子A/私服1腕差分>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_010
+␂【Mako】：Ah, Yoshino-sama. Welcome home.␂【茉子】：「あ、芳乃様。おかえりなさい」␂【茉子】：「啊，芳乃大人，欢迎回来」␂【茉子】：「啊，芳乃大人，歡迎回來」
+␂【Masaomi】：Welcome back. How'd the blessing go?␂【将臣】：「おかえり。どうだった、祈祷の方は？」␂【将臣】：「欢迎回来。祈祷那边怎么样？」␂【將臣】：「歡迎回來。祈禱那邊怎麼樣？」
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/笑顔1b笑顔1e笑顔2m>95,1257.5+芳乃A/髪かぶせ>98.5,1277 Z:0 Y:2359 X:-61 TIME:500
+execute
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>98.5,1258+芳乃A/髪かぶせ>98.5,1277 芳乃A/巫女服>0,0+芳乃A/表情/表情>93,1264+芳乃A/髪かぶせ>98.5,1277 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_014
+␂【Yoshino】：It went quite smoothly. But Masaomi-san... what happened to you?␂【芳乃】：「滞りなく無事に終わりました。将臣さんの方こそ……どうしたんですか？」␂【芳乃】：「顺利结束了。你才是……这是怎么了？」␂【芳乃】：「順利結束了。你才是……這是怎麼了？」
+␂【Masaomi】：Huh? What do you mean?␂【将臣】：「え？　何が？」␂【将臣】：「哎？什么怎么了？」␂【將臣】：「咦？什麼怎麼了？」
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/ベース>25.5,1263+芳乃B/前髪>41,1280 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情/驚き>38.5,1268+芳乃B/前髪>41,1280
+voice0 ０１・芳乃/yos112_015
+␂【Yoshino】：You're covered in sweat.␂【芳乃】：「汗、びっしょりです」␂【芳乃】：「浑身大汗的」␂【芳乃】：「渾身都是汗」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I wipe my forehead. My wrist comes away soaked.␂おでこを拭ってみると、手でハッキリと汗がわかった。␂用手擦了擦额头，能明确地感觉到汗水。␂用手擦了擦額頭，能明確地感覺到汗水。
+␂【Masaomi】：Cleaning took a lot out of me.␂【将臣】：「結構熱を入れて掃除してたから……」␂【将臣】：「因为打扫得很投入……」␂【將臣】：「因為打掃得很投入……」
+␂【Masaomi】：Wait, I don't stink, do I?␂【将臣】：「もしかして、汗臭い？」␂【将臣】：「难道我现在浑身汗臭味？」␂【將臣】：「難道我現在渾身汗臭味？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280 Z:0 Y:2359 X:-61 TIME:500
+execute
+voice0 ０１・芳乃/yos112_016
+␂【Yoshino】：No, not at all. But...␂【芳乃】：「臭うということはありませんが」␂【芳乃】：「倒是没有臭味」␂【芳乃】：「倒是沒有臭味」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>97.5,1262+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-781 TIME:500
+.bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:500
+execute
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb照れるe訝しむ2m>67,1257+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/驚きbベースe訝しむ2m>67.5,1257+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情/ベース>61.5,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_011
+␂【Mako】：Arichi-san helped me clean around the house. It seems he really put his back into it, too.␂【茉子】：「お掃除を手伝ってもらったんです。そしたら、有地さんの中でスイッチが入ったらしくて」␂【茉子】：「有地来帮我打扫。结果他似乎一不小心就投入起来了」␂【茉子】：「有地來幫我打掃。結果他似乎一不小心就投入起來了」
+␂【Masaomi】：Once I started, I just wanted to hunt down every speck of dust.␂【将臣】：「そのまま目についた些細な汚れまで一緒にやっちゃって」␂【将臣】：「然后将所有看见的，连细小的污垢都擦干净了」␂【將臣】：「然後將所有看見的，連細小的汙垢都擦乾淨了」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/きょとん>97.5,1262+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-781 TIME:300
+voice0 ０１・芳乃/yos112_017
+␂【Yoshino】：Oh, so that's what it was.␂【芳乃】：「そうだったんですか」␂【芳乃】：「是这样啊」␂【芳乃】：「是這樣啊」
+bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:300
+bustshot1 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_012
+␂【Mako】：The house is much cleaner than usual, thanks to his help.␂【茉子】：「今日は有地さんが手伝ってくれたので、いつもより綺麗になりました」␂【茉子】：「今天因为有有地的帮忙，比平常还要干净」␂【茉子】：「今天因為有有地的幫忙，比平常還要乾淨」
+bustshot1 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:681 TIME:300
+bustshot1 change 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe笑顔2m>64.5,1243+茉子B/髪かぶせ>61.5,1262.5 茉子B/私服1>0,0+茉子B/表情（追加）/ベースb笑顔2eベースm>60,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_013
+␂【Mako】：Now then, I need to get started on dinner.␂【茉子】：「さてと。それではワタシは夕食の準備を始めないと」␂【茉子】：「那么，我该去准备晚饭了」␂【茉子】：「那麼，我該去準備晚餐了」
+␂Once Hitachi-san leaves to buy groceries, we'll be all alone...␂常陸さんが買い物に出たら、２人っきり……。␂常陆要是出去买东西的话，那就只剩我们俩了……␂常陸要是出去買東西的話，那就只剩我們了……
+.bustshot1 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:500
+execute
+voice0 ０１・芳乃/yos112_018
+␂【Yoshino, Masaomi】：......␂【芳乃・将臣】：『………』␂【芳乃・将臣】：『………』␂【芳乃・將臣】：『………』
+␂Yoshino's eyes meet with mine.␂思わず、俺と芳乃は目を合わせた。␂我禁不住和芳乃四目相对。␂我禁不住和芳乃四目相對。
+␂It's something that doesn't escape Hitachi-san's notice.␂その動きを常陸さんは見逃さない。␂常陆自然没有忽视这一点。␂常陸自然沒有忽視這一點。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/驚きb驚きe考えるm>67,1257.5+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:500
+execute
+voice0 ０２・茉子/mak112_014
+␂【Mako】：Ah...␂【茉子】：「……あっ」␂【茉子】：「……啊」␂【茉子】：「……啊」
+bustshot0 茉子B/私服1>0,0+茉子B/表情/ニタリ2>62.5,1251+茉子B/髪かぶせ>61.5,1262.5 Z:0 Y:2381 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2b考えるeベースm>62,1253+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_015
+␂【Mako】：Ahah, I see～␂【茉子】：「あは、な～るほど」␂【茉子】：「啊哈，原～来如此」␂【茉子】：「啊哈，原～來如此」
+␂【Masaomi】：Ngh!?␂【将臣】：「ッ！？」␂【将臣】：「！？」␂【將臣】：「！？」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/はにかみ笑い2>36,1253.5+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:500
+execute
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>35.5,1244.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_016
+␂【Mako】：Well then, I'll be going out to buy groceries for dinner.␂【茉子】：「それでは、ワタシは夕食の買い出しに行って参ります」␂【茉子】：「那，我出去买晚饭用的菜了」␂【茉子】：「那，我出去買晚餐用的菜了」
+bustshot0 茉子A/私服1腕差分>0,0+茉子A/表情/はにかみ笑い>39.5,1247+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子A/私服1腕差分>0,0+茉子A/表情/はにかみ笑い2>36,1253.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1腕差分>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+voice0 ０２・茉子/mak112_017
+␂【Mako】：It might take me longer than usual today, so please don't worry if I'm late.␂【茉子】：「今日はそれなりに時間がかかるかもしれませんが、どうぞお気遣いなく」␂【茉子】：「今天或许会花不少时间，两位请慢慢享受」␂【茉子】：「今天或許會花不少時間，兩位請慢慢享受」
+bustshot0 茉子B/私服1>0,0+茉子B/表情（追加）/笑顔2bベースe笑顔2m>64.5,1243+茉子B/髪かぶせ>61.5,1262.5 Z:229.12201 Y:2373 X:-38 TIME:300
+bustshot0 change 茉子B/私服1>0,0+茉子B/表情（追加）/ベースb笑顔2eベースm>60,1261.5+茉子B/髪かぶせ>61.5,1262.5
+voice0 ０２・茉子/mak112_018
+␂【Mako】：Now then, if you'll excuse me.␂【茉子】：「ではでは～、失礼します」␂【茉子】：「那么那么～我告辞了」␂【茉子】：「那麼那麼～我告辭了」
+bgm0 fadeout TIME:5000
+bustshot0 erase X:<@300 TIME:300
+␂Hitachi-san saunters away without giving us a chance to get a word in edgewise.␂こちらに言葉を挟む隙を与えずに、常陸さんはそそくさと出て行った。␂常陆没给我们反驳的机会就急急忙忙地走掉了。␂常陸沒給我們反駁的機會就急急忙忙地走掉了。
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>94,1255+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-61 IZ:229.12201 IY:2344 IX:-361 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_019
+␂【Yoshino】：Do you think she noticed?␂【芳乃】：「……もしかして、気付かれたでしょうか？」␂【芳乃】：「……难道说，她发现了？」␂【芳乃】：「……難道說，她發現了？」
+␂【Masaomi】：She definitely noticed.␂【将臣】：「まず間違いなく」␂【将臣】：「毫无疑问」␂【將臣】：「毫無疑問」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>94,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_020
+␂【Yoshino】：Nnn... But how? We weren't suspicious at all.␂【芳乃】：「～～～ッ……でもどうして、別に怪しげな行動はしてなかったはずなのに……」␂【芳乃】：「～～～不过这是为什么啊，我们明明又没有什么可疑的行为……」␂【芳乃】：「～～～不過這是為什麼啊，我們明明又沒有什麼可疑的行為……」
+␂【Masaomi】：I'm sure if you asked, she'd just say, "Because I'm a ninja, after all."␂【将臣】：「それを本人に訊ねると『忍者ですから』って返ってきそうだね」␂【将臣】：「如果去问本人，她肯定会回答“因为是忍者”吧」␂【將臣】：「如果去問本人，她肯定會回答“因為是忍者”吧」
+␂Also, even if it was only for a second, we did exchange a suggestive glance.␂あと、一瞬とはいえ、あのタイミングで見つめ合ってしまったのは決定的だったかも。␂不过最关键的原因还是我们正好在那一刻做了眼神交流吧。␂不過最關鍵的原因還是我們正好在那一刻做了眼神交流吧。
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+voice0 ０１・芳乃/yos112_021
+␂【Yoshino】：Ugh...␂【芳乃】：「……ぅー……」␂【芳乃】：「……呜……」␂【芳乃】：「……嗚……」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>94.5,1256+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情/真面目な顔>94.5,1261+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/静かな怒りb呆れe静かな怒りm>94.5,1264.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_022
+␂【Yoshino】：But... I suppose it's too late to complain now. If we've been found out, there's nothing we can do about it.␂【芳乃】：「でも……今さらですね。気付かれたものは仕方ありません」␂【芳乃】：「不过……现在说这个也没用。被发现了也没办法」␂【芳乃】：「不過……現在說這個也沒用。被發現了也沒辦法」
+␂【Masaomi】：Yeah. Worrying about it probably won't help anyone.␂【将臣】：「そうだね。気にするだけ……損かもしれないね」␂【将臣】：「也是。一直介意下去……或许也没什么好事」␂【將臣】：「也是。一直在意下去……或許也沒什麼好事」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb笑顔1e笑顔1m>95,1262.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+␂Our eyes lock again.␂再び視線が絡まり合う。␂视线再次相交。␂視線再次相交。
+␂The pleading look in Yoshino's eyes reignites the lust I'd temporarily forgotten while cleaning.␂彼女の潤んだ瞳と熱を帯びた吐息が、掃除で忘れていた欲望を思い出させる。␂她迷离的双眼，火热的呼吸又重新点燃了我因为打扫而忘却的欲望。␂她迷離的雙眼，火熱的呼吸又重新點燃了我因為打掃而忘卻的慾望。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:0 Y:2359 X:-61 TIME:500
+execute
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情/悲しい>46,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+bgm0 bgm51
+voice0 ０１・芳乃/yos112_023
+␂【Yoshino】：Umm... Is now good?␂【芳乃】：「あっ、あの……いいですか？」␂【芳乃】：「那、那个……可以吗？」␂【芳乃】：「那、那個……可以嗎？」
+␂Without clarifying her statement any further, Yoshino quietly sidles closer to me.␂“ナニが”とはハッキリさせず、静かに身体を寄せてくる芳乃。␂芳乃并没有明确说“可以怎么样”，她只是默默地把身体凑了过来。␂芳乃並沒有明確說“可以怎麼樣”，她只是默默地把身體湊了過來。
+␂Though at this point, there's no need to ask what she meant.␂今さらそれを確認するまでもない。␂事到如今已无需多余的语言。␂事到如今已無需多餘的語言。
+␂The two of us have been wanting the same thing all week long.␂俺としてもそれをずっと望んでいた。␂我也一直希望这么做。␂我也一直希望這麼做。
+␂I just wanna hug her, kiss her, take her clothes off―Shit, wait!␂今すぐにでも抱きしめて、キスをして、服を脱がして――あっ、いや、待てよ！？␂我现在就想立刻抱住她，亲吻她，褪去她的衣物――啊，不，等等！？␂我現在就想立刻抱住她，親吻她，褪去她的衣物――啊，不，等等！？
+se0 ★立ち上がる３ VOL:96
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/驚き>38.5,1268+芳乃B/前髪>41,1280 Z:229.12201 Y:2344 X:-61 TIME:500
+execute
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+␂I take a step back.␂咄嗟に俺は、彼女が近づいた分、後ろに下がった。␂我急忙后退，跟她保持与方才同样的距离。␂我急忙後退，跟她保持與方才同樣的距離。
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_024
+␂【Yoshino】：Umm... What is it?␂【芳乃】：「あの……将臣さん？」␂【芳乃】：「那个……将臣？」␂【芳乃】：「那個……將臣？」
+␂【Masaomi】：Oh, uh, it's not what you think. I'm all sweaty and stuff, you know? I thought maybe I should go clean myself up first.␂【将臣】：「あ、いや、違うんだ。ほら、結構汗をかいたから。先に綺麗にしたいと思って」␂【将臣】：「啊，不，不是的。就是你看，我浑身都是汗嘛。我打算先把身体洗干净」␂【將臣】：「啊，不，不是的。妳看嘛，我渾身都是汗。我打算先把身體洗乾淨」
+␂【Masaomi】：It'd probably be gross to do it while I'm covered in sweat, right?␂【将臣】：「汗まみれだと、ちょっと不潔だよね？」␂【将臣】：「我一身臭汗，你也觉得有点脏吧？」␂【將臣】：「我一身臭汗，妳也覺得有點髒吧？」
+␂Man, I sound like an innocent virgin. Still, it's how I really feel.␂って……なんか俺、乙女みたいだな。とはいえ冗談で言っているわけではない、␂呃……怎么感觉我跟个女孩子家一样。但我并不是在开玩笑。␂呃……怎麼感覺我像個女孩子一樣。但我並不是在開玩笑。
+␂I know Yoshino said I don't smell, but she'll probably think differently once she gets a whiff of me from up close.␂今はこう言っていても、ゼロ距離とかになると、臭いと思われるかもしれない。␂现在虽然她说没臭味，若是我们贴在一起的话，或许就会觉得我臭了。␂現在雖然她說沒臭味，若是我們貼在一起的話，或許就會覺得我臭了。
+␂And at that point it'll be too late to say anything about it, so she'll just think less of me.␂その状態では芳乃も言い出せないだろうし、俺の印象も悪くなる。␂但在那种状态下芳乃也应该不会说出口，只是她对我的印象会变差。␂但在那種狀態下芳乃也應該不會說出口，只是她對我的印象會變差。
+␂【Masaomi】：I feel bad about making you wait, but let me just take a bath real quick.␂【将臣】：「先にお風呂で汗を流したいんだ。その、待たせちゃうのは申し訳ないんだけど」␂【将臣】：「我想先去浴室把汗冲一冲。那个，真不好意思要你等」␂【將臣】：「我想先去浴室把汗沖一沖。那個，真不好意思要妳等」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/きょとん>97.5,1262+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_025
+␂【Yoshino】：Oh no, it's fine. If anything, I was the one who made you wait first.␂【芳乃】：「いえ、そもそもそれは、私がお待たせしたせいですから」␂【芳乃】：「不，本就是因为我让你久等了才会这样的」␂【芳乃】：「不，本來就是因為我讓你久等了才會這樣的」
+␂【Masaomi】：Alright. Sorry about this. I'll make it quick.␂【将臣】：「じゃあ、悪いけど、少し待ってて。すぐだから」␂【将臣】：「那，不好意思，你稍微等一下。我很快就回来」␂【將臣】：「那，不好意思，妳稍微等一下。我很快就回來」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/焦る1>97.5,1257+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情/困った>97,1260+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_026
+␂【Yoshino】：But in that case, I'd... like to take a bath too.␂【芳乃】：「でも、そういうことなら、私も先にお風呂に入っておきたい……です」␂【芳乃】：「不过听了你的话，我也想先去洗澡……」␂【芳乃】：「不過聽了你的話，我也想先去洗澡……」
+␂【Masaomi】：You too? Does blessing people work up that much of a sweat?␂【将臣】：「芳乃も汗をかいたの？　祈祷って、そんなに大変なの？」␂【将臣】：「芳乃也流汗了？祈祷有这么辛苦吗？」␂【將臣】：「芳乃也流汗了？祈禱有這麼辛苦嗎？」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/きょとん>97.5,1262+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/きょとんb焦る1e焦る1m>97.5,1257.5+芳乃A/髪かぶせ>98.5,1277 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_027
+␂【Yoshino】：N-No... The blessing itself isn't very physically taxing.␂【芳乃】：「い、いえ、祈祷自体は激しく身体を動かすようなものではありません」␂【芳乃】：「不、不是的，祈祷本身并不会有激烈的运动」␂【芳乃】：「不、不是的，祈禱本身並不會有激烈的運動」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>94.5,1256+芳乃A/髪かぶせ>98.5,1277 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>94,1255+芳乃A/髪かぶせ>98.5,1277
+voice0 ０１・芳乃/yos112_028
+␂【Yoshino】：Father and I didn't do anything that would leave us sweaty. But...␂【芳乃】：「私もお父さんも、汗をかくようなことはしていないんですが……」␂【芳乃】：「我和爸爸都没有流什么汗……」␂【芳乃】：「我和爸爸都沒有流什麼汗……」
+␂【Masaomi】：But...?␂【将臣】：「………？」␂【将臣】：「………？」␂【將臣】：「………？」
+bustshot0 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情/悲しい>46,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_029
+␂【Yoshino】：I kept thinking about our promise for tonight so, um, I... you know...␂【芳乃】：「約束のことを、ずっと考えていたせいか……その、私、その、あの……」␂【芳乃】：「可能是因为一直在想着约定的原因……这个，我，这，那个……」␂【芳乃】：「可能是因為一直在想著約定的原因……這個，我，這，那個……」
+␂Her face bright red, Yoshino her head.␂顔を真っ赤にして、俯く芳乃。␂芳乃满脸通红低着头。␂芳乃滿臉通紅低著頭。
+␂She fidgets slightly, rubbing her thighs together... Oh.␂もじもじと足をこすり合わせているのは……あっ。␂双脚也互相扭扭捏捏地蹭个不停……啊。␂雙腳也互相扭扭捏捏地蹭個不停……啊。
+␂【Masaomi】：Did you... g-get wet?␂【将臣】：「もしかして……ぬ、濡らしてる？」␂【将臣】：「难道……你、你湿了？」␂【將臣】：「難道……妳、妳濕了？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/ぐぬぬ1>43.5,1263.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:0 Y:2359 X:-61 TIME:500
+execute
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/ぐぬぬ2b目を見開くe照れ怒りm>43,1256.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_030
+␂【Yoshino】：Please don't put it so bluntly! I don't think it was that severe.␂【芳乃】：「なっ、なんでもかんでもストレートに言わないで下さい！　そんな、濡らすというほどではない、はずです……っ」␂【芳乃】：「再、再怎么样也请不要说得这么直接！应、应该还没到湿的程度……」␂【芳乃】：「再、再怎麼樣也請不要說得這麼直接！應、應該還沒到濕的程度……」
+bustshot0 芳乃A/巫女服腕差分>0,0+芳乃A/表情/恥ずかしい>101.5,1265+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/寂しいb照れるe照れるm>94,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃B/巫女服>0,0+芳乃B/表情/悲しい>46,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_031
+␂【Yoshino】：B-But... the thought of potentially doing something even more embarrassing this time was, well...␂【芳乃】：「で、でも……自分で思っている以上に恥ずかしい状態になっている可能性も、無きにしも非ず……」␂【芳乃】：「但、但是……陷入比自己想象中还要害羞的状态的可能性也不是没有……」␂【芳乃】：「但、但是……陷入比自己想像中還要害羞的狀態的可能性也不是沒有……」
+␂Oh. I can see why she wants to take a bath too, then.␂そういうことなら、俺が風呂に入るなら、自分も綺麗にしておきたいと思うだろうなぁ。␂既然如此，那听到我要去洗澡，她也想把自己的身子洗干净是很正常的。␂既然如此，那聽到我要去洗澡，她也想把自己的身子洗乾淨很正常。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:229.12201 Y:2344 X:-61 TIME:500
+execute
+␂【Masaomi】：Then you can go first.␂【将臣】：「じゃあ、お先にどうぞ」␂【将臣】：「那，你先吧」␂【將臣】：「那，妳先吧」
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>41.5,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_032
+␂【Yoshino】：O-Oh, no. You should go first.␂【芳乃】：「い、いえ。将臣さんの方こそ、お先にどうぞ」␂【芳乃】：「不、不用。还是你先吧」␂【芳乃】：「不、不用。還是你先吧」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/恥ずかしい>101.5,1265+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_033
+␂【Yoshino】：If, um... If I go first, I may end up, um, soiling my underwear again while I'm waiting.␂【芳乃】：「私は、その……先に入ってしまうと、待っている間にまた、その……汚れてしまうかもしれませんから」␂【芳乃】：「我，那个……如果先去洗的话，在等待的时候，那个……或许又会弄脏的」␂【芳乃】：「我，那個……如果先去洗的話，在等待的時候，那個……或許又會弄髒」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+␂YOU'RE THAT HORNY!?␂<size=144%>そんなに！？<size=100%>␂这么夸张吗！？␂這麼誇張嗎！？
+␂Can girls really get that wet from their imagination alone!?␂女の子って、想像しただけでそんなに濡れるものなの！？␂女生光是想象就能这么湿的吗！？␂女生光是想像就能這麼濕的嗎！？
+␂Well, I guess I've heard stories of guys fantasizing and nutting without touching themselves, so...␂あ、いや、男でも、人によっては触らなくても射精できる人もいるらしいしな。␂啊，不，貌似有些男性也会不经过接触就射精的。␂啊，不，好像有些男性也會不經過接觸就射精的。
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/悲しい>46,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_034
+␂【Yoshino】：Or perhaps... we could...␂【芳乃】：「……もしくは……その……」␂【芳乃】：「……或者……那个……」␂【芳乃】：「……或者……那個……」
+␂【Masaomi】：...?␂【将臣】：「………？」␂【将臣】：「………？」␂【將臣】：「………？」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/困った>97,1260+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:500
+execute
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_035
+␂【Yoshino】：Our bath is quite large.␂【芳乃】：「ウチのお風呂、結構大きいですよね」␂【芳乃】：「家里的浴室很大对吧」␂【芳乃】：「家裡的浴室很大對吧」
+␂【Masaomi】：Yeah. It's massive, frankly.␂【将臣】：「そうだね。結構どころか、かなり大きいね」␂【将臣】：「是啊。不是很大，是相当大」␂【將臣】：「是啊。不是很大，是相當大」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情/恥ずかしい>101.5,1265+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_036
+␂【Yoshino】：I imagine it'd be big enough to accommodate us both...␂【芳乃】：「ふ、２人で入っても、十分な大きさ……ですよね」␂【芳乃】：「大、大得两个人一起进去也……没问题是吧」␂【芳乃】：「大、大得兩個人一起進去也……沒問題吧」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/焦る2>97,1258+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>93.5,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb考える2eきょとんm>94.5,1256+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情/焦る2>97,1258+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_037
+␂【Yoshino】：Also, umm... you know... sex gets the sheets and stuff dirty.␂【芳乃】：「それに、あの……その……色々と汚しちゃったりするじゃないですか」␂【芳乃】：「而且，那个……这个……办那种事不是会弄脏很多地方的吗」␂【芳乃】：「而且，那個……這個……辦那種事不是會弄髒很多地方的嗎」
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>41.5,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_038
+␂【Yoshino】：Wouldn't it be a waste to get a room you just cleaned dirty?␂【芳乃】：「掃除したばかりの部屋を汚すのは、忍びない気もするじゃないですか」␂【芳乃】：「而且把刚打扫干净的房间弄脏貌似也不太好」␂【芳乃】：「而且把剛打掃乾淨的房間弄髒好像也不太好」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:229.12201 Y:2344 X:-61 TIME:500
+execute
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+bustshot0 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服腕差分>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_039
+␂【Yoshino】：Please, say something...␂【芳乃】：「なにか、言って下さい……」␂【芳乃】：「请你说点什么啊……」␂【芳乃】：「請你說點什麼啊……」
+␂【Masaomi】：Yoshino.␂【将臣】：「……芳乃」␂【将臣】：「……芳乃」␂【將臣】：「……芳乃」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情/焦る1>97.5,1257+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>93.5,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_040
+␂【Yoshino】：Y-Yes!?␂【芳乃】：「はっ、はいっ！？」␂【芳乃】：「我、我在！？」␂【芳乃】：「我、我在！？」
+␂【Masaomi】：Let's take a bath together.␂【将臣】：「一緒に、お風呂に入ろう」␂【将臣】：「我们一起去洗澡吧」␂【將臣】：「我們一起去洗澡吧」
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/ぐぬぬ1>43.5,1263.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:229.12201 Y:2344 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう1b目を見開くe驚きm>41.5,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_041
+␂【Yoshino】：A-A-A-As long as you're okay with it...␂【芳乃】：「ごごごごっ、ご迷惑で……ないなら……」␂【芳乃】：「如如如如果，不会给你添麻烦……的话……」␂【芳乃】：「如如如如果，不會給你添麻煩……的話……」
+␂【Masaomi】：I did say I wanted to clean the sweat off... but I don't think I can wait much longer.␂【将臣】：「確かに汗が気になるとは言ったけど……俺だって、大変なことになってるんだ」␂【将臣】：「虽然我也确实很在意我一身臭汗……但我也受不了了」␂【將臣】：「雖然我也確實很在意我一身臭汗……但我也受不了了」
+␂【Masaomi】：I'm already pretty damn hard... Look.␂【将臣】：「今も、必死で我慢してる……ほら」␂【将臣】：「我现在可是在拼命地忍耐……你看」␂【將臣】：「我現在可是在拚命地忍耐……妳看」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 芳乃B/巫女服>0,0+芳乃B/表情/目を見開く>36,1266+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:0 Y:2359 X:-61 TIME:500
+execute
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情/悲しい>46,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_042
+␂【Yoshino】：Ah... I-It's so hard, and hot...␂【芳乃】：「あっ……ま、また、こんなに硬くて、熱い……」␂【芳乃】：「啊……还、还是这么硬，这么热……」␂【芳乃】：「啊……還、還是這麼硬，這麼熱……」
+␂【Masaomi】：This is what happens every time I think of you, Yoshino.␂【将臣】：「芳乃のことを考えてたら、こうなった」␂【将臣】：「一想到芳乃，我这里就变成这样了」␂【將臣】：「一想到芳乃，我這裡就變成這樣了」
+␂【Masaomi】：I just don't want you to hate me because I stink, so I'm holding it in for now.␂【将臣】：「でも、汗臭いとかで嫌がられたくないから、必死に堪えてるんだ」␂【将臣】：「但，我不想因为浑身汗臭被你讨厌，所以一直在忍耐」␂【將臣】：「但，我不想因為渾身汗臭被妳討厭，所以一直在忍耐」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいbきょとんe照れるm>93.5,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb恥ずかしいeきょとんm>97,1261.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_043
+␂【Yoshino】：You don't have to hold back. I'll... clean you up myself.␂【芳乃】：「我慢なんてしなくていいです。私が……将臣さんの身体を、綺麗にします……から」␂【芳乃】：「用不着忍耐的。我会……把你的身体给……洗干净的」␂【芳乃】：「你不用忍耐。我會……把你的身體……洗乾淨的」
+bustshot0 芳乃A/巫女服>0,0+芳乃A/表情（追加）/照れるb笑顔1e笑顔2m>94.5,1251+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>101.5,1267+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう1b悲しいe笑顔3m>39,1262.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b笑顔3e笑顔3m>42.5,1262.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_044
+␂【Yoshino】：So, let's have sex... as promised.␂【芳乃】：「気にせずに、しましょう……約束の、セックス……」␂【芳乃】：「所以我们就放心做吧……约好的做爱……」␂【芳乃】：「所以我們就放心做吧……約好的做愛……」
+␂【Masaomi】：Yeah, let's. I'm tired of waiting.␂【将臣】：「ああ、する。もう我慢なんてしない」␂【将臣】：「嗯，当然要做。我已经忍不住了」␂【將臣】：「嗯，當然要做。我已經忍不住了」
+bustshot0 芳乃B/巫女服>0,0+芳乃B/表情（追加）/悲しいbベースe驚きm>25,1260.5+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b訝しむe気まずそう2m>41,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195 芳乃B/巫女服>0,0+芳乃B/表情（追加）/気まずそう2b気まずそう2e気まずそう2m照れ怒り>40,1260+芳乃B/前髪>41,1280+芳乃B/頬>52.5,1195
+voice0 ０１・芳乃/yos112_045
+␂【Yoshino】：But in return, could you, um...␂【芳乃】：「その代わりと言うわけではありませんが、その、あの……」␂【芳乃】：「虽然算不上是什么交换条件，不过那个……」␂【芳乃】：「雖然算不上是什麼交換條件，不過那個……」
+bustshot0 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/寂しいb表情e照れるm>93,1255+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 Z:0 Y:2359 X:-61 TIME:300
+bustshot0 change 芳乃A/巫女服腕差分>0,0+芳乃A/表情/照れる>95.5,1253.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182 芳乃A/巫女服腕差分>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>92,1260.5+芳乃A/髪かぶせ>98.5,1277+芳乃A/頬>124,1182
+voice0 ０１・芳乃/yos112_046
+␂【Yoshino】：Please forgive how indecent I am?␂【芳乃】：「私が恥ずかしい状態になっていることも……どうか、許して下さい……」␂【芳乃】：「如果我身上陷入了很羞耻的状态……也请你见谅……」␂【芳乃】：「如果我身上陷入了很羞恥的狀態……也請你見諒……」
+␂【Masaomi】：There's nothing to forgive. If anything, I'm happy.␂【将臣】：「むしろ、嬉しいぐらいだよ、俺は」␂【将臣】：「我反而觉得高兴死了」␂【將臣】：「我反而覺得高興死了」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂I take Yoshino by the hand and lead her to the bathroom.␂俺は芳乃の手を掴んで、そのまま風呂場に早足で向かった。␂我抓住芳乃的手，就这样快步往浴室走去。␂我抓住芳乃的手，就這樣快步往浴室走去。
+chapterH2yos:
+.scene 空_青空 TIME:1000
+execute
+voice0 ０１・芳乃/yos112_047
+␂【Yoshino】：*kiss* *kiss* Mm, mmph! *kiss* Your kisses are so hot... Mmm!␂【芳乃】：「んちゅ、ちゅっ、ちゅぅ……んんっ、くちゅくちゅ……んっ、んぱぁ、ああ、キス熱い……んんっ」␂【芳乃】：「嗯啾，啾，啾……嗯嗯，咕啾咕啾……嗯，嗯啊，啊啊，你的吻好火热……嗯嗯」␂【芳乃】：「嗯啾，啾，啾……嗯嗯，咕啾咕啾……嗯，嗯啊，啊啊，你的吻好火熱……嗯嗯」
+␂【Masaomi】：Mm, mmph...␂【将臣】：「んんっ、ちゅ、ちゅぅ」␂【将臣】：「嗯嗯，啾，啾」␂【將臣】：「嗯嗯，啾，啾」
+␂The two of us start making out right away, getting up close and very personal.␂キスをしながら、お互いの身体をまさぐる。␂我们一边接吻一边玩弄彼此的身体。␂我們一邊接吻一邊玩弄彼此的身體。
+␂Unable to hold it in any longer, we strip each other's clothes.␂そして、抑えきれない欲望に突き動かされながら、互いの服を脱がせ合った。␂然后在无法抑制的欲望的驱使下褪去彼此的衣物。␂然後在無法抑制的慾望的驅使下褪去彼此的衣物。
+voice0 ０１・芳乃/yos112_048
+␂【Yoshino】：*kiss* *kiss* I'm sorry it's so hard to take off. *kiss*␂【芳乃】：「ちゅくちゅく……ちゅぅぅぅ……んんっ、脱がせづらくて、すみません。んっ、ちゅっちゅっちゅっ」␂【芳乃】：「啾唔啾唔……啾……嗯嗯，不好意思，这么难脱。嗯，啾啾啾」␂【芳乃】：「啾唔啾唔……啾……嗯嗯，不好意思，這麼難脫。嗯，啾啾啾」
+␂【Masaomi】：Please. It's hotter this way.␂【将臣】：「気にしないで。その方が俺も興奮する」␂【将臣】：「别在意。这样我也很兴奋」␂【將臣】：「別在意。這樣我也很興奮」
+voice0 ０１・芳乃/yos112_049
+␂【Yoshino】：Mm, mmph! *kiss*␂【芳乃】：「んっ、んんっ……ちゅっ、ちゅぅぅ……」␂【芳乃】：「嗯，嗯嗯……啾，啾……」␂【芳乃】：「嗯，嗯嗯……啾，啾……」
+␂【Masaomi】：Yeah, I definitely smell a little... Sorry.␂【将臣】：「やっぱり、ちょっと汗臭いかも……ごめんね」␂【将臣】：「果然还是有点汗臭味……对不起」␂【將臣】：「果然還是有點汗臭味……對不起」
+voice0 ０１・芳乃/yos112_050
+␂【Yoshino】：It'sh fine... *slurp* I think it'sh hotter thish way too... *kiss* *kiss*␂【芳乃】：「いいれす……ちゅくちゅく、わらひも……そのほうがこうふんひまふ……じゅるっ、ちゅっ、ちゅっ、ちゅっ」␂【芳乃】：「没关系……啾唔啾唔，我也……觉得这样很兴奋……啾噜，啾，啾，啾」␂【芳乃】：「沒關係……啾唔啾唔，我也……覺得這樣很興奮……啾嚕，啾，啾，啾」
+␂Yoshino opens her mouth wide, hungrily devouring my lips.␂汗の臭いを、自分の中に取り込もうとするかのように、芳乃は口を開けて、俺を求める。␂芳乃张着嘴索求着我的嘴唇，就像是想要将我的汗味给吸进自己体内一样。␂芳乃張著嘴索求著我的嘴唇，就像是想要將我的汗味給吸進自己體內一樣。
+␂I try my best to match her kisses while fumbling around with her clothes.␂俺は必死にキスに応えながら、手探りだけで芳乃の服を脱がしていく。␂我也一边拼命回应她的吻，一边摸索着脱去芳乃的衣服。␂我也一邊拚命回應她的吻，一邊摸索著脫去芳乃的衣服。
+␂Every time I brush against a sensitive part of her body, Yoshino trembles.␂そうしてまさぐる度に、芳乃は小柄な身体をビクビクと震わせた。␂我每一次拨弄，芳乃娇小的身体就一阵阵发抖。␂我每一次撥弄，芳乃嬌小的身體就一陣陣發抖。
+␂But even so, she keeps her lips firmly locked on mine.␂それでも唇は離れない。␂但她依旧不舍得让嘴唇离开。␂但她依舊不捨得讓嘴唇離開。
+voice0 ０１・芳乃/yos112_051
+␂【Yoshino】：Mm, Mmmph!? Mm, mmpah, mmph... *kiss* *kiss*␂【芳乃】：「んっ、んんっ！？　んふぅー……んふぅー……んっ、んっ、んちゅっ、ちゅっ、ちゅくちゅく……んんっ、んんんー……ッッ」␂【芳乃】：「嗯，嗯嗯！？嗯呼……嗯呼……嗯，嗯，嗯啾，啾，啾咕啾咕……嗯嗯，嗯嗯嗯……」␂【芳乃】：「嗯，嗯嗯！？嗯呼……嗯呼……嗯，嗯，嗯啾，啾，啾咕啾咕……嗯嗯，嗯嗯嗯……」
+␂After a few minutes of flailing around, our clothes are finally off.␂身悶えながらも、ようやく互いの服を脱がせ終えた俺たち。␂我们互相折腾着，总算完全脱去了彼此的衣服。␂我們互相扭動著，總算完全脫去了彼此的衣服。
+␂We then head to the bath, still kissing the whole time.␂相変わらず唇は引っ付けたまま、風呂場の中に入った。␂我们依旧紧贴着嘴唇进入浴室。␂我們依舊緊貼著嘴唇進入浴室。
+bgm0 fadeout TIME:1000
+@OpenArchive ev113a
+␂And then...␂そうして――␂然后――␂然後――
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev113a/Ba+ev113a/Bb>542,64.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_052
+␂【Yoshino】：Omm... Mm, mmph... *lick* *slurp* *lick*␂【芳乃】：「ああん……んっ、んむぅ、れろ、れろ、れろん……ちゅるちゅる、れろれろ」␂【芳乃】：「啊啊……嗯，嗯唔，滋溜……啾噜啾噜，滋溜滋溜」␂【芳乃】：「啊啊……嗯，嗯唔，滋溜……啾嚕啾嚕，滋溜滋溜」
+␂【Masaomi】：Whoa... Yoshino...␂【将臣】：「ぅぁっ、よ、芳乃……」␂【将臣】：「呜啊，芳、芳乃……」␂【將臣】：「嗚啊，芳、芳乃……」
+voice0 ０１・芳乃/yos112_053
+␂【Yoshino】：Ahh... Mm... Like I said before, today it's my turn to take the lead. *lick* *slurp*␂【芳乃】：「あっ、んん……前に言った通り、今日は私が頑張りますからね。れるん……れろん、れろれろっ」␂【芳乃】：「啊，嗯嗯……今天我会按照之前所说的那样努力的。滋溜……滋溜，滋溜滋溜」␂【芳乃】：「啊，嗯嗯……今天我會按照之前所說的那樣努力的。滋溜……滋溜，滋溜滋溜」
+␂It seems when we cast off our clothes, our shame left with them. Yoshino has gotten straight to the good stuff.␂裸になった俺たちは、羞恥心まで脱ぎ捨てたように、快楽を求めていった。␂一丝不挂的我们就像是连羞耻心都脱去了一样寻求着快乐。␂一絲不掛的我們就像是連羞恥心都脫去了一樣尋求著快樂。
+␂After insisting that she wants to take the lead, Yoshino is now licking my dick.␂今日は自分が頑張ると言って、俺のペニスに顔を近づける芳乃。␂芳乃说今天由自己来主动，所以将脸凑向我的阴茎。␂芳乃說今天由自己來主動，所以將臉湊向我的陰莖。
+␂Our earlier kisses got her totally in the mood. She's not hesitating one bit.␂その目はキスの頃の時点ですでに蕩けており、大した抵抗をみせることもなく舌を伸ばしたのだ。␂她的眼神在接吻的时候就已经变得迷离，因此她不假思索地就伸出舌头。␂她的眼神在接吻的時候就已經變得迷離，因此她不假思索地就伸出舌頭。
+␂【Masaomi】：Did Hitachi-san teach you this too?␂【将臣】：「これも、教えてもらったの？」␂【将臣】：「这也是学来的？」␂【將臣】：「這也是學來的？」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_054
+␂【Yoshino】：Mm... *slurp* Mm, mmm... Yes. She said I can't just let my partner do everything. I need to be assertive too.␂【芳乃】：「んっ、れろん、れるれろ……んんっ、はい。してもらうだけじゃなくて、私もしなきゃいけないって」␂【芳乃】：「嗯，滋溜，滋溜滋溜……嗯嗯，是的。我觉得不能光我一个人享受，我也得让你享受才行」␂【芳乃】：「嗯，滋溜，滋溜滋溜……嗯嗯，是的。我覺得不能光我一個人享受，我也得讓你享受才行」
+voice0 ０１・芳乃/yos112_055
+␂【Yoshino】：She wasn't lying, was she? It's okay if I lick it, right?␂【芳乃】：「騙されてないですよね？　私、舐めてもいいんですよね？」␂【芳乃】：「我没有被骗吧？我可以舔吧？」␂【芳乃】：「我沒有被騙吧？我可以舔吧？」
+␂【Masaomi】：Ah... Yeah. Honestly, I'd love it if you gave me a blowjob, as long as you're okay with it. It feels great...␂【将臣】：「ああ、うん。芳乃に抵抗がないのなら、俺は嬉しいよ。それに、とっても気持ちいい……」␂【将臣】：「啊，嗯。如果你不嫌弃，我自然很乐意。而且特别舒服……」␂【將臣】：「啊，嗯。如果妳不嫌棄，我當然很樂意。而且相當舒服……」
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_056
+␂【Yoshino】：Oh, goodie... Mm... *slurp* *lick* *slurp*␂【芳乃】：「よかったぁ……んっ。れろれろ、ちゅっちゅっ、れちゃれろ……」␂【芳乃】：「太好了……嗯。滋溜滋溜，啾啾，滋溜滋溜……」␂【芳乃】：「太好了……嗯。滋溜滋溜，啾啾，滋溜滋溜……」
+␂【Masaomi】：Aahh... This is amazing...␂【将臣】：「ぅあっ、本当に気持ちいい……」␂【将臣】：「呜啊，真的好舒服……」␂【將臣】：「嗚啊，真的好舒服……」
+sprite0 change ev113a/Ba+ev113a/Bc>542.5,76
+execute
+voice0 ０１・芳乃/yos112_057
+␂【Yoshino】：*slurp* Good. Omm, mmph... *lick* *slurp*␂【芳乃】：「れろれろれろ、よかったれす。はむ、んむ、れるれるれる……」␂【芳乃】：「滋溜滋溜滋溜，太好了。哈唔，嗯唔，滋溜滋溜滋溜……」␂【芳乃】：「滋溜滋溜滋溜，太好了。哈唔，嗯唔，滋溜滋溜滋溜……」
+␂【Masaomi】：But are you sure it's fine? My dick doesn't stink or anything, does it?␂【将臣】：「でも本当に大丈夫？　その、臭くない？」␂【将臣】：「不过真的没问题吗？不会臭吗？」␂【將臣】：「不過真的沒問題嗎？不會臭嗎？」
+sprite0 change ev113a/Aa+ev113a/Ac>542.5,76
+execute
+voice0 ０１・芳乃/yos112_058
+␂【Yoshino】：It'sh fine. *lick* *slurp* It does have a smell, but...␂【芳乃】：「へいきれすよ、れろん、ちゅくれちゃ、れろれろ……ちゅぷぅ、臭くはないです。でも……」␂【芳乃】：「没事的，滋溜，啾咕，滋溜滋溜……啾噗，不会臭。但是……」␂【芳乃】：「沒事的，滋溜，啾咕，滋溜滋溜……啾噗，不會臭。但是……」
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_059
+␂【Yoshino】：It's not bad or anything. It smells kind of... naughty. *lick* *slurp*␂【芳乃】：「汗とは違う……いやらしい匂い、してますね、れろ、じゅるる、れちゅ、れちゃれちゃ」␂【芳乃】：「与汗不一样……有股、很下流的气味。滋溜，啾噜噜，啾，滋溜滋溜」␂【芳乃】：「與汗不一樣……有股、很下流的氣味。滋溜，啾嚕嚕，啾，滋溜滋溜」
+␂I don't think Yoshino knew any of this just a few weeks ago.␂ちょっと前まで、何の知識もなかったはずなのに。␂明明她在不久前还完全没有这方面的知识。␂明明她在不久前還完全沒有這方面的知識。
+␂She apparently never even masturbated before, but now she's sucking my dick like there's no tomorrow.␂自分の性器すら弄ったことのなかった女の子が、今はこうして俺のペニスを丹念に舐めている。␂连自己的性器官都没有玩弄过的女生现在在认真地舔舐我的阴茎。␂連自己的性器官都沒有玩弄過的女生現在在認真地舔舐我的陰莖。
+␂【Masaomi】：Ugh. You're way too good at this...␂【将臣】：「だって、こんな気持ちよくされたら……」␂【将臣】：「可是，这么舒服的话我要……」␂【將臣】：「可是，這麼舒服的話我要……」
+sprite0 change ev113a/Aa+ev113a/Ad>539,74.5
+execute
+voice0 ０１・芳乃/yos112_060
+␂【Yoshino】：Eheheh... You're leaking. I'm glad I'm not the only one who gets wet when I'm feeling good.␂【芳乃】：「ふふふ……もうトロトロ。よかった、私だけじゃないんですね、気持ちよくなると、トロトロになっちゃうのは」␂【芳乃】：「呵呵呵……黏黏的东西都跑出来了。太好了，一舒服起来就变得黏糊糊的不是只有我一个啊」␂【芳乃】：「呵呵呵……黏黏的東西都跑出來了。太好了，一舒服起來就變得黏糊糊的不是只有我一個啊」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_061
+␂【Yoshino】：Your dick gets wet too.␂【芳乃】：「男の人でも、おち●ぽ、トロトロになるんですね」␂【芳乃】：「男生的●棒也会变得黏糊糊的啊」␂【芳乃】：「男生的肉棒也會變得黏糊糊的啊」
+␂【Masaomi】：―――!␂【将臣】：「―――ッ」␂【将臣】：「―――」␂【將臣】：「―――」
+␂Yoshino's statement leaves me in a state of utter disbelief.␂上目遣いで、そんな言葉を芳乃が言う。␂芳乃翻着眼睛仰视我说道。␂芳乃眼珠向上，仰視我說道。
+␂The Shrine Princess revered for her purity just said THAT to me.␂巫女姫なのに、清らかな存在だとみんなに思われてるのに。␂明明是巫女，明明在大家眼里是无比圣洁的存在。␂明明是巫女，明明在大家眼裡是無比聖潔的存在。
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_062
+␂【Yoshino】：I better clean all of this up... Mm... *kiss* *lick* *slurp slurp*␂【芳乃】：「トロトロ、綺麗にしないと……んんぅ、ちゅぱっ、れろれろ……んっ、ちゅばちゅば、れろれろれるん」␂【芳乃】：「得把黏糊糊的东西清理干净才行……嗯嗯，啾啪，滋溜滋溜……嗯，啾啪啾啪，滋溜滋溜滋溜」␂【芳乃】：「得把黏糊糊的東西清理乾淨才行……嗯嗯，啾啪，滋溜滋溜……嗯，啾啪啾啪，滋溜滋溜滋溜」
+␂I bet no one in this village could ever imagine her doing what she's doing right now, taking a bath with a man and sucking his cock.␂裸になって、俺のペニスを舐めているなんて、誰が想像できるだろう？␂谁能想象她赤身裸体，舔舐我的阴茎的样子呢？␂誰能想像她赤身裸體，舔舐我的陰莖的樣子呢？
+␂【Masaomi】：You're really getting into this.␂【将臣】：「凄いエッチだ、芳乃って」␂【将臣】：「芳乃，你真好色」␂【將臣】：「芳乃，妳真好色」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_063
+␂【Yoshino】：Mmm... Because I love you. When I see you making a face like that, I just want to lick it more.␂【芳乃】：「んっ、んんぅ……だって、大好きなんですもん、将臣さんのこと。気持ちよさそうだから、もっと舐めたくなります」␂【芳乃】：「嗯，嗯嗯……因为我最喜欢你了嘛。看到你这么舒服，我就想继续舔下去」␂【芳乃】：「嗯，嗯嗯……因為我最喜歡你了嘛。看到你這麼舒服，我就想繼續舔下去」
+voice0 ０１・芳乃/yos112_064
+␂【Yoshino】：Do you hate naughty girls?␂【芳乃】：「それとも、えっちな女の子は……嫌いですか？」␂【芳乃】：「还是说，你讨厌……好色的女孩子吗？」␂【芳乃】：「還是說，你討厭……好色的女孩子嗎？」
+␂【Masaomi】：I love everything about you, Yoshino! In fact, you could be even naughtier, and I'd still love you!␂【将臣】：「芳乃のことは、全部大好きだよ。むしろ、もっといやらしくなってくれても、俺はオッケーだ！」␂【将臣】：「我喜欢芳乃的一切。倒不如说，你就算变得更下流我也表示欢迎！」␂【將臣】：「我喜歡芳乃的一切。倒不如說，妳就算變得更下流我也表示歡迎！」
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_065
+␂【Yoshino】：Then... go ahead and enjoy this... *kiss* *slurp* *lick*␂【芳乃】：「じゃあ……もっと好きになって下さい……ちゅっ、ちゅるっ、ちゅぱっ……れるれるれる」␂【芳乃】：「那……请你更加喜欢我……啾，啾噜，啾啪……滋溜滋溜滋溜」␂【芳乃】：「那……請你更加喜歡我……啾，啾嚕，啾啪……滋溜滋溜滋溜」
+␂【Masaomi】：Haah... Haah... I think I'm gonna cum soon, it feels so good. Can you slow down a bit?␂【将臣】：「はぁ、はぁ……好きになりすぎて、なんか出ちゃいそう。もう少し、抑えて」␂【将臣】：「呼、呼……我太爱你了，感觉有东西要出来了。稍微慢一点」␂【將臣】：「呼、呼……我太愛妳了，感覺有東西要出來了。稍微慢一點」
+voice0 ０１・芳乃/yos112_066
+␂【Yoshino】：*lick* *slurp* Dat'sh fine by me... Go ahead and cum... *slurp*!␂【芳乃】：「れるん、れろれろ、いいれふよ……らしちゃっても……ちゅっ、ちゅぶぶ……」␂【芳乃】：「滋溜，滋溜滋溜，可以的……出来吧……啾，啾噗噗……」␂【芳乃】：「滋溜，滋溜滋溜，可以的……出來吧……啾，啾噗噗……」
+␂【Masaomi】：What!?␂【将臣】：「え！？」␂【将臣】：「哎！？」␂【將臣】：「咦！？」
+sprite0 change ev113a/Ba+ev113a/Bc>542.5,76
+execute
+voice0 ０１・芳乃/yos112_067
+␂【Yoshino】：We came to the bath so we wouldn't have to worry about getting dirty. So do it whenever.␂【芳乃】：「汚してもいいように、お風呂に来たんですから。いつでもどうぞ」␂【芳乃】：「本来就是因为弄得再脏都无所谓才来浴室的。想射的话随时都可以」␂【芳乃】：「本來就是因為弄得再髒都無所謂才來浴室的。想射的話隨時都可以」
+␂【Masaomi】：But I'll get it all over your face... or in your mouth.␂【将臣】：「でも、顔とか……下手すると、口に出ちゃうかもしれないから」␂【将臣】：「但是会弄到脸上……搞不好会射在嘴里的」␂【將臣】：「但是會弄到臉上……搞不好會射在嘴裡的」
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_068
+␂【Yoshino】：I don't mind... Mm, mmph... *lick* *slurp*␂【芳乃】：「それで、いいれす……んんっ、んんちゅ、ちゅぱぁぁ……」␂【芳乃】：「这样也没关系……嗯嗯、嗯嗯啾、啾啪……」␂【芳乃】：「這樣也沒關係……嗯嗯、嗯嗯啾、啾啪……」
+␂【Masaomi】：Nn!? B-But wait...␂【将臣】：「―――ッ！？　そ、それって……」␂【将臣】：「―――！？你、你这是……」␂【將臣】：「―――！？妳、妳這是……」
+sprite0 change ev113a/Ba
+execute
+voice0 ０１・芳乃/yos112_069
+␂【Yoshino】：I'm not forcing myself. I can handle it. Besides...␂【芳乃】：「無理はしてません。できると思いますから。それに……」␂【芳乃】：「我没有勉强自己。我觉得自己能做到。而且……」␂【芳乃】：「我沒有勉強自己。我覺得自己能做到。而且……」
+sprite0 change ev113a/Ba+ev113a/Bd>539,74.5
+execute
+voice0 ０１・芳乃/yos112_070
+␂【Yoshino】：That's what you want, isn't it? *lick* *slurp*␂【芳乃】：「してほしいって、思ってるんじゃないですか？　れろれろ……ちゅっ、ちゅば、ちゅば」␂【芳乃】：「你不是希望我帮你做吗？滋溜滋溜……啾，啾啪，啾啪」␂【芳乃】：「你不是希望我幫你做嗎？滋溜滋溜……啾，啾啪，啾啪」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+␂Yoshino seductively looks up at me, as if testing me.␂まるで俺を試すような、エロい瞳が俺を貫く。␂她淫猥的视线就像在考验我一般直勾勾地盯着我。␂她淫猥的視線就像在考驗我一般，直直地盯著我。
+␂Dammit. If you look at me like that, I'm actually gonna cum.␂そんな目で見られたら……マジでイってしまいそうだよ……。␂被她用这样的眼神看着……我真的快控制不住了……␂被她用這樣的眼神看著……我真的快控制不住了……
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_071
+␂【Yoshino】：Mmm... *lick* You just twitched... Does that mean you do want to cum on me?␂【芳乃】：「んー……れろれろ、今、ビクンって跳ねました……これって、して欲しいってことじゃないんですか？」␂【芳乃】：「嗯……滋溜滋溜，刚才跳了一下……意思是想要我继续是吗？」␂【芳乃】：「嗯……滋溜滋溜，剛才跳了一下……意思是想要我繼續是嗎？」
+␂【Masaomi】：Well... Yeah, I do, but...␂【将臣】：「いや、まあ……そうなんだけど……」␂【将臣】：「不，这……确实是这样……」␂【將臣】：「不，這……確實是這樣……」
+␂【Masaomi】：Are you sure? I feel like I'm doing something criminal here.␂【将臣】：「本当にいいのかな？　なんか罪悪感を感じるんだけど」␂【将臣】：「真的可以吗？感觉心里有点负罪感」␂【將臣】：「真的可以嗎？感覺心裡有點罪惡感」
+voice0 ０１・芳乃/yos112_072
+␂【Yoshino】：We're a couple. Isn't this normal?␂【芳乃】：「恋人なんですから、これぐらいは自然……ですよね？」␂【芳乃】：「毕竟我们是恋人嘛，这样是很自然……的吧？」␂【芳乃】：「畢竟我們是戀人嘛，這樣是很自然……的吧？」
+␂【Masaomi】：I... Yeah, I guess.␂【将臣】：「それは……まあ、そうだけど」␂【将臣】：「这……是没错」␂【將臣】：「這……是沒錯」
+sprite0 change ev113a/Aa+ev113a/Ac>542.5,76
+execute
+voice0 ０１・芳乃/yos112_073
+␂【Yoshino】：Besides... to be honest, I'm, um... a little interested in seeing what happens myself.␂【芳乃】：「それに……ですね、正直に言いますと、その……興味が、あるんです、私」␂【芳乃】：「而且……是啊，说老实话，那个……我也很有兴趣」␂【芳乃】：「而且……是啊，說老實話，那個……我也很有興趣」
+␂My dick twitches at that.␂ピクン、とまた股間が反応する。␂我的阴茎猛地抖了一下。␂我的陰莖猛地抖了一下。
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_074
+␂【Yoshino】：Ah... I really have become a naughty girl... I-I really meant that, though!␂【芳乃】：「……ぁぁぁ……わたし、本当にいやらしくなってます……で、でも本心ですから」␂【芳乃】：「……啊啊啊……我真的变得好好色……不、不过这是真的」␂【芳乃】：「……啊啊啊……我真的變得好好色……不、不過這是真的」
+voice0 ０１・芳乃/yos112_075
+␂【Yoshino】：So please... Do it right into my mouth.␂【芳乃】：「だからお願いです、出して下さい。私のお口で射精、して下さい」␂【芳乃】：「所以拜托你，射出来吧。请在我的嘴里射精」␂【芳乃】：「所以拜託你，射出來吧。請在我的嘴裡射精」
+␂*throb*! My dick twitches again, this time more violently than before.␂ビクン！　と再び、今まで一番大きくペニスが跳ねた。␂阴茎又猛地一跳。这是至今为止力度最大的一次。␂陰莖又猛地一跳。這是至今為止力度最大的一次。
+sprite0 change ev113a/Aa+ev113a/Ac>542.5,76
+execute
+voice0 ０１・芳乃/yos112_076
+␂【Yoshino】：Ah... Wow...␂【芳乃】：「あっ……すごい……」␂【芳乃】：「啊……好厉害……」␂【芳乃】：「啊……好厲害……」
+␂【Masaomi】：Y-You're sure you're sure?␂【将臣】：「ほ、本当にいいんだね？」␂【将臣】：「真、真的可以吧？」␂【將臣】：「真、真的可以吧？」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_077
+␂【Yoshino】：Yes, I'm sure... So you don't need to hold back.␂【芳乃】：「はい。それが、いいんです……よ。我慢なんて、しなくていいですから」␂【芳乃】：「是的。可以……的。用不着忍耐的」␂【芳乃】：「是的。可以……的。用不著忍耐」
+voice0 ０１・芳乃/yos112_078
+␂【Yoshino】：Last time, all I did was lie there. So today I want to make you feel good.␂【芳乃】：「前回の私は、横になってるだけでしたから。今日は……私が気持ちよくしてあげたいんです」␂【芳乃】：「毕竟上次做的时候，我只是躺着，什么都没做。今天……我希望能让你舒服起来」␂【芳乃】：「畢竟上次做的時候，我只是躺著，什麼都沒做。今天……我希望能讓你舒服起來」
+␂【Masaomi】：Gulp...␂【将臣】：「……ゴクッ」␂【将臣】：「……（吞咽）」␂【將臣】：「……（吞口水）」
+␂【Masaomi】：A-Alright then... If you say so.␂【将臣】：「じゃ、じゃあ……よろしくお願いします」␂【将臣】：「那、那就……拜托你了」␂【將臣】：「那、那就……拜託妳了」
+sprite0 change ev113a/Aa+ev113a/Ab>542,64.5
+execute
+voice0 ０１・芳乃/yos112_079
+␂【Yoshino】：I do. I'll do my best, so just sit back and enjoy yourself... *kiss* *kiss*␂【芳乃】：「はい。頑張りますから、遠慮なく気持ちよくなって下さいね……ちゅっ、ちゅぅぅーーー」␂【芳乃】：「好的。我会努力的，所以请你不要客气，尽情享受……啾，啾——」␂【芳乃】：「好的。我會努力的，所以請你不要客氣，盡情享受……啾，啾——」
+␂Yoshino kisses the tip of my dick.␂芳乃がペニスの先端にキスをする。␂芳乃亲了亲阴茎的尖端。␂芳乃親了親陰莖的前端。
+␂Just watching her is enough to make me unconsciously buck my hips.␂それはとても愛おしそうな姿で……それだけで、背中をのけ反らせてしまう。␂只是看到她这么可爱的样子……我就不由得往后弓着背。␂只是看到她這麼可愛的樣子……我就不由得往後弓著背。
+voice0 ０１・芳乃/yos112_080
+␂【Yoshino】：Mmph, mmm... *slurp* *smack* *slurp*␂【芳乃】：「んっ、んっ、んむ、ちゅるちゅる、ちゅっ、ちゅぅぅ……」␂【芳乃】：「嗯，嗯，嗯唔，啾噜啾噜，啾，啾……」␂【芳乃】：「嗯，嗯，嗯唔，啾嚕啾嚕，啾，啾……」
+␂She kisses it over and over while lightly sucking on the shaft from time to time.␂何度も何度も、キスをして、時には軽く吸い付いてくる。␂她不停地亲吻我的尖端，时不时则是轻轻地吸吮。␂她不停地親吻我的前端，三不五時則是輕輕地吸吮。
+␂A shiver runs up my spine each time Yoshino's lips touch my dick.␂先っぽから、芳乃の唇の柔らかさが伝わってくる度に、軽い痙攣を起こしたみたいに身体が震えた。␂每一次尖端感觉到芳乃嘴唇柔软的触感，身体就像是发生了轻度痉挛一样颤抖。␂每一次尖端感覺到芳乃嘴唇柔軟的觸感，身體就像是發生了輕度痙攣一樣顫抖。
+sprite0 change ev113a/Ba+ev113a/Bc>542.5,76
+execute
+voice0 ０１・芳乃/yos112_081
+␂【Yoshino】：Mmm, mmpah... *kiss* *slurp* Mmph, nnhaah... *lick* *slurp*␂【芳乃】：「んん、ちゅ、ちゅぅぅぅ……ぱぁ、れろれろ……れるん、んっ、じゅる、じゅるる」␂【芳乃】：「嗯嗯，啾，啾……啪，滋溜滋溜……滋溜，嗯，啾噜，啾噜噜」␂【芳乃】：「嗯嗯，啾，啾……啪，滋溜滋溜……滋溜，嗯，啾嚕，啾嚕嚕」
+␂Yoshino then stretches her tongue out again and starts licking my dick all over.␂そして再び、いやらしく舌を伸ばして、丹念にペニスを舐めまわす。␂然后再次下流地伸出舌头，仔细地来回舔舐阴茎。␂然後再次下流地伸出舌頭，仔細地來回舔舐陰莖。
+␂Whoa... Blowjobs are way more intense than I thought!␂うわっ……くぅ……やっぱり、フェラチオって、凄い……ッ！␂哇……呜……口交果然、太刺激了……！␂哇……嗚……口交果然、太刺激了……！
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_082
+␂【Yoshino】：*kiss* *kiss* *slurp* Mm, mmm! Haah... You're leaking again... Mmph! *slurp*␂【芳乃】：「ちゅっ、ちゅっ、れるれろれるれろ……んんっ、はぁぁ……はぁぁ……また、トロトロが溢れてる……じゅるんっ」␂【芳乃】：「啾，啾，滋溜滋溜滋溜滋溜……嗯嗯，呼……呼……粘稠的液体又跑出来了……啾噜」␂【芳乃】：「啾，啾，滋溜滋溜滋溜滋溜……嗯嗯，呼……呼……黏稠的液體又跑出來了……啾嚕」
+␂【Masaomi】：Because your tongue feels so good... Where did you learn all this?␂【将臣】：「芳乃の舌、気持ちいい……どこでこんなこと、覚えたんだ？」␂【将臣】：「芳乃的舌头好舒服……你在哪里学会这么做的？」␂【將臣】：「芳乃的舌頭好舒服……妳在哪裡學會這麼做的？」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_083
+␂【Yoshino】：Does it? I don't know where I picked this technique up... Probably from all the kissing we did.␂【芳乃】：「そうなんですか？　よくわかりませんが……きっと、毎日キスをしてるからではないかと」␂【芳乃】：「是吗？我也不太清楚……我想肯定是因为每天都在接吻吧」␂【芳乃】：「是嗎？我也不太清楚……我想肯定是因為每天都在接吻吧」
+␂【Masaomi】：Ah, makes sense...␂【将臣】：「ああー、そっか……」␂【将臣】：「啊啊，是吗……」␂【將臣】：「啊啊，是嗎……」
+␂You do learn how to move your tongue around when you start making out.␂ディープキスで、舌とか動かしまくってるもんな。␂毕竟在深吻的时候，舌头会来回动的啊。␂畢竟在深吻的時候，舌頭會來回動啊。
+␂But damn, this feels amazing...␂にしても、本当に気持ちいい……。␂不过真是舒服极了……␂不過真是舒服……
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_084
+␂【Yoshino】：You're the one who trained me to use my mouth like this... Mmm... *slurp* *lick lick*␂【芳乃】：「私の口や舌は全部、あなたに仕込まれたんですよ……んっ、じゅる、れろれろれろ」␂【芳乃】：「我的嘴，还有舌头全部都是被你调教出来的……嗯，啾噜，滋溜滋溜滋溜」␂【芳乃】：「我的嘴，還有舌頭全部都是被你調教出來的……嗯，啾嚕，滋溜滋溜滋溜」
+␂【Masaomi】：Wha!? Th-That's not the reason why I always want to kiss you, though!␂【将臣】：「っ！？　そ、そんなつもりでキスしてたんじゃないんだけど」␂【将臣】：「！？我、我并不是出于这个打算才跟你接吻的」␂【將臣】：「！？我、我並不是出於這個打算才跟妳接吻的」
+voice0 ０１・芳乃/yos112_085
+␂【Yoshino】：I know dat... Mm! *slurp* *lick* But I'm shtill happy I'm making you feel good... *lick* *slurp*␂【芳乃】：「わらひらってそうれすよ……んむ、れるん、れちゃれちょ……れも、気持ちよくできてるなら、嬉しいです……じゅる、んじゅる」␂【芳乃】：「我当然也一样……嗯唔，滋溜，滋溜滋溜……不过，能让你觉得舒服，我很高兴……啾噜，啾噜」␂【芳乃】：「我當然也一樣……嗯唔，滋溜，滋溜滋溜……不過，能讓你覺得舒服，我很高興……啾嚕，啾嚕」
+␂【Masaomi】：Ngh... Ah... Aah! That feels so good.␂【将臣】：「うっ……あっ……ああ、気持ちいいよ」␂【将臣】：「呜……啊……啊啊，好舒服」␂【將臣】：「嗚……啊……啊啊，好舒服」
+sprite0 change ev113a/Ba+ev113a/Bc>542.5,76
+execute
+voice0 ０１・芳乃/yos112_086
+␂【Yoshino】：Good... Mmph! *lick* *slurp*␂【芳乃】：「よかった……ん、じゅる、れるれろ、じゅるる」␂【芳乃】：「太好了……嗯，啾噜，滋溜滋溜，啾噜噜」␂【芳乃】：「太好了……嗯，啾嚕，滋溜滋溜，啾嚕嚕」
+␂Yoshino... You really have gotten a lot hornier.␂本当にエロくなってる、芳乃……。␂芳乃真的变得好下流……␂芳乃真的變得好色情……
+␂Is it normal for girls to get this horny after having sex once? Or is this because of all the kissing we've been doing?␂一度経験するだけでこんなにエロくなるものなんだろうか？　それとも、毎日キスをしてきたから？␂只是有了一次经验就能变得这么下流的吗？还是说因为我们每天都接吻？␂只是有了一次經驗就能變得這麼色情嗎？還是說因為我們每天都接吻？
+voice0 ０１・芳乃/yos112_087
+␂【Yoshino】：*slurrrp*! Mm, mmph! *lick* *slurp* *slurp*␂【芳乃】：「ちゅるちゅる……んーっ、れろんっ、れろっ、れろっ……じゅるる……」␂【芳乃】：「啾噜啾噜……嗯，滋溜，滋溜，滋溜……啾噜噜……」␂【芳乃】：「啾嚕啾嚕……嗯，滋溜，滋溜，滋溜……啾嚕嚕……」
+␂Damn. I don't have the mental capacity to think about that right now.␂ダメだ、そんな事を冷静に考えてる余裕がない。␂不行，现在根本没办法冷静地想这些事。␂不行，現在根本沒辦法冷靜地想這些事。
+sprite0 change ev113a/Ba+ev113a/Bd>539,74.5
+execute
+voice0 ０１・芳乃/yos112_088
+␂【Yoshino】：Mm... *slurrrp* Mm, mmph... *lick* Mm, nnhaah... *lick* *slurp*␂【芳乃】：「んじゅる……ちゅっ、ちゅっ、ちゅぅぅ……ちゅるちゅる、んじゅる、れろれろっ、じゅるる……」␂【芳乃】：「嗯啾噜……啾，啾，啾……啾噜啾噜，啾噜，滋溜滋溜，啾噜噜……」␂【芳乃】：「嗯啾嚕……啾，啾，啾……啾嚕啾嚕，啾嚕，滋溜滋溜，啾嚕嚕……」
+␂Yoshino salaciously slurps up my dick.␂必死に、でもエロい目でペニスをしゃぶる芳乃。␂眼神变得很煽情的芳乃拼命地含着阴茎。␂眼神變得很煽情的芳乃拚命地含著陰莖。
+␂I can't believe I'm getting a blowjob from such a cute girl.␂こんなに可愛い子が、俺のペニスをこんなに……。␂这么可爱的女生这么努力地服侍我的阴茎……␂這麼可愛的女生這麼努力地服侍我的陰莖……
+␂【Masaomi】：Nnngh... *pant* *pant*␂【将臣】：「んん……はぁ、はぁ、はぁ……」␂【将臣】：「嗯嗯……呼，呼，呼……」␂【將臣】：「嗯嗯……呼，呼，呼……」
+␂The pleasure washes away what little guilt remains.␂興奮が高まるにつれて、俺の中で感じていた罪悪感が薄れていく。␂随着兴奋越来越高涨，我心中的罪恶感也越来越淡薄。␂隨著興奮越來越高漲，我心中的罪惡感也越來越淡薄。
+voice0 ０１・芳乃/yos112_089
+␂【Yoshino】：Mmm... *slurrrp*! Mmph... *lick* *slurp* *slurp*␂【芳乃】：「んんじゅる、れちょれちょ、ちゅっ、ちゅっ、じゅるる……れろんっ」␂【芳乃】：「嗯嗯啾噜，滋溜滋溜，啾，啾，啾噜噜……滋溜」␂【芳乃】：「嗯嗯啾嚕，滋溜滋溜，啾，啾，啾嚕嚕……滋溜」
+␂【Masaomi】：Y-Yoshino...␂【将臣】：「よ、芳乃……」␂【将臣】：「芳、芳乃……」␂【將臣】：「芳、芳乃……」
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_090
+␂【Yoshino】：Mm... Yesh, what ish it? Mmph... Mmm.␂【芳乃】：「ん、はい、なんれすか？　……れろれろっ、れるん、じゅるじゅる」␂【芳乃】：「嗯，是，怎么了吗？……滋溜滋溜，滋溜，啾噜啾噜」␂【芳乃】：「嗯，是，怎麼了嗎？……滋溜滋溜，滋溜，啾嚕啾嚕」
+␂【Masaomi】：I have a request. Can you try putting my dick in your mouth?␂【将臣】：「お願いがあるんだ。咥えてみて……」␂【将臣】：「有件事拜托你。含住它……」␂【將臣】：「有件事拜託妳。含住它……」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_091
+␂【Yoshino】：You want me to put it in my mouth?␂【芳乃】：「これを、お口で咥えるんですか？」␂【芳乃】：「用嘴含住它吗？」␂【芳乃】：「用嘴含住它嗎？」
+␂【Masaomi】：Yeah... Please.␂【将臣】：「うん。お願いだ……咥えてみて」␂【将臣】：「嗯。拜托你……含住它」␂【將臣】：「嗯。拜託妳……含住它」
+sprite0 change ev113a/Aa+ev113a/Ab>542,64.5
+execute
+voice0 ０１・芳乃/yos112_092
+␂【Yoshino】：Ehehe. Alright. Here I go. Omm...␂【芳乃】：「ふふっ、わかりました。それじゃあ、あーーんぅ……」␂【芳乃】：「呵呵，我知道了。那，啊——」␂【芳乃】：「呵呵，我知道了。那，啊——」
+voice0 ０１・芳乃/yos112_093
+␂【Yoshino】：Ish dis good?␂【芳乃】：「ふぉれへ、いいれふは？」␂【芳乃】：「这样就、可以了吗？」␂【芳乃】：「這樣就、可以了嗎？」
+␂【Masaomi】：Y-Yeah, that's great. Perfect. Now try moving.␂【将臣】：「あ、ああ、いいよ。そのまま、動いて」␂【将臣】：「啊，嗯，可以。就这样动一动」␂【將臣】：「啊，嗯，可以。就這樣動一動」
+voice0 ０１・芳乃/yos112_094
+␂【Yoshino】：Okay... Mm, mmm... Mmph... Mmm! *slurp* Mm, mmph... *suck* *slurp*␂【芳乃】：「ふぁい……んっ、んっ……んんーーっ、ちゅぽちゅぽ、んっ、じゅる、じゅるる……じゅぽじゅぽっ」␂【芳乃】：「是……嗯，嗯……嗯嗯，啾噗啾噗，嗯，啾噜，啾噜噜……啾噗啾噗」␂【芳乃】：「是……嗯，嗯……嗯嗯，啾噗啾噗，嗯，啾嚕，啾嚕嚕……啾噗啾噗」
+␂【Masaomi】：Aaah!?␂【将臣】：「――あッ！？」␂【将臣】：「――啊！？」␂【將臣】：「――啊！？」
+␂The moment Yoshino starts bobbing her head back and forth, indescribable pleasure jolts up my spine.␂芳乃が頭を動かした瞬間、今までとは比べ物にならない衝撃が駆け抜けた。␂在芳乃摆动头部的瞬间，前所未有的强烈冲击向我袭来。␂在芳乃擺動頭部的瞬間，前所未有的強烈衝擊向我襲來。
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_095
+␂【Yoshino】：Mm, mmpwah! Ah, haah... Are you alright?␂【芳乃】：「んぅ、ふぁぁ……はぁ、はぁ……大丈夫、ですか？」␂【芳乃】：「嗯，呼啊啊……呼，呼……你没事吧？」␂【芳乃】：「嗯，呼啊啊……呼，呼……你沒事吧？」
+␂【Masaomi】：Y-Yeah, I'm fine.␂【将臣】：「あ、ああ、大丈夫」␂【将臣】：「啊，嗯，我没事」␂【將臣】：「啊，嗯，我沒事」
+␂【Masaomi】：Better than fine. That felt incredible.␂【将臣】：「というよりも、すごい気持ちよかった」␂【将臣】：「更应该说是，特别舒服」␂【將臣】：「更應該說是，超級舒服」
+voice0 ０１・芳乃/yos112_096
+␂【Yoshino】：Do you like it more when I put it in my mouth?␂【芳乃】：「咥えた方が、感じますか？」␂【芳乃】：「我含着比较舒服是吗？」␂【芳乃】：「我含著比較舒服是嗎？」
+␂【Masaomi】：I like both in different ways. I never felt anything like that before, so it was really effective...␂【将臣】：「どっちも気持ちいいけど。今までにない刺激だった分……結構キた」␂【将臣】：「虽然都很舒服，不过我从来没体验过这样的刺激……所以特别来劲」␂【將臣】：「雖然都很舒服，不過我從來沒體驗過這樣的刺激……所以特別有感」
+sprite0 change ev113a/Aa+ev113a/Ac>542.5,76
+execute
+voice0 ０１・芳乃/yos112_097
+␂【Yoshino】：Eheheh... Okay, then I'll try mixing the two.␂【芳乃】：「ふふふ。それなら、なるべく織り交ぜてみますね」␂【芳乃】：「呵呵呵。那我尽量轮换着来」␂【芳乃】：「呵呵呵。那我儘量輪替著來」
+voice0 ０１・芳乃/yos112_098
+␂【Yoshino】：Ommph... Mm, tashty... *slurp* *smack* *suck* *slurp*␂【芳乃】：「はぁむ……んっ、おっひい……じゅぷっ、ちゅぽちゅぽ、じゅるるっ……くぽ、くぽ……ちゅっぽちゅっぽ」␂【芳乃】：「哈唔……嗯，好大……啾噗，啾噗啾噗，啾噜噜……咕噗，咕噗……啾噗啾噗」␂【芳乃】：「哈唔……嗯，好大……啾噗，啾噗啾噗，啾嚕嚕……咕噗，咕噗……啾噗啾噗」
+␂【Masaomi】：Whoa! Aah!␂【将臣】：「ぅあ！　あっ、あっ、ぅぅっ」␂【将臣】：「啊！啊，啊，呜呜」␂【將臣】：「啊！啊，啊，嗚嗚」
+voice0 ０１・芳乃/yos112_099
+␂【Yoshino】：Hehe... *slurp slurp slurp* Mm, mmph! *suck* *lick* Mmph... *slurp*␂【芳乃】：「んふふ……じゅる、じゅる、じゅるるるっ、んんっ……んぽ、んぽ……じゅび、じゅび、じゅるるるっ」␂【芳乃】：「嗯呵呵……啾噜，啾噜，啾噜噜噜，嗯嗯……嗯噗，嗯噗……啾啪，啾啪，啾噜噜噜」␂【芳乃】：「嗯呵呵……啾嚕，啾嚕，啾嚕嚕嚕，嗯嗯……嗯噗，嗯噗……啾啪，啾啪，啾嚕嚕嚕」
+␂Noticing my moans, Yoshino ups the intensity of her blowjob.␂思わず声を漏らす俺を見て、芳乃の動きがさらに大きくなる。␂看到我忍不住哼出声，芳乃的动作变得更加激烈。␂看到我忍不住哼出聲，芳乃的動作變得更加激烈。
+voice0 ０１・芳乃/yos112_100
+␂【Yoshino】：Mmmph! Mm, mmm... *suck* *slurp* Mmm... *slurp* *suck* Mm, mmm.␂【芳乃】：「んんーーっ、じゅるる……じゅぽ、じゅっぽ……んんっ、ぱぁ」␂【芳乃】：「嗯嗯，啾噜噜……啾噗，啾噗……嗯嗯，啪」␂【芳乃】：「嗯嗯，啾嚕嚕……啾噗，啾噗……嗯嗯，啪」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_101
+␂【Yoshino】：I'm sorry for making such vulgar sounds... Mmph... It's hard to get it right.␂【芳乃】：「ごめんなさい、なんだか下品な音をさせちゃってますね……れろ、れろ……上手く、できなくて」␂【芳乃】：「对不起，我貌似发出很下流的声音了……滋溜，滋溜……我做得不太好」␂【芳乃】：「對不起，我好像發出很下流的聲音了……滋溜，滋溜……我做得不太好」
+␂【Masaomi】：There's nothing wrong with that.␂【将臣】：「いや、気にしないでいいよ」␂【将臣】：「不，你不用在意」␂【將臣】：「不，妳不用在意」
+␂【Masaomi】：Actually, seeing you like that turns me on. So... keep going. Please.␂【将臣】：「そんな芳乃も、興奮するから。というか……できれば、もっとして欲しいぐらい」␂【将臣】：「这样的你也很让我兴奋。不，更应该说……可以的话，我希望你能继续」␂【將臣】：「這樣的妳也很讓我興奮。不，更應該說……可以的話，我希望妳能繼續」
+voice0 ０１・芳乃/yos112_102
+␂【Yoshino】：Mm, mmph... *slurp* You're quite demanding today.␂【芳乃】：「れるん、れろれろ……今日の将臣さん、ワガママですね」␂【芳乃】：「滋溜，滋溜滋溜……你今天真任性啊」␂【芳乃】：「滋溜，滋溜滋溜……你今天真任性啊」
+␂【Masaomi】：Sorry...␂【将臣】：「ゴメン……」␂【将臣】：「抱歉……」␂【將臣】：「抱歉……」
+voice0 ０１・芳乃/yos112_103
+␂【Yoshino】：Eheheh. It's fine. It makes me happy knowing that you're feeling good.␂【芳乃】：「ふふっ、いいんです。気持ちよくできてるってわかって、嬉しいですから」␂【芳乃】：「呵呵，没关系的。知道你很舒服，我也很开心」␂【芳乃】：「呵呵，沒關係的。知道你很舒服，我也很開心」
+voice0 ０１・芳乃/yos112_104
+␂【Yoshino】：So please, enjoy my mouth as much as you want... Omph... *suck* Mmph... *slurp*␂【芳乃】：「私のお口で、もっと気持ちよくなっちゃって下さい……あむ、んっ、んじゅる、じゅるる……！」␂【芳乃】：「你就好好地享受我的嘴吧……啊唔，嗯，啾噜，啾噜噜……！」␂【芳乃】：「你就好好地享受我的嘴吧……啊唔，嗯，啾嚕，啾嚕嚕……！」
+voice0 ０１・芳乃/yos112_105
+␂【Yoshino】：Mm, mmph... *slurp* *suck* Mm... *lick* *smack* Mmph... *slurp*␂【芳乃】：「じゅるっ、じゅるっ、じゅるるる……んっ、じゅぽじゅぽ、んぐ、んぐ……じゅぷぷ」␂【芳乃】：「啾噜，啾噜，啾噜噜噜……嗯，啾噗啾噗，嗯咕，嗯咕……啾噗噗」␂【芳乃】：「啾嚕，啾嚕，啾嚕嚕嚕……嗯，啾噗啾噗，嗯咕，嗯咕……啾噗噗」
+voice0 ０１・芳乃/yos112_106
+␂【Yoshino】：Mmpah, mmm... *slurp* Mm, nngh... Wow... *slurp* Just wow...␂【芳乃】：「んぁ、んむ、んぐぅ……はぁぁ、ひゅごい……ふぇら、ひゅごい……」␂【芳乃】：「嗯啊，嗯唔，嗯咕……呼，好色……口交太色了……」␂【芳乃】：「嗯啊，嗯唔，嗯咕……呼，好色……口交太色了……」
+voice0 ０１・芳乃/yos112_107
+␂【Yoshino】：Shuch a lewd tashte... Aaah... And you keep leaking more.␂【芳乃】：「くちのなか、えっちな匂いがひろがって……ああ……ぬるぬるが、溢れてる」␂【芳乃】：「下流的味道在嘴里蔓延开来……啊啊……黏黏的东西跑出来了」␂【芳乃】：「下流的味道在嘴裡蔓延開來……啊啊……黏黏的東西跑出來了」
+voice0 ０１・芳乃/yos112_108
+␂【Yoshino】：There'sh... sho much of it in my mouf... Ah! At thish rate... *slurp* *suck* Ah... *slurp*␂【芳乃】：「トロトロで、ぬるぬるの、わらひのくちのなかに……ぁぁ、こぼれひゃう……じゅる、じゅぷ、じゅぷぷぷ」␂【芳乃】：「黏黏的，滑滑的东西在我的嘴里……啊啊，要流出来了……啾噜，啾噗，啾噗噗噗」␂【芳乃】：「黏黏的，滑滑的東西在我的嘴裡……啊啊，要流出來了……啾嚕，啾噗，啾噗噗噗」
+␂Yoshino lovingly laps up my precum.␂音を立てながら、ペニスだけではなく、その先走りをも吸い上げる芳乃。␂芳乃并没有只顾着阴茎，她还在发出响亮的声音吸着润滑液。␂芳乃並沒有只顧著陰莖，她還在發出響亮的聲音吸著潤滑液。
+␂She sucks it all out of my urethra and swallows it down.␂俺が漏らしたトロトロを吸い上げ、ゆっくりと飲み下す。␂将我流出的黏黏的液体吸走，慢慢地咽下。␂將我流出的黏黏的液體吸走，慢慢地嚥下。
+␂With every gulp, her eyes glaze over a little more.␂そうする度にペニスをしゃぶる芳乃の目は、ますます蕩けていった。␂每咽下一次，含着阴茎的芳乃的眼神就变得更加迷离。␂每嚥下一次，含著陰莖的芳乃的眼神就變得更加迷離。
+voice0 ０１・芳乃/yos112_109
+␂【Yoshino】：Aaaah... I'm sho happy. I can tell how much you like thish... *slurp* *lick*␂【芳乃】：「ぁぁあ……わらひ、うれひい、きもちよくなってくれて、うれひい……じゅぽじゅぽ」␂【芳乃】：「啊啊啊……我好开心，能让你这么舒服，我好开心……啾噗啾噗」␂【芳乃】：「啊啊啊……我好開心，能讓你這麼舒服，我好開心……啾噗啾噗」
+␂【Masaomi】：You really have turned into a naughty girl, Yoshino.␂【将臣】：「本当に、いやらしい子になったんだな、芳乃は」␂【将臣】：「芳乃，你真是变成了一个好色的女孩了啊」␂【將臣】：「芳乃，妳真是變成了一個好色的女孩了啊」
+voice0 ０１・芳乃/yos112_110
+␂【Yoshino】：Ah... I'm shorry I'm shuch a naughty girl... *slurp*␂【芳乃】：「あっ、ぅぅぅ……いやらひくて、ごめんらはい……ちゅぽちゅぽ」␂【芳乃】：「啊，呜呜呜……我这么好色真是对不起……啾噗啾噗」␂【芳乃】：「啊，嗚嗚嗚……我這麼好色真是對不起……啾噗啾噗」
+␂Yoshino slows down a little, but she keeps my dick in her mouth.␂謝る芳乃は、その動きを弱めはするものの、決してペニスを離したりはしなかった。␂这么跟我道歉的芳乃虽然减轻了动作，但并没有放开我的阴茎。␂這麼跟我道歉的芳乃雖然減輕了動作，但並沒有鬆開我的陰莖。
+␂Just the visual I'm being served is almost enough to make me cum...␂その光景がまたすごい……。␂这样的景象也很刺激……␂這樣的景象也很刺激……
+␂【Masaomi】：I'm complimenting you, you know? Right now, I'm happier than I've ever been.␂【将臣】：「いや、俺としては褒めたつもりだったんだよ？　俺は今、凄い喜んでるんだから」␂【将臣】：「不，我可是在夸奖你啊。我现在特别高兴」␂【將臣】：「不，我可是在誇獎妳啊。我現在非常高興」
+voice0 ０１・芳乃/yos112_111
+␂【Yoshino】：...Really?␂【芳乃】：「……ほんとうれすか？」␂【芳乃】：「……真的吗？」␂【芳乃】：「……真的嗎？」
+␂【Masaomi】：Can't you tell by the way my dick's acting?␂【将臣】：「咥えてるそれで、わかるでしょ？」␂【将臣】：「看看你嘴里的那根东西就知道了吧？」␂【將臣】：「看看妳嘴裡的那根東西就知道了吧？」
+voice0 ０１・芳乃/yos112_112
+␂【Yoshino】：Mmm... It'sh hard... hot... and shlippery... and it'sh twitching... *slurp* *lick*␂【芳乃】：「んんっ、かたくて……あつくて……とろとろれ……ひくひくしてまふ……じゅる、ちゅぽちゅぽ」␂【芳乃】：「嗯嗯，好硬……好烫……黏黏的……一抖一抖的……啾噜，啾噗啾噗」␂【芳乃】：「嗯嗯，好硬……好燙……黏黏的……一抖一抖的……啾嚕，啾噗啾噗」
+voice0 ０１・芳乃/yos112_113
+␂【Yoshino】：It'sh a very naughty dick... *lick* *slurp* Mmm! *suck* *slurp slurp*␂【芳乃】：「とってもえっちれすね、これ……じゅる、じゅるるるっ……ちゅぽちゅぽ、じゅるる」␂【芳乃】：「这个东西真的好下流……啾噜，啾噜噜噜……啾噗啾噗，啾噜噜」␂【芳乃】：「這個東西真的好下流……啾嚕，啾嚕嚕嚕……啾噗啾噗，啾嚕嚕」
+␂【Masaomi】：Guess we're both naughty, then.␂【将臣】：「エッチなのはお互い様だよ」␂【将臣】：「我们彼此彼此」␂【將臣】：「我們彼此彼此」
+voice0 ０１・芳乃/yos112_114
+␂【Yoshino】：Yesh... *slurp* Ah, mm... *suck* *slurp* *lick*␂【芳乃】：「……ふぁい……じゅるっ、じゅるっ、じゅるる……じゅぽじゅぽ、ちゅぶぶ」␂【芳乃】：「……是的……啾噜，啾噜，啾噜噜……啾噗啾噗，啾噗噗」␂【芳乃】：「……是的……啾嚕，啾嚕，啾嚕嚕……啾噗啾噗，啾噗噗」
+␂Yoshino's cheeks flush a little as she admits that.␂恥ずかしそうにしながらも、アッサリと認めた芳乃。␂芳乃虽然觉得羞耻，但还是老老实实地承认了。␂芳乃雖然覺得羞恥，但還是老老實實地承認了。
+␂But she once again speeds up.␂そして、抑えていた動きを再び元に戻していく。␂然后放慢的动作又恢复了原来的频率。␂然後放慢的動作又恢復了原來的頻率。
+voice0 ０１・芳乃/yos112_115
+␂【Yoshino】：*slurrrp* *slurp*! Mm, mm... Mmmmph!␂【芳乃】：「んじゅるっ、じゅぽじゅぽ……んっ、んんん――ッ」␂【芳乃】：「嗯啾噜，啾噗啾噗……嗯，嗯嗯嗯――」␂【芳乃】：「嗯啾嚕，啾噗啾噗……嗯，嗯嗯嗯――」
+voice0 ０１・芳乃/yos112_116
+␂【Yoshino】：Mmpwah! Ah, haaah... Sorry, it was getting hard to breathe.␂【芳乃】：「んぱぁ、はぁ……はぁ……すみません、ちょっと、息が苦しくて」␂【芳乃】：「嗯啪，呼……呼……对不起，有点难以呼吸」␂【芳乃】：「嗯啪，呼……呼……對不起，有點難以呼吸」
+␂【Masaomi】：You can take it easy, you know. You're already doing an amazing job.␂【将臣】：「無理はしないでいいから。今でも十分、気持ちいいし」␂【将臣】：「不用勉强自己的，现在这样就很舒服了」␂【將臣】：「不用勉強自己的，現在這樣就很舒服了」
+sprite0 change ev113a/Ba+ev113a/Bd>539,74.5
+execute
+voice0 ０１・芳乃/yos112_117
+␂【Yoshino】：But... Hehe, I suppose so. Your dick's leaking so much... *lick* *slurp*␂【芳乃】：「それは……ふふ、そうですね。すごいトロトロになってますからね、おち●ぽ……れるん、れろ、れろ」␂【芳乃】：「这……呵呵，确实是呢。整根●棒都变得黏糊糊的了……滋溜，滋溜，滋溜」␂【芳乃】：「這……呵呵，確實是呢。整根肉棒都變得黏糊糊的了……滋溜，滋溜，滋溜」
+␂【Masaomi】：I'm not the only one who's enjoying this. You should take a look in the mirror.␂【将臣】：「そんなの、俺だけじゃない。芳乃の顔だってトロトロだ。かなりえっちな顔になってる」␂【将臣】：「不仅是我，你的脸也一样啊。你现在的表情特别下流」␂【將臣】：「不僅是我，妳的臉也一樣啊。你現在的表情超級煽情」
+sprite0 change ev113a/Ba
+execute
+voice0 ０１・芳乃/yos112_118
+␂【Yoshino】：Do... Do I really look that horny? Am I making a lewd face?␂【芳乃】：「そ、そんなに……エッチな顔になってますか、私……？　はしたない顔、してますか？」␂【芳乃】：「我、我的表情……有这么下流吗……？我现在的表情很放荡吗？」␂【芳乃】：「我、我的表情……有這麼下流嗎……？我現在的表情很放蕩嗎？」
+␂【Masaomi】：Even if you weren't doing anything, I'd get hard just looking at your expression.␂【将臣】：「その顔を見てるだけで、興奮してくるぐらい」␂【将臣】：「放荡得光是看到你的脸我就好兴奋」␂【將臣】：「放蕩得光是看到妳的臉我就好興奮」
+␂It's not just her tongue work that's making this so good.␂ペニスの刺激だけじゃない。␂不光是阴茎的刺激。␂不光是陰莖的刺激。
+␂Her expression is the cherry on top that's making this so hard to bear.␂表情も合わさることで、未体験の快楽が俺を襲い、逆らうこともできない……。␂再加上她的表情，未曾体验过的快乐向我袭来，我感觉无法抵抗……␂再加上她的表情，未曾體驗過的快樂向我襲來，我感覺無法抵抗……
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_119
+␂【Yoshino】：But... you like my fashe too, right? *lick* *slurp* *suck*␂【芳乃】：「れも、喜んでくれてるんれすよね？　れるっ、れろれろ、れるん、ちゅぅぅぅ」␂【芳乃】：「不过，这样你也很高兴吧？滋溜，滋溜滋溜，滋溜，啾」␂【芳乃】：「不過，這樣你也很高興吧？滋溜，滋溜滋溜，滋溜，啾」
+␂【Masaomi】：Yeah, of course I do.␂【将臣】：「うん、凄く嬉しいよ」␂【将臣】：「嗯，我很高兴」␂【將臣】：「嗯，我很高興」
+sprite0 change ev113a/Ba+ev113a/Bd>539,74.5
+execute
+voice0 ０１・芳乃/yos112_120
+␂【Yoshino】：Then, I won't worry about it. Mmm! *slurp* *lick*␂【芳乃】：「なら気にしないことにします、んっ、んじゅ、じゅる、じゅる、れろれろ」␂【芳乃】：「那我就不在意了，嗯，嗯啾，啾噜，啾噜，滋溜滋溜」␂【芳乃】：「那我就不在意了，嗯，嗯啾，啾嚕，啾嚕，滋溜滋溜」
+␂【Masaomi】：Whoa! Ah... Ngh.␂【将臣】：「っ、あっ、あっ……くっ」␂【将臣】：「呜，啊，啊……呜」␂【將臣】：「嗚，啊，啊……嗚」
+voice0 ０１・芳乃/yos112_121
+␂【Yoshino】：*lick* *slurp* It's so slippery... *suck* Mm... *slurp*␂【芳乃】：「れちゃれちゃ……トロトロ、すごい溢れてる……れるんっ、れろれろ……んっ、ちゅぅぅぅ」␂【芳乃】：「滋溜滋溜……流出了好多黏黏的东西……滋溜，滋溜滋溜……嗯，啾」␂【芳乃】：「滋溜滋溜……流出了好多黏黏的東西……滋溜，滋溜滋溜……嗯，啾」
+␂Yoshino runs her tongue up and down my shaft, mixing her saliva with my precum.␂芳乃の舌が動き、にちゃにちゃと粘液の混ざり合う水音が響く。␂芳乃拼命地动着舌头，从她口中发出粘液混合在一起的水声。␂芳乃拚命地動著舌頭，從她口中發出黏液混合在一起的水聲。
+sprite0 change ev113a/Ba+ev113a/Bc>542.5,76
+execute
+voice0 ０１・芳乃/yos112_122
+␂【Yoshino】：Mm... Ahh, haah... It'sh getting shtickier too. *lick* *slurp*␂【芳乃】：「んんー……はぁ、はぁ……どんどん粘っこくなってます、れろれろ、ちゅるる」␂【芳乃】：「嗯嗯……呼，呼……越来越黏了，滋溜滋溜，啾噜噜」␂【芳乃】：「嗯嗯……呼，呼……越來越黏了，滋溜滋溜，啾嚕嚕」
+␂【Masaomi】：Are you okay? You can stop if it's starting to taste bad.␂【将臣】：「大丈夫？　実はマズイのを無理したりしてない？」␂【将臣】：「没事吧？不会很恶心但你在强迫自己忍耐吧？」␂【將臣】：「沒事吧？不會其實很噁心，但妳在強迫自己忍耐吧？」
+voice0 ０１・芳乃/yos112_123
+␂【Yoshino】：It doesn't taste bad, exactly... *lick* *slurp*␂【芳乃】：「別に、不味いわけではありませんが……れる、れろれろ……」␂【芳乃】：「并不会很恶心……滋溜，滋溜滋溜……」␂【芳乃】：「並不會很噁心……滋溜，滋溜滋溜……」
+␂【Masaomi】：Does it taste good, then?␂【将臣】：「じゃあ、美味しい？」␂【将臣】：「那，美味吗？」␂【將臣】：「那，美味嗎？」
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_124
+␂【Yoshino】：...Would you be happy if I said it did?␂【芳乃】：「………。そこは肯定した方が、喜んでもらえます？」␂【芳乃】：「………我说是的话会让你开心吗？」␂【芳乃】：「………我說是的話會讓你開心嗎？」
+␂【Masaomi】：Umm... If you genuinely don't mind doing this, then... I would, I guess?␂【将臣】：「えーっと……無理してないのなら、そう言ってもらえた方が、嬉しい……かも？」␂【将臣】：「呃……如果不勉强的话，你这样说我比较高兴……可能吧？」␂【將臣】：「呃……如果不勉強的話，你這樣說我比較高興……可能吧？」
+sprite0 change ev113a/Ba
+execute
+voice0 ０１・芳乃/yos112_125
+␂【Yoshino】：Eheh... What a weird man you are. But I promise I don't mind... *lick lick* It tastes good.␂【芳乃】：「ふふ、変なの。でも、本当に無理はしてませんから……れるれろれろ……美味しい、れすよ」␂【芳乃】：「呵呵，真奇怪。但我真的没有勉强自己……滋溜滋溜滋溜……很美味」␂【芳乃】：「呵呵，真奇怪。但我真的沒有勉強自己……滋溜滋溜滋溜……很美味」
+␂【Masaomi】：Ah!?␂【将臣】：「っ！？」␂【将臣】：「！？」␂【將臣】：「！？」
+sprite0 change ev113a/Ba+ev113a/Bd>539,74.5
+execute
+voice0 ０１・芳乃/yos112_126
+␂【Yoshino】：Your dick is very tasty... I love it.␂【芳乃】：「おち●ぽ、とっても美味しくて……好き、れす」␂【芳乃】：「●棒特别美味……我很喜欢」␂【芳乃】：「肉棒特別美味……我很喜歡」
+␂【Masaomi】：Nnngh!?␂【将臣】：「―――ッ！？」␂【将臣】：「―――！？」␂【將臣】：「―――！？」
+sprite0 change ev113a/Ba
+execute
+voice0 ０１・芳乃/yos112_127
+␂【Yoshino】：It's so tasty that... I think I'll have some more. Omm...␂【芳乃】：「美味しいから……また、食べちゃいますね。はむぅ」␂【芳乃】：「实在是太美味了……所以我还要吃。哈唔」␂【芳乃】：「實在是太美味了……所以我還要吃。哈唔」
+voice0 ０１・芳乃/yos112_128
+␂【Yoshino】：Mmph... Mm, mm, mmmph... *suck* *slurp* Mm... *slurrrp* Mmph!␂【芳乃】：「んふぅ、んっ、ちゅぽ、ちゅぽ……じゅるる、じゅぷ、じゅぽじゅぽ、じゅずずずーーー……っ！」␂【芳乃】：「嗯呼，嗯，啾噗，啾噗……啾噜噜，啾噗，啾滋滋……！」␂【芳乃】：「嗯呼，嗯，啾噗，啾噗……啾嚕嚕，啾噗，啾滋滋……！」
+␂Yoshino takes my dick as far down her throat allows.␂再びペニスを深くまで咥えこむ芳乃。␂芳乃再次将阴茎含入喉咙深处。␂芳乃再次將陰莖含入喉嚨深處。
+␂Holy shit... This warm, slippery sensation is the best.␂ぅあっ、この、温かくて、ヌルヌルした感触、やっぱりたまらない。␂哇啊，这种又暖又滑的感觉真是让人欲罢不能。␂哇啊，這種又暖又滑的感覺真是讓人欲罷不能。
+␂You can't experience something like this by fapping, that's for sure.␂オナニーでは味わうことができない気持ち良さ……っ！␂舒服得跟自慰简直没法比……！␂舒服得跟自慰簡直沒辦法比……！
+voice0 ０１・芳乃/yos112_129
+␂【Yoshino】：Mmph... *slurrrp* Mmm! *suck* *slurp*␂【芳乃】：「んふっ、じゅるじゅる……んんーっ、じゅぽじゅぽ、じゅるるっ」␂【芳乃】：「嗯呼，啾噜啾噜……嗯嗯，啾噗啾噗，啾噜噜」␂【芳乃】：「嗯呼，啾嚕啾嚕……嗯嗯，啾噗啾噗，啾嚕嚕」
+␂Yoshino sucks even harder, as if trying to suck an orgasm right out of me.␂まるで無理矢理射精をさせようとするように、一際激しくむしゃぶりつく。␂她就像是想强行让我射精一样口交得越发激烈。␂她就像是想強行讓我射精一樣口交得越來越激烈。
+voice0 ０１・芳乃/yos112_130
+␂【Yoshino】：Mmm... Mmph! *smack* *slurp* *smack* Mm... *slurrrp*!␂【芳乃】：「んふぅー、ふぅー……んっ、んむ、ぐっぽ、ぐっぽ……じゅるるっ、じゅずずずず……ッ」␂【芳乃】：「嗯呼，呼……嗯，嗯唔，咕噗，咕噗……啾噜噜，啾滋滋滋滋……」␂【芳乃】：「嗯呼，呼……嗯，嗯唔，咕噗，咕噗……啾嚕嚕，啾滋滋滋滋……」
+␂【Masaomi】：Whoa, whoa! If you go too fast, I'll―␂【将臣】：「ちょっ、それっ、やば――」␂【将臣】：「等等，你这样，不好――」␂【將臣】：「等等，妳這樣，不妙――」
+voice0 ０１・芳乃/yos112_131
+␂【Yoshino】：*slurp* lick* *slurp* You have shuch a dirty face... *slurrrp*␂【芳乃】：「じゅぶぶ、じゅっぽじゅっぽ……ちゅるるる……えっひな、かお……れす……じゅる、じゅるっ」␂【芳乃】：「啾噗噗，啾噗啾噗……啾噜噜噜……你的表情、好……下流……啾噜，啾噜」␂【芳乃】：「啾噗噗，啾噗啾噗……啾嚕嚕嚕……你的表情、好……色情……啾嚕，啾嚕」
+␂【Masaomi】：Ah! Ngh...␂【将臣】：「あ、う、くぅぅ……」␂【将臣】：「啊，呜，呜呜……」␂【將臣】：「啊，嗚，嗚嗚……」
+voice0 ０１・芳乃/yos112_132
+␂【Yoshino】：It'sh fine... Mm... *slurp* suck* *slurp* Do it... Let it out. *slurp slurp*␂【芳乃】：「いいれふから……ん、じゅる、ちゅぽちゅぽ……らして、いいれふから……じゅるるる」␂【芳乃】：「没关系的……嗯，啾噜，啾噗啾噗……尽管、射出来吧……啾噜噜噜」␂【芳乃】：「沒關係的……嗯，啾嚕，啾噗啾噗……儘管、射出來吧……啾嚕嚕嚕」
+␂【Masaomi】：I, I really don't think I can last any longer...␂【将臣】：「ほっ、本当に、ダメだ……」␂【将臣】：「我、我真的要、不行了……」␂【將臣】：「我、我真的要、不行了……」
+␂No matter how hard I try to tense my muscles, my instincts keep getting in the way.␂いくら股間に力を入れようとしても、本能が邪魔をする。␂虽然大腿间一直想用力忍耐，但本能却阻止我这么做。␂雖然大腿間一直想用力忍耐，但本能卻阻止我這麼做。
+␂I want to give in to the pleasure. I want to shoot my load.␂このまま気持ちよくなりたい。我慢せずに思いっきり出したい。␂好想就这样射个痛快。好想放弃忍耐，尽情地射出来。␂好想就這樣射個痛快。好想放棄忍耐，盡情地射出來。
+␂That desire slowly erodes away my self-control.␂そんな欲望が、俺の理性を溶かしていった。␂这种欲望融化了我的理智。␂這種慾望融化了我的理智。
+voice0 ０１・芳乃/yos112_133
+␂【Yoshino】：Let it all out inshide... *slurp* *slurrrrp*␂【芳乃】：「きもちいいの、いっぱいらしてくらはい……んじゅる、ちゅるちゅる、じゅっぽ、じゅっぽ」␂【芳乃】：「把舒服的液体、全部都射出来……啾噜，啾噜啾噜，啾噗，啾噗」␂【芳乃】：「把舒服的液體、全部都射出來……啾嚕，啾嚕啾嚕，啾噗，啾噗」
+voice0 ０１・芳乃/yos112_134
+␂【Yoshino】：Or ish thish not enough? Mmph! Mm... *slurp* *suck* Mm, mmm! *slurp*␂【芳乃】：「ほれとも、まら、たりませんか……？　んっ、じゅるる、ちゅーうぅぅぅ……はむはむ……じゅるるるっ」␂【芳乃】：「还是说、还、不足够吗……？嗯，啾噜噜，啾……哈唔哈唔……啾噜噜噜」␂【芳乃】：「還是說、還、不足夠嗎……？嗯，啾嚕嚕，啾……哈唔哈唔……啾嚕嚕嚕」
+␂【Masaomi】：No, this really―Ah, haah, haah... Nnngh!␂【将臣】：「ちがっ、本当にもう……はぁ、はぁ、はぁはぁ、んんっ」␂【将臣】：「不，我真的要……呼，呼，呼，嗯嗯」␂【將臣】：「不，我真的要……呼，呼，呼，嗯嗯」
+␂No matter how hard I try, I can't hold on to my self-control.␂必死に我慢し続けた俺の理性も、完全に消えてなくなる。␂我一直在忍耐的理智也荡然无存了。␂我一直在忍耐的理智也蕩然無存了。
+␂【Masaomi】：Ah, ahh! I'm gonna cum, Yoshino!␂【将臣】：「あ、あ、もう、イく、イくよ、芳乃」␂【将臣】：「啊，啊，我要、射了，射了，芳乃」␂【將臣】：「啊，啊，我要、射了，射了，芳乃」
+voice0 ０１・芳乃/yos112_135
+␂【Yoshino】：Mm, mmph, mm... Good, do it. Let it all out.␂【芳乃】：「んむ、んにゅる、ちゅぽちゅぽ……ふぁい、いいれすよ。このまま、いっぱいらしますか……？」␂【芳乃】：「嗯唔，啾噜，啾噗啾噗……好的，请射出来吧。你想就这样、射出来吗……？」␂【芳乃】：「嗯唔，啾嚕，啾噗啾噗……好的，請射出來吧。你想就這樣、射出來嗎……？」
+@CloseArchive ev113a
+yos_part_12_sel:
+@OpenArchive ev113_a
+@OpenArchive ev113a
+␅select 0:"Cum in her mouth" 1:"Cum on her face"␅select 0:"飲んで欲しい" 1:"ぶっかけたい"␅select 0:"希望她喝下去" 1:"还是射脸上吧"␅select 0:"希望她喝下去" 1:"還是射臉上吧"
+if lwrk[0] == 0
+	jump :112_01A
+endif
+if lwrk[0] == 1
+	jump :112_01B
+endif
+112_01A:
+scene 画面_黒 TIME:0
+execute
+.sprite0 ev113a/Ba X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Alright. Drink it all, okay?␂【将臣】：「うん。このまま、出す。だから飲んで、俺の精液、飲んで」␂【将臣】：「嗯。直接就这样射出来。所以喝下去，把我的精液喝下去」␂【將臣】：「嗯。直接就這樣射出來。所以喝下去，把我的精液喝下去」
+.sprite1 ev113_a/Aa>0,0+ev113_a/Ab>175,-147 X:0 Y:0 Z:0 ORDER:400 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_136
+␂【Yoshino】：Okay... I will. Mm, mm, mmph! *slurp*␂【芳乃】：「ふぁい……わかりました。んっ、じゅぽじゅぽ、じゅるっ、じゅるるるっ」␂【芳乃】：「是……我明白了。嗯，啾噗啾噗，啾噜，啾噜噜噜」␂【芳乃】：「是……我明白了。嗯，啾噗啾噗，啾嚕，啾嚕嚕嚕」
+␂Yoshino agrees without hesitation.␂躊躇うことなく受け入れた芳乃。␂芳乃毫不犹豫地同意了。␂芳乃毫不猶豫地同意了。
+␂She's sucking on my dick as if it were a straw.␂まるでストローでも吸うように、俺のペニスを吸い上げる。␂她就像是吸吸管一样吸着我的阴茎。␂她就像是吸吸管一樣吸著我的陰莖。
+voice0 ０１・芳乃/yos112_137
+␂【Yoshino】：Mmm mmm! *slurp* *slurp* *slurrrrp*!␂【芳乃】：「んっ、んんんーーー……じゅずずずずずずず……ッ！」␂【芳乃】：「嗯，嗯嗯嗯……啾滋滋滋滋滋滋滋……！」␂【芳乃】：「嗯，嗯嗯嗯……啾滋滋滋滋滋滋滋……！」
+␂【Masaomi】：Whoa! Aaahh!␂【将臣】：「うあっ、ぁぁ……ッッ！！」␂【将臣】：「呜啊，啊啊……！！」␂【將臣】：「嗚啊，啊啊……！！」
+sprite1 ev113_a/Aa>0,0+ev113_a/Ac>174.5,-154 X:0 Y:0 Z:0 ORDER:400 TIME:300 TP:0
+voice0 ０１・芳乃/yos112_138
+␂【Yoshino】：Mm, mm, mmph... Mmph!? Mmm!!␂【芳乃】：「んぐっ！？　んっ、んーーーーーっ……！！」␂【芳乃】：「嗯咕！？嗯，嗯——————！！」␂【芳乃】：「嗯咕！？嗯，嗯——————！！」
+.sprite1 erase ORDER:400 TIME:0 TP:0
+.sprite0 erase ORDER:100 TIME:0 TP:0
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+.sprite1 ev113_a/Ba>0,0+ev113_a/Bc>174.5,-154 X:0 Y:0 Z:0 ORDER:400 TIME:300 TP:0
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+.sprite0 ev113a/Da+ev113a/De>516,62.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂I blow my load inside Yoshino's mouth.␂俺はそのまま、芳乃の口に全てを吐き出した。␂我就这样在芳乃的嘴里倾泻一空。␂我就這樣在芳乃的嘴裡傾瀉一空。
+␂Semen spurts out in waves, filling up her mouth and spilling out the sides.␂尿道を駆けのぼる精液の勢いは凄まじく、ドクン！　ドクン！　と、芳乃の口の中で暴れ弾ける。␂从尿道喷涌而出的精液气势惊人地在芳乃的嘴里爆射。␂從尿道噴湧而出的精液氣勢驚人地在芳乃的嘴裡大爆射。
+sprite1 ev113_a/Ba>0,0+ev113_a/Bb>175,-147 X:0 Y:0 Z:0 ORDER:400 TIME:300 TP:0
+voice0 ０１・芳乃/yos112_139
+␂【Yoshino】：Mmm! Mmph! Mm! Mmmph, mmm...␂【芳乃】：「んんん……んふぅー……んふぅー……んんっ……んぐぅ……」␂【芳乃】：「嗯嗯嗯……嗯呼……嗯呼……嗯嗯……嗯咕……」␂【芳乃】：「嗯嗯嗯……嗯呼……嗯呼……嗯嗯……嗯咕……」
+␂【Masaomi】：Haah! Haah! Haah!␂【将臣】：「はぁ、はぁ、はぁ」␂【将臣】：「呼，呼，呼」␂【將臣】：「呼，呼，呼」
+voice0 ０１・芳乃/yos112_140
+␂【Yoshino】：Mmph! Mm, mmm... Mmph, mmm... *slurp* Mmph...␂【芳乃】：「んむ……んんっ、んぐ……んんじゅる、んっ、んぶ、じゅるる……」␂【芳乃】：「嗯唔……嗯嗯，嗯咕……嗯嗯啾噜，嗯，嗯噗，啾噜噜……」␂【芳乃】：「嗯唔……嗯嗯，嗯咕……嗯嗯啾嚕，嗯，嗯噗，啾嚕嚕……」
+␂Despite how uncomfortable she must be, Yoshino does as I asked and keeps drinking.␂苦しそうな表情を浮かべながらも、芳乃は俺がお願いした通り、口を離さない。␂虽然芳乃表情显得很难受，但她还是按照我的要求没有让嘴离开。␂雖然芳乃表情顯得很難受，但她還是按照我的要求沒有讓嘴離開。
+␂She never stops swallowing, eventually managing to down most of my sticky semen.␂必死で喉を動かし、ゆっくりと俺の放出した粘液を飲み下す。␂她拼命地活动着喉咙，慢慢地将我射出的粘液吞下。␂她拚命地活動著喉嚨，慢慢地將我射出的黏液吞下。
+voice0 ０１・芳乃/yos112_141
+␂【Yoshino】：Mmmph... Mm, mmph... Ngh, mm... Mm!␂【芳乃】：「んぅぅぅ……んぐっ、んぐぐぐ……ごくっ……ごくっ、ごきゅっ……んんっ」␂【芳乃】：「嗯呜呜呜……嗯咕，嗯咕咕咕……咕噜……咕，咕啾……嗯嗯」␂【芳乃】：「嗯嗚嗚嗚……嗯咕，嗯咕咕咕……咕嚕……咕，咕啾……嗯嗯」
+@DisableWindow
+execute
+sprite0 change ev113a/Ca+ev113a/Ce>516,62.5
+execute
+voice0 ０１・芳乃/yos112_142
+␂【Yoshino】：Mmpwah! Haah, ahh... Wow, there's so much...␂【芳乃】：「ぷぁ、はぁーっ、はぁーっ……すごい、いきおい……おおい……」␂【芳乃】：「噗啊，呼，呼……好、强烈……好多……」␂【芳乃】：「噗啊，呼，呼……好、強烈……好多……」
+␂【Masaomi】：Sorry. It just felt too good. I couldn't stop.␂【将臣】：「ごめん。気持ちよすぎて、かなり出た」␂【将臣】：「对不起。因为太舒服了，就射出了好多」␂【將臣】：「對不起。因為太舒服了，就射出了好多」
+sprite0 change ev113a/Ca+ev113a/Cf>539,75.5
+execute
+voice0 ０１・芳乃/yos112_143
+␂【Yoshino】：Mm, ngh... There's some still stuck in my throat... I can't swallow it. Mm, ngh.␂【芳乃】：「んっ、んぐぅ……なんだか、絡みついて、上手く飲めない……んっ、んくっんくっ」␂【芳乃】：「嗯，嗯咕……感觉太黏了，不太好咽……嗯，嗯咕嗯咕」␂【芳乃】：「嗯，嗯咕……感覺太黏了，不太好吞……嗯，嗯咕嗯咕」
+scene 画面_黒 TIME:0
+streamse0 ■風呂 TIME:0
+	.sprite0 ev113a/Da X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_152
+␂【Yoshino】：I didn't expect so much to come out...␂【芳乃】：「こんなに出るなんて、思ってませんでした……」␂【芳乃】：「没想到会出来这么多……」␂【芳乃】：「沒想到會出來這麼多……」
+␂【Masaomi】：Me neither. I don't think I've ever cum this much before... I'm kinda surprised.␂【将臣】：「俺もだよ。自分でも、こんなに出るなんて……驚いた」␂【将臣】：「我也是。我自己也没想到自己能射这么多……吓了一跳」␂【將臣】：「我也是。我自己也沒想到自己能射這麼多……嚇了一跳」
+voice0 ０１・芳乃/yos112_153
+␂【Yoshino】：Haah... Haah... Even you're surprised?␂【芳乃】：「はぁ……はぁ……将臣さんが驚くぐらい、ですか？」␂【芳乃】：「呼……呼……你自己都吓了一跳吗？」␂【芳乃】：「呼……呼……你自己都嚇了一跳嗎？」
+␂【Masaomi】：That's just how good your mouth felt.␂【将臣】：「それだけ、芳乃の口が気持ちよかったってことだ」␂【将臣】：「毕竟芳乃的嘴实在是太舒服了」␂【將臣】：「畢竟芳乃的嘴實在是太舒服了」
+voice0 ０１・芳乃/yos112_154
+␂【Yoshino】：I'm glad you think so. That means all this effort was worth it.␂【芳乃】：「それなら、よかったです。頑張ったかいがありました」␂【芳乃】：「那就好。我的努力也没有白费」␂【芳乃】：「那就好。我的努力也沒有白費」
+voice0 ０１・芳乃/yos112_155
+␂【Yoshino】：But... semen really is sticky... and it smells quite strongly too.␂【芳乃】：「でも……精液って、すごいドロドロで、ベタベタですね……さっきよりも濃厚な匂いがしてます」␂【芳乃】：「但是……原来精液是这么黏这么稠的东西啊……味道比刚才还重」␂【芳乃】：「但是……原來精液是這麼黏這麼稠的東西啊……味道比剛才還重」
+␂【Masaomi】：Sorry. Was it too much?␂【将臣】：「ごめん、やっぱり無理させた？」␂【将臣】：「抱歉，还是让你勉强自己了？」␂【將臣】：「抱歉，還是讓妳勉強自己了？」
+voice0 ０１・芳乃/yos112_156
+␂【Yoshino】：I'm fine. I'm happy I made you feel so good. But, ah... this scent...␂【芳乃】：「平気です。本当に嬉しかったんですから。でも……ぁぁ……本当に、濃い匂い……」␂【芳乃】：「没事的。我真的很开心。不过……啊啊……味道真的好浓郁……」␂【芳乃】：「沒事的。我真的很開心。不過……啊啊……味道真的好濃郁……」
+␂This is Yoshino's first time looking at semen from up close.␂以前よりも、よりハッキリと精液を感じた芳乃。␂芳乃比以前更加认真地感受着精液的气味。␂芳乃比以前更加認真地感受著精液的氣味。
+␂She stares at my cum with a blank expression.␂その顔は、少しポーッとしているようにも見えた。␂她的脸看上去似乎有些恍惚。␂她的臉看起來似乎有些恍惚。
+␂【Masaomi】：So, uh... what did you think? Let me guess, you never want to look at cum again?␂【将臣】：「精液……どう？　二度と、こういうことはしたくない、とか？」␂【将臣】：「精液……你觉得如何？会让你觉得再也不想做这样的事吗？」␂【將臣】：「精液……妳覺得如何？會讓妳覺得再也不想做這樣的事嗎？」
+voice0 ０１・芳乃/yos112_157
+␂【Yoshino】：Far from it.␂【芳乃】：「そんなことは、ありません」␂【芳乃】：「怎么会呢」␂【芳乃】：「怎麼會呢」
+voice0 ０１・芳乃/yos112_158
+␂【Yoshino】：It's sticky, but... I don't mind this scent. It's kind of intoxicating, actually...␂【芳乃】：「ネチョネチョですが……この匂いも、嫌いでは……ないかも……とってもいやらしい匂い、好き……」␂【芳乃】：「虽然味道很重……但我……不是很讨厌这样的味道……这味道好下流，我很喜欢……」␂【芳乃】：「雖然味道很重……但我……不是很討厭這樣的味道……這味道好煽情，我很喜歡……」
+␂Blushing slightly, Yoshino wiggles her butt.␂恥ずかしそうにしながら、芳乃がお尻を可愛らしく振る。␂满面羞涩的芳乃可爱地晃动着她的臀部。␂滿面羞澀的芳乃可愛地晃動著她的臀部。
+␂【Masaomi】：Ah...␂【将臣】：「………ッ」␂【将臣】：「………」␂【將臣】：「………」
+␂My dick twitches instinctively.␂思わず俺の股間が、再び震えてしまった。␂我的两腿间不禁又抖了一下。␂我的兩腿間不禁又抖了一下。
+voice0 ０１・芳乃/yos112_159
+␂【Yoshino】：Fwah... It's still hard...␂【芳乃】：「……ふあ……まだ、おっきぃ……」␂【芳乃】：「……呼啊……还这么大……」␂【芳乃】：「……呼啊……還這麼大……」
+␂【Masaomi】：Yoshino... can we do it together this time?␂【将臣】：「芳乃……いいかな？　今度は２人で」␂【将臣】：「芳乃……这次我们两个人一起来……可以吗？」␂【將臣】：「芳乃……這次我們兩個人一起來……可以嗎？」
+voice0 ０１・芳乃/yos112_160
+␂【Yoshino】：Yes, let's. You're ready to go again, right?␂【芳乃】：「はい、しましょう。また、わたしとしましょう……いいですよね？」␂【芳乃】：「嗯，来做吧。我们再来做一次吧……可以吧？」␂【芳乃】：「嗯，來做吧。我們再來做一次吧……可以吧？」
+.sprite1 erase ORDER:400 TIME:0 TP:0
+scene 画面_黒 TIME:0
+streamse0 fadeout TIME:1000
+jump :112_01com
+112_01B:
+scene 画面_黒 TIME:0
+.sprite0 ev113a/Ba X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Yoshino can I... cum on your face? I want to spray it all over you.␂【将臣】：「芳乃、顔に……いい？　俺の精液、顔で受け止めて欲しい……」␂【将臣】：「芳乃，可以……射在脸上吗？我想把精液射在你的脸上……」␂【將臣】：「芳乃，可以……射在臉上嗎？我想把精液射在妳的臉上……」
+voice0 ０１・芳乃/yos112_144
+␂【Yoshino】：Mm, mmph! *smack* *slurp* Mmph!␂【芳乃】：「んっ、んんっ、にゅちゅぬちゅ……んんーー……ぷぁっ！」␂【芳乃】：「嗯，嗯嗯，啾啾啾……嗯嗯……噗啊！」␂【芳乃】：「嗯，嗯嗯，啾啾啾……嗯嗯……噗啊！」
+@DisableWindow
+sprite0 change ev113a/Aa
+execute
+voice0 ０１・芳乃/yos112_145
+␂【Yoshino】：Yes, of course. Please, let it out whenever you want.␂【芳乃】：「はい。わかりました、いいですよ、ほら射精して下さい、私はいつでも大丈夫ですから」␂【芳乃】：「好的。我知道了，当然可以，请你射精吧，我随时都没问题的」␂【芳乃】：「好的。我知道了，當然可以，請你射精吧，我隨時都沒問題」
+␂Without any hesitation at all, Yoshino accepts my request.␂芳乃は躊躇う素振りすら見せず、俺の願いを受け入れた。␂芳乃不带一丝犹豫地答应了我的请求。␂芳乃不帶一絲猶豫地答應了我的請求。
+sprite0 change ev113a/Ba+ev113a/Bb>542,64.5
+execute
+voice0 ０１・芳乃/yos112_146
+␂【Yoshino】：*lick* *slurp* Mm, mmph... *slurp* *slurrrp*␂【芳乃】：「じゅる、れろれろ……れるん、れちゃれろ、れるれろ、れろぉぉぉ」␂【芳乃】：「啾噜，滋溜滋溜……滋溜，滋溜滋溜，滋溜滋溜，滋溜」␂【芳乃】：「啾嚕，滋溜滋溜……滋溜，滋溜滋溜，滋溜滋溜，滋溜」
+␂Yoshino licks my swollen tip, then runs her tongue down the underside of my shaft.␂真っ赤に膨らんだ亀頭の正面で、裏筋をペロペロと丹念に舐める。␂她面朝着又涨又红的龟头，认真地舔着阴茎的背侧。␂她面朝著又漲又紅的龜頭，認真地舔著陰莖的背側。
+␂I shudder in pleasure at the unexpected stimulation.␂今までとは違う刺激に、思わず俺は身体を震わせる␂与之前截然不同的刺激让我的身体忍不住颤抖。␂與之前截然不同的刺激讓我的身體忍不住顫抖。
+␂【Masaomi】：I'm... I'm cumming!␂【将臣】：「でっ、でるっ！」␂【将臣】：「射、射了！」␂【將臣】：「射、射了！」
+.sprite0 erase ORDER:100 TIME:0 TP:0
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+.sprite0 ev113a/Ea+ev113a/Ee>516,62.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_147
+␂【Yoshino】：Nhaah! Ah, ahh! Hyah, ah, aaah!␂【芳乃】：「んあっ、あっ、ひゃぁんっ……！？　ぅっ、ふぁっ、あっ、あああ……」␂【芳乃】：「嗯啊，啊，呀啊……！？呜，呼啊，啊，啊啊啊……」␂【芳乃】：「嗯啊，啊，呀啊……！？嗚，呼啊，啊，啊啊啊……」
+␂Cum sprays all over the place.␂ビュル！　ビュル！　と、凄まじい勢いで、精液が飛び散る。␂“噗咻！噗咻！”精液气势汹涌地喷溅而出。␂“噗咻！噗咻！”精液氣勢洶湧地噴濺而出。
+␂Some of it shoots out so hard that it goes over Yoshino's head.␂一部は勢いがよすぎて、芳乃を飛び越えてしまうぐらいだった。␂由于气势太强烈，一部分精液甚至飞到芳乃身后去了。␂由於氣勢太強烈，一部分精液甚至飛到芳乃身後去了。
+.sprite0 erase ORDER:100 TIME:0 TP:0
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:100 TP:0
+execute
+.sprite2 erase
+.sprite0 ev113a/Ea+ev113a/Ee>516,62.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_148
+␂【Yoshino】：Ah! It's still going! Ah, there's so much.␂【芳乃】：「あっ、やっ、まだぴゅぴゅっ、て出てます……あっ、こんなに、いっぱい」␂【芳乃】：「啊，呀，还在射……啊，居然有这么多」␂【芳乃】：「啊，呀，還在射……啊，居然有這麼多」
+␂【Masaomi】：Haah! Haah! Haah!␂【将臣】：「はぁ、はぁ、はぁ」␂【将臣】：「呼，呼，呼」␂【將臣】：「呼，呼，呼」
+sprite0 change ev113a/Ea+ev113a/Eb>542,64.5 TIME:300
+execute
+voice0 ０１・芳乃/yos112_149
+␂【Yoshino】：Ah, haah... Ah, hahh, nnn!␂【芳乃】：「あ、はっ、はっ、はっ、はぁぁぁっ……んんっ」␂【芳乃】：「啊，啊，啊，啊，啊……嗯嗯」␂【芳乃】：「啊，啊，啊，啊，啊……嗯嗯」
+␂Yoshino doesn't turn away from my prolonged ejaculation, letting every drop fall on her face.␂収まらない射精から目をそらさずに、精液を顔で受け止め。␂她没有回避我停不下来的射精，用脸接住了我的精液。␂她沒有迴避我停不下來的射精，用臉接住了我的精液。
+␂After a few seconds, my orgasm finally wanes, the last few drops of cum weakly dribbling out.␂そして何度目かの痙攣を終え、ようやく射精は勢いを失い、最後にドロリと垂れ落ちた。␂然后不知道持续了几次的痉挛停了下来，射精总算失去了气势，最后滴落在地上。␂然後不知道持續了多少次的痙攣停了下來，射精總算失去了氣勢，最後滴落在地上。
+voice0 ０１・芳乃/yos112_150
+␂【Yoshino】：Ahh... Haah... Haah...␂【芳乃】：「はぁぁ……はぁぁ……はぁぁ……」␂【芳乃】：「啊……呼……呼……」␂【芳乃】：「啊……呼……呼……」
+␂【Masaomi】：S-Sorry... I didn't think I'd cum so much.␂【将臣】：「ご、ゴメン……思ったよりも出た……」␂【将臣】：「对、对不起……出来得比想象中还多……」␂【將臣】：「對、對不起……出來得比想像中還多……」
+sprite0 change ev113a/Ea TIME:300
+execute
+voice0 ０１・芳乃/yos112_151
+␂【Yoshino】：Mm... Amazing... My face is so sticky now... Haah, haah...␂【芳乃】：「んっ、凄い……私の顔、ドロドロになっちゃいました……はぁ、はぁ」␂【芳乃】：「嗯，好厉害……我的脸都变得黏糊糊的了……呼，呼」␂【芳乃】：「嗯，好厲害……我的臉都變得黏答答的了……呼，呼」
+scene 画面_黒 TIME:0
+streamse0 ■風呂 TIME:0
+	.sprite0 ev113a/Fa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_152
+␂【Yoshino】：I didn't expect so much to come out...␂【芳乃】：「こんなに出るなんて、思ってませんでした……」␂【芳乃】：「没想到会出来这么多……」␂【芳乃】：「沒想到會出來這麼多……」
+␂【Masaomi】：Me neither. I don't think I've ever cum this much before... I'm kinda surprised.␂【将臣】：「俺もだよ。自分でも、こんなに出るなんて……驚いた」␂【将臣】：「我也是。我自己也没想到自己能射这么多……吓了一跳」␂【將臣】：「我也是。我自己也沒想到自己能射這麼多……嚇了一跳」
+voice0 ０１・芳乃/yos112_153
+␂【Yoshino】：Haah... Haah... Even you're surprised?␂【芳乃】：「はぁ……はぁ……将臣さんが驚くぐらい、ですか？」␂【芳乃】：「呼……呼……你自己都吓了一跳吗？」␂【芳乃】：「呼……呼……你自己都嚇了一跳嗎？」
+␂【Masaomi】：That's just how good your mouth felt.␂【将臣】：「それだけ、芳乃の口が気持ちよかったってことだ」␂【将臣】：「毕竟芳乃的嘴实在是太舒服了」␂【將臣】：「畢竟芳乃的嘴實在是太舒服了」
+voice0 ０１・芳乃/yos112_154
+␂【Yoshino】：I'm glad you think so. That means all this effort was worth it.␂【芳乃】：「それなら、よかったです。頑張ったかいがありました」␂【芳乃】：「那就好。我的努力也没有白费」␂【芳乃】：「那就好。我的努力也沒有白費」
+voice0 ０１・芳乃/yos112_155
+␂【Yoshino】：But... semen really is sticky... and it smells quite strongly too.␂【芳乃】：「でも……精液って、すごいドロドロで、ベタベタですね……さっきよりも濃厚な匂いがしてます」␂【芳乃】：「但是……原来精液是这么黏这么稠的东西啊……味道比刚才还重」␂【芳乃】：「但是……原來精液是這麼黏這麼稠的東西啊……味道比剛才還重」
+␂【Masaomi】：Sorry. Was it too much?␂【将臣】：「ごめん、やっぱり無理させた？」␂【将臣】：「抱歉，还是让你勉强自己了？」␂【將臣】：「抱歉，還是讓妳勉強自己了？」
+voice0 ０１・芳乃/yos112_156
+␂【Yoshino】：I'm fine. I'm happy I made you feel so good. But, ah... this scent...␂【芳乃】：「平気です。本当に嬉しかったんですから。でも……ぁぁ……本当に、濃い匂い……」␂【芳乃】：「没事的。我真的很开心。不过……啊啊……味道真的好浓郁……」␂【芳乃】：「沒事的。我真的很開心。不過……啊啊……味道真的好濃郁……」
+␂This is Yoshino's first time looking at semen from up close.␂以前よりも、よりハッキリと精液を感じた芳乃。␂芳乃比以前更加认真地感受着精液的气味。␂芳乃比以前更加認真地感受著精液的氣味。
+␂She stares at my cum with a blank expression.␂その顔は、少しポーッとしているようにも見えた。␂她的脸看上去似乎有些恍惚。␂她的臉看起來似乎有些恍惚。
+␂【Masaomi】：So, uh... what did you think? Let me guess, you never want to look at cum again?␂【将臣】：「精液……どう？　二度と、こういうことはしたくない、とか？」␂【将臣】：「精液……你觉得如何？会让你觉得再也不想做这样的事吗？」␂【將臣】：「精液……妳覺得如何？會讓妳覺得再也不想做這樣的事嗎？」
+voice0 ０１・芳乃/yos112_157
+␂【Yoshino】：Far from it.␂【芳乃】：「そんなことは、ありません」␂【芳乃】：「怎么会呢」␂【芳乃】：「怎麼會呢」
+voice0 ０１・芳乃/yos112_158
+␂【Yoshino】：It's sticky, but... I don't mind this scent. It's kind of intoxicating, actually...␂【芳乃】：「ネチョネチョですが……この匂いも、嫌いでは……ないかも……とってもいやらしい匂い、好き……」␂【芳乃】：「虽然味道很重……但我……不是很讨厌这样的味道……这味道好下流，我很喜欢……」␂【芳乃】：「雖然味道很重……但我……不是很討厭這樣的味道……這味道好煽情，我很喜歡……」
+␂Blushing slightly, Yoshino wiggles her butt.␂恥ずかしそうにしながら、芳乃がお尻を可愛らしく振る。␂满面羞涩的芳乃可爱地晃动着她的臀部。␂滿面羞澀的芳乃可愛地晃動著她的臀部。
+␂【Masaomi】：Ah...␂【将臣】：「………ッ」␂【将臣】：「………」␂【將臣】：「………」
+␂My dick twitches instinctively.␂思わず俺の股間が、再び震えてしまった。␂我的两腿间不禁又抖了一下。␂我的兩腿間不禁又抖了一下。
+voice0 ０１・芳乃/yos112_159
+␂【Yoshino】：Fwah... It's still hard...␂【芳乃】：「……ふあ……まだ、おっきぃ……」␂【芳乃】：「……呼啊……还这么大……」␂【芳乃】：「……呼啊……還這麼大……」
+␂【Masaomi】：Yoshino... can we do it together this time?␂【将臣】：「芳乃……いいかな？　今度は２人で」␂【将臣】：「芳乃……这次我们两个人一起来……可以吗？」␂【將臣】：「芳乃……這次我們兩個人一起來……可以嗎？」
+voice0 ０１・芳乃/yos112_160
+␂【Yoshino】：Yes, let's. You're ready to go again, right?␂【芳乃】：「はい、しましょう。また、わたしとしましょう……いいですよね？」␂【芳乃】：「嗯，来做吧。我们再来做一次吧……可以吧？」␂【芳乃】：「嗯，來做吧。我們再來做一次吧……可以吧？」
+scene 画面_黒 TIME:0
+streamse0 fadeout TIME:1000
+jump :112_01com
+112_01com:
+@CloseArchive ev113a
+@CloseArchive ev113_a
+@OpenArchive ev114a
+␂【Masaomi】：Yeah. I'm good to go anytime.␂【将臣】：「うん、しよう。もっとしよう」␂【将臣】：「嗯，做吧。尽情地做吧」␂【將臣】：「嗯，做吧。盡情地做吧」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev114a/Aa+ev114a/Ab>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_161
+␂【Yoshino】：Up we go...␂【芳乃】：「んっ、しょ……」␂【芳乃】：「嗯，嘿……」␂【芳乃】：「嗯，嘿……」
+␂Yoshino spreads her legs apart and straddles me.␂俺の上に跨る芳乃が、大きく足を広げる。␂芳乃跨在我身上，分开双腿。␂芳乃跨在我身上，分開雙腿。
+␂The moment she does, drops of liquid spill out onto my crotch.␂その時、ポタ……っと、キラキラした雫が滴り落ちた。␂这时，一滴晶莹的露珠滴在我身上。␂這時，一滴晶瑩的露珠滴在我身上。
+␂【Masaomi】：Is it just me, or are you REALLY wet?␂【将臣】：「芳乃、かなり濡れてる……？」␂【将臣】：「芳乃，你这么湿啊……？」␂【將臣】：「芳乃，妳這麼濕啊……？」
+sprite0 change ev114a/Aa
+execute
+voice0 ０１・芳乃/yos112_162
+␂【Yoshino】：～～～!␂【芳乃】：「～～～……ッッ」␂【芳乃】：「～～～」␂【芳乃】：「～～～」
+␂Embarrassed, Yoshino hugs me as a way of trying to distract me.␂俺の一言に、恥ずかしそうにしながら、芳乃は誤魔化すようにギュッと抱きついてきた。␂我这句话让芳乃宛如要遮羞一般紧紧抱住我。␂我這句話讓芳乃宛如要遮羞一般緊緊抱住我。
+␂Normally, you'd think she's just wet from the bath, but that's clearly not the case.␂普通に、温泉に濡れたのかとも思ったけど……違うらしい。␂我以为只是被温泉弄湿的……但看来不是。␂我以為只是被溫泉弄濕的……但看來不是。
+␂Yoshino's just so turned on that her pussy's dripping wet.␂どうやら滴り落ちても不思議ではないぐらい、芳乃のおま●こはトロトロになっているようだ。␂看来芳乃的●穴已经泛滥到能滴下汁液的程度了。␂看來芳乃的小穴已經泛濫到能滴下汁液的程度了。
+␂【Masaomi】：You're already soaked, huh?␂【将臣】：「もう、そんなに濡れてるんだ？」␂【将臣】：「你都这么湿了？」␂【將臣】：「妳都這麼濕了？」
+sprite0 change ev114a/Aa+ev114a/Ab>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_163
+␂【Yoshino】：Well, licking and sucking your dick... really turned me on.␂【芳乃】：「だって……舐めたり咥えたりしてたら……興奮しちゃいます」␂【芳乃】：「因为……刚刚对你的东西又是舔又是含的……让我都兴奋了」␂【芳乃】：「因為……剛剛對你的東西又是舔又是含的……讓我都興奮了」
+voice0 ０１・芳乃/yos112_164
+␂【Yoshino】：And you even let out so much semen...␂【芳乃】：「最後には、精液まで……あんなに出されたら……」␂【芳乃】：「而且最后还……射了这么多的精液……」␂【芳乃】：「而且最後還……射了這麼多的精液……」
+␂【Masaomi】：I guess you have a point...␂【将臣】：「そっか、それはそうだ」␂【将臣】：「是吗，这也是」␂【將臣】：「是嗎，這也是」
+voice0 ０１・芳乃/yos112_165
+␂【Yoshino】：I do. So, please... don't keep me waiting.␂【芳乃】：「そうなんです。だから……あんまり焦らさないで、下さい……」␂【芳乃】：「是的。所以……请不要再挑逗我了……」␂【芳乃】：「是的。所以……請不要再吊我胃口了……」
+␂【Masaomi】：Don't worry. I couldn't hold back even if I wanted to.␂【将臣】：「その心配はいらないよ。俺にも、焦らすような余裕はない」␂【将臣】：「不用担心。我自己都憋不住了，哪有这个心思」␂【將臣】：「不用擔心。我自己都憋不住了，哪有這個心想那麼多」
+voice0 ０１・芳乃/yos112_166
+␂【Yoshino】：Even though you just came?␂【芳乃】：「さっき出したばかりなのに？」␂【芳乃】：「明明刚刚才射过？」␂【芳乃】：「明明剛剛才射過？」
+␂【Masaomi】：You're just too cute, Yoshino.␂【将臣】：「芳乃が可愛すぎるから」␂【将臣】：「因为你实在太可爱了」␂【將臣】：「因為妳實在太可愛了」
+␂【Masaomi】：Besides, with the way you're clinging to me... I'd get turned on no matter what.␂【将臣】：「それに、またこうして密着してるとね……興奮しちゃうよ」␂【将臣】：「而且像这样贴在一起……我又兴奋了」␂【將臣】：「而且像這樣貼在一起……我又興奮了」
+␂Everything from her groin to her breasts is pressed against me. It's like she's kissing me with her whole body.␂下腹部から胸の辺りまで、肌と肌を触れ合わせる。まるで全身でキスしているような感覚。␂两人身体的下腹部到胸口的部分紧紧贴在一起。就像是用全身在接吻一般的感觉。␂兩人身體的下腹部到胸口的部分緊緊貼在一起。就像是用全身在接吻一般的感覺。
+␂This position really drives home just how soft girls are.␂こうしてるだけでも、女の子の柔らかな感触が、十二分に伝わってくる。␂只是这样，我就能明确地感觉到女性特有的那种柔软的触感。␂只是這樣，我就能明確地感覺到女性特有的那種柔軟的觸感。
+␂【Masaomi】：I love it when we're squished together like this.␂【将臣】：「俺、こうやって密着するの、大好きだよ」␂【将臣】：「我很喜欢像这样和你紧贴在一起」␂【將臣】：「我很喜歡像這樣和妳緊貼在一起」
+voice0 ０１・芳乃/yos112_167
+␂【Yoshino】：Me too. I love it.␂【芳乃】：「私も、大好きです」␂【芳乃】：「我也很喜欢」␂【芳乃】：「我也很喜歡」
+voice0 ０１・芳乃/yos112_168
+␂【Yoshino】：I love it so much that... I don't think I'll be able to stop myself.␂【芳乃】：「でも大好き過ぎて……興奮して、我慢が出来なくなりそう、です」␂【芳乃】：「但是我太过喜欢了……兴奋得快要忍耐不住了」␂【芳乃】：「但是我太過喜歡了……興奮得快要忍耐不住了」
+␂Yoshino fidgets a little on top of me.␂芳乃がもじもじと、俺の上で身じろぎをする。␂芳乃扭扭捏捏地在我的身上扭动身体。␂芳乃扭扭捏捏地在我的身上扭動身體。
+voice0 ０１・芳乃/yos112_169
+␂【Yoshino】：Hyah! Ah, nnn... Haah, haah...␂【芳乃】：「ひゃっ、ぁっ、んっ、んんん……はっ、はぁ……はぁ……はぁ……」␂【芳乃】：「呀、啊、嗯、嗯嗯嗯……啊、啊……啊……啊……」␂【芳乃】：「呀、啊、嗯、嗯嗯嗯……啊、啊……啊……啊……」
+␂Even the smallest of movements cause our whole bodies to rub together, stimulating us both.␂そんな小さな動きでも、肌と肌が擦れ合い、新たな刺激を呼び起こした。␂虽然只是很小的动作，但肌肤互相摩擦又带了新的刺激。␂雖然只是很小的動作，但肌膚互相摩擦又帶來了新的刺激。
+␂Which only serves to exacerbate our impatience.␂その刺激は、さらに心の余裕を奪っていく。␂这股刺激越发让我焦躁不堪。␂這股刺激越來越讓我焦躁不堪。
+voice0 ０１・芳乃/yos112_170
+␂【Yoshino】：Haah, ahh, nnn... Please, hurry...␂【芳乃】：「はぁぁ、はぁぁ、んん、もう……早く……」␂【芳乃】：「啊，啊，嗯嗯，我要……快点……」␂【芳乃】：「啊，啊，嗯嗯，我要……快點……」
+␂Yoshino's actions grow bolder.␂身悶えるようにして、芳乃の動きが大きくなる。␂芳乃扭动着身体加大了动作的幅度。␂芳乃扭動著身體加大了動作的幅度。
+␂She starts grinding herself against me.␂まるでグリグリと、俺に押し付けているようだ。␂就像是把整个人顶在我身上一样。␂就像是把整個人頂在我身上一樣。
+␂【Masaomi】：I know I keep saying this, but you've become really aggressive, Yoshino.␂【将臣】：「本当にいやらしくなったね、芳乃」␂【将臣】：「芳乃，你真的变得好好色」␂【將臣】：「芳乃，妳真的變得好色」
+voice0 ０１・芳乃/yos112_171
+␂【Yoshino】：That's because I'm just so happy... It feels like we're becoming one, doesn't it?␂【芳乃】：「だって……本当に幸せなんです。一つに繋がるのって……そう、感じませんか？」␂【芳乃】：「因为……合为一体真的是很幸福的一件事……你不觉得吗？」␂【芳乃】：「因為……合為一體真的是很幸福的一件事……你不覺得嗎？」
+␂【Masaomi】：Yeah, it feels that way to me too.␂【将臣】：「勿論、俺だってそう感じてるよ」␂【将臣】：「我当然也这么觉得了」␂【將臣】：「我當然也這麼覺得了」
+voice0 ０１・芳乃/yos112_172
+␂【Yoshino】：Then... there's no time to waste, right?␂【芳乃】：「じゃあ……焦らす余裕はないんですよね？」␂【芳乃】：「那……你应该没心思再挑逗我了吧？」␂【芳乃】：「那……你應該沒有餘力再挑逗我了吧？」
+␂【Masaomi】：Yeah, there isn't.␂【将臣】：「うん、ない」␂【将臣】：「嗯，没有」␂【將臣】：「嗯，沒有」
+voice0 ０１・芳乃/yos112_173
+␂【Yoshino】：Let's do it, then... Let's have sex.␂【芳乃】：「それならしましょう……セックス、しましょう？」␂【芳乃】：「那我们就开始吧……开始做爱吧？」␂【芳乃】：「那我們就開始吧……開始做愛吧？」
+␂I lift Yoshino up slightly and align my dick with her entrance.␂俺は芳乃の身体を持ち上げるようにして、腰をずらして狙いを定める。␂我抬起芳乃的身体，挪了挪腰部固定目标。␂我抬起芳乃的身體，挪了挪腰部固定目標。
+voice0 ０１・芳乃/yos112_174
+␂【Yoshino】：Ahh, nngh... Ah! That's the wrong spot.␂【芳乃】：「あっ、んんん……あっ……そこ、じゃないです」␂【芳乃】：「啊，嗯嗯嗯……啊……不是那里」␂【芳乃】：「啊，嗯嗯嗯……啊……不是那裡」
+␂【Masaomi】：Is it here?␂【将臣】：「じゃあ、こっち？」␂【将臣】：「那是这边？」␂【將臣】：「那是這邊？」
+voice0 ０１・芳乃/yos112_175
+␂【Yoshino】：Hyah!? You went too far! That's... the wrong hole...␂【芳乃】：「ひゃっ！？　んっ、行き過ぎです、そっちは……違う穴です」␂【芳乃】：「呀！？嗯，有点过了，不是……那边的洞」␂【芳乃】：「呀！？嗯，有點過頭了，不是……那邊的洞」
+␂【Masaomi】：Ah, r-right. Sorry, it wasn't on purpose.␂【将臣】：「そ、そっか。ゴメン、わざとじゃないんだよ」␂【将臣】：「是、是吗。抱歉，我不是故意的」␂【將臣】：「是、是嗎。抱歉，我不是故意的」
+␂Because of the way we're hugging, it's really hard to aim my dick.␂抱きつくように密着しているせいで、どうにも上手く狙いが定まらないな。␂因为我抱着她紧紧贴在一起，实在是不太好瞄准目标啊。␂因為我抱著她緊緊貼在一起，實在是不太好瞄準目標啊。
+␂The two of us keep correcting our position, trying to get the right spot.␂俺たちは、互いを誘導しながら、その穴を探っていく。␂我们一边互相引导，一边寻找正确的洞。␂我們一邊互相引導，一邊尋找正確的洞。
+␂Every time we slide against each other, more precum drips out of my dick, and more of Yoshino's juices spill out.␂自然と俺の先っぽが、トロトロの粘膜を刺激して、その度に芳乃が身体を震わせていた。␂我的尖端自然而然地刺激着粘滑的黏膜，每刺激一次芳乃就颤抖不止。␂我的尖端自然而然地刺激著黏滑的黏膜，每刺激一次芳乃就顫抖不止。
+sprite0 change ev114a/Aa+ev114a/Ac>582,229.5
+execute
+voice0 ０１・芳乃/yos112_176
+␂【Yoshino】：Nn, haah... Hahh, hahh, nngh!␂【芳乃】：「ひっ、ぅぅ……んぁぁっ、はぁ……はぁ……んんっ」␂【芳乃】：「呀，呜……嗯啊啊，呼……呼……嗯嗯」␂【芳乃】：「呀，嗚……嗯啊啊，呼……呼……嗯嗯」
+voice0 ０１・芳乃/yos112_177
+␂【Yoshino】：Almost there... Ah, haah, ngh... Th-There.␂【芳乃】：「もう少し、だけ……あっ、ああ……そ、そこっ」␂【芳乃】：「还差一点点……啊、啊啊……那、那里」␂【芳乃】：「還差一點點……啊、啊啊……對、那裡」
+␂Finally, my dick finds the entrance to her pussy.␂ようやく俺のペニスが、熱く蕩けた穴の入り口に触れる。␂我的阴茎总算碰到了泛滥的洞穴的入口。␂我的陰莖總算碰到了泛濫的洞穴的入口。
+sprite0 change ev114a/Aa+ev114a/Ab>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_178
+␂【Yoshino】：Right there. Nn, nngh...␂【芳乃】：「そこです、んっ……はぁ、はぁ……」␂【芳乃】：「就是那里，嗯……呼、呼……」␂【芳乃】：「就是那裡，嗯……呼、呼……」
+␂【Masaomi】：Alright, I'm sticking it in.␂【将臣】：「じゃあ、挿れるよ」␂【将臣】：「那，我要插了」␂【將臣】：「那，我要插了」
+voice0 ０１・芳乃/yos112_179
+␂【Yoshino】：Ah, it's coming in... I can feel your dick entering my pussy again...␂【芳乃】：「あ、来る……来る……また私の中に、おち●ぽ、来る……」␂【芳乃】：「啊，来了……来了……●棒又进入我的里面来了……」␂【芳乃】：「啊，來了……來了……肉棒又進入我的裡面來了……」
+␂【Masaomi】：Relax, Yoshino. And try lowering your hips.␂【将臣】：「芳乃も、力を抜いて、腰を落としてみて」␂【将臣】：「芳乃，你也放松一下身体，把腰沉下来」␂【將臣】：「芳乃，妳也放鬆一下身體，把腰沉下來」
+voice0 ０１・芳乃/yos112_180
+␂【Yoshino】：Okay... Like this?␂【芳乃】：「はい……こんな感じですか……？」␂【芳乃】：「好……是这样吗……？」␂【芳乃】：「好……是這樣嗎……？」
+␂【Masaomi】：Nnnngh...␂【将臣】：「んんん……ッッ」␂【将臣】：「嗯嗯嗯……」␂【將臣】：「嗯嗯嗯……」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_181
+␂【Yoshino】：Ngh, hyaaaah!?␂【芳乃】：「ひっぁぁぁああああ……ッ！？」␂【芳乃】：「呀啊啊啊啊啊啊啊啊……！？」␂【芳乃】：「呀啊啊啊啊啊啊啊啊……！？」
+␂Just by thrusting my hips a little, I manage to slide all the way inside Yoshino.␂軽く腰を突き出しただけで、ニュルルンッと、一気に俺のペニスが呑みこまれる。␂明明只是轻轻把腰往上一顶，我的阴茎就一口气被“滋溜溜”地吞了进去␂明明只是輕輕把腰往上一頂，我的陰莖就一口氣被“滋溜溜”地吞了進去
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_182
+␂【Yoshino】：Ahh, hahh, aaahh! Ahh... It's in. It's inside me...␂【芳乃】：「ひっ、あっ、はぁぁ……はぁぁーーぁぁ……ああ、入ってる。私の中に、また……はぁ、はぁ」␂【芳乃】：「呀、啊、啊啊……啊啊啊啊啊啊……啊啊、进来了。又进入、我的里面了……啊、啊」␂【芳乃】：「呀、啊、啊啊……啊啊啊啊啊啊……啊啊、進來了。又進入、我的裡面了……啊、啊」
+␂【Masaomi】：Holy shit, Yoshino... You're soaked. And it's crazy hot inside you.␂【将臣】：「芳乃の中……すっごいトロトロ。しかも熱いよ」␂【将臣】：「芳乃的里面……黏糊糊的。而且好热」␂【將臣】：「芳乃的裡面……黏糊糊的。而且好熱」
+sprite0 change ev114a/Ba+ev114a/Bb>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_183
+␂【Yoshino】：Does it feel good?␂【芳乃】：「気持ち、いいですか？」␂【芳乃】：「舒服吗？」␂【芳乃】：「舒服嗎？」
+␂【Masaomi】：Yeah... I can't believe how good it feels...␂【将臣】：「芳乃の中……気持ちよすぎる。本当に凄い、これ……」␂【将臣】：「芳乃的里面……太舒服了。这样太刺激了……」␂【將臣】：「芳乃的裡面……太舒服了。這樣太刺激了……」
+voice0 ０１・芳乃/yos112_184
+␂【Yoshino】：Eheheh... Are you about to cum already?␂【芳乃】：「ふふ……もうイっちゃいそうですか？」␂【芳乃】：「呵呵……已经忍不住了？」␂【芳乃】：「呵呵……已經忍不住了？」
+␂Yoshino's pussy squeezes my dick. Her excitement is probably heightened after how long it took to get started.␂焦れていた分なのか、粘膜がペニス全体を強く抱きしめてきた。␂可能是由于我之前的挑逗，她的粘膜紧紧地包住了我整个阴茎。␂可能是由於我之前的挑逗，她的黏膜緊緊地包住了我整個陰莖。
+␂【Masaomi】：I just came, so that's not happening.␂【将臣】：「いや、さすがにそれは。さっき出したばかりだから」␂【将臣】：「不，还不至于这么快啦。毕竟刚刚才射过一次」␂【將臣】：「不，還不至於這麼快啦。畢竟剛剛才射過一次」
+␂【Masaomi】：Besides, I want to cum with you this time.␂【将臣】：「それに、今度は２人で、だからね」␂【将臣】：「所以，这次我们两个人一起去吧」␂【將臣】：「所以，這次我們兩個人一起去吧」
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_185
+␂【Yoshino】：Yes, that does sound good. But, this... Nngh, hahh! Ahh, hahh!␂【芳乃】：「はい、そうですね。でも、これ……ぅぅっ、ぁぁぁ……はぁ、はぁ……」␂【芳乃】：「嗯，也是。不过这样……呜呜、啊啊啊……呼、呼……」␂【芳乃】：「嗯，也是。不過這樣……嗚嗚、啊啊啊……呼、呼……」
+␂【Masaomi】：What is it? Did I do something wrong? Does it hurt?␂【将臣】：「なに？　苦しい？　もしかして痛い？」␂【将臣】：「怎么了？难受？还是觉得痛？」␂【將臣】：「怎麼了？難受？還是覺得痛？」
+voice0 ０１・芳乃/yos112_186
+␂【Yoshino】：No, it's not that... It's just you've gone in a lot deeper than last time... Ah, ahh... And it's spreading me apart.␂【芳乃】：「いえ、そうじゃなくてはぁ……はぁ……前回よりも深くまで刺さってる気がして……あ、あ、広げられてる」␂【芳乃】：「不，都不是……呼……感觉插得比上次还深……啊，啊，被撑开了」␂【芳乃】：「不，都不是……呼……感覺插得比上次還深……啊，啊，被撐開了」
+sprite0 change ev114a/Ba+ev114a/Bb>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_187
+␂【Yoshino】：I can feel my insides expanding. I'm sure my body is trying to remember your shape. Nnn!␂【芳乃】：「私の中が、広がってるのわかります……きっとこれ、将臣さんの形を覚えようとしてるんですね……んんっ」␂【芳乃】：「我能感觉到我的里面被撑开了……这肯定是说明我的里面想要记住你的形状吧……嗯嗯」␂【芳乃】：「我能感覺到我的裡面被撐開了……這肯定是說明我的裡面想要記住你的形狀吧……嗯嗯」
+␂【Masaomi】：Are you sure it doesn't hurt?␂【将臣】：「痛くはないの？」␂【将臣】：「不会痛吗？」␂【將臣】：「不會痛嗎？」
+voice0 ０１・芳乃/yos112_188
+␂【Yoshino】：Yes, I'm fine. Being connected with you like this makes me so happy... and it feels incredible.␂【芳乃】：「はい、平気です。こうして繋がってると、とっても幸せで……気持ちいいぐらいです」␂【芳乃】：「不会，我没事。像这样结合在一起，我感觉好幸福……好舒服」␂【芳乃】：「不會，我沒事。像這樣結合在一起，我感覺好幸福……好舒服」
+voice0 ０１・芳乃/yos112_189
+␂【Yoshino】：Ahh... You really are all the way inside... Ahh! My stomach feels so full.␂【芳乃】：「ああ……本当に、奥まではいって、あぁあぁ……お腹の中、いっぱいになってる……」␂【芳乃】：「啊啊……真的插进了深处，啊啊啊啊……肚子里被塞得满满的……」␂【芳乃】：「啊啊……真的插進了深處，啊啊啊啊……肚子裡被塞得滿滿的……」
+␂【Masaomi】：Are you even happier than the first time we had sex?␂【将臣】：「初めてのときよりも、幸せ？」␂【将臣】：「比第一次做的时候还要幸福？」␂【將臣】：「比第一次做的時候還要幸福？」
+voice0 ０１・芳乃/yos112_190
+␂【Yoshino】：Yes, I am. I'm sure... it's because we're so close to each other this time.␂【芳乃】：「はい。幸せです。きっと……こうして密着して、繋がれたからだと思います」␂【芳乃】：「是的。我好幸福。这一定是……因为我们像这样贴在一起结合的缘故」␂【芳乃】：「是的。我好幸福。這一定是……因為我們像這樣貼在一起結合的緣故」
+voice0 ０１・芳乃/yos112_191
+␂【Yoshino】：I can feel your warmth even better than before, and it's making me happier than ever. Eheheh.␂【芳乃】：「前よりも、好きな人の温もりがおっきくて、私の幸せもおっきくなってるみたいです、ふふふ」␂【芳乃】：「可能是由于心爱的人的温暖比上一次更多，导致我的幸福也跟着一起变多了，呵呵呵」␂【芳乃】：「可能是由於心愛的人的溫暖比上一次更多，導致我的幸福也跟著一起變多了，呵呵呵」
+␂As if trying to prove her claims, Yoshino squeezes my dick even tighter with her pussy.␂その嬉しさを証明するわけではないだろうが、芳乃のおま●こが強く吸い付いてきた。␂芳乃的●穴紧紧地吸着我。这应该并不是在表现她有多么高兴。␂芳乃的小穴緊緊地吸著我。這應該並不是在表現她有多麼高興。
+␂Holy crap, this tightness...␂これ、この締め付け……。␂这种紧致感……␂這種緊緻感……
+␂Having already experienced the pleasure of sex once, I'm too excited to hold back. I start slowly moving my hips.␂粘膜と擦れ合う快楽を思い出した俺は、我慢できずに軽く腰を揺らしてみる。␂回想起粘膜互相摩擦的快乐的我实在是无法忍受，于是轻轻地动了动腰。␂回想起黏膜互相摩擦的快樂的我實在是無法忍受，於是輕輕地動了動腰。
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_192
+␂【Yoshino】：Ah, ahh! Ah, haah, haah... Nn, nnngh!␂【芳乃】：「はっ、ああぁ……はぁ、はぁ、んっ、んんンっ、はぁぁ……」␂【芳乃】：「哈、啊啊啊……呼，呼，嗯，嗯嗯，啊……」␂【芳乃】：「哈、啊啊啊……呼，呼，嗯，嗯嗯，啊……」
+voice0 ０１・芳乃/yos112_193
+␂【Yoshino】：Amazing. I can tell every time you move... I can feel you going in and out... Ah, ahh, ahh! You're going so deep... Nhaahh!␂【芳乃】：「すごい、動いてるの、わかります……出たり、入ったりして……あっ、あっ、あっあっあっ、また、奥まで……んぁっ」␂【芳乃】：「好厉害，能感觉到你在动……一进一出的……啊，啊，啊啊啊，又到深处……嗯啊」␂【芳乃】：「好厲害，能感覺到你在動……一進一出的……啊，啊，啊啊啊，又到深處……嗯啊」
+␂*squelch* *squelch*␂――ぬちゅ、にゅちゅ。␂――咕啾，咕啾。␂――咕啾，咕啾。
+␂Every time I move, obscene noises echo through the bathroom.␂腰を動かすたびに、淫らな音が浴室に響く。␂我每一次一动腰，淫猥的水声便在浴室里回响。␂我每一次一動腰，淫蕩的水聲便在浴室裡迴響。
+␂They're not loud, but they're definitely distinct.␂決して大きな音ではないけれど、温泉とは全く別の粘ついた水音……。␂虽然声音并不响亮，但这种与温泉不同的粘稠的水声显得极为下流……␂雖然聲音並不響亮，但這種與溫泉不同的黏稠的水聲顯得極為色情……
+voice0 ０１・芳乃/yos112_194
+␂【Yoshino】：Ah, aahh! Nnn... We're making weird noises... Haah, ahh!␂【芳乃】：「あ、ああっ……んんっ、変な、音、しちゃってる……はぁ、はぁ……」␂【芳乃】：「啊，啊啊……嗯嗯，发出、奇怪的声音了……呼，呼……」␂【芳乃】：「啊，啊啊……嗯嗯，發出、奇怪的聲音了……呼，呼……」
+␂【Masaomi】：That's 'cause you're clamping down so tightly.␂【将臣】：「芳乃が、すごい締め付けてるから」␂【将臣】：「是因为你夹得太紧了」␂【將臣】：「是因為妳夾得太緊了」
+sprite0 change ev114a/Ba+ev114a/Bb>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_195
+␂【Yoshino】：Ah! Ah, ah, ahh... I-It's my fault?␂【芳乃】：「ひゃあっ、あっあっあっ……わ、私のせいですか？」␂【芳乃】：「呀啊，啊啊啊……是、是我的错吗？」␂【芳乃】：「呀啊，啊啊啊……是、是我的錯嗎？」
+␂【Masaomi】：You make it sound like it's a bad thing.␂【将臣】：「“せい”ってことはないけど」␂【将臣】：「并不是“错”」␂【將臣】：「並不是“錯”」
+voice0 ０１・芳乃/yos112_196
+␂【Yoshino】：It didn't sound so lascivious the last time we did it... Ahh, aahh! But I guess it's not actually bad.␂【芳乃】：「こんないやらしい音、前はしてなかったのに……あっ、あっ、あぁぁぁ……でも、そうかも、知れません」␂【芳乃】：「明明上次还没有这么下流的声音……啊，啊，啊啊啊啊……但或许确实是这样」␂【芳乃】：「明明上次還沒有這麼下流的聲音……啊，啊，啊啊啊啊……但或許確實是這樣」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_197
+␂【Yoshino】：This... feels really good. Every time you spread my stomach apart... Ah, hahh! Wow... It feels so good!␂【芳乃】：「なんだか、気持ちいいんです、お腹の中、広がって……あ、あ、すごい……これ、気持ちいい……はぁ、はぁ、はぁ」␂【芳乃】：「感觉好舒服，肚子里被撑开……啊，啊，好厉害……这样好舒服……呼，呼，呼」␂【芳乃】：「感覺好舒服，肚子裡被撐開……啊，啊，好厲害……這樣好舒服……呼，呼，呼」
+voice0 ０１・芳乃/yos112_198
+␂【Yoshino】：Maybe because it feels so good, the noises are my body's way of asking for more.␂【芳乃】：「気持ちいいから、もっともっとって、私の身体が言っちゃってるのかもしれません」␂【芳乃】：「实在是太舒服了，我的身体似乎在说想要更加激烈」␂【芳乃】：「實在是太舒服了，我的身體似乎在說想要更加激烈」
+␂【Masaomi】：Should I keep going then?␂【将臣】：「もっとしていい？　動いていい？」␂【将臣】：「可以更激烈一点吗？可以动吗？」␂【將臣】：「可以更激烈一點嗎？可以動嗎？」
+voice0 ０１・芳乃/yos112_199
+␂【Yoshino】：Yes, please. Move more... I want to―␂【芳乃】：「はい、お願いします。動いて、下さい……もっと、気持ちよくし――」␂【芳乃】：「是的，拜托你了。请你动吧……请让我更加舒服――」␂【芳乃】：「是的，拜託你了。請你動吧……請讓我更加舒服――」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_200
+␂【Yoshino】：Aaaah!? Ahh, hahh, hahh! Ahh, haaahh!␂【芳乃】：「――ああああっ！？　あっ、あっ……ああーーっ、はっ、はっ、ああああんっ！」␂【芳乃】：「――啊啊啊啊！？啊，啊……啊啊，哈，哈，啊啊啊啊！」␂【芳乃】：「――啊啊啊啊！？啊，啊……啊啊，哈，哈，啊啊啊啊！」
+␂Unable to wait any longer, I start thrusting before Yoshino can finish her sentence.␂我慢しきれず、芳乃の言葉の途中で、大きく腰を動かした。␂芳乃话还没说完，我就无法忍耐地大幅度活动着腰。␂芳乃話還沒說完，我就無法忍耐地大幅度活動著腰。
+␂I plunge in as deep as I can go, then grind my hips against her.␂腰を上げ、さらに奥まで差し込んで、かき回すように腰をグリグリと回していく。␂我将腰往上顶，把阴茎顶到更深处，然后以搅拌般的动作转着腰。␂我將腰往上頂，把陰莖頂到更深處，然後以攪拌般的動作轉著腰。
+voice0 ０１・芳乃/yos112_201
+␂【Yoshino】：Ahh, aaahh! Ah, hahh, hahh, aahh! This feels amazing! Aaah!␂【芳乃】：「あっ、あーっ、あ、あ、あ、あーっ……お腹の中、すごぃぃ、ああぁっ」␂【芳乃】：「啊，啊，啊，啊，啊，啊……肚子里、好激烈，啊啊啊」␂【芳乃】：「啊，啊，啊，啊，啊，啊……肚子裡、好激烈，啊啊啊」
+␂Trembling in pleasure, Yoshino digs her nails into my back.␂快感に震える芳乃の爪が肌に食い込む。␂芳乃因快感而颤抖不止，她的指甲陷入了我的皮肤。␂芳乃因快感而顫抖不止，她的指甲陷入了我的皮膚。
+␂The squelching noises have gotten louder, but Yoshino's moans are louder yet.␂結合部の水音はさらに大きくなったが、蕩けた芳乃の声がそれをかき消した。␂结合部发出的水声变得更响亮了，但芳乃的浪叫却将它盖了过去。␂結合部發出的水聲變得更響亮了，但芳乃的嬌喘卻將它蓋了過去。
+voice0 ０１・芳乃/yos112_202
+␂【Yoshino】：Ah, ah, ah, aahh! Amazing... Ah, ah, ah... It feels so good! Ah, aaahh!␂【芳乃】：「あ、あ、あああっ、すごっ、しゅごい……あっ、あっ、あっ、あっ、気持ちいい、気持ちよくて……あっ、ああっ」␂【芳乃】：「啊，啊，啊啊啊，好厉、好厉害……啊，啊，啊，啊，好舒服，太舒服了……啊，啊啊」␂【芳乃】：「啊，啊，啊啊啊，好厲、好厲害……啊，啊，啊，啊，好舒服，太舒服了……啊，啊啊」
+␂【Masaomi】：You're twitching, Yoshino.␂【将臣】：「芳乃の中、ヒクヒクしてる」␂【将臣】：「你的里面在一抖一抖的」␂【將臣】：「妳的裡面在一抖一抖的」
+voice0 ０１・芳乃/yos112_203
+␂【Yoshino】：Because, because... it feels too good... Ah, ah... Hyaah, ahh!␂【芳乃】：「だって、だって……お腹の中が、本当にすごぃ……あっあっ、ひゃぁぁ……ッ！」␂【芳乃】：「因为，因为……肚子里真的好舒服……啊啊，呀啊啊……！」␂【芳乃】：「因為，因為……肚子裡真的好舒服……啊啊，呀啊啊……！」
+␂Yoshino lets out a scream, and her body stiffens.␂一際大きな声を上げて、芳乃が身体を強張らせた。␂芳乃发出一阵格外高亢的叫喊，并浑身紧紧绷住。␂芳乃發出一陣格外高亢的叫喊，並渾身緊緊繃住。
+␂I stop thrusting and look at her face.␂思わず腰を止めて、その顔を覗き込む。␂我不由得止住腰，观察她的表情。␂我不由得止住腰，觀察她的表情。
+␂【Masaomi】：Did that hurt?␂【将臣】：「もしかして、痛かった？」␂【将臣】：「难道说觉得痛？」␂【將臣】：「難道說覺得痛？」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_204
+␂【Yoshino】：No, it didn't...␂【芳乃】：「……違います……」␂【芳乃】：「……不是的……」␂【芳乃】：「……不是的……」
+␂She shakes her head vehemently.␂フルフルと首を振る。␂她摇了摇头。␂她搖了搖頭。
+␂Wait... Does that mean she came?␂でも、さっきのは……もしかして？␂不过刚才……难道是？␂不過剛才……難道是？
+␂【Masaomi】：So... you just screamed because it felt good?␂【将臣】：「じゃあ、変な声が出るぐらい、気持ちよかった？」␂【将臣】：「那就是舒服到让你发出奇怪的叫声了？」␂【將臣】：「那就是舒服到讓妳發出奇怪的叫聲了？」
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_205
+␂【Yoshino】：Nn... I got a little tingly.␂【芳乃】：「………………ちょっと、痺れちゃいました」␂【芳乃】：「………………有点发麻」␂【芳乃】：「………………有點發麻」
+␂This time, she nods hesitantly.␂今度は、躊躇いがちに頷く。␂这次她犹犹豫豫着点头。␂這次她猶猶豫豫著點頭。
+␂It was that good, huh?␂そんな声を漏らすぐらいだなんて……。␂没想到能发出那样的声音……␂沒想到能發出那樣的聲音……
+␂【Masaomi】：I'm pretty sure that happened when I knocked up against around here.␂【将臣】：「確か、ここらへんだったかな？」␂【将臣】：「记得是在这边吧？」␂【將臣】：「記得是在這邊吧？」
+␂I shake my hips slightly, watching Yoshino's reaction.␂芳乃の反応を見ながら、腰の位置を変えてみる。␂我一边观察芳乃的反应，一边试着改变腰部的位置。␂我一邊觀察芳乃的反應，一邊試著改變腰部的位置。
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_206
+␂【Yoshino】：Wait, wait! Ah, stop! Mm, mm, nnngh!␂【芳乃】：「あ、待って待って、あっ、ダメ、んっ、んんんぅぅぅ……ぁぁぁ……っ」␂【芳乃】：「啊，等等，等等，啊，不行，嗯，嗯嗯嗯……啊啊啊……」␂【芳乃】：「啊，等等，等等，啊，不行，嗯，嗯嗯嗯……啊啊啊……」
+␂【Masaomi】：Or was it here?␂【将臣】：「それとも、こっちの方だっけ？」␂【将臣】：「还是说是这边？」␂【將臣】：「還是說是這邊？」
+voice0 ０１・芳乃/yos112_207
+␂【Yoshino】：That was a little scary, so... Ah, ah, hyaah!?␂【芳乃】：「さすがに今のは、ちょっと怖いですから……ぁっ、ぁっ、ぁっ、あひっ！？」␂【芳乃】：「刚刚那种感觉我有些害怕……啊，啊，啊，啊呀！？」␂【芳乃】：「剛剛那種感覺我有些害怕……啊，啊，啊，啊呀！？」
+␂Yoshino tries her best to stifle her moans.␂思わず声を押さえ込む芳乃。␂芳乃禁不住压抑着声音。␂芳乃禁不住壓住聲音。
+␂But it's too late. Thanks to my little test earlier, I know where her g-spot is.␂だけど、もう遅い。確認しながら動いたおかげで、今度は場所を覚えたぞ。␂但已经晚了。因为我在一边观察她一边动的原因，这次我搞清楚地方了。␂但已經晚了。因為我在一邊觀察她一邊動的原因，這次我搞清楚地方了。
+␂【Masaomi】：Right here.␂【将臣】：「ココだね」␂【将臣】：「是这里吧」␂【將臣】：「是這裡吧」
+voice0 ０１・芳乃/yos112_208
+␂【Yoshino】：Hyah!? Ah, ah, ahh! N-Not there! Nhaahh!?␂【芳乃】：「ひゃっ！？　あっ、あっ、あっ！　あっ！　そこっ、だめだめッ……んんひあぁぁァァ！？」␂【芳乃】：「呀！？啊，啊，啊！啊！那里不可以……嗯嗯呀啊啊啊！？」␂【芳乃】：「呀！？啊，啊，啊！啊！那裡不可以……嗯嗯呀啊啊啊！？」
+␂【Masaomi】：Let's grind against here some more.␂【将臣】：「ここ、もっと擦るね」␂【将臣】：「那我继续摩擦这里」␂【將臣】：「那我繼續摩擦這裡」
+voice0 ０１・芳乃/yos112_209
+␂【Yoshino】：If you do that, I'll... Ah, ah... Ah, ah, ah, ahh! Haah, haah, aahh!␂【芳乃】：「そんなこっ、したらっ、私……あっ、あっ、あっあっあっあっ、んんんぅぅぅぁああ……ッ！」␂【芳乃】：「在那个地方、这么做的话，我……啊，啊，啊啊啊啊，嗯嗯嗯呜呜啊啊啊……！」␂【芳乃】：「在那個地方、這麼做的話，我……啊，啊，啊啊啊啊，嗯嗯嗯嗚嗚啊啊啊……！」
+␂The pleasure assailing Yoshino is too powerful for her, preventing her from even moving.␂身体を襲う刺激で身動きが取れないのか、俺の上で硬直する芳乃。␂可能是由于直达身体的刺激让芳乃无法动弹，她在我的身上浑身僵直。␂可能是由於直達身體的刺激讓芳乃無法動彈，她在我的身上渾身僵直。
+␂I take advantage of that to continue grinding against the walls of her pussy.␂そんな彼女の、ちょうどお腹の裏の辺りをひたすら擦り上げる。␂我则是一个劲地摩擦她大概正好是腹部内侧的位置。␂我則是不斷地摩擦她大概正好是腹部內側的位置。
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_210
+␂【Yoshino】：Hyaaahh! Ahh! That's... not fair... Aaahh!␂【芳乃】：「ひぁぁんっ、ああぁっ……そこ、グリグリするの、ずるいですよぉ……あああっ」␂【芳乃】：「呀啊啊，啊啊啊……居然刺激那种地方，太狡猾了……啊啊啊」␂【芳乃】：「呀啊啊，啊啊啊……居然刺激那種地方，太狡猾了……啊啊啊」
+␂【Masaomi】：You're the one who asked for more.␂【将臣】：「気持ちよくしていいって、言ってくれたよね」␂【将臣】：「是你说想怎么舒服就怎么来的吧？」␂【將臣】：「是妳說想怎麼舒服就怎麼來的吧？」
+voice0 ０１・芳乃/yos112_211
+␂【Yoshino】：Maybe, ahh! But I didn't know it'd feel like this!␂【芳乃】：「それはぁぁぁ……でも、こんなに痺れるなんて、しらなくてぇ」␂【芳乃】：「这个……但是我没想到会这么麻」␂【芳乃】：「這個……但是我沒想到會這麼麻」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_212
+␂【Yoshino】：Ah, ah... Ah, ah, ah, ah, ahh! Your dick's hitting a weird spot... Ah, ah, ah, ahh!␂【芳乃】：「あっ、あっ、あっ、あっあっあっあっ、お、おち●ぽ、変なところに当たって……あっあっあっ」␂【芳乃】：「啊，啊，啊，啊啊啊啊，●、●棒碰到了奇怪的地方……啊啊啊」␂【芳乃】：「啊，啊，啊，啊啊啊啊，肉、肉棒碰到了奇怪的地方……啊啊啊」
+␂Every time I thrust, Yoshino lets out a different sound.␂腰をうねらせる度、聞いたことのない声が上がる。␂我每动一次腰，她就发出我从未听过的叫喊。␂我每動一次腰，她就發出我從未聽過的叫喊。
+voice0 ０１・芳乃/yos112_213
+␂【Yoshino】：Ah, haaahh! No, no, no, no! Not there!␂【芳乃】：「あっ、ああーーっ……そこそこそこそこ……ッ、だめ！　そこだめっ！」␂【芳乃】：「啊，啊啊啊……那里，那里，那里，那里……不、不可以！那里不可以！」␂【芳乃】：「啊，啊啊啊……那裡，那裡，那裡，那裡……不、不可以！那裡不可以！」
+voice0 ０１・芳乃/yos112_214
+␂【Yoshino】：I keep telling you to stop! Why are you grinding even hardeeeerr!? Aaah!␂【芳乃】：「だめっなのにぃぃ……なんで、なんで強くするんですかぁぁぁーー……ぁぁあああっ！？」␂【芳乃】：「说了不可以的……为、为什么要这么用力啊……啊啊啊啊啊！？」␂【芳乃】：「說了不可以的……為、為什麼要這麼用力啊……啊啊啊啊啊！？」
+␂【Masaomi】：Because I want you to feel good.␂【将臣】：「俺も、芳乃に気持ちよくなって欲しいんだ」␂【将臣】：「因为我也想让芳乃舒服起来」␂【將臣】：「因為我也想讓芳乃舒服起來」
+voice0 ０１・芳乃/yos112_215
+␂【Yoshino】：Nngh, nhaahh, hahh, hahh! Aaahh!␂【芳乃】：「んんっ、んぁ、んぁ、あああぁぁーーぁぁっ」␂【芳乃】：「嗯嗯，嗯，嗯啊，啊啊啊啊啊啊啊」␂【芳乃】：「嗯嗯，嗯，嗯啊，啊啊啊啊啊啊啊」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_216
+␂【Yoshino】：You're hitting a weird place again! ␂【芳乃】：「変なところに当たってる、当たってますよぉ……ッ！」␂【芳乃】：「碰到了，碰到奇怪的地方了……！」␂【芳乃】：「碰到了，碰到奇怪的地方了……！」
+␂【Masaomi】：You sound like you're enjoying it, though.␂【将臣】：「気持ちよそうな声だよね？」␂【将臣】：「你的声音听起来貌似很舒服呢」␂【將臣】：「妳的聲音聽起來好像很舒服呢」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_217
+␂【Yoshino】：It does feel good, but I feel like I'm going numb... Haah, haah, ah, ahh! I can't take much more of this!␂【芳乃】：「そこは、気持ちいいといいますか、痺れるみたいで……ぁっ、ぁっ、あああっ、本当、だめっ、なのにっ！」␂【芳乃】：「那里，虽然是舒服，但感觉就跟麻痹了一样……啊，啊，啊啊啊，明明、真的、受不了的！」␂【芳乃】：「那裡，雖然是舒服，但感覺就跟麻痺了一樣……啊，啊，啊啊啊，明明、真的、受不了的！」
+voice0 ０１・芳乃/yos112_218
+␂【Yoshino】：Whenever you touch me there... Aahh! It's like when you played with my clitoris. My head's going blank!␂【芳乃】：「そこ、ぐりぐりされると……ぁぁぁっ、くりっ、とりすっ、みたいに、頭、まっしろになっちゃいますからっ」␂【芳乃】：「刺激那种地方的话……啊啊啊，就跟、刺激、阴蒂一样，大脑会一片空白的」␂【芳乃】：「刺激那種地方的話……啊啊啊，就跟、刺激、陰蒂一樣，大腦會一片空白」
+␂【Masaomi】：Doesn't that mean... you're about to cum?␂【将臣】：「それって……イきそうってこと……？」␂【将臣】：「也就是……要高潮了……？」␂【將臣】：「也就是……要高潮了……？」
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_219
+␂【Yoshino】：I, I don't know! Ahh! It's like when you played with my clitoris... but different at the same time. Ahh, ahh, ahh!␂【芳乃】：「わっ、わかんないっ、ですっ……ぁぁっ、クリトリスと、同じような……でも、違うようなっ、あっあっあっ」␂【芳乃】：「我、我不知、道……啊啊，和阴蒂、一样……但是又不一样，啊啊啊」␂【芳乃】：「我、我不知、道……啊啊，和陰蒂、一樣……但是又不一樣，啊啊啊」
+voice0 ０１・芳乃/yos112_220
+␂【Yoshino】：Ah, hahh, hahh, hahh... I'm melting... My pussy's melting! Ahh, hahh, aaahh!␂【芳乃】：「あっあっあっあっ、溶けちゃう……わたしのおま●こ、とけちゃいそうです……ぁぁああっ！」␂【芳乃】：「啊啊啊啊，要融化了……我的●穴貌似要融化了……啊啊啊啊！」␂【芳乃】：「啊啊啊啊，要融化了……我的小穴好像要融化了……啊啊啊啊！」
+␂【Masaomi】：I don't know if you're melting, but you're definitely dripping.␂【将臣】：「もう十分溶けちゃってるよ。芳乃の中、ドロドロになってるよ」␂【将臣】：「已经融化了啊。你的里面都泛滥了」␂【將臣】：「已經融化了啊。妳的裡面都泛濫了」
+␂I don't even have to look to know.␂目で見て確認するまでもない。␂用不着用肉眼去确认。␂用不著用肉眼去確認。
+␂Her juices are covering my lower half.␂下腹部にネチャネチャと、粘つく水がさっきから飛び散っている。␂粘稠的汁液从刚才起就一直在下腹部处四溅。␂黏稠的汁液從剛才起就一直在下腹部處四濺。
+␂Knowing that Yoshino's having a good time makes me harder too.␂それだけ、芳乃が感じてくれてるってことが、俺の興奮に拍車をかけた。␂这也说明芳乃现在多么有快感，并且也加速了我的兴奋。␂這也說明芳乃現在多麼有快感，並且也加速了我的興奮。
+␂【Masaomi】：I want you to feel good, Yoshino. I want both of us to feel good.␂【将臣】：「俺は、芳乃に気持ちよくなって欲しい。もっと一緒に気持ちよくなりたいんだ」␂【将臣】：「我想让你舒服起来。我想让我们两人一起更加舒服起来」␂【將臣】：「我想讓妳舒服起來。我想讓我們兩人一起更加舒服起來」
+voice0 ０１・芳乃/yos112_221
+␂【Yoshino】：But I'm scared. This isn't like before... So... So... Nngh, aahhh!␂【芳乃】：「でも私っ、こわいんです、これ、前とは違う感覚で……だから、だから……んんっ、あああああ……ッッ！」␂【芳乃】：「但是，我好害怕，这种和之前不一样的感觉……所以，所以……嗯嗯，啊啊啊啊啊……！」␂【芳乃】：「但是，我好害怕，這種和之前不一樣的感覺……所以，所以……嗯嗯，啊啊啊啊啊……！」
+␂【Masaomi】：Just hold on to me. You'll be fine as long as I'm here.␂【将臣】：「もっと強く抱きついて。俺の事、感じてていいから」␂【将臣】：「更加用力地抱住我。更加密切地感受我」␂【將臣】：「更加用力地抱住我。更加密切地感受我」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_222
+␂【Yoshino】：Nnnngh!␂【芳乃】：「んんんんっっ」␂【芳乃】：「嗯嗯嗯嗯」␂【芳乃】：「嗯嗯嗯嗯」
+␂Yoshino hugs me more tightly, clinging to me like a child.␂さらに腕に力を込めた芳乃は、子供みたいに俺に抱きつく。␂芳乃的双手更加用力，她就像是小孩子一样抱住我。␂芳乃的雙手更加用力，她就像是小孩子一樣抱住我。
+␂【Masaomi】：Just keep feeling me through your pussy to remind yourself I'm here... Nn, nngh...␂【将臣】：「そのまま肌とおま●こで、俺の事を感じてて……んっ、んっ」␂【将臣】：「就这样用肌肤和●穴来感受我……嗯，嗯」␂【將臣】：「就這樣用肌膚和小穴來感受我……嗯，嗯」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_223
+␂【Yoshino】：I am! I can feel you moving inside me, and it's making me numb! Ah, ah, ah, ah, ah!␂【芳乃】：「感じてますっ、中っ、こしゅられるたび、痺れてっ、あっあっあっあっあっ！」␂【芳乃】：「感觉到了，里面每一次被摩擦，就感觉麻麻的，啊啊啊啊啊！」␂【芳乃】：「感覺到了，裡面每一次被摩擦，就感覺麻麻的，啊啊啊啊啊！」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_224
+␂【Yoshino】：Nhaahh, ah, aahhh! It feels like I'm floating! This isn't normal!␂【芳乃】：「んんぁ、ああああぁぁぁーー………身体、ふわふわして、ヘン、ヘンですっ」␂【芳乃】：「嗯嗯，啊啊啊啊啊啊啊啊………身体、轻飘飘的，我感觉、好奇怪」␂【芳乃】：「嗯嗯，啊啊啊啊啊啊啊啊………身體、輕飄飄的，我感覺、好奇怪」
+␂【Masaomi】：Don't try to resist it. Just let it happen.␂【将臣】：「我慢しないで。そのままイって」␂【将臣】：「不要忍耐。就这样高潮吧」␂【將臣】：「不要忍耐。就這樣高潮吧」
+voice0 ０１・芳乃/yos112_225
+␂【Yoshino】：Ahh, aahh, aaaahh! Not there! Not there! Aaaaahh!␂【芳乃】：「あっ、ああっ、あああっ、そこだめ、そこだめぇぇ……ぁぁぁあぁああァ！」␂【芳乃】：「啊，啊啊，啊啊啊，那里不可以，那里不可以……啊啊啊啊啊啊啊！」␂【芳乃】：「啊，啊啊，啊啊啊，那裡不可以，那裡不可以……啊啊啊啊啊啊啊！」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_226
+␂【Yoshino】：Hnngh, nnnnnnnnn!␂【芳乃】：「んんんんんんんーーーーーーー………………ぅぅぅッッッ」␂【芳乃】：「嗯嗯嗯嗯嗯嗯嗯————————呜呜呜」␂【芳乃】：「嗯嗯嗯嗯嗯嗯嗯————————嗚嗚嗚」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev114a/Ba+ev114a/Bg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂Yoshino hangs onto me for dear life.␂落ちてしまわないように、必死にしがみつく芳乃。␂芳乃拼命地抓着我不让自己掉下去。␂芳乃拚命地抓著我不讓自己掉下去。
+␂Her whole body spasms... She must have just orgasmed.␂ビクビクと身体を震わせるその姿は……やっぱりイったんだ。␂看她浑身发抖的样子……果然是高潮了。␂看她渾身發抖的樣子……果然是高潮了。
+sprite0 change ev114a/Ba+ev114a/Bc>582,229.5
+execute
+voice0 ０１・芳乃/yos112_227
+␂【Yoshino】：Haah, haah... Ah, haah! Haah, haah... Amazing... That was amazing... Haah, haah...␂【芳乃】：「はっ、はひっ、はぁ、はぁ、はぁ、はぁ、ああっ、すごぃ……なんだか、すごいです、これぇ……はぁ、はぁ」␂【芳乃】：「哈，哈，呼，呼，呼，啊啊，好厉害……这样实在是太刺激了……呼，呼」␂【芳乃】：「哈，哈，呼，呼，呼，啊啊，好厲害……這樣實在是太刺激了……呼，呼」
+␂Basking in the afterglow of her orgasm, Yoshino unconsciously squeezes down on my dick.␂絶頂を迎えた芳乃の粘膜が、擦り上げていたペニスを抱きしめながら、きゅぅぅぅ……っと引き締められる。␂迎来绝顶的芳乃的黏膜一边紧紧包着不停摩擦的阴茎，一边一阵一阵地收缩。␂迎來絕頂的芳乃的黏膜一邊緊緊包著不停摩擦的陰莖，一邊一陣一陣地收縮。
+␂【Masaomi】：Whoa! This is super tight.␂【将臣】：「ぅあっ、その締め付け、凄い」␂【将臣】：「呜啊，夹得好紧」␂【將臣】：「嗚啊，夾得好緊」
+␂I instinctively buck my hips.␂思わず腰を動かす俺。␂我忍不住动起腰来。␂我忍不住動起腰來。
+␂Moving inside her when she's this tight feels amazing.␂凄い締め付けの中では、それすらも快感となって襲ってくる。␂就连这阵强烈的紧致也化为了快感。␂就連這陣強烈的緊緻也化為了快感。
+␂But then...␂しかも――␂而且――␂而且――
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_228
+␂【Yoshino】：Aahn! Don't leave me yet... Nnngh!␂【芳乃】：「あんんっ、まだ離れちゃダメです……んんっ」␂【芳乃】：「啊嗯嗯，还不能放开……嗯嗯」␂【芳乃】：「啊嗯嗯，還不能放開……嗯嗯」
+␂Yoshino thrusts her hips, chasing down my dick.␂芳乃が可愛らしいお尻を振って、俺を追ってきた。␂芳乃摇着可爱的臀部缠着我不放。␂芳乃搖著可愛的臀部纏著我不放。
+␂【Masaomi】：Ah!?␂【将臣】：「――ッ！？」␂【将臣】：「――！？」␂【將臣】：「――！？」
+␂A wave of pleasure assails me as our movements sync.␂自然と抜き差しする形になって、強烈な刺激が――！？␂于是彼此的性器间自然地抽出又插入，强烈的刺激又――！？␂於是彼此的性器間自然地抽出又插入，強烈的刺激又――！？
+␂Shit, at this rate I'm gonna cum too!␂だ、ダメだ、このままジッとしてても、イってしまう！␂不、不行，光是这样不动我就要射了！␂不、不行，光是這樣不動我就要射了！
+␂【Masaomi】：Y-Yoshino... can I cum?␂【将臣】：「よ、芳乃……このまま、出していい？」␂【将臣】：「芳、芳乃……我可以就这样射出来吗？」␂【將臣】：「芳、芳乃……我可以就這樣射出來嗎？」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_229
+␂【Yoshino】：Haah, haah... H-Huh?␂【芳乃】：「はぁ、はぁ……ふぁ、え？」␂【芳乃】：「呼，呼……呼啊，哎？」␂【芳乃】：「呼，呼……呼啊，咦？」
+␂【Masaomi】：I wanna cum again. I can't hold it in any longer.␂【将臣】：「また出したいんだ、我慢できないんだ」␂【将臣】：「我又想射了，忍不住了」␂【將臣】：「我又想射了，忍不住了」
+␂As I say that, I thrust upwards a little.␂そう言いながら、俺は軽く身体をゆすり続けていた。␂我一边说一边轻轻地晃动身体。␂我一邊說一邊輕輕地晃動身體。
+␂I think I'll cum even if I stay still like this. So I figure that if I'm gonna blow my load either way, I may as well go all out doing it!␂これでも十分気持ちいいけど……どうせイくならいっそ、もっと芳乃の身体を貪ってしまいたい……っ！␂虽然光是这样就很舒服了……但反正总归都要射，那我再多享受一下芳乃的身体好了……！␂雖然光是這樣就很舒服了……但反正總歸都要射，那我再多享受一下芳乃的身體好了……！
+voice0 ０１・芳乃/yos112_230
+␂【Yoshino】：Yes... Haah... Haah... You want to cum again, right? Yes, do it.␂【芳乃】：「はい……はぁ……はぁ……また、イっちゃうんですね、いいですよ、どんどん出しちゃって下さい」␂【芳乃】：「好的……呼……呼……你又要射了是吧，可以的，请尽情地射出来」␂【芳乃】：「好的……呼……呼……你又要射了是吧，可以的，請盡情地射出來」
+␂【Masaomi】：Alright, I'm gonna start again.␂【将臣】：「じゃあ、動くからね」␂【将臣】：「那，我要动了」␂【將臣】：「那，我要動了」
+␂I plunge my cock deep into Yoshino once more.␂再び、芳乃の奥まで一気に突き入れる。␂再次一口气插进芳乃深处。␂再次一口氣插進芳乃深處。
+␂Seeking even greater pleasure, I grind against her deepest parts.␂そのまま、快楽を追い求めてグリグリとかき回していった。␂就这样激烈地来回搅动贪图着快乐。␂就這樣激烈地來回攪動貪圖著快樂。
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_231
+␂【Yoshino】：Ah, haah, haah, aaahh! Not again! Aaahh! Not there! Aaaaahh!␂【芳乃】：「あっあっあっああああ……またそこっ……うああああーーっ、そこはだめですよ、ぁぁぁぁあああ！」␂【芳乃】：「啊啊啊啊啊啊啊啊啊啊……又是那里……呜啊啊啊啊，那里不可以，啊啊啊啊啊啊啊啊！」␂【芳乃】：「啊啊啊啊啊啊啊啊啊啊……又是那裡……嗚啊啊啊啊，那裡不可以，啊啊啊啊啊啊啊啊！」
+sprite0 change ev114a/Ba+ev114a/Bf>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_232
+␂【Yoshino】：Ah, ahh! A-Amazing! I can't... Ah, ahh! I changed my mind! Stop moving!␂【芳乃】：「あっ、あっ、そこ、すごぃ、しびれてぇ……あっ、あっ、や、やっぱりうごくのだめです……っ」␂【芳乃】：「啊，啊，那里，好厉害，好麻……啊，啊，还、还是不要动好了……」␂【芳乃】：「啊，啊，那裡，好厲害，好麻……啊，啊，還、還是不要動好了……」
+␂【Masaomi】：Sorry, but I couldn't stop even if I wanted to.␂【将臣】：「ごめん、無理だよ。俺、もう止まれそうにないんだ」␂【将臣】：「抱歉，办不到。我已经停不下来了」␂【將臣】：「抱歉，辦不到。我已經停不下來了」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_233
+␂【Yoshino】：You... Hahh, aaahh, aaaahh! Haah, haah, aaaah!␂【芳乃】：「そんなっ……ぅぅぅぅあああっ！　はぁはぁはぁ、んんん……っ！」␂【芳乃】：「怎么能……呜啊啊啊啊啊啊！啊啊啊，嗯嗯嗯……！」␂【芳乃】：「怎麼能……嗚啊啊啊啊啊啊！啊啊啊，嗯嗯嗯……！」
+␂【Masaomi】：I'm close to cumming, so just hold on for a bit.␂【将臣】：「俺も、もうすぐイくから、このままさせて」␂【将臣】：「我也很快就要射了，你忍耐一下」␂【將臣】：「我也很快就要射了，妳忍耐一下」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_234
+␂【Yoshino】：But at this rate, I'll, I'll... Aaahh! Aaaahh!␂【芳乃】：「でもこのままだと、わたしっ、わたひっまたぁぁぁ……ああああぁああああ……っっ！」␂【芳乃】：「但是继续这样下去，我、我又要……啊啊啊啊啊啊啊啊啊啊啊……！」␂【芳乃】：「但是繼續這樣下去，我、我又要……啊啊啊啊啊啊啊啊啊啊啊……！」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_235
+␂【Yoshino】：Can you at least stop rubbing me there―Ah, aahhh! Ah, ah, haahh! Aaaaaahhhh!␂【芳乃】：「せめてっ、そこ、擦るのやめ――ぁぁぁあああアアッ！　あーっ！　あーっ！　んっっんんんーーーーーー……ッッ！！」␂【芳乃】：「至少，不要，摩擦那里――啊啊啊啊啊啊啊啊啊！啊！啊！嗯嗯嗯嗯————————！！」␂【芳乃】：「至少，不要，摩擦那裡――啊啊啊啊啊啊啊啊啊！啊！啊！嗯嗯嗯嗯————————！！」
+␂Yoshino starts trembling again.␂また、芳乃の身体が大きく震えた。␂芳乃的身体又在剧烈地颤抖。␂芳乃的身體又在劇烈地顫抖。
+␂And her pussy clamps down on my dick even harder than before.␂熱く濡れた粘膜も、きゅんきゅんとペニスを締め付けてくる。␂又热又湿的黏膜也一阵阵地收缩着夹住阴茎。␂又熱又濕的黏膜也一陣陣地收縮著夾住陰莖。
+␂【Masaomi】：Ngh...␂【将臣】：「くぅ……っ」␂【将臣】：「唔……」␂【將臣】：「嗚……」
+␂But even then, I don't stop thrusting. In fact...␂それでも腰の動きを止めない。というよりも――␂但我的腰停不下来。更准确地说――␂但我的腰停不下來。更準確地說――
+␂【Masaomi】：It feels too good to stop anymore...␂【将臣】：「こんなの、気持ちよすぎて……止められない」␂【将臣】：「这样太舒服了……我停不下来」␂【將臣】：「這樣太舒服了……我停不下來」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_236
+␂【Yoshino】：Nnngh! Haah, haah, haah! Haah, haah haah... Aaah!? You're still going!?␂【芳乃】：「んんっ、はぁあっ、はぁ、はひっ……はひっ、はぁ、はぁ……あぁぁ！？　まだっ、こすれてるぅ」␂【芳乃】：「嗯嗯，啊啊，啊，啊……啊，啊，啊……啊啊啊！？又在、摩擦」␂【芳乃】：「嗯嗯，啊啊，啊，啊……啊，啊，啊……啊啊啊！？又在、摩擦」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_237
+␂【Yoshino】：Ah... Ah, ah, ah, ahh! Aaaahh! I'm going completely numb... I can't take any more of this!␂【芳乃】：「あっ、あっ、あっ、あああぁぁあぁ……からだ、しびれ、っぱなしになっちゃいます……やだ、もうだめなんですよぉ」␂【芳乃】：「啊，啊，啊，啊啊啊啊啊啊……身体、总是在发麻、停不下来……不要，我要受不了了」␂【芳乃】：「啊，啊，啊，啊啊啊啊啊啊……身體、總是在發麻、停不下來……不要，我要受不了了」
+␂【Masaomi】：I'm almost there.␂【将臣】：「俺も、もうすぐだから」␂【将臣】：「我也马上就要来了」␂【將臣】：「我也馬上就要去了」
+sprite0 change ev114a/Ba+ev114a/Bd>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_238
+␂【Yoshino】：You big meanie! You meanieee! Nngh, ahh, ahh! Hurry up and cum already! Or else I'll... I'll―␂【芳乃】：「いじわるっ、いじわるぅぅぅ……んんっあっあっああっ、はやくイって下さい、じゃないとわたし……わたしぃぃ」␂【芳乃】：「你欺负人，你欺负人……嗯嗯啊啊啊，请你快点射出来，不然我……我要」␂【芳乃】：「你欺負人，你欺負人……嗯嗯啊啊啊，請你快點射出來，不然我……我要」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_239
+␂【Yoshino】：Ah, ah, ah, aaaaahh... I'm cumming! I'm cumming again! Aaaaaaaaahh!␂【芳乃】：「ああああ……くる、くるくる、またくるぅぅぅ……ぅぅぅああああああ……っっ！」␂【芳乃】：「啊啊啊啊……来了，来了来了，又要来了……呜呜呜啊啊啊啊啊啊……！」␂【芳乃】：「啊啊啊啊……去了，去了去了，又要去了……嗚嗚嗚啊啊啊啊啊啊……！」
+␂Even as Yoshino orgasms, I keep thrusting.␂絶頂で震える芳乃の中で、俺はひたすらペニスの抜き差しを続ける。␂我只顾着拼命在因绝顶而颤抖的芳乃的体内抽插自己的阴茎。␂我只顧著拚命在因絕頂而顫抖的芳乃的體內抽插自己的陰莖。
+voice0 ０１・芳乃/yos112_240
+␂【Yoshino】：Nngh, hahh, hahh! Ah, ah, nngh! Nnhaaahh, aaahh!␂【芳乃】：「んっ、んひぃぃっ！？　あっ、あっ、んんっ、んぐぅぅぅ……ぅぅぅんんッ！」␂【芳乃】：「嗯，嗯啊！？啊，啊，嗯嗯，嗯咕……呜呜呜嗯嗯！」␂【芳乃】：「嗯，嗯啊！？啊，啊，嗯嗯，嗯咕……嗚嗚嗚嗯嗯！」
+voice0 ０１・芳乃/yos112_241
+␂【Yoshino】：Aaahh! Ah, ah, haah, haah... H-Hurry! Hurry up and cum already! Ah, ah, aaahh!␂【芳乃】：「あああっ、あっ、あっ、あっ、あっ、は、はやくぅ……\nぁぁぁあっ、はやくはやくはやくっ、んっ、\nんんーーー……ッ！！」␂【芳乃】：「啊啊啊，啊，啊，啊，啊，快、快点……啊啊啊啊，快点快点快点，嗯，嗯嗯——！！」␂【芳乃】：「啊啊啊，啊，啊，啊，啊，快、快點……啊啊啊啊，快點快點快點，嗯，嗯嗯——！！」
+␂【Masaomi】：Aah! I'm cumming!␂【将臣】：「ああ、イく、イくよ」␂【将臣】：「啊啊，射、射了」␂【將臣】：「啊啊，射、射了」
+@CloseArchive ev114a
+112_01com_sel:
+@OpenArchive ev114a
+␅select 0:"Fill her pussy with cum" 1:"Shower her with cum"␅select 0:"中を俺で満たしたい" 1:"白いシャワーを浴びせたい"␅select 0:"用我的子孙填满她的身体" 1:"让她沐浴纯白"␅select 0:"用我來填滿她的身體" 1:"讓她沐浴純白"
+if lwrk[0] == 0
+jump :112_02A
+endif
+if lwrk[0] == 1
+	jump :112_02B
+endif
+112_02A:
+.sprite0 ev114a/Ba+ev114a/Bd>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_242
+␂【Yoshino】：Cum! Hurry up and come already! If you don't do it soon, I'll... Ah, ah, hahh, ah, ahh!␂【芳乃】：「だして、はやくだして、じゃないと、わたひ、また……あ、あ、あぃっ、あぃっ……ぅぅぅああっ」␂【芳乃】：「射出来，快点射出来，不然，我、又要……啊，啊，啊，啊……呜呜呜啊啊」␂【芳乃】：「射出來，快點射出來，不然，我、又要……啊，啊，啊，啊……嗚嗚嗚啊啊」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_243
+␂【Yoshino】：Nhaaaaaaaahhh! I can't! I can't anymore! Ah, hahh, ah... I'm cumming agaaainnn!␂【芳乃】：「んぁあぁぁひぁあぁァァァァ……むり、むりぃ……あっあっあっ、またくる、ああああ、またくるぅぅぅぅ！」␂【芳乃】：「嗯啊啊啊啊呀啊啊啊啊啊啊啊……不行、不行了……啊啊啊，又要来了，啊啊啊啊，又要来了！」␂【芳乃】：「嗯啊啊啊啊呀啊啊啊啊啊啊啊……不行、不行了……啊啊啊，又要來了，啊啊啊啊，又要來了！」
+␂【Masaomi】：Y-Yoshino!␂【将臣】：「よ、芳乃！」␂【将臣】：「芳、芳乃！」␂【將臣】：「芳、芳乃！」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_244
+␂【Yoshino】：Ngh! Nnnnnnnnnnnnngh!␂【芳乃】：「んんっ、んんんんんんんんーーーーーーーーーーーーーーーーーーーーー………ッッ！」␂【芳乃】：「嗯嗯，嗯嗯嗯嗯嗯嗯嗯嗯嗯————————————————————！」␂【芳乃】：「嗯嗯，嗯嗯嗯嗯嗯嗯嗯嗯嗯————————————————————！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+scene 画面_黒 TIME:0
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+execute
+sprite0 change ev114a/Ca+ev114a/Cg>580.5,229.5
+execute
+␂【Masaomi】：Gahh!␂【将臣】：「くぅぅ……っ」␂【将臣】：「咕呜……」␂【將臣】：「咕嗚……」
+␂I pour everything I have inside Yoshino's trembling body.␂震える芳乃の身体の中に、有り余る欲望を注ぎ込んでいく。␂我将所有的欲望灌入芳乃颤抖不止的体内。␂我將所有的慾望灌入芳乃顫抖不止的體內。
+␂I can hardly believe it's my second orgasm with how much cum there is.␂二回目の射精とは思えないソレは、脳みそがショートしそうな感覚をもたらした。␂这次射精量大到根本不像已经射过一回，让我产生了一种大脑短路的感觉。␂這次射精量大到根本不像已經射過一回，讓我產生了一種大腦短路的感覺。
+sprite0 change ev114a/Ca+ev114a/Ce>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_245
+␂【Yoshino】：Ahh! Aaahh... I can feel it inside me... It's so hot... Aaah!␂【芳乃】：「あっ、あああっ、中に、出てる……熱いの、ででるぅ……ぅぅっ、ぁぁぁぁあ……」␂【芳乃】：「啊，啊啊啊，在里面、出来了……热热的东西、出来了……呜呜，啊啊啊啊啊……」␂【芳乃】：「啊，啊啊啊，在裡面、出來了……熱熱的東西、出來了……嗚嗚，啊啊啊啊啊……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 150
+sprite0 change ev114a/Ca+ev114a/Cg>580.5,229.5
+execute
+␂And my ejaculation just keeps going.␂それでも止まらない射精。␂但射精还是停不下来。␂但射精還是停不下來。
+␂Yoshino tightens around me to squeeze out every last drop of cum.␂――ドクン、ドクドクッッ！　と、搾り取られるように、精液が芳乃の中に広がっていく。␂――精液如同被榨取一般地“咕嘟，咕嘟咕嘟！”地填满芳乃的内部。␂――精液如同被榨取一般地“咕嘟，咕嘟咕嘟！”地填滿芳乃的內部。
+	.sprite0 ev114a/Ca+ev114a/Cg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Ca+ev114a/Cf>580.5,229.5
+	.sprite0 ev114a/Ca+ev114a/Cf>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Ca+ev114a/Cg>580.5,229.5
+	.sprite0 ev114a/Ca+ev114a/Cg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Ea+ev114a/Eg>580.5,229.5
+	.sprite0 ev114a/Ea+ev114a/Eg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Ea+ev114a/Eh>580.5,229.5
+	.sprite0 ev114a/Ea+ev114a/Eh>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :112_02com
+112_02B:
+.sprite0 ev114a/Ba+ev114a/Bd>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０１・芳乃/yos112_242
+␂【Yoshino】：Cum! Hurry up and come already! If you don't do it soon, I'll... Ah, ah, hahh, ah, ahh!␂【芳乃】：「だして、はやくだして、じゃないと、わたひ、また……あ、あ、あぃっ、あぃっ……ぅぅぅああっ」␂【芳乃】：「射出来，快点射出来，不然，我、又要……啊，啊，啊，啊……呜呜呜啊啊」␂【芳乃】：「射出來，快點射出來，不然，我、又要……啊，啊，啊，啊……嗚嗚嗚啊啊」
+sprite0 change ev114a/Ba+ev114a/Be>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_243
+␂【Yoshino】：Nhaaaaaaaahhh! I can't! I can't anymore! Ah, hahh, ah... I'm cumming agaaainnn!␂【芳乃】：「んぁあぁぁひぁあぁァァァァ……むり、むりぃ……あっあっあっ、またくる、ああああ、またくるぅぅぅぅ！」␂【芳乃】：「嗯啊啊啊啊呀啊啊啊啊啊啊啊……不行、不行了……啊啊啊，又要来了，啊啊啊啊，又要来了！」␂【芳乃】：「嗯啊啊啊啊呀啊啊啊啊啊啊啊……不行、不行了……啊啊啊，又要來了，啊啊啊啊，又要來了！」
+␂【Masaomi】：Y-Yoshino!␂【将臣】：「よ、芳乃！」␂【将臣】：「芳、芳乃！」␂【將臣】：「芳、芳乃！」
+sprite0 change ev114a/Ba+ev114a/Bg>580.5,229.5
+execute
+voice0 ０１・芳乃/yos112_244
+␂【Yoshino】：Ngh! Nnnnnnnnnnnnngh!␂【芳乃】：「んんっ、んんんんんんんんーーーーーーーーーーーーーーーーーーーーー………ッッ！」␂【芳乃】：「嗯嗯，嗯嗯嗯嗯嗯嗯嗯嗯嗯————————————————————！」␂【芳乃】：「嗯嗯，嗯嗯嗯嗯嗯嗯嗯嗯嗯————————————————————！」
+␂【Masaomi】：Ah, aahh...␂【将臣】：「うっ、ぁぁ……っ」␂【将臣】：「呜，啊啊……」␂【將臣】：「嗚，啊啊……」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev114a/Da+ev114a/Dg>580.5,229.5 TIME:300
+execute
+␂I slide my dick out of Yoshino's pussy and blow my load.␂にゅぽん、とペニスが抜け、今まで抑え込んでいた欲望が解放される。␂我抽出阴茎，释放了至今为止所压抑的欲望。␂我抽出陰莖，釋放了至今為止所壓抑的慾望。
+␂My cum flies through the air, getting all over her fair skin.␂重力に逆らって飛び散る精液が、芳乃の白い肌の上にこびりつく。␂违背重力飞散的精液黏在芳乃白皙的肌肤上。␂違背重力飛散的精液黏在芳乃白皙的肌膚上。
+voice0 ０１・芳乃/yos112_246
+␂【Yoshino】：Ahh! Ah, hahh! Nngh, nnnn!␂【芳乃】：「ひぁぁっ、ぅっ、ぁぁああっ！　んぐっ、んんん……っっ！」␂【芳乃】：「呀啊啊，呜，啊啊啊啊！嗯咕，嗯嗯嗯……！」␂【芳乃】：「呀啊啊，嗚，啊啊啊啊！嗯咕，嗯嗯嗯……！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 150
+␂My orgasm lasts for what feels like forever.␂止まらない射精。␂射精停不下来。␂射精停不下來。
+␂Cum keeps spurting out of my dick, connecting Yoshino and me with goopy white strands.␂バシャバシャと精液を何度も何度も吐き出し、芳乃の肌とペニスの先端を白い糸で結びつけた。␂我不停射出精液，阴茎的尖端与芳乃的肌肤之间拉出一条白色的丝线。␂我不停射出精液，陰莖的尖端與芳乃的肌膚之間拉出一條白色的絲線。
+	.sprite0 ev114a/Da+ev114a/Dg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Da+ev114a/Df>580.5,229.5
+	.sprite0 ev114a/Da+ev114a/Df>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Da+ev114a/Dg>580.5,229.5
+	.sprite0 ev114a/Da+ev114a/Dg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Fa+ev114a/Fg>580.5,229.5
+	.sprite0 ev114a/Fa+ev114a/Fg>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+	sprite0 change ev114a/Fa+ev114a/Fh>580.5,229.5
+	.sprite0 ev114a/Fa+ev114a/Fh>580.5,229.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :112_02com
+112_02com:
+scene 画面_黒 TIME:0
+execute
+voice0 ０１・芳乃/yos112_247
+␂【Yoshino】：Nnnngh, ngh... Nn, nnnn!␂【芳乃】：「んんーーーっ、んふー……んっ、んんんっ、んふぅぅぅ……」␂【芳乃】：「嗯嗯，嗯呼……嗯，嗯嗯嗯，嗯呼……」␂【芳乃】：「嗯嗯，嗯呼……嗯，嗯嗯嗯，嗯呼……」
+␂After a few last twitches, my ejaculation finally ends.␂そうして何度目かの痙攣を終えて、俺の射精はようやく鎮まった。␂不知道是第几次的痉挛结束后，我的射精总算停止了。␂不知道是第幾次的痙攣結束後，我的射精總算停止了。
+␂But Yoshino's still trembling.␂だが、芳乃の震えは止まらない。␂但芳乃的颤抖还没停止。␂但芳乃的顫抖還沒停止。
+execute
+voice0 ０１・芳乃/yos112_248
+␂【Yoshino】：Hyah! Ah, ah, ahh... Wh-What is this? Ah, ah, ahh! I can't hold back!␂【芳乃】：「ひぃぁっ、あっ、あっ、ナニコレ、ああっ、あっ、あっ、らめ、がまん、できない……ッ」␂【芳乃】：「呀啊，啊，啊，这是怎么，啊啊，啊，啊，不行，忍不、住……」␂【芳乃】：「呀啊，啊，啊，這是怎麼，啊啊，啊，啊，不行，忍不、住……」
+execute
+voice0 ０１・芳乃/yos112_249
+␂【Yoshino】：I'm sorry! I'm so sorry! Ah, aaaaaahh!␂【芳乃】：「ごめんなさい、わたし、ごめんなさいっ、あっ、あああああぁぁぁぁぁぁぁぁぁぁ……」␂【芳乃】：「对不起，我，对不起，啊，啊啊啊啊啊啊啊啊啊啊啊啊啊……」␂【芳乃】：「對不起，我，對不起，啊，啊啊啊啊啊啊啊啊啊啊啊啊啊……」
+execute
+se0 おしっこ【風呂】
+execute
+␂A warm liquid spreads across my legs.␂俺の股間に、温かい液体が勢いよくかけられる。␂温暖的液体汹涌地溅在我的两腿之间。␂溫暖的液體洶湧地濺在我的兩腿之間。
+␂This isn't the same as the love juices that were splashing onto me earlier, though, is it?␂これ……さっきまでの粘液とは違う？␂这……和刚才的粘液不一样？␂這……和剛才的黏液不一樣？
+␂The liquid is warm, but not sticky. It's quite slick, in fact. And there's a lot of it...␂温かいけれど、粘々とはしていない。むしろ、サラサラしている。それにこの量……。␂虽然很暖，但并不粘稠，并且还很顺畅。而且这个量……␂雖然很暖，但並不黏稠，並且還很順暢。而且這個量……
+␂【Masaomi】：Is this...␂【将臣】：「これって……」␂【将臣】：「这是……」␂【將臣】：「這是……」
+voice0 ０１・芳乃/yos112_250
+␂【Yoshino】：Ah, aahh... I'm sorry. I'm so sorry... Please don't look. Don't look!␂【芳乃】：「あ、ああぁぁぁ……ごめんなさい、ごめんなさい……みないでくださいっ、やだ、やだぁ」␂【芳乃】：「啊，啊啊啊啊啊……对不起，对不起……请不要看，讨厌，讨厌」␂【芳乃】：「啊，啊啊啊啊啊……對不起，對不起……請不要看，討厭，討厭」
+␂Yoshino desperately apologizes.␂必死で謝る芳乃。␂芳乃拼命地道歉。␂芳乃拚命地道歉。
+␂I've never seen her so embarrassed before.␂その羞恥に歪む顔は、今までの比ではない。␂她现在的表情前所未有地羞耻。␂她現在的表情前所未有地羞恥。
+voice0 ０１・芳乃/yos112_251
+␂【Yoshino】：I can't believe I did something so childish... Ahh! It won't stop. My pee won't stop! Nnngh!␂【芳乃】：「わたし、こんなこどもみたいに……あぁぁ……でもとまらない、おしっことまらない……んんっ」␂【芳乃】：「我就像是小孩子一样……啊啊啊……但是停不下来，尿尿停不下来……嗯嗯」␂【芳乃】：「我就像是小孩子一樣……啊啊啊……但是停不下來，尿尿停不下來……嗯嗯」
+␂Yep, she wet herself.␂やっぱり、これお漏らしなんだ。␂果然是失禁了啊。␂果然是失禁了啊。
+␂Blushing, Yoshino trembles as she lets it all out.␂顔を真っ赤にしながら、俺の上で震える芳乃。␂芳乃满脸通红，在我的身上颤抖。␂芳乃滿臉通紅，在我的身上顫抖。
+␂And then, once the last of her pee leaves her, she slumps against me.␂そして最後に小さく身体を震わせた芳乃の身体から力が抜け落ちる。␂她最后身体轻轻地抖了一下，随后全身瘫软了下来。␂她最後身體輕輕地抖了一下，隨後全身癱軟了下來。
+␂I make sure to hold her tight.␂そのまま体重を俺に預けきる彼女を、俺はしっかりと抱きとめた。␂我紧紧地抱住将整个体重都靠在我身上的她。␂我緊緊地抱住將整個體重都靠在我身上的她。
+execute
+voice0 ０１・芳乃/yos112_252
+␂【Yoshino】：Haah, haah... I'm so, so sorry. I can't believe it...␂【芳乃】：「はっ、はぁ、はぁ……ごめんなさい本当にごめんなさい。私、なんてこと……」␂【芳乃】：「哈，呼，呼……对不起，真的很对不起。我居然会这样……」␂【芳乃】：「哈，呼，呼……對不起，真的很對不起。我居然會這樣……」
+␂【Masaomi】：It felt so good you came, huh? I'm glad.␂【将臣】：「イくぐらい、気持ちよくなってくれたんだ？　嬉しい」␂【将臣】：「你舒服到高潮了是吗？我好开心」␂【將臣】：「妳舒服到高潮了是嗎？我好開心」
+voice0 ０１・芳乃/yos112_253
+␂【Yoshino】：I came? I'm not sure...␂【芳乃】：「イく……はぁ……はぁ……よく、わかりません」␂【芳乃】：「高潮……呼……呼……我不是很清楚」␂【芳乃】：「高潮……呼……呼……我不是很清楚」
+voice0 ０１・芳乃/yos112_254
+␂【Yoshino】：My head's still blank, and my ears are ringing... It's like my body isn't mine anymore.␂【芳乃】：「頭の中、まっしろで、耳がキーンとして……はぁ……はぁ……まるで自分の身体じゃないみたいになって」␂【芳乃】：「大脑里一片空白，耳朵也在嗡嗡作响……呼……呼……就像身体不是自己的了一样」␂【芳乃】：「大腦裡一片空白，耳朵也在嗡嗡作響……呼……呼……就像身體不是自己的了一樣」
+voice0 ０１・芳乃/yos112_255
+␂【Yoshino】：A-And I even wet myself... Ah... How could I do that?␂【芳乃】：「お、お漏らしまで……ぅぅぅ……私、本当になんてこと」␂【芳乃】：「甚、甚至还失禁了……呜呜呜……我到底都做了些什么啊」␂【芳乃】：「甚、甚至還失禁了……嗚嗚嗚……我到底都做了些什麼啊」
+␂【Masaomi】：It's not that big a deal.␂【将臣】：「気にしないでいいから」␂【将臣】：「用不着在意的」␂【將臣】：「用不著在意」
+␂We're in a bath after all.␂ここがお風呂でよかった。␂真庆幸这里是澡堂。␂真慶幸這裡是澡堂。
+␂【Masaomi】：Anyway, can you move?␂【将臣】：「それで、身体動きそう？」␂【将臣】：「所以，身体还能动吗？」␂【將臣】：「所以，身體還能動嗎？」
+voice0 ０１・芳乃/yos112_256
+␂【Yoshino】：Huh? Ah... Sorry. I don't think I can yet.␂【芳乃】：「え？　あ……すみません。まだ、ちょっと無理そうです……」␂【芳乃】：「哎？啊……对不起。似乎还有点不太行……」␂【芳乃】：「咦？啊……對不起。似乎還有點不太行……」
+␂【Masaomi】：Gotcha. I'll wash you off, then.␂【将臣】：「そうか。じゃあ、俺が洗ってあげる」␂【将臣】：「是吗。那我来帮你洗」␂【將臣】：「是嗎。那我來幫妳洗」
+voice0 ０１・芳乃/yos112_257
+␂【Yoshino】：Huh!? Wh-What do you...␂【芳乃】：「え！？　な、なにを……」␂【芳乃】：「哎！？洗、洗什么……」␂【芳乃】：「咦！？洗、洗什麼……」
+␂【Masaomi】：Well, if you wet yourself, then we've gotta clean you up, right?␂【将臣】：「だってほら、おしっこしたならちゃんと洗わないと」␂【将臣】：「就是那个，尿尿了就得洗干净才行啊」␂【將臣】：「就是那個，尿尿了就得洗乾淨才行啊」
+voice0 ０１・芳乃/yos112_258
+␂【Yoshino】：I... suppose so.␂【芳乃】：「それは、そうですけど」␂【芳乃】：「这确实是没错」␂【芳乃】：「這確實是沒錯」
+␂【Masaomi】：Don't worry. I won't tease you.␂【将臣】：「わかってる。これ以上、意地悪なことはしないから」␂【将臣】：「我知道的。我不会再做坏心眼的事的」␂【將臣】：「我知道的。我不會再做壞心眼的事」
+voice0 ０１・芳乃/yos112_259
+␂【Yoshino】：...Really? You promise?␂【芳乃】：「………。本当ですか？　……約束ですからね？」␂【芳乃】：「………真的吗？……你要保证哦」␂【芳乃】：「………真的嗎？……你要保證哦」
+␂【Masaomi】：I promise.␂【将臣】：「うん」␂【将臣】：「嗯」␂【將臣】：「嗯」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.scene 朝武_風呂場A TIME:1000
+bgm0 fadeout TIME:1000
+execute
+␂I may have gone a bit too far back there.␂さすがに、ちょっとハッスルしすぎた。␂我做得确实有点过头了。␂我做得確實有點過頭了。
+␂I'm a little dizzy myself.␂俺も少し目の前がちらついているぐらいだ。␂而且我的眼睛都有点花。␂而且我的眼睛都有點花。
+␂If we spend too much more time here, we'll faint.␂これ以上、ここでしてたら２人とも倒れてしまう。␂再做下去的话两人都会虚脱过去的。␂再做下去的話兩人都會虛脫過去。
+␂I gently lift Yoshino off me and, as promised, wash her off without any pranks.␂俺は優しく芳乃の身体を持ち上げて、約束通り普通に身体を洗ってあげた。␂我温柔地抬起芳乃的身体，按照约定正常地帮她清洗了身体。␂我溫柔地抬起芳乃的身體，按照約定正常地幫她清洗了身體。
+.scene 空_青空 TIME:1000
+bgm0 bgm40
+execute
+␂Once we get out of the bath, the two of us go to relax in Yoshino's room.␂――風呂を上がった後は芳乃の部屋で、ゆっくりとした時間を過ごしていた。␂――洗完澡后，我们在芳乃的房间度过着悠闲的时间。␂――洗完澡後，我們在芳乃的房間度過著悠閒的時間。
+.scene 朝武_芳乃の部屋A TIME:1000
+execute
+␂We're both still basking in the afterglow.␂とても濃密な時間。␂这是一段情意浓浓的时光。␂這是一段情意濃濃的時光。
+␂Our first time was pretty goddamn good as it was, but this was a step above that, even.␂初めての時も凄いと思ったけど……今回の方がより凄かった。␂虽然第一次的时候也很厉害……但这一次更加厉害。␂雖然第一次的時候也很厲害……但這一次更加厲害。
+␂Both in terms of physical pleasure and emotional fulfillment.␂快楽という意味でもそうだし、幸せという意味でも。␂无论是从快感的角度，还是从幸福的角度来看都很厉害。␂無論是從快感的角度，還是從幸福的角度來看都很厲害。
+.bustshot0 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279 Z:229.12201 Y:2348 X:-26 TIME:300
+execute
+voice0 ０１・芳乃/yos112_260
+␂【Yoshino】：I can't believe I did something so embarrassing... Haah...␂【芳乃】：「私、本当にお恥ずかしい姿を見せてしまって……はぁぁ……」␂【芳乃】：「让你看到我丢脸的样子了……唉……」␂【芳乃】：「讓你看到我丟臉的樣子了……唉……」
+␂【Masaomi】：It was cute seeing that side of you.␂【将臣】：「可愛かったよ、そういう芳乃も」␂【将臣】：「这样的芳乃也很可爱」␂【將臣】：「這樣的芳乃也很可愛」
+voice0 ０１・芳乃/yos112_261
+␂【Yoshino】：I guess...␂【芳乃】：「……そう、言ってもらえると……」␂【芳乃】：「……能听到你这么说……」␂【芳乃】：「……你能這麼說……」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/緊張>52,1265+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_262
+␂【Yoshino】：But you were far too much of a bully today.␂【芳乃】：「でも、今日のはちょっと意地悪過ぎだと思います」␂【芳乃】：「不过，我觉得你今天有点太坏心眼了」␂【芳乃】：「不過，我覺得你今天有點太壞心眼了」
+␂【Masaomi】：I-I was?␂【将臣】：「そ、そうかな？」␂【将臣】：「是、是吗？」␂【將臣】：「是、是嗎？」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/緊張>52,1265+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_263
+␂【Yoshino】：You were! I thought I was actually losing my mind for a moment.␂【芳乃】：「そうですよ。私、頭が本当におかしくなると思ったんですから」␂【芳乃】：「是啊。我都觉得自己大脑好像要不正常了」␂【芳乃】：「是啊。我都覺得自己大腦好像要不正常了」
+␂【Masaomi】：Crap... I'm really sorry.␂【将臣】：「それは……誠に申し訳ありませんでした」␂【将臣】：「这……真的很抱歉」␂【將臣】：「這……真的很抱歉」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>45.5,1267.5+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_264
+␂【Yoshino】：You're such a naughty boy!␂【芳乃】：「本当にえっちなんですから」␂【芳乃】：「你真是好色」␂【芳乃】：「你真是好色」
+␂Yoshino pouts her lips.␂プンスカ、といった様子で唇を尖らせる芳乃。␂芳乃气鼓鼓地嘟着嘴唇。␂芳乃氣鼓鼓地嘟著嘴唇。
+␂But a second later she smiles again.␂だが不意に、その表情が崩れて、微笑みとなる。␂但是，她的表情又突然变成了微笑。␂但是，她的表情又突然變成了微笑。
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/考える1b怒りe考えるm>45.5,1267.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_265
+␂【Yoshino】：But that made me really happy too...␂【芳乃】：「でも、とっても幸せでした……」␂【芳乃】：「但是，我好幸福……」␂【芳乃】：「但是，我好幸福……」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_266
+␂【Yoshino】：Ah! Actually, that isn't the right way to put it... What I mean is...␂【芳乃】：「あっ！　その、気持ちいいとか、そういう事ではなくてですね、その……なんといいますか」␂【芳乃】：「啊！那个，我指的不是快感之类的……该怎么说好呢」␂【芳乃】：「啊！那個，我指的不是快感之類的……該怎麼說好呢」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/不満げ>53.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_267
+␂【Yoshino】：I'm extremely satisfied!␂【芳乃】：「凄く、満足しました！」␂【芳乃】：「我特别满足！」␂【芳乃】：「我非常滿足！」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/不満げ>53.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_268
+␂【Yoshino】：Aaah!? Actually, that'll cause an even bigger misunderstanding, won't it!?␂【芳乃】：「ああっ！？　これだとさらに誤解を生んでしまいます\nよね！？」␂【芳乃】：「啊啊！？这样反而让误会更深了是吧！？」␂【芳乃】：「啊啊！？這樣反而讓誤會更深了吧！？」
+␂【Masaomi】：Not at all. I get you.␂【将臣】：「そんなことない。誤解なんてしてない」␂【将臣】：「不会啊。我没有误会」␂【將臣】：「不會啊。我沒有誤會」
+␂【Masaomi】：I feel the same way. I feel fulfilled just being together with you like this.␂【将臣】：「俺も同じだよ。こうして２人でいられるだけで、心が満たされるみたいなんだ」␂【将臣】：「我也一样。仅仅只是两人在一起，心里就好像被填满了一样」␂【將臣】：「我也一樣。僅僅只是兩人在一起，心裡就好像被填滿了一樣」
+␂【Masaomi】：I'm really happy right now.␂【将臣】：「俺は今、凄く幸せだよ」␂【将臣】：「我现在特别幸福」␂【將臣】：「我現在十分幸福」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe照れるm>45,1262.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_269
+␂【Yoshino】：...Good.␂【芳乃】：「……はい」␂【芳乃】：「……嗯」␂【芳乃】：「……嗯」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+execute
+␂【Masaomi】：But even though I'm fulfilled... that doesn't mean I've had enough sex.␂【将臣】：「満たされてはいるけど……やっぱりセックスもしたい、かな」␂【将臣】：「虽然很满足……但做爱果然也不能割舍啊」␂【將臣】：「雖然很滿足……但做愛果然也不能割捨啊」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/きょとんb表情eきょとんm>50.5,1264+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/ジト目>49.5,1263+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_270
+␂【Yoshino】：Pervert...␂【芳乃】：「……えっち……」␂【芳乃】：「……下流……」␂【芳乃】：「……色鬼……」
+␂【Masaomi】：I don't mean, like, right now.␂【将臣】：「今からまたしよう、って言ってるわけじゃないよ」␂【将臣】：「我也不是说现在就做」␂【將臣】：「我也不是說現在就做」
+␂【Masaomi】：But I'd like it if we kept doing stuff like this from now on.␂【将臣】：「でも、ああいうことを今後もしていきたいなーって」␂【将臣】：「我只是说，以后也还想继续做那种事」␂【將臣】：「我只是說，以後也還想繼續做那種事」
+␂【Masaomi】：Or do you not want to?␂【将臣】：「ダメかな？」␂【将臣】：「不行吗？」␂【將臣】：「不行嗎？」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/ジト目>49.5,1263+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_271
+␂【Yoshino】：Of course I want to. I... want more too, so...␂【芳乃】：「ダメなはずありません。私も……もっと、してみたいですから……」␂【芳乃】：「怎么会不行呢。我也……还想和你继续做更多次……」␂【芳乃】：「怎麼會不行呢。我也……還想和你繼續做更多次……」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/不満げ>53.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_272
+␂【Yoshino】：B-But we can't just do nothing but have sex.␂【芳乃】：「でっ、でも、セックスだけだと困りますよ？」␂【芳乃】：「但、但是，只是做爱也是不行的哦」␂【芳乃】：「但、但是，只有做愛也是不行的哦」
+␂【Masaomi】：I know.␂【将臣】：「わかってる」␂【将臣】：「我知道」␂【將臣】：「我知道」
+␂I pull Yoshino closer and gently hug her.␂俺は芳乃の身体を引き寄せ、優しく抱きしめる。␂我将芳乃的身体拉过来，温柔地抱住她。␂我將芳乃的身體拉過來，溫柔地抱住她。
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/不満げ>53.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_273
+␂【Yoshino】：Eheheh... This truly is bliss. Just being together with you is enough to make me happy.␂【芳乃】：「ふふふ……本当に幸せです。将臣さんと一緒にいられるだけで、こんなにも幸せになれる……」␂【芳乃】：「呵呵呵……真的好幸福。仅仅只是和你待在一起就能这么幸福……」␂【芳乃】：「呵呵呵……真的好幸福。僅僅只是和你待在一起就能這麼幸福……」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情/きょとん>50.5,1264+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_274
+␂【Yoshino】：Which is why I won't get mad even if you do prefer such rough sex.␂【芳乃】：「だからあんなに激しいセックスも、受け入れるんですよ？」␂【芳乃】：「所以我才能接受那么激烈的做爱哦」␂【芳乃】：「所以我才能接受那麼激烈的做愛哦」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「………」␂【將臣】：「………」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/困ったb呆れe笑顔1m>45,1264.5+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_275
+␂【Yoshino】：When you're connected with someone you love, it does feel good, but even more than that... it's unbelievably fulfilling.␂【芳乃】：「好きな人と繋がるの、気持ちいいとか以上に……凄く、凄く凄く、満たされるんです」␂【芳乃】：「虽然和喜欢的人结合很舒服，但更多的还是满足……我现在特别，特别特别满足」␂【芳乃】：「雖然和喜歡的人結合很舒服，但更多的還是滿足……我現在特別，特別特別滿足」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/恥ずかしいb恥ずかしいe笑顔1m>54.5,1269+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_276
+␂【Yoshino】：I never knew that's how it worked.␂【芳乃】：「こんなことって……あるんですね」␂【芳乃】：「我还是第一次……有这样的感悟」␂【芳乃】：「我還是第一次……有這樣的感悟」
+␂【Masaomi】：This is a first for me too.␂【将臣】：「俺も、こんな気持ちに初めてなったよ」␂【将臣】：「我也是第一次这么舒服」␂【將臣】：「我也是第一次這麼舒服」
+voice0 ０１・芳乃/yos112_277
+␂【Yoshino】：But... this isn't nearly enough. I still haven't conveyed just how happy you've made me, or just how much I love you yet.␂【芳乃】：「でも……まだ足りません。私がどれぐらい幸せか、どれぐらいアナタのことが好きなのか……伝えたい気持ちが、まだまだあるんです」␂【芳乃】：「但是……还不足够。我现在有多么幸福，有多么喜欢你……我想传达给你的事情还有好多好多呢」␂【芳乃】：「但是……還不足夠。我現在有多麼幸福，有多麼喜歡你……我想傳達給你的事情還有好多好多呢」
+␂【Masaomi】：Same here.␂【将臣】：「それぐらい俺にだってあるよ」␂【将臣】：「我也一样啊」␂【將臣】：「我也一樣啊」
+␂【Masaomi】：We'll be together from now on, right?␂【将臣】：「これからもずっと……一緒にいよう」␂【将臣】：「今后我们也永远……在一起吧」␂【將臣】：「今後我們也永遠……在一起吧」
+bustshot0 change 芳乃A/私服>0,0+芳乃A/表情（追加）/笑顔2b笑顔2e笑顔m>51.5,1260+芳乃A/髪かぶせ>51.5,1279 芳乃A/私服>0,0+芳乃A/表情/不満げ>53.5,1260+芳乃A/髪かぶせ>51.5,1279
+execute
+voice0 ０１・芳乃/yos112_278
+␂【Yoshino】：Of course.␂【芳乃】：「はい……」␂【芳乃】：「嗯……」␂【芳乃】：「嗯……」
+.bustshot0 erase TIME:300
+execute
+␂The two of us hug quietly.␂静かに抱き合う俺たち。␂我们静静地相互拥抱。␂我們靜靜地相互擁抱。
+␂Sex is great and all, but this feels wonderful in its own way.␂セックスは気持ちいいけど……こうしてるだけでも十分な幸せを感じる。␂虽然做爱很舒服……但只是像这样怀抱彼此，我就感觉很幸福了。␂雖然做愛很舒服……但只是像這樣懷抱彼此，我就感覺很幸福了。
+␂This is the first time I've felt this way.␂確かにこんな気持ちは初めて知った。␂确实，这样的心境还是第一次。␂確實，這樣的心境還是第一次。
+␂Who knew conveying your feelings to someone could be so great?␂気持ちを通じ合わせることが、こんなに嬉しいってこと。␂心意相通是这么令人高兴的一件事情。␂心意相通是這麼令人高興的一件事情。
+␂Or that being together with the love of your life would make you feel so complete?␂繋がった相手と一緒にいられるだけで、心がこんなに満たされること。␂只是跟身心相连的人待在一起，内心就可以这么满足。␂只是跟身心相連的人待在一起，內心就可以這麼滿足。
+␂As long as we're together, we'll keep discovering new things about our feelings.␂一緒にいれば、もっと新たな発見があるんだろうな。␂只要我们在一起，今后肯定还会有更多的新发现。␂只要我們在一起，今後肯定還會有更多的新發現。
+␂I'm looking forward to that future.␂今から楽しみだ。␂我现在就已经迫不及待了。␂我現在就已經迫不及待了。
+␂I hug Yoshino tight, conveying everything I feel for her in one simple gesture.␂そんな気持ちを込めながら、俺はしっかりと芳乃の身体を抱きしめた。␂我怀着这样的心意，牢牢地抱住了芳乃的身体。␂我懷著這樣的心意，牢牢地抱住了芳乃的身體。
+.scene 空_青空 TIME:1000
+@DisableWindow
+execute
+bgm0 fadeout TIME:3000
+scene 空_青空 TIME:2000
+wait 1000 CLICK:True
+scene 画面_黒 TIME:2000
+@DisableWindow
+@ZoomCamera 0,100,False
+.sprite0 アイキャッチ背景 X:0 Y:0 Z:0 TP:0 ORDER:100 TIME:2000 METHOD:Turn
+execute
+wait 500 CLICK:True
+@GetRandomNumber 2
+if lwrk[0] == 0
+	.sprite1 アイキャッチ芳乃1 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+if lwrk[0] == 1
+	.sprite1 アイキャッチ芳乃2 X:0 Y:0 Z:0 TP:0 ORDER:101 TIME:1000
+endif
+wait 500 CLICK:True
+sprite2 アイキャッチ神社 X:705 Y:390 Z:0 TP:0 ORDER:102 IZ:0 IX:470 IY:260 IZ:-321.5434 TIME:300
+wait 500 CLICK:True
+@GetRandomNumber 1
+lwrk[1] = lwrk[0]
+if lwrk[0] == 0
+	voice0 system/1/senren
+endif
+wait 2500 CLICK:True
+.scene 画面_黒 TIME:2000 STYLE:12
+sprite0 erase
+sprite1 erase
+sprite2 erase
+execute
+@CloseArchive ev114a
+jump 113・芳乃－母上様ver1.01.ks

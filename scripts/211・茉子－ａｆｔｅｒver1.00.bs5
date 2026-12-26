@@ -1,0 +1,1335 @@
+
+mak_part_11:
+if gflg[2] == 0
+.scene 画面_黒 TIME:0
+execute
+␂This route has not been cleared yet.␂「このルートはまだクリアしていません」␂「这条角色线尚未通关」␂「這條角色線尚未通關」
+wait 1000 CLICK:True
+jump main.ks
+endif
+
+
+mak_part_11:2:
+@SetChapterName After␂アフター␂后日谈␂後日談
+.scene 画面_黒 TIME:1000
+execute
+␂【Masaomi】：Zzz... Zzz...␂【将臣】：「すぅー……すぅー……」␂【将臣】：「呼……呼……」␂【將臣】：「呼……呼……」
+voice0 ０２・茉子/mak211_001
+␂【Mako】：It's morning, Masaomi-san. Ma-sa-o-mi-saaaan!␂【茉子】：「将臣さん、朝ですよ。まーさーおーみーさーーーーん」␂【茉子】：「将臣，太阳晒屁股啦。将——臣——」␂【茉子】：「將臣，太陽曬屁股啦。將——臣——」
+␂【Masaomi】：Mm? Mm, mmnn...␂【将臣】：「んぅ？　んっ、んんん……」␂【将臣】：「嗯？嗯、嗯嗯嗯……」␂【將臣】：「嗯？嗯、嗯嗯嗯……」
+voice0 ０２・茉子/mak211_002
+␂【Mako】：You need to go to your training, don't you? And today's Monday, a school day.␂【茉子】：「またトレーニングに行くんですよね？　それに、今日は月曜日で学院もあるんですよー？」␂【茉子】：「你还要去锻炼的吧？而且今天是周一，还要上学啊」␂【茉子】：「你還有要去鍛鍊吧？而且今天是週一，還要上學啊」
+.scene 旅館_客室A TIME:1000
+execute
+␂【Masaomi】：...Huh?␂【将臣】：「……あれ？」␂【将臣】：「……咦？」␂【將臣】：「……咦？」
+␂I open my eyes and find myself in a room at Shinatsu Manor.␂俺が目を覚ますと、そこは旅館の一室だった。␂一觉醒来，我发现自己躺在旅馆的房间里。␂一覺醒來，我發現自己躺在旅館的房間裡。
+␂【Masaomi】：(Man, I'm still not used to this.)␂【将臣】：「（まだ少し慣れないな）」␂【将臣】：「（还有点不适应啊）」␂【將臣】：「（還有點不適應啊）」
+␂Even though I only spent a few months at the Tomotake house...␂朝武家には数か月お世話になっていただけなのに……。␂明明只是在朝武家借住了短短几个月而已……␂明明只是在朝武家借住了短短幾個月而已……
+␂I got used to living there.␂あちらの生活がすっかり慣れてしまったらしい。␂我好像已经完全习惯了在那边的生活。␂我好像已經完全習慣了在那邊的生活。
+␂This room, on the other hand, still feels unfamiliar. Every morning I'm surprised to find myself waking up here.␂この部屋にはまだ慣れない。ここの所、目を覚ます度に少し驚いてしまう。␂我还没有适应这个房间。在最近这段时间，我每次一觉醒来都会有点诧异。␂我還沒有適應這個房間。在最近這段時間，我每次一覺醒來都會有點詫異。
+.scene 空_青空 TIME:1000
+bgm0 bgm34
+execute
+␂It's been some time since that night of shining snow.␂あの光る雪に祝われた夜から、それなりの日が経った。␂被闪耀飞雪祝福的那一夜过后，又过了不少时日。␂被閃耀飛雪祝福的那一夜過後，又過了不少時日。
+␂Naturally, things have changed since.␂となれば当然変化もある。␂所以变化也是在所难免的。␂所以變化也是在所難免的。
+␂For one, Mako's gone back to living at her house.␂まず、茉子が元通り自分の家に戻ったこと。␂首先第一点，就是茉子又回自己家住了。␂首先第一點，就是茉子又回自己家住了。
+␂There's no need for her to stay at the Tomotake house anymore now that she's no longer possessed. Of course, she still goes there every day like usual.␂憑依されなくなった以上、朝武家に泊まる必要もなくなり、毎日通う日々に戻った。␂既然附身已解除，她就没必要继续住在朝武家了，天天上门服侍的生活又重新开始。␂既然附身已解除，她就沒必要繼續住在朝武家了，天天上門服侍的生活又重新開始。
+␂I don't live at the Tomotake house anymore, either.␂そして俺も、朝武家を出た。␂而我也离开了朝武家。␂而我也離開了朝武家。
+␂I'm not Tomotake-san's fiance and the curse is gone, so there's no longer any reason for me to be there.␂もはや朝武さんの許嫁ではなく、呪いもなくなれば、俺もあの家に残ることはできない。␂我已经不是朝武的未婚夫，而且诅咒也已经消除，所以也不能继续赖在他们家里。␂我已經不是朝武的未婚夫，而且詛咒也已經消除，所以也不能繼續賴在他們家裡。
+␂Of course, Tomotake-san and Yasuharu-san both said it'd be fine if I wanted to stay.␂勿論、朝武さんも安晴さんも、別に構わないと言ってくれた。␂当然了，朝武和安晴叔叔都让我不要介意。␂當然了，朝武和安晴叔叔都叫我不要介意。
+␂But it didn't feel right.␂でもそういうわけにもいかない。␂但我并不能这么做。␂但我並不能這麼做。
+␂Grandpa agrees. Plus, I have a girlfriend now.␂祖父ちゃんにも言われていたし、俺には立派な恋人がいるんだ。␂外公也和我说了要搬出来住，而且我现在有个很出色的女朋友。␂外公也和我說了要搬出來住，而且我現在有個很出色的女朋友。
+␂So now I'm staying in one of the inn's rooms and going to school from there.␂だから俺はあの家を出た。今は祖父ちゃんの旅館の一室を間借りして、ここから学院に通っている。␂所以我离开了他们家。现在借住在外公旅馆的一个房间，每天从这里出发前往学校。␂所以我離開了他們家。現在借住在外公旅館的一個房間，每天從這裡出發前往學校。
+␂Also, there's been another important change...␂そして、何より一番違うのは――␂而最大的改变——␂而最大的改變——
+.scene 旅館_客室A TIME:1000
+.bustshot0 茉子A/私服1>0,0+茉子A/表情/目をギュッと閉じる>32.5,1248+茉子A/髪かぶせ>32,1261.5 Z:229.12201 Y:2373 X:-38 TIME:300
+execute
+voice0 ０２・茉子/mak211_003
+␂【Mako】：Good morning, Masaomi-san.␂【茉子】：「おはようございます、将臣さん」␂【茉子】：「早上好，将臣」␂【茉子】：「早安，將臣」
+␂Mako comes here every morning to wake me up.␂こうして、茉子が俺を起こしに来てくれることだろう。␂应该就是茉子会像这样来叫我起床吧。␂應該就是茉子會像這樣來叫我起床吧。
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/目をギュッと閉じる>32.5,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5
+execute
+␂【Masaomi】：Morning, Mako.␂【将臣】：「おはよう、茉子」␂【将臣】：「早上好，茉子」␂【將臣】：「早安，茉子」
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情/ベース>33,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/真剣m納得顔e真剣m>26,1245.5+茉子A/髪かぶせ>32,1261.5
+execute
+voice0 ０２・茉子/mak211_004
+␂【Mako】：Look at how nice it is outside today.␂【茉子】：「はい。今日もいい天気ですよ」␂【茉子】：「早安。今天的天气也很好哦」␂【茉子】：「早安。今天的天氣也很好哦」
+␂【Masaomi】：Thanks for coming here every day to get me.␂【将臣】：「毎日ありがとう。わざわざ起こしに来てくれて」␂【将臣】：「谢谢你每天都特地来叫我起床」␂【將臣】：「謝謝妳每天都特地來叫我起床」
+␂【Masaomi】：Isn't it a pain though, stopping by here before going to Tomotake-san's house?␂【将臣】：「朝武さんの家に行く前にこっちに来るのも、結構面倒でしょう？」␂【将臣】：「在去朝武家前先绕来这里，其实也挺麻烦的吧？」␂【將臣】：「在去朝武家前先繞來這裡，其實也挺麻煩的吧？」
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/真剣m納得顔e真剣m>26,1245.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5
+execute
+voice0 ０２・茉子/mak211_005
+␂【Mako】：It's fine. Besides... I do this because I want to.␂【茉子】：「平気です。というよりも……起こしに来たいんです」␂【茉子】：「没关系的。其实……主要是我自己想来」␂【茉子】：「沒關係的。其實……主要是我自己想來」
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/ベースb悲しいeベースm>31.5,1248+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5
+execute
+voice0 ０２・茉子/mak211_006
+␂【Mako】：So if you don't mind it, please let me keep doing it.␂【茉子】：「だからご迷惑でないなら、起こしに来させて下さい」␂【茉子】：「所以，如果不打扰你的话，就请让我来叫醒你吧」␂【茉子】：「所以，如果不打擾你的話，就請讓我來叫醒你吧」
+␂【Masaomi】：Of course I don't mind. What could be better than seeing your girlfriend's face first thing in the morning every day?␂【将臣】：「それはもちろん。朝、最初に目に入るのが好きな人っていうのは、とっても嬉しいからね」␂【将臣】：「当然没问题。早上第一眼看到的就是心上人，这种事让人特别开心」␂【將臣】：「當然沒問題。早上第一眼看到的就是心上人，這種事讓人特別開心」
+␂【Masaomi】：If you're okay with it, I'd love it if you kept coming every day.␂【将臣】：「茉子がそう言ってくれるなら、是非ともこれからも起こして欲しい」␂【将臣】：「既然茉子自己愿意，那今后也请你一定要来叫我起床」␂【將臣】：「既然茉子自己願意，那今後也請妳一定要來叫我起床」
+bustshot0 change 茉子A/私服1>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>31.5,1238.5+茉子A/髪かぶせ>32,1261.5 茉子A/私服1>0,0+茉子A/表情（追加）/ベースbベースeはにかみ笑いm>33,1245.5+茉子A/髪かぶせ>32,1261.5
+execute
+voice0 ０２・茉子/mak211_007
+␂【Mako】：Yep, you can count on me.␂【茉子】：「はい。お任せ下さい」␂【茉子】：「嗯。包在我身上」␂【茉子】：「嗯。包在我身上」
+␂But one thing that hasn't changed is our happiness.␂何にしろ、俺たちの幸せな日々は、そのまま続いていた。␂不管怎么说，我们的幸福生活一直延续到了现在。␂不管怎麼說，我們的幸福生活一直延續到了現在。
+.scene 空_青空 TIME:1000
+bgm0 bgm04
+.bustshot0 erase TIME:300
+execute
+␂We're no longer living together, but our feelings are as strong as ever.␂暮らす場所は違ってしまったが、それで俺たちの関係は薄れたりしない。␂虽然住处变了，但并没有影响到我们两个之间的感情。␂雖然住處變了，但並沒有影響到我們兩個之間的感情。
+␂Actually, since we don't have as many opportunities to spend time together...␂いやむしろ、２人でいられる時間が以前より限られるようになったからだろうか？␂不，可能是因为能够在一起的时间比之前更有限的缘故吧？␂不，可能是因為能夠在一起的時間比之前更有限的緣故吧？
+␂We treasure the time we do have even more than before.␂２人っきりになれる機会は逃すことなく、より濃厚な時間を過ごす様になっていた。␂我们更加珍惜能够独处的机会，在一起的时光变得更加浓情蜜意。␂我們更加珍惜能夠獨處的機會，在一起的時光變得更加濃情蜜意。
+.scene 学院_教室授業A TIME:1000
+.bustshot0 比奈実A/私服>0,0+比奈実A/表情（追加）/笑顔1b笑顔2e笑顔1m>14,1317+比奈実A/髪かぶせ>25,1339.5 Z:0 Y:2347 X:-37 TIME:300
+execute
+voice0 モブ女/hin211_001
+␂【Hinami】：Ah, that's the bell. That's all for today, then.␂【比奈実】：「あ、チャイムですか。ではここまで」␂【比奈实】：「啊，打铃了吗。那上午的课就上到这了」␂【比奈實】：「啊，打鐘了嗎。那上午的課就上到這了」
+.scene 学院_教室休憩A TIME:1000
+.bustshot0 erase TIME:300
+execute
+␂The moment our teacher walks out of the classroom, I get to my feet.␂そう言って先生が教室から出て行くなり、俺は勢いよく椅子から立ち上がる。␂等老师边说边走出教室，我就猛地从椅子上站了起来。␂等老師邊說邊走出教室，我就猛地順勢從椅子上站了起來。
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 Z:229.12201 Y:2632 X:-77 TIME:300
+execute
+voice0 ０８・廉太郎/ren211_001
+␂【Rentarou】：Whoa... You're sure in a hurry.␂【廉太郎】：「おーおー……気合い入ってるなぁ」␂【廉太郎】：「噢噢……很有干劲嘛」␂【廉太郎】：「哦哦……很有幹勁嘛」
+␂【Masaomi】：You better believe I am. I don't get to eat Mako's cooking as much as I used to.␂【将臣】：「そりゃな。茉子の手料理を食べられる機会が減ったから」␂【将臣】：「那当然。毕竟能吃到茉子亲手做的料理的机会变少了」␂【將臣】：「那當然。畢竟能吃到茉子親手做的料理的機會變少了」
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492
+execute
+voice0 ０８・廉太郎/ren211_002
+␂【Rentarou】：Oh yeah... You're staying at Grandpa's now, right?␂【廉太郎】：「そっか……お前、祖父ちゃんのところに世話になってるんだっけ」␂【廉太郎】：「也对……你搬到爷爷那去住了对吧」␂【廉太郎】：「也對……你搬到爺爺那去住了對吧」
+␂【Masaomi】：Yep.␂【将臣】：「そうだよ」␂【将臣】：「是啊」␂【將臣】：「是啊」
+.scene 旅館_客室A TIME:1000
+.bustshot0 erase TIME:300
+execute
+␂I eat breakfast and dinner at the inn now.␂朝食と夕食は、祖父ちゃんのところで食事を用意してもらっている。␂早餐和晚餐都是旅馆为我准备的。␂早餐和晚餐都是旅館為我準備的。
+␂It's the same food all the employees get.␂といっても、従業員の賄い料理だけど。␂虽然吃的只是员工餐罢了。␂雖然吃的只是員工餐罷了。
+.scene 学院_教室A TIME:1000
+execute
+␂It's still made by a pro, so it's pretty damn good.␂いや、それでもプロが作ったものなんだから、当然美味い。␂不，即便如此也是专业大厨做出来的，当然很好吃。␂不，即便如此也是專業大廚做出來的，當然很好吃。
+␂Still... I prefer Mako's cooking to anything else.␂美味いけど……俺にとって一番は、やっぱり茉子の手料理だ。␂好吃是好吃……不过对我来说，最好吃的还是茉子亲手做的料理。␂好吃是好吃……不過對我來說，最好吃的還是茉子親手做的料理。
+.scene 学院_教室休憩A TIME:1000
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 Z:0 Y:2594 X:-77 TIME:300
+execute
+voice0 ０８・廉太郎/ren211_003
+␂【Rentarou】：Man, I never thought you and Hitachi-san would hook up. Just checking, but you guys are still going strong, right?␂【廉太郎】：「しかし、まさか常陸さんとお前がとは。一応聞くけど、順調なんだよな？」␂【廉太郎】：「也真是没想到，常陆竟然会和你凑成一对。先问一下，你们处得还顺利吧？」␂【廉太郎】：「也真是沒想到，常陸竟然會和你湊成一對。先問一下，你們處得還順利吧？」
+␂【Masaomi】：Of course.␂【将臣】：「それはもちろん」␂【将臣】：「那当然了」␂【將臣】：「那當然了」
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/訝しむ2>151,1495 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490
+execute
+voice0 ０８・廉太郎/ren211_004
+␂【Rentarou】：By the way, Hitachi-san's pretty... fit, isn't she?␂【廉太郎】：「常陸さんって……なんつーか健康美溢れる感じでいいよな」␂【廉太郎】：「怎么说呢……常陆全身洋溢着的一股健康美很不错啊」␂【廉太郎】：「怎麼說呢……常陸全身洋溢著的一股健康美很不錯啊」
+␂【Masaomi】：Hey...␂【将臣】：「……おいっ」␂【将臣】：「……喂」␂【將臣】：「……喂」
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5
+execute
+voice0 ０８・廉太郎/ren211_005
+␂【Rentarou】：I don't mean anything weird by that, and I'm not making fun of her either.␂【廉太郎】：「いや、変な意味はない。ちょっかいを出そうと思ってるわけでもない」␂【廉太郎】：「不，我没别的意思。也不是想挑衅你」␂【廉太郎】：「不，我沒別的意思。也不是想對你的女友出手」
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/考えるb寂しい_悲しいe考えるm>158.5,1492.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb考えるe考えるm>150.5,1489.5
+execute
+voice0 ０８・廉太郎/ren211_006
+␂【Rentarou】：It's just like, her charm comes more from being athletic than being pretty or cute.␂【廉太郎】：「あくまで一般的な話としてだよ。綺麗な子、可愛い子っていうのはいても、健康美ってなるとなかなか」␂【廉太郎】：「我只是从正常的角度进行评价啦。漂亮的女生，可爱的女生是挺常见的，但是拥有健康美的女生就难得一见了」␂【廉太郎】：「我只是從正常的角度進行評價啦。漂亮、可愛的女生是很常見，但是擁有健康美的女生就難得一見了」
+␂【Masaomi】：I guess so.␂【将臣】：「それは、まあな」␂【将臣】：「这倒也是」␂【將臣】：「這倒也是」
+.bustshot0 erase TIME:300
+execute
+␂Rentarou's right―that is Mako's biggest appeal.␂確かにそこは、茉子の大きな魅力だ。␂这点确实是茉子的一大魅力。␂這點確實是茉子的一大魅力。
+␂With all the exercise she gets, she's not especially thin or anything, but she's definitely fit.␂運動もしてるせいか、しなやかというかなんというか……確かに健康美という言い方はピッタリかもしれない。␂可能是她平时会运动吧，要说“柔美”似乎也不太准确……或许“健康美”这个说法确实是最贴切的。␂可能是她平時會運動吧，要說“柔美”似乎也不太準確……或許“健康美”這個說法就是最貼切的。
+se0 ♪学院チャイム（古風）
+␂I know she's worried about people thinking she's chubby, but I mean, just look at those thighs.␂特に、茉子自身は太いとコンプレックスを露わにするけど、あの足はとてもいい。␂虽然她自己却因为腿粗而耿耿于怀，但正是茉子的那双腿尤为美妙。␂雖然她自己卻因為腿粗而耿耿於懷，但正是茉子的那雙腿尤為美妙。
+␂Actually, the first time I saw her in her school uniform, I remember thinking about how good her legs looked in spats...␂そういえば、最初に制服姿を見せてもらったとき……スパッツ姿に衝撃を受けたものだ。␂说起来，我第一次看她穿校服时……她穿紧身裤的模样真是惊艳到我了。␂說起來，我第一次看她穿制服時……她穿緊身褲的模樣真是驚艷到我了。
+.bustshot0 茉子A/制服>0,0+茉子A/表情/ベース>-77.5,1251+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:300
+execute
+voice0 ０２・茉子/mak211_008
+␂【Mako】：Sorry for the wait, Masaomi-san. Shall we be off?␂【茉子】：「お待たせしました、将臣さん。それでは行きましょうか」␂【茉子】：「久等了，将臣。那我们走吧」␂【茉子】：「久等了，將臣。那我們走吧」
+␂【Masaomi】：Oh, yeah. Let's go.␂【将臣】：「あっ、うん。早く行こう」␂【将臣】：「啊，嗯。赶紧走吧」␂【將臣】：「啊，嗯。趕快走吧」
+.bustshot0 erase TIME:300
+execute
+␂We take our lunches and find somewhere we can be alone.␂そうして弁当を手にして、俺たちは２人っきりになれる場所に向かう。␂于是我们就带着便当，前往能够两个人独处的地方。␂於是我們就帶著便當，前往能夠兩個人獨處的地方。
+.scene 空_青空 TIME:1000
+execute
+voice0 ０８・廉太郎/ren211_007
+␂【Rentarou】：Make sure you come back before the bell～␂【廉太郎】：「遅刻せずに帰ってこいよ～」␂【廉太郎】：「早点回来，别迟到了～」␂【廉太郎】：「早點回來，別遲到了～」
+voice0 ０４・レナ/len211_001
+␂【Lena】：Have fun～␂【レナ】：「いってらっしゃいませ～」␂【蕾娜】：「路上小心」␂【蕾娜】：「路上小心」
+.scene 山_川沿いA TIME:1000
+execute
+se0 ★立ち上がる２
+␂We head to our usual spot.␂そうして俺たちが向かうのは、いつもの場所。␂接着我们去了常去的老地方。␂接著我們去了常去的老地方。
+␂This has basically become our de facto flirting spot.␂すっかりここでいちゃつくのが、定番になってしまった。␂在这里亲热已经成了每天的保留项目。␂在這裡親熱已經成了每天的必修課。
+␂【Masaomi】：Thanks for the food!␂【将臣】：「ご馳走様でした！」␂【将臣】：「多谢款待！」␂【將臣】：「多謝款待！」
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>-79,1241.5+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:300
+execute
+voice0 ０２・茉子/mak211_009
+␂【Mako】：I'm glad you liked it.␂【茉子】：「お粗末様でした」␂【茉子】：「粗茶淡饭而已」␂【茉子】：「粗茶淡飯而已」
+␂【Masaomi】：Yeah, it was as delicious as always. Thanks for making it.␂【将臣】：「うん、いつも通り美味かったよ、ありがとう」␂【将臣】：「嗯，跟平常一样好吃，谢谢你」␂【將臣】：「嗯，跟平常一樣好吃，謝謝妳」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1b笑顔1eベースm>-79,1241.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>-75,1247.5+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_010
+␂【Mako】：Oh, it was nothing. I enjoy cooking.␂【茉子】：「いえいえ。ワタシも楽しんで作っていますから」␂【茉子】：「不用不用。毕竟我也做得很开心啊」␂【茉子】：「不用不用。畢竟我也做得很開心啊」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/恥ずかしい2b笑顔1eはにかみ笑いm>-75,1247.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情/目をギュッと閉じる>-78,1251+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_011
+␂【Mako】：It makes me happy... thinking of the people who'll be eating my food.␂【茉子】：「食べてくれる人の表情を思い浮かべながら作って……実際に喜んでもらえたら、それだけで十分です」␂【茉子】：「一边想象着你吃的时候的表情一边做菜……最后又真能让你吃得很开心，我就很满足了」␂【茉子】：「一邊想像著你吃的時候的表情一邊做菜……最後又真能讓你吃得很開心，我就很滿足了」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情/目をギュッと閉じる>-78,1251+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/目をギュッと閉じるb目をギュッと閉じるe戦闘用2m>-78,1238+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_012
+␂【Mako】：And I'm not just saying that. I really do mean it!␂【茉子】：「あっ、決して強がっているわけじゃありませんよ？」␂【茉子】：「啊，我绝对不是在逞强哦」␂【茉子】：「啊，我絕對不是在逞強哦」
+␂【Masaomi】：Yeah, I don't doubt you.␂【将臣】：「わかってる。別に疑ったりしてないよ」␂【将臣】：「我知道。我又没有在怀疑你」␂【將臣】：「我知道。我又沒有在懷疑妳」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/目をギュッと閉じるb目をギュッと閉じるe戦闘用2m>-78,1238+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/笑顔1bはにかみ笑い2eベースｍ>-77.5,1241.5+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_013
+␂【Mako】：Plus, I always get rewarded for making food. You'll give me my reward today too, right?␂【茉子】：「それに、ご褒美もありますしね。今日も、いいですか？」␂【茉子】：「而且还能得到奖励嘛。今天也可以吗？」␂【茉子】：「而且還能得到獎勵嘛。今天也可以嗎？」
+␂【Masaomi】：Of course, come here.␂【将臣】：「おいで」␂【将臣】：「到我这来吧」␂【將臣】：「到我這來吧」
+bgm0 fadeout TIME:1000
+.bustshot0 erase TIME:300
+execute
+␂I spread my arms wide, and Mako happily jumps into them.␂俺が両腕を広げると、茉子が嬉しそうに飛び込んでくる。␂我张开双臂，茉子便开心地扑进了我的怀里。␂我張開雙臂，茉子便開心地撲進了我的懷裡。
+bgm0 bgm52
+execute
+voice0 ０２・茉子/mak211_014
+␂【Mako】：Masaomi-saaan... Snuggie snuggie♪␂【茉子】：「将臣さ～ん……すりすり～♪」␂【茉子】：「将臣……蹭蹭～」␂【茉子】：「將臣……蹭蹭～」
+␂With a dopey smile on her face, Mako rubs her cheek against my chest.␂上機嫌な様子で、茉子が頬ずりしてくる。␂茉子用脸颊蹭着我，心情看起来非常好。␂茉子用臉頰蹭著我，心情看起來非常好。
+␂I gently wrap my arms around her, savoring the warmth of her body as my dessert.␂俺はそれを優しく受け止め、デザート代わりにその身体の温もりを楽しんだ。␂我温柔地抱着她，如同享用甜点般享受着她身体的温暖。␂我溫柔地抱著她，如同享用甜點般享受著她身體的溫暖。
+voice0 ０２・茉子/mak211_015
+␂【Mako】：Ahah... I love how warm you are, Masaomi-san.␂【茉子】：「あは……やっぱり素敵です、将臣さんの温もり」␂【茉子】：「哈哈……靠着将臣好暖和，好棒」␂【茉子】：「哈哈……靠著將臣好暖和，好棒」
+␂【Masaomi】：And I love how warm you are, Mako.␂【将臣】：「俺からすれば、茉子の温もりの方が素敵だよ」␂【将臣】：「在我看来，你靠着我的时候也很暖和，我更舒服」␂【將臣】：「對我來說，妳的溫度更加溫暖舒服喔
+␂Recently, Mako's been acting like this whenever she gets the chance.␂最近、茉子はチャンスをみつけては、こうして俺に力いっぱい甘えてくる。␂最近茉子只要一抓到机会就会像这样跟我拼命撒娇。␂最近茉子只要一抓到機會就會像這樣跟我拚命撒嬌。
+␂It's proof that she's opened herself up completely to me.␂それだけ俺に心を開いてくれているという証拠だろう。␂这说明她已经完全对我敞开了心扉。␂這說明她已經完全對我敞開了心扉。
+␂Personally, I'm overjoyed at being able to see her true self.␂茉子の気持ちを実感できるのが、嬉しくて仕方ない。␂能够切身体会到茉子对我的感情，我非常高兴。␂能夠切身體會到茉子對我的感情，我非常高興。
+voice0 ０２・茉子/mak211_016
+␂【Mako】：How was today's lunch?␂【茉子】：「今日のお弁当、どうでしたか？」␂【茉子】：「今天的便当味道怎么样？」␂【茉子】：「今天的便當味道怎麼樣？」
+␂【Masaomi】：Delicious as always.␂【将臣】：「もちろん美味しかったよ、文句なく」␂【将臣】：「当然没得说，太好吃了」␂【將臣】：「當然沒話說，太好吃了」
+␂【Masaomi】：Thanks for always making lunch for me.␂【将臣】：「いつも本当にありがとう、茉子」␂【将臣】：「真的很感谢你一直做便当给我吃，茉子」␂【將臣】：「真的很感謝妳一直做便當給我吃，茉子」
+voice0 ０２・茉子/mak211_017
+␂【Mako】：If you really want to thank me... you should hug me harder.␂【茉子】：「その言葉も嬉しいんですが……今は、もっとぎゅーってしてくれますか？」␂【茉子】：「很高兴听你这么说……不过现在能不能把我抱得更紧一些？」␂【茉子】：「很高興聽你這麼說……不過現在能不能把我抱得更緊一些？」
+␂【Masaomi】：Alright, alright. Here you go.␂【将臣】：「はいはい、もちろん構わないよ」␂【将臣】：「好啦好啦，当然没问题」␂【將臣】：「好啦好啦，當然沒問題」
+voice0 ０２・茉子/mak211_018
+␂【Mako】：Hehe... Thanks. Ahah♪␂【茉子】：「ふふ……ありがとうございます、あは♪」␂【茉子】：「嘿嘿……非常感谢，哈哈♪」␂【茉子】：「嘿嘿……非常感謝，哈哈♪」
+␂【Masaomi】：Haah... You smell so nice, Mako.␂【将臣】：「はぁ～……茉子は本当にいい匂いがするなぁ～」␂【将臣】：「啊～……你闻起来真的好香」␂【將臣】：「啊～……妳聞起來真的好香」
+voice0 ０２・茉子/mak211_019
+␂【Mako】：Why do you always have to say weird things like that?␂【茉子】：「またそうやって変なことをするんですから」␂【茉子】：「你又要开始做奇怪的事了吗？」␂【茉子】：「你又要開始做奇怪的事了嗎？」
+␂【Masaomi】：It's not weird. You really do smell good.␂【将臣】：「変なことじゃない。茉子は本当にいい匂いだよ」␂【将臣】：「哪里奇怪了。你真的很好闻」␂【將臣】：「哪裡奇怪了。妳真的很好聞」
+␂【Masaomi】：*sniff* See, this proves it. You smell so good I'm getting turned on just sniffing you.␂【将臣】：「すぅぅ～～～……ほら、いい匂いだ。いい匂い過ぎて、嗅ぐだけで興奮しちゃうよ」␂【将臣】：「我吸～～～你闻闻，味道多香啊。香得我一闻就要兴奋起来了」␂【將臣】：「我吸～～～妳聞聞，味道多香啊。香得我一聞就要興奮起來了」
+voice0 ０２・茉子/mak211_020
+␂【Mako】：Why are you always so horny? Sheesh...␂【茉子】：「本当にやらしいんですから、もぉー……」␂【茉子】：「你真的很下流啊，真是的……」␂【茉子】：「你真的很下流啊，真是的……」
+␂【Masaomi】：But you love me anyway, right?␂【将臣】：「けど、そんな俺も好きでいてくれるんでしょう？」␂【将臣】：「不过，就算我这么下流，你也很喜欢我，对吧？」␂【將臣】：「不過，就算我這麼下流，妳也很喜歡我，對吧？」
+voice0 ０２・茉子/mak211_021
+␂【Mako】：Of course. Besides, I'm not one to talk... After all, I'm horny too.␂【茉子】：「それはもちろん。といいますか――ワタシもやらしいですから……人のことを言えませんね」␂【茉子】：「那当然了。毕竟我自己也很下流啦……说不得别人」␂【茉子】：「那當然了。畢竟我自己也很下流啦……沒資格說別人」
+␂【Masaomi】：...By that, do you mean right now?␂【将臣】：「……今も、えっちになってる？」␂【将臣】：「……你现在已经有感觉了？」␂【將臣】：「……妳現在已經有感覺了？」
+voice0 ０２・茉子/mak211_022
+␂【Mako】：Yes... I do. What girl wouldn't get turned on... after being hugged so gently?␂【茉子】：「はい……なっちゃってます。こうして……優しく抱かれていると……えっちになっちゃうにきまってるじゃないですか」␂【茉子】：「嗯……有感觉了。像这样……被温柔地抱着……当然会来感觉啦」␂【茉子】：「嗯……有感覺了。像這樣……被溫柔地抱著……當然會有感覺啦」
+voice0 ０２・茉子/mak211_023
+␂【Mako】：We've been so busy recently that we haven't had many chances to have sex. So... I'm even more turned on than usual.␂【茉子】：「ここのところ、お互いに忙しくて……そういう機会も少なかったじゃないですか。だから、余計に……えっちになります」␂【茉子】：「这阵子彼此都很忙……那种机会也很少嘛。所以就特别……有感觉」␂【茉子】：「這陣子彼此都很忙……那種機會也很少嘛。所以就特別……有感覺」
+␂【Masaomi】：Does that mean...␂【将臣】：「……それって……」␂【将臣】：「……你的意思是……」␂【將臣】：「……妳的意思是……」
+␂Mako looks up at me.␂俺の胸から顔を上げた茉子。␂贴在我胸前的茉子抬起头。␂貼在我胸前的茉子抬起頭。
+␂There's a pleading look in her eyes.␂潤んだ瞳が俺を真っ直ぐに見つめていた。␂她用湿润的双眸直勾勾地看着我。␂她用濕潤的雙眸直勾勾地看著我。
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/きょとんm恥ずかしい2eきょとんm>-77,1252+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:300
+execute
+voice0 ０２・茉子/mak211_024
+␂【Mako】：Isn't it about time... we tried something new?␂【茉子】：「もうそろそろ……新しいことにチャレンジしても、いいと思うんです」␂【茉子】：「应该差不多……可以挑战新事物了」␂【茉子】：「應該差不多……可以挑戰新玩法了」
+␂【Masaomi】：*gulp*␂【将臣】：「……ゴクッ」␂【将臣】：「……（吞口水）」␂【將臣】：「……（吞口水）」
+␂【Masaomi】：Oh, uh... I think that's a great idea, but do you have anything to change into if we get your clothes dirty?␂【将臣】：「あ、いや、でも……その意見には大賛成だよ。だけど、着替えの問題もあるんじゃなかったっけ？」␂【将臣】：「啊不……虽然我非常赞成你的意见。不过换衣服是个问题吧？」␂【將臣】：「啊不……雖然我非常贊成妳的意見。不過換衣服是個問題吧？」
+voice0 ０２・茉子/mak211_025
+␂【Mako】：The truth is, um... I brought a spare uniform today. Just in case, you know?␂【茉子】：「実は、あの……今日は、着替えを持ってきていたり……するんですよ？」␂【茉子】：「其实，那个……今天我其实……带了备用的衣服哦……」␂【茉子】：「其實，那個……今天我其實……帶了備用的衣服哦……」
+␂【Masaomi】：*GULP*␂【将臣】：「……ゴクンッ」␂【将臣】：「……（吞口水）」␂【將臣】：「……（吞口水）」
+.bustshot0 erase TIME:300
+execute
+␂Yeah, Mako's definitely way more of a horndog than I am.␂やっぱり俺より、茉子の方がエッチな気がする。␂我觉得茉子可能还是比我更色。␂果然茉子比我更加的色啊。
+@OpenArchive ev207a
+.sprite0 ev207a/Da+ev207a/Dd>92,27 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂But that doesn't stop me from wanting her.␂そんなことを思いつつも、身体は勝手に動く。␂脑袋里这么想，身体却擅自动了起来。␂腦袋裡這麼想，身體卻擅自動了起來。
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_026
+␂【Mako】：Mmph... *kiss* *smack* Mm... *slurp* Mm, mmph, mm...␂【茉子】：「んちゅ、ちゅっ、ちゅぅぅ……んんっ、じゅるっ、ちゅっ、ちゅぅぅ……んんっ」␂【茉子】：「嗯啾、啾、啾唔唔……嗯嗯、滋溜、啾、啾唔唔……嗯嗯」␂【茉子】：「嗯啾、啾、啾唔唔……嗯嗯、啾嚕、啾、啾唔唔……嗯嗯」
+␂Once we start kissing, it's too late to turn back.␂そうしてキスをしてしまったら最後。␂像这样接了吻的结果就是——␂像這樣接了吻的結果就是——
+␂My switch has been flipped, and my cock is rock hard.␂入ってしまったスイッチを戻せないぐらい、俺の股間が硬くなっていた。␂我的双腿之间已经硬到没法再关掉性欲开关了。␂我的雙腿之間已經硬到沒辦法再關掉性慾開關了。
+voice0 ０２・茉子/mak211_027
+␂【Mako】：Ah, ahh, mmph... *kiss* *slurp* Mmph... *kiss*␂【茉子】：「じゅるっ、ちゅ、ちゅぅぅ……んむ、じゅるじゅる……んんっ、ぷぁ」␂【茉子】：「滋溜、啾、啾唔……嗯唔、滋溜滋溜……嗯嗯，噗啊」␂【茉子】：「啾溜、啾、啾唔……嗯唔、啾溜啾溜……嗯嗯，噗啊」
+.bustshot0 茉子A/制服>0,0+茉子A/表情/恥ずかしい>-74.5,1251.5+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:300
+execute
+voice0 ０２・茉子/mak211_028
+␂【Mako】：Haah, haah... Mm, Masaomi-san...␂【茉子】：「はぁ、はぁ……んんっ、将臣、さん……」␂【茉子】：「啊、啊……嗯嗯、将臣……」␂【茉子】：「啊、啊……嗯嗯、將臣……」
+␂【Masaomi】：Mako... Hang on a second.␂【将臣】：「茉子……ちょっと待った」␂【将臣】：「茉子……稍等一下」␂【將臣】：「茉子……稍等一下」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情/恥ずかしい>-74.5,1251.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/はにかみ笑いb考える2aeはにかみ笑いm>-71.5,1250.5+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_029
+␂【Mako】：Huh? Why...?␂【茉子】：「え？　どうして……ですか？」␂【茉子】：「哎？为什么……啊？」␂【茉子】：「咦？為什麼……啊？」
+␂There's a longing in Mako's voice.␂切なそうな声を漏らす茉子。␂茉子回应道，她的声音听上去有些幽怨。␂茉子回應道，她的聲音聽起來有些幽怨。
+␂It looks like her switch has been flipped too.␂その潤んだ瞳は、もうすでにスイッチが入っているように見える。␂从那湿润的双眸来看，她的开关好像已经打开了。␂從那濕潤的雙眸來看，她的開關好像已經打開了。
+␂Of course, I'm not about to suggest we stop.␂そんな彼女を目の前にしては、俺も止まれるはずもない。␂面对这样的她，我也不可能停得下来。␂面對這樣的她，我也不可能停得下來。
+␂If anything, I'm harder than ever. But...␂というよりも、自分の中の熱が滾って――␂准确来说我自己心中更是热血沸腾——␂準確來說我自己心中更是熱血沸騰——
+␂【Masaomi】：Umm... I have a request, if that's okay.␂【将臣】：「その……１つ、リクエストがあるんだけど、いいかな？」␂【将臣】：「那个……我有一个请求，不知道你同不同意」␂【將臣】：「那個……我有一個請求，不知道妳同不同意」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/はにかみ笑いb考える2aeはにかみ笑いm>-71.5,1250.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/きょとんb焦るeきょとんm>-78,1252+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_030
+␂【Mako】：Yes?␂【茉子】：「……はい？」␂【茉子】：「……什么请求？」␂【茉子】：「……什麼請求？」
+␂【Masaomi】：Well, you see, I have a huge thing for spats, and...␂【将臣】：「前からスパッツというものに、並々ならぬ興味がありましてですね……実は――」␂【将臣】：「之前我就对紧身裤这种东西有非同寻常的兴趣……其实——」␂【將臣】：「之前我就對緊身褲這種東西有非比尋常的興趣……其實——」
+.scene 空_青空 TIME:1000
+.bustshot0 erase TIME:300
+execute
+voice0 ０２・茉子/mak211_031
+␂【Mako】：Whaaaaaaat!?␂【茉子】：「えええぇぇぇぇぇぇぇぇぇ！？」␂【茉子】：「哎哎哎哎哎哎哎哎哎哎哎！？」␂【茉子】：「咦咦咦咦咦咦咦咦咦咦咦咦咦！？」
+.scene 山_川沿いA TIME:1000
+.bustshot0 茉子A/制服>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>-77,1249+茉子A/髪かぶせ>-78.5,1264.5 Z:0 Y:2386 X:44 TIME:300
+execute
+voice0 ０２・茉子/mak211_032
+␂【Mako】：I-I'm ready...␂【茉子】：「お、お待たせしました……」␂【茉子】：「久、久等了……」␂【茉子】：「久、久等了……」
+␂【Masaomi】：Oooh!␂【将臣】：「おお！」␂【将臣】：「噢噢！」␂【將臣】：「噢噢！」
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/悲しいb悲しいe寂しいm>-77,1249+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>-78,1251.5+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_033
+␂【Mako】：I've... taken them off...␂【茉子】：「ちゃんと……脱ぎました、よ……？」␂【茉子】：「我已经……脱了哦……」␂【茉子】：「我已經……脫了哦……」
+␂【Masaomi】：Oooooh! Thank you, Mako!␂【将臣】：「おおおお！　ありがとう、茉子！」␂【将臣】：「噢噢噢噢！太感谢了，茉子！」␂【將臣】：「哦哦哦哦！太感謝了，茉子！」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+@CloseArchive ev207a
+@OpenArchive ev218a
+.sprite0 ev218a/Aa+ev218a/Ag>545,266 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂【Masaomi】：Now then...␂【将臣】：「それじゃあ……」␂【将臣】：「那么……」␂【將臣】：「那麼……」
+bgm0 fadeout TIME:1000
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+bustshot0 change 茉子A/制服>0,0+茉子A/表情（追加）/きょとんb焦るe目をギュッと閉じるm>-78,1251.5+茉子A/髪かぶせ>-78.5,1264.5 茉子A/制服>0,0+茉子A/表情（追加）/恥ずかしい2b呆れeはにかみ笑いm>-75,1247.5+茉子A/髪かぶせ>-78.5,1264.5
+execute
+voice0 ０２・茉子/mak211_034
+␂【Mako】：R-Right...␂【茉子】：「は、はい……」␂【茉子】：「嗯、嗯……」␂【茉子】：「嗯、嗯……」
+@CloseArchive ev218a
+
+
+chapterH6mak:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.bustshot0 erase TIME:300
+execute
+voice0 ０２・茉子/mak211_035
+␂【Mako】：～～～!␂【茉子】：「～～～………ッッッ」␂【茉子】：「唔唔唔……」␂【茉子】：「嗚嗚嗚……」
+@OpenArchive ev218a
+.sprite0 ev218a/Aa+ev218a/Ab>547,266.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂Mako looks more embarrassed than I've ever seen her.␂俺の身体の上で、これ以上ないぐらい恥ずかしそうに、顔を歪めていた。␂她靠在我的身上，表情扭曲，好像正体验着从未有过的羞耻。␂她靠在我的身上，表情扭曲，好像正體驗著從未有過的羞恥。
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_036
+␂【Mako】：Haah... Haah... Nnngh...␂【茉子】：「はぁ……はぁ……んんっ……んんーーー……」␂【茉子】：「啊……啊……嗯嗯……嗯嗯——」␂【茉子】：「啊……啊……嗯嗯……嗯嗯——」
+␂【Masaomi】：Is it really that embarrassing?␂【将臣】：「そんなに恥ずかしい？」␂【将臣】：「有那么难为情吗？」␂【將臣】：「有那麼難為情嗎？」
+voice0 ０２・茉子/mak211_037
+␂【Mako】：Of course it is!␂【茉子】：「もちろん、恥ずかしいに決まってます」␂【茉子】：「当然很难为情啊」␂【茉子】：「當然很難為情啊」
+voice0 ０２・茉子/mak211_038
+␂【Mako】：Wearing spats without underwear feels... really breezy.␂【茉子】：「下着もなしにスパッツを穿くだなんて……なんだか、スースーします」␂【茉子】：「内裤都没穿就穿紧身裤……感觉下面凉凉的」␂【茉子】：「內褲都沒穿只穿緊身褲……感覺下面涼涼的」
+␂【Masaomi】：Shouldn't the spats make it not breezy?␂【将臣】：「スースー？　スパッツを穿いてるのに？」␂【将臣】：「凉凉的？明明有穿紧身裤啊？」␂【將臣】：「涼涼的？明明有穿緊身褲啊？」
+.sprite0 ev218a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_039
+␂【Mako】：I know, but... it just feels wrong.␂【茉子】：「スパッツを穿いてても……そんな風な違和感があるんです」␂【茉子】：「即便穿了紧身裤……还是有那种异样感」␂【茉子】：「即便穿了緊身褲……還是有那種異樣感」
+voice0 ０２・茉子/mak211_040
+␂【Mako】：Besides... you can see the shape of my crotch through them now.␂【茉子】：「それに……なんだか、股間の形が強調されてるみたいですから」␂【茉子】：「而且……双腿间的形状好像勒得很明显」␂【茉子】：「而且……雙腿間的形狀好像勒得很明顯」
+␂【Masaomi】：Oh yeah, you definitely can. I can see how soft your pussy is from here.␂【将臣】：「うん。すっごい強調されてる。見てるだけで伝わってくるよ、茉子のおま●こがぷにぷにで柔らかそうなのが」␂【将臣】：「嗯，非常明显。一眼就能看出茉子肉嘟嘟软绵绵的小穴」␂【將臣】：「嗯，非常明顯。一眼就能看出茉子柔軟彈嫩的小穴」
+␂【Masaomi】：Thank you, Mako... for granting my wish.␂【将臣】：「ありがとう、茉子……俺のリクエストを聞いてくれて」␂【将臣】：「谢谢你……能够答应我的请求」␂【將臣】：「謝謝妳……能夠答應我的請求」
+voice0 ０２・茉子/mak211_041
+␂【Mako】：Haah... Haah... You keep staring at me... Haah, nngh...␂【茉子】：「はぁ……はぁ……そんなにまじまじと見られると……はぁ、はぁ……んんっ」␂【茉子】：「啊……啊……别一直盯着看……啊、啊……嗯嗯」␂【茉子】：「啊……啊……別一直盯著看……啊、啊……嗯嗯」
+␂Mako trembles on top of me.␂俺の上で、小さく身体を震わせる茉子。␂茉子在我身上微微颤抖。␂茉子在我身上微微顫抖。
+␂I can't be sure, but... is she already wet?␂まだ見えないけれど……もしかしたら、スパッツの中は濡れているのかもしれない。␂虽然还看不出来……不过紧身裤里说不定已经湿了。␂雖然還看不出來……不過緊身褲裡說不定已經濕了。
+voice0 ０２・茉子/mak211_042
+␂【Mako】：Besides, it's not just my crotch... Now you can see how fat my legs are...␂【茉子】：「それに股間だけじゃなく……太い足まで見つめられたら……」␂【茉子】：「不光是两腿之间……连这么粗的腿都要盯着看的话……」␂【茉子】：「不光是兩腿之間……連這麼粗的腿都要盯著看的話……」
+␂【Masaomi】：I'll say it as many times as it takes, but you're perfect the way you are, Mako.␂【将臣】：「何度も言うけど、茉子は素敵だよ」␂【将臣】：「我已经说过很多遍了，你是最棒的」␂【將臣】：「我已經說過很多遍了，妳是最棒的」
+sprite0 change ev218a/Aa+ev218a/Ab>547,266.5
+execute
+␂【Masaomi】：Your face, your voice, your personality, and of course, your legs... Even your soft little pussy.␂【将臣】：「顔だけの話じゃないよ。声も仕草も、内面も。そうして足を気にするところも……それに、そのぷにぷになアソコも」␂【将臣】：「不单单是指你的脸。还包括你的声音、动作、还有内心。连你担心腿粗的样子都可爱……还有你那肉嘟嘟的私处」␂【將臣】：「不單單是指妳的臉。還包括妳的聲音、動作、還有內心。連妳擔心腿粗的樣子都可愛……還有妳那柔軟彈嫩的私處」
+voice0 ０２・茉子/mak211_043
+␂【Mako】：...You look like you're enjoying this.␂【茉子】：「……将臣さん、本当に楽しそうですね」␂【茉子】：「……将臣，你好像真的很高兴啊」␂【茉子】：「……將臣，你好像真的很高興啊」
+␂【Masaomi】：It's more just that I'm really happy.␂【将臣】：「楽しいっていうより、嬉しいって感じかな」␂【将臣】：「比起高兴，这种感觉更像是喜悦吧」␂【將臣】：「比起高興，這種感覺更像是喜悅吧」
+␂【Masaomi】：Thank you for granting my wish.␂【将臣】：「茉子が俺のリクエストを叶えてくれたから」␂【将臣】：「因为你听从了我的请求」␂【將臣】：「因為你聽從了我的請求」
+␂The only thing covering Mako's crotch is her spats.␂素肌に直接スパッツを穿いた茉子。␂光着屁股直接穿紧身裤的茉子。␂光著屁股直接穿緊身褲的茉子。
+␂I can perfectly see the outline of her soft pussy through them.␂俺の目の前で、茉子のワレメは強調され、柔らかそうなおま●こ。␂在我眼前，突显出肉缝的柔嫩小穴。␂在我眼前，突顯出肉縫的柔嫩小穴。
+␂And they complement her thick thighs perfectly.␂そしてむちっとした健康的な太ももが目の前に……。␂以及结实健美的大腿……␂以及結實健美的大腿……
+␂Yep, Mako's perfect. There's not a single thing about her I'd change.␂うん、やっぱり茉子は素晴らしい。文句などあるわけもない。␂嗯，茉子果然很棒。根本无可挑剔。␂嗯，茉子果然很棒。根本無可挑剔。
+␂【Masaomi】：Really, thank you, Mako.␂【将臣】：「本当にありがとう、茉子」␂【将臣】：「真的很感谢你，茉子」␂【將臣】：「真的很感謝妳，茉子」
+voice0 ０２・茉子/mak211_044
+␂【Mako】：It's rather embarrassing to be thanked for doing something so lewd. Aah...␂【茉子】：「こんな、やらしいことでお礼を言われても困ると言いますか、恥ずかしいと言いますか……ぁぅぅ……」␂【茉子】：「在这么下流的事情上被人道谢，我到底是该头疼还是害羞呢……啊呜呜……」␂【茉子】：「在這麼下流的事情上被人道謝，我到底是該頭痛還是害羞呢……啊嗚嗚……」
+voice0 ０２・茉子/mak211_045
+␂【Mako】：But... I still love it when you thank me. My heart's beating so fast. Haah, aahh...␂【茉子】：「でも……お礼を言われるのは嬉しくて、胸がドキドキして……はぁ……はぁ……ん、んんんーー……ッ」␂【茉子】：「不过……听到你的感谢让我很高兴，心跳得好快……啊……啊……嗯、嗯嗯嗯——」␂【茉子】：「不過……聽到你的感謝讓我很高興，心跳得好快……啊……啊……嗯、嗯嗯嗯——」
+sprite0 change ev218a/Aa+ev218a/Ac>546.5,263
+execute
+␂【Masaomi】：Can I look for a while longer?␂【将臣】：「このまま、見てていい？」␂【将臣】：「我可以继续欣赏吗？」␂【將臣】：「我可以繼續欣賞嗎？」
+voice0 ０２・茉子/mak211_046
+␂【Mako】：Well... Nn... G-Go ahead...␂【茉子】：「それは……んんっ……ど、どうぞ……」␂【茉子】：「这……嗯嗯……请、请看吧……」␂【茉子】：「這……嗯嗯……請、請看吧……」
+␂Though she's embarrassed, Mako doesn't try to cover anything up.␂恥ずかしそうにしながらも、茉子は隠そうとしない。␂茉子虽然看起来很害羞，但并没有用手去遮。␂茉子雖然看起來很害羞，但並沒有用手去遮。
+␂Her spats trace the contours of her slit perfectly.␂肉が寄り、ぷにっと盛り上がり、より鮮明となるワレメ。␂被挤得高高隆起的肉缝，显得格外肥嫩。␂被擠得高高隆起的肉縫，顯得格外肥嫩。
+␂Is there any man alive who wouldn't get turned on seeing that? No, absolutely not.␂それを見て興奮しない男がいるだろうか？　否、いない。␂试问，有男人在看到了这种景象还能忍住不兴奋吗？不，不可能存在。␂試問，有男人在看到了這種景象還能忍住不興奮嗎？不，不可能存在。
+␂【Masaomi】：Haah... Haah... Haah...␂【将臣】：「はぁ……はぁ……はぁ……」␂【将臣】：「啊……啊……啊……」␂【將臣】：「啊……啊……啊……」
+voice0 ０２・茉子/mak211_047
+␂【Mako】：Ah, mm... Your breathing's getting heavy...Haah, haah, haah, haaahh...␂【茉子】：「あっ、んん……将臣さんの息、荒くなってます……はぁ、はぁ、はぁ、はぁぁぁぁ」␂【茉子】：「啊、嗯嗯……你的呼吸急促起来了……啊、啊、啊、啊啊啊啊」␂【茉子】：「啊、嗯嗯……你的呼吸急促起來了……啊、啊、啊、啊啊啊啊」
+␂【Masaomi】：So is yours. Not to mention...␂【将臣】：「荒くなってるのは、茉子だって同じじゃないか。というか――」␂【将臣】：「呼吸急促的不只我一个啊。另外——」␂【將臣】：「呼吸急促的不只我一個啊。另外——」
+sprite0 change ev218a/Aa+ev218a/Ab>547,266.5
+execute
+␂【Masaomi】：It looks like you're already wet. I can see the stain on your spats.␂【将臣】：「茉子のぷにぷにおま●こ、濡れてるんじゃない？　シミができてるよ」␂【将臣】：「茉子的肥嫩小穴已经湿了吧？已经冒出水痕了哦」␂【將臣】：「茉子的柔嫩小穴已經濕了吧？已經滲出水痕了哦」
+voice0 ０２・茉子/mak211_048
+␂【Mako】：That's because... you keep staring at me...␂【茉子】：「それは、だって……そんなにまじまじと見つめられたら……」␂【茉子】：「还不是因为……你盯着看得这么仔细……」␂【茉子】：「還不是因為……你盯著看得這麼仔細……」
+␂【Masaomi】：I can't believe you got this wet just from being stared at... You really are a dirty girl, Mako.␂【将臣】：「見られただけで、そんなに濡らすなんて……茉子はエッチだなぁ」␂【将臣】：「光是被人看就湿成这样……茉子真色啊」␂【將臣】：「光是被人看就濕成這樣……茉子真色啊」
+voice0 ０２・茉子/mak211_049
+␂【Mako】：I don't want to hear that from the guy who made his girlfriend wear spats without panties.␂【茉子】：「ノーパンでスパッツを穿かせるような人に言われたくありません」␂【茉子】：「让人家光着屁股穿紧身裤的人没资格说这种话」␂【茉子】：「讓人家光著屁股穿緊身褲的人沒資格說這種話」
+sprite0 change ev218a/Aa
+execute
+␂【Masaomi】：Can't argue with that.␂【将臣】：「確かに、そうかも」␂【将臣】：「好像是这样没错」␂【將臣】：「好像是這樣沒錯」
+voice0 ０２・茉子/mak211_050
+␂【Mako】：Haah... Haah... So, are you satisfied just watching?␂【茉子】：「はぁ……はぁ……そんな、やらしい人なのに、見てるだけでいいんですか？」␂【茉子】：「啊……啊……你这么下流的人，只会傻看着不动手吗？」␂【茉子】：「啊……啊……你這麼下流的人，只會傻看著不動手嗎？」
+voice0 ０２・茉子/mak211_051
+␂【Mako】：Surely a pervert like you isn't content with just that? Haah... Haah... Haah...␂【茉子】：「見てるだけで、満足できるんですか？　はぁ……はぁぁ……はぁぁぁ……」␂【茉子】：「傻看着能够满足吗？啊……啊啊……啊啊啊……」␂【茉子】：「傻看著能夠滿足嗎？啊……啊啊……啊啊啊……」
+␂【Masaomi】：Then... mind letting me stick my dick between that lovely slit of yours?␂【将臣】：「じゃあ……今度は、俺のち●こを、そのぷにぷにのワレメで挟んでくれないかな？」␂【将臣】：「那么……这次能不能用你那肥嫩的肉缝夹住我的肉棒呢？」␂【將臣】：「那麼……這次能不能用你那柔嫩的肉縫夾住我的肉棒呢？」
+voice0 ０２・茉子/mak211_052
+␂【Mako】：Very well... Haah, haah...␂【茉子】：「わかりました……はぁ、はぁ……」␂【茉子】：「我明白了……啊、啊……」␂【茉子】：「我明白了……啊、啊……」
+␂Nodding, Mako raises her hips.␂頷きながら腰を上げようとした茉子。␂茉子一边点头一边准备抬起腰。␂茉子一邊點頭一邊準備抬起腰。
+sprite0 change ev218a/Aa+ev218a/Ab>547,266.5
+execute
+␂【Masaomi】：Oh, keep your spats on, though.␂【将臣】：「あっ、もちろんスパッツは穿いたままでね」␂【将臣】：「啊，紧身裤还是要穿的」␂【將臣】：「啊，緊身褲還是要穿著喔」
+voice0 ０２・茉子/mak211_053
+␂【Mako】：H-Huh...? Do you really want to do something that weird?␂【茉子】：「え、ええ……そんな変なこと、するんですか？」␂【茉子】：「哎，哎哎……要做这么奇怪的事吗？」␂【茉子】：「咦，咦咦……要做這麼奇怪的事嗎？」
+sprite0 change ev218a/Aa
+execute
+␂【Masaomi】：Did you not bring a change of spats?␂【将臣】：「もしかしてスパッツの替えは準備してない？」␂【将臣】：「难不成你没有替换的紧身裤？」␂【將臣】：「難不成妳沒有替換的緊身褲？」
+voice0 ０２・茉子/mak211_054
+␂【Mako】：No, I did, but... Haah... This is really kinky.␂【茉子】：「いえ、準備してますけど……はぁぁ……もう、マニアックですよぉ」␂【茉子】：「不，我是有准备……啊啊……你真是个紧身裤的狂热爱好者啊」␂【茉子】：「不，我是有準備……啊啊……你真是個緊身褲的狂熱愛好者啊」
+sprite0 change ev218a/Aa+ev218a/Ac>546.5,263
+execute
+␂Despite her complaints, Mako reaches for my belt.␂と言いながらも、茉子は俺のベルトに手を伸ばした。␂虽然嘴上这么说，不过茉子的手却伸向了我的腰带。␂雖然嘴上這麼說，不過茉子的手卻伸向了我的腰帶。
+se0 服／ベルト
+voice0 ０２・茉子/mak211_055
+␂【Mako】：Haah, haah, haah... Mm, mm, ahh... Haah, haah...␂【茉子】：「はぁ……はぁ……はぁ……んんっ、はっ、はぁ……はぁ……」␂【茉子】：「啊……啊……啊……嗯嗯、哈、啊……啊……」␂【茉子】：「啊……啊……啊……嗯嗯、哈、啊……啊……」
+␂Already panting, she takes my belt off.␂抑えきれない荒い息を吐きながら、カチャカチャとベルトを外していく。␂她带着难以压抑的急切喘息，粗手粗脚地解开我的腰带。␂她帶著難以壓抑的急切喘息，乾淨俐落地解開我的腰帶。
+se0 服／ジッパー４
+sprite0 change ev218a/Ba+ev218a/Bc>546.5,263
+execute
+␂She then unbuttons and unzips my pants, releasing my stiff cock.␂そしてボタンを外し、ファスナーを開いて、ガチガチに硬直したペニスを、茉子の柔らかな手が取り出した。␂接着她解开纽扣，拉开拉链，用柔软的手把我硬梆梆的阴茎拽了出来。␂接著她解開鈕扣，拉開拉鏈，用柔軟的手把我硬梆梆的陰莖掏了出來。
+␂It's exposed to the air for only a second.␂外の空気に触れたのも一瞬。␂才刚接触到外面的空气。␂才剛接觸到外面的空氣。
+sprite0 change ev218a/Ca+ev218a/Cc>546.5,263
+execute
+␂Mako immediately covers it with her pussy.␂そのまま俺のペニスは、茉子のワレメにがっちりと挟まれた。␂我的阴茎就直接被茉子的肉缝紧紧夹住了。␂我的陰莖就直接被茉子的肉縫緊緊夾住了。
+␂【Masaomi】：Uwaah... mmmm.␂【将臣】：「ぅわっ……んんっ」␂【将臣】：「呜哇……嗯嗯」␂【將臣】：「嗚哇……嗯嗯」
+␂It's softer than I imagined.␂想像以上の柔らかさだ……。␂超乎想象的柔软……␂超乎想像的柔軟……
+␂And, as expected, Mako's pussy is soaked. I can feel how damp her spats are.␂熱く滾った茉子のアソコはやはり濡れているらしく、ペニスの裏側から湿り気が伝わってくる。␂茉子滚烫的私处果然湿了，我在阴茎的背面感到一股潮气。␂茉子滾燙的私處果然濕了，我在陰莖的背面感到一股潮濕。
+␂That makes it easier for them to slide around my dick.␂そしてなによりも、スパッツの滑りの良さだろう。␂而更令人印象深刻的，应该是紧身裤的顺滑程度。␂而更令人印象深刻的，應該是緊身褲的順滑程度。
+voice0 ０２・茉子/mak211_056
+␂【Mako】：Ah, aahh... I really did it.␂【茉子】：「あっ、あぁあ……本当に、挟めちゃいました……」␂【茉子】：「啊、啊啊啊……真的夹住了……」␂【茉子】：「啊、啊啊啊……真的夾住了……」
+sprite0 change ev218a/Ca
+execute
+␂【Masaomi】：Your slit feels really good, Mako.␂【将臣】：「気持ちいいよ、茉子のそこ」␂【将臣】：「你那里好舒服啊」␂【將臣】：「妳那裡好舒服啊」
+voice0 ０２・茉子/mak211_057
+␂【Mako】：Does it? Even more than... sticking it inside?␂【茉子】：「そうなんですか？　それは……中に挿れるよりもですか？」␂【茉子】：「是吗？比插进去……还舒服吗？」␂【茉子】：「是嗎？比插進去……還舒服嗎？」
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：They're two different sensations, so I can't really compare them. They both feel great, though.␂【将臣】：「感触が違うから、単純に比較はできないかな。とにかく、どっちも気持ちいい」␂【将臣】：「感触不一样，所以不能简单地作比较吧。总之两者都很舒服」␂【將臣】：「感觸不一樣，所以不能簡單地作比較吧。總之兩者都很舒服」
+voice0 ０２・茉子/mak211_058
+␂【Mako】：That's... good to hear. Nn, nngh! Nnn...␂【茉子】：「なら……よかった。んっ、んっ……んんんっ……」␂【茉子】：「那……就好。嗯、嗯……嗯嗯嗯……」␂【茉子】：「那……就好。嗯、嗯……嗯嗯嗯……」
+␂Mako tries to grind against my dick.␂身体を揺すりながら、茉子は挟み込んだペニスをしごこうとする。␂茉子晃起身子，想要搓弄被自己夹住的阴茎。␂茉子晃起身子，想要搓弄被自己夾住的陰莖。
+␂But it's not perfectly sandwiched between her thighs.␂だが、そこまでズッポリと咥えこんでいるわけではない。␂但其实阴茎并没有被夹得那么紧。␂但其實陰莖並沒有被夾得那麼緊。
+␂She struggles to make it work.␂流石にそれは無理だった。␂想做到还是不太现实。␂想做到還是不太現實。
+voice0 ０２・茉子/mak211_059
+␂【Mako】：Huh? Ah, nn... I can't seem to rub against it. Ah, ahh! It's going to slip out! Nnn!␂【茉子】：「あれ？　あっ、んっ……ダメです、上手く、擦れない……あんっ、あっ、外れちゃう、んんんーーっ」␂【茉子】：「咦？啊、嗯……不行、不太容易摩擦……啊嗯、啊、要滑掉了，嗯嗯嗯——」␂【茉子】：「咦？啊、嗯……不行、不太容易摩擦……啊嗯、啊、要滑掉了，嗯嗯嗯——」
+␂My dick nearly slips out, but then Mako puts some more strength in her thighs and holds it in place.␂ペニスが外れそうになった瞬間、茉子が太ももに力を入れてしっかりと挟みなおす。␂在阴茎快要滑掉的瞬间，茉子用大腿发力，重新把它牢牢夹住。␂在陰莖快要滑掉的瞬間，茉子的大腿用力，重新把它牢牢夾住。
+␂【Masaomi】：Nngh!␂【将臣】：「んんっ……」␂【将臣】：「嗯嗯……」␂【將臣】：「嗯嗯……」
+␂They're so soft... The sensation is indescribable.␂むちむちの感触……やっぱり言葉では表せないぐらい気持ちいい。␂这触感弹性十足……果然舒服到难以言喻。␂這觸感彈性十足……果然舒服到難以言喻。
+sprite0 change ev218a/Ca+ev218a/Cc>546.5,263
+execute
+␂With my dick secured, Mako once again tries to grind against it.␂茉子はペニスをしっかりと挟み込んで、しごこうと身体を揺すり続ける。␂茉子把阴茎牢牢夹住，继续晃动身子试着搓弄它。␂茉子把陰莖牢牢夾住，繼續晃動身子試著搓弄它。
+voice0 ０２・茉子/mak211_060
+␂【Mako】：Ah, nngh... Ah, haah, ah... Nngh...␂【茉子】：「あっ、んっ……んふぅー、んっ、んんーーー……ッ」␂【茉子】：「啊、嗯……嗯呼——嗯、嗯嗯——」␂【茉子】：「啊、嗯……嗯呼——嗯、嗯嗯——」
+voice0 ０２・茉子/mak211_061
+␂【Mako】：Haah, haah... I just can't seem to do it... Ahh... Why...? Nngh!␂【茉子】：「はぁ、はぁ……やっぱり、上手く擦れない……ぁぁ、どうしてぇ……んんっ！」␂【茉子】：「啊、啊……果然还是不顺手……啊啊、为什么……嗯嗯！」␂【茉子】：「啊、啊……果然還是不順手……啊啊、為什麼……嗯嗯！」
+␂Is it just me, or is her clit rubbing against my tip every time she moves?␂茉子が身体を揺らす度に、俺のペニスではなく、むしろ茉子のクリトリスが亀頭で擦れているんじゃないだろうか？␂茉子晃动身子并不是在搓弄我的阴茎，反而是在利用龟头摩擦自己的阴蒂吧？␂茉子晃動身子並不是在搓弄我的陰莖，反而是在利用龜頭摩擦自己的陰蒂吧？
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂That would explain why she's moaning so much.␂俺のそんな予想を証明するように、茉子の声がどんどん熱を帯びていく。␂茉子越发热辣的呻吟印证了我的预想。␂茉子越來越高溫的呻吟印證了我的預想。
+voice0 ０２・茉子/mak211_062
+␂【Mako】：Nngh! Hnngh! Ahh, haah, haah... Nn, nngh!␂【茉子】：「んひっ、んっ、んん……ふーっ、ふーっ……はぁ、はぁ、んっ、んんっ！」␂【茉子】：「嗯呀、嗯、嗯嗯……呼——呼——啊、啊、嗯、嗯嗯！」␂【茉子】：「嗯呀、嗯、嗯嗯……呼——呼——啊、啊、嗯、嗯嗯！」
+␂【Masaomi】：Mako... You're making such a lewd face right now.␂【将臣】：「茉子……エッチな顔になってきてるよ」␂【将臣】：「茉子……你的表情越来越色了哦」␂【將臣】：「茉子……妳的表情越來越色了哦」
+voice0 ０２・茉子/mak211_063
+␂【Mako】：Because... doing this makes it r-rub against my clit! Nhaah! Ahh! Haah, haah, nngh!␂【茉子】：「だって……こうしていると、く、クリトリス……\n擦れちゃって……んぁあっ！　あっ、はぁーっ、はぁーっ\n……ひぃんっ！」␂【茉子】：「因为……这样弄的话，阴、阴蒂……摩擦到了……嗯啊啊！啊、啊——啊——嗯呀！」␂【茉子】：「因為……這樣弄的話，陰、陰蒂……摩擦到了……嗯啊啊！啊、啊——啊——嗯呀！」
+sprite0 change ev218a/Ca
+execute
+␂【Masaomi】：Is it... already erect?␂【将臣】：「もしかして……クリトリス、剥けてたりする？」␂【将臣】：「难不成……你的阴蒂剥开来了？」␂【將臣】：「難不成……妳的陰蒂剝開來了？」
+voice0 ０２・茉子/mak211_064
+␂【Mako】：I-It's not! I-If it were... it'd feel so good I'd be going crazy... Haah, ah, nngh...␂【茉子】：「む、剥けてないですよっ、む、剥けてたら……こんなものじゃすまないぐらい、気持ちいいですから……はぁ、はぁ、んっ」␂【茉子】：「没、没有剥开哦，要、要是剥开的话就太爽了……不可能还这么冷静……啊、啊、嗯」␂【茉子】：「沒、沒有剝開哦，要、要是剝開的話……就不可能還這麼冷靜……啊、啊、嗯」
+sprite0 change ev218a/Ca+ev218a/Cc>546.5,263
+execute
+␂The clitoris is something else, huh...␂クリトリスってすごいんだな……。␂阴蒂真厉害啊……␂陰蒂真厲害啊……
+voice0 ０２・茉子/mak211_065
+␂【Mako】：Ah, ah, ahh... But still... I shouldn't be the only one feeling good.␂【茉子】：「あっ……あっ……あっ……それでも……ワタシばっかり、気持ちよくなってますね」␂【茉子】：「啊……啊……啊……即便如此……还是只有我自己在爽啊」␂【茉子】：「啊……啊……啊……即便如此……還是只有我自己在爽啊」
+sprite0 change ev218a/Ca
+execute
+␂【Masaomi】：You're not, I am too. Besides, I love watching your expressions when you're turned on.␂【将臣】：「そんなことないよ。俺も気持ちいい。それに、茉子の気持ちよさそうな顔を見るの、好きだから」␂【将臣】：「没那回事，我也很舒服。而且我很喜欢看你舒服的表情」␂【將臣】：「沒那回事，我也很舒服。而且我很喜歡看妳舒服的表情」
+voice0 ０２・茉子/mak211_066
+␂【Mako】：Well, I... also want to watch you feel good. So what should I do?␂【茉子】：「それならワタシも……将臣さんの気持ちよさそうなところを見たいです。どうすればいいですか？」␂【茉子】：「那么我也想……看看你舒服的样子。我该怎么做？」␂【茉子】：「那麼我也想……看看你舒服的樣子。我該怎麼做？」
+voice0 ０２・茉子/mak211_067
+␂【Mako】：How do I make this feel good for you?␂【茉子】：「どうすれば、もっと気持ちよくすることができますか？」␂【茉子】：「该怎么做才能让你变得更舒服？」␂【茉子】：「該怎麼做才能讓你變得更舒服？」
+␂【Masaomi】：Hmm... How about you squeeze my dick with your thighs?␂【将臣】：「じゃあ……そのまま太ももで挟んで、締め付けて」␂【将臣】：「那么……就用大腿把阴茎夹紧」␂【將臣】：「那麼……就用大腿把陰莖夾緊」
+␂【Masaomi】：And then start rubbing them together?␂【将臣】：「それで、そのまま擦って欲しい」␂【将臣】：「然后就这样摩擦它」␂【將臣】：「然後就這樣摩擦它」
+voice0 ０２・茉子/mak211_068
+␂【Mako】：Umm... Like this? Ah, it's getting red... How cute.␂【茉子】：「えっと……こんな感じですか？　あ、真っ赤なの……ちょっと可愛いですね」␂【茉子】：「嗯……像这样吗？啊，红通通的……有点可爱啊」␂【茉子】：「嗯……像這樣嗎？啊，紅通通的……有點可愛啊」
+␂The tip of my dick is poking out between Mako's thighs.␂閉じた太ももの隙間から、ぴょこんと飛び出した亀頭。␂龟头从夹紧的大腿间隙冒出头来。␂龜頭從夾緊的大腿間隙冒出頭來。
+␂She looks down at it with a smile.␂茉子はそれを見ながら、再び身体を揺すり始める。␂茉子看着那副景象，再度开始晃动自己的身体。␂茉子看著那副景象，再度開始晃動自己的身體。
+␂【Masaomi】：Aaahh!␂【将臣】：「うぁあっ！？」␂【将臣】：「唔啊啊！？」␂【將臣】：「嗚啊啊！？」
+␂The moment she starts rubbing her thighs together, I involuntarily moan.␂茉子の太ももが上下に動き、ペニスを擦り上げた瞬間、勝手に声が出た。␂茉子的大腿通过上下摆动摩擦阴茎的瞬间，我不由自主地叫了出来。␂茉子的大腿通過上下擺動摩擦陰莖的瞬間，我不由自主地叫了出來。
+␂Her smooth spats and soft thighs rub against my cock.␂滑らかなスパッツの感触、そしてむちむちの太ももの締め付け。␂紧身裤的顺滑触感，还有结实的大腿的夹力。␂緊身褲的順滑觸感，還有結實的大腿的夾力。
+␂When mixed together, they create a unique and unbelievably pleasurable sensation.␂しかし、押し付けられる茉子のワレメの肉は柔らかくて……いくつもの感触が複雑に混じり合い、快感が駆け巡る。␂但压在阴茎上的茉子的肉缝非常柔软……好几种触感混合在一起，让快感窜过全身。␂但壓在陰莖上的茉子的肉縫非常柔軟……好幾種觸感混合在一起，讓快感竄過全身。
+voice0 ０２・茉子/mak211_069
+␂【Mako】：Umm... Am I doing something wrong?␂【茉子】：「あ、あの……ワタシ、何か間違えましたか？」␂【茉子】：「那、那个……我是不是做错了什么？」␂【茉子】：「那、那個……我是不是做錯了什麼？」
+␂【Masaomi】：No, not at all. That felt so good I couldn't stop myself from moaning.␂【将臣】：「いや、違うよ。今のは、その……気持ちよすぎて、思わず声が」␂【将臣】：「不，不是的。刚才的是，那个……爽过头不小心叫了出来」␂【將臣】：「不，不是的。剛才的是，那個……爽過頭不小心叫了出來」
+sprite0 change ev218a/Ca+ev218a/Cc>546.5,263
+execute
+voice0 ０２・茉子/mak211_070
+␂【Mako】：I see. In that case, I suppose I'll keep going.␂【茉子】：「そうですか。でしたらいいんですが……では、もっとしますね」␂【茉子】：「是这样啊。那就好……那我继续做了哦」␂【茉子】：「是這樣啊。那就好……那我繼續做了哦」
+voice0 ０２・茉子/mak211_071
+␂【Mako】：Mm, nngh... Nn, nngh... Haah, haah... Nn, nngh!␂【茉子】：「んっ、んっ……んんっ、はっ、はぁぁ……はぁぁ……んっ、んんんっ」␂【茉子】：「嗯、嗯……嗯嗯、哈、啊啊……啊啊……嗯、嗯嗯嗯」␂【茉子】：「嗯、嗯……嗯嗯、哈、啊啊……啊啊……嗯、嗯嗯嗯」
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：Ahh, haah! Ah, gh! Your thighs are the best, Mako...␂【将臣】：「はっ、はぁぁ……ぅぅっ、くぅ……やっぱり茉子の太ももは素敵だ。気持ちいいよ」␂【将臣】：「哈、啊啊……唔唔、呃唔……茉子的大腿果然很棒，很舒服」␂【將臣】：「哈、啊啊……唔唔、呃唔……茉子的大腿果然很棒，很舒服」
+voice0 ０２・茉子/mak211_072
+␂【Mako】：You look so cute when you're feeling good... Nn, nngh! Ah, ahh!? Nn, haah, haah, haah! Nnn!␂【茉子】：「気持ちよさそうな顔……可愛いです……んんーーッ！　あっ、あぁっ！？　んんっ……はぁ、はぁ、はぁ……んんっ！」␂【茉子】：「你舒服的表情……好可爱……嗯嗯——！啊、啊啊！？嗯嗯……啊、啊、啊……嗯嗯！」␂【茉子】：「你舒服的表情……好可愛……嗯嗯——！啊、啊啊！？嗯嗯……啊、啊、啊……嗯嗯！」
+sprite0 change ev218a/Ca+ev218a/Cf>546.5,261.5
+execute
+␂【Masaomi】：Like you're one to talk.␂【将臣】：「茉子も、気持ちよさそうな顔だ」␂【将臣】：「你也是一副很舒服的表情啊」␂【將臣】：「妳也是一副很舒服的表情啊」
+voice0 ０２・茉子/mak211_073
+␂【Mako】：I-I know... It's been grinding against my clitoris, so―Ah, ngh! Ah, ahh!␂【茉子】：「は、はい……さっきよりもクリトリスがっ、ぁっ！　あっ！　ああっ！」␂【茉子】：「嗯、是啊……阴蒂比刚才、啊！啊！啊啊！」␂【茉子】：「嗯、是啊……陰蒂比剛才、啊！啊！啊啊！」
+␂Mako starts shaking her hips with abandon, as if she's masturbating.␂茉子は、まるで一人遊びに没頭するように身体を揺らし、太ももでペニスをしごく。␂茉子尽情晃动身子，用大腿搓弄阴茎，自娱自乐难以自拔。␂茉子盡情晃動身子，用大腿搓弄陰莖，自娛自樂難以自拔。
+voice0 ０２・茉子/mak211_074
+␂【Mako】：Ahh, haah, haah! Nn... Ah, ahh! Rubbing against your dick feels so good.␂【茉子】：「あっ、はぁーっ、はぁーっ……んんっ！　あっ、あっ……擦ると、ワタシも気持ちいいんです」␂【茉子】：「啊、啊——啊——嗯嗯！啊、啊……摩擦的时候我也好舒服」␂【茉子】：「啊、啊——啊——嗯嗯！啊、啊……摩擦的時候我也好舒服」
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：Mako, squeeze your thighs together tighter.␂【将臣】：「茉子、ぎゅーってして。太ももで、もっとぎゅーっと」␂【将臣】：「茉子，夹紧我。用你的大腿把我夹得更紧些」␂【將臣】：「茉子，夾緊我。用你的大腿把我夾得更緊些」
+sprite0 change ev218a/Ca+ev218a/Cf>546.5,261.5
+execute
+voice0 ０２・茉子/mak211_075
+␂【Mako】：Alright. Ngh... Ah, ah, ahh... Haah, ahhh!␂【茉子】：「わかりました。んっ、んんー……ッッ、あっ、あっ、あっ……はぁ、はぁ……んんっ！　んぁぁああっ！」␂【茉子】：「我知道了。嗯、嗯嗯——啊、啊、啊……啊、啊……嗯嗯！嗯啊啊啊啊！」␂【茉子】：「我知道了。嗯、嗯嗯——啊、啊、啊……啊、啊……嗯嗯！嗯啊啊啊啊！」
+voice0 ０２・茉子/mak211_076
+␂【Mako】：When I squeeze them together, your dick rubs against my clitoris even harder. I think I might get addicted to this... Nhaah, ahh! Ah, ah, aahh!␂【茉子】：「ぎゅーってすると、クリトリスも強く擦れて……これ好きかも、知れません……んぁ、んぁ、ぁぁあっ……んんッ」␂【茉子】：「夹紧之后，阴蒂也摩擦得很厉害……我好像很喜欢、这样……嗯啊、嗯啊、啊啊啊……嗯嗯」␂【茉子】：「夾緊之後，陰蒂也摩擦得很厲害……我好像很喜歡、這樣……嗯啊、嗯啊、啊啊啊……嗯嗯」
+sprite0 change ev218a/Ca+ev218a/Cd>546.5,265
+execute
+␂【Masaomi】：Me too. This is amazing.␂【将臣】：「俺もだ。これ、結構好きかも」␂【将臣】：「我好像、也挺喜欢这样做」␂【將臣】：「我好像、也挺喜歡這樣做」
+voice0 ０２・茉子/mak211_077
+␂【Mako】：Ahah... I can tell. You're already leaking... Ah, haah, haah... Amazing.␂【茉子】：「あ、あは……本当ですね。先っぽが膨らんで……まっかっか……はぁ、はぁ……ぁぁ、すごい」␂【茉子】：「哈、哈哈……真的呢。前端变大了……红通通的……啊、啊……啊啊、好厉害」␂【茉子】：「哈、哈哈……真的呢。前端變大了……紅通通的……啊、啊……啊啊、好厲害」
+sprite0 change ev218a/Ca+ev218a/Cf>546.5,261.5
+execute
+␂Mako looks down at my dick with a rapt expression.␂俺のペニスを見つめながら、茉子がうっとりした表情を浮かべる。␂茉子盯着我的阴茎，脸上露出了陶醉的神情。␂茉子盯著我的陰莖，臉上露出了陶醉的神情。
+voice0 ０２・茉子/mak211_078
+␂【Mako】：Ah, haah, haah... Nn, mmgh, nn... Haah, haah, haah!␂【茉子】：「はぁっ、はぁっ、はぁっ……んんっ、ごくっ……ん、んっ……はぁぁーーぁぁ、はぁーっ、はぁーっ」␂【茉子】：「啊、啊、啊……嗯嗯、咕嘟……嗯、嗯……啊啊——啊啊、啊——啊——」␂【茉子】：「啊、啊、啊……嗯嗯、咕嘟……嗯、嗯……啊啊——啊啊、啊——啊——」
+␂Mako's panting is getting more and more seductive.␂茉子の息がどんどん熱く、蕩けだす。␂茉子的呼吸越来越火热，越来越放荡。␂茉子的呼吸越來越火熱，越來越放蕩。
+␂And her pussy is practically a leaking faucet at this point.␂ペニスを挟み込んだおま●この方は……すでにトロトロに、蕩けきっていた。␂而夹着阴茎的小穴……则早已泛滥成灾了。␂而夾著陰莖的小穴……則早已泛濫成災了。
+␂She's so wet it's obvious even through her spats.␂スパッツ越しでもわかるぐらいに。␂隔着紧身裤我都能感觉得到。␂隔著緊身褲我都能感覺得到。
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：Your thighs feel amazing...␂【将臣】：「茉子の太もも……本当に気持ちいいよ」␂【将臣】：「你的大腿……真的好舒服」␂【將臣】：「妳的大腿……真的好舒服」
+voice0 ０２・茉子/mak211_079
+␂【Mako】：Really? That's good... I'll... I'll keep going, then. Nn, nnn... Ah, haah, haah! Nn, nngh!␂【茉子】：「本当ですか？　よかった……もっと、もっとしますからね。ん、んんーーっ……んぁ、はぁ、はぁ……んっ、んんっ！」␂【茉子】：「真的吗？太好了……我、我会继续做下去的。嗯、嗯嗯——嗯啊、啊、啊……嗯、嗯嗯！」␂【茉子】：「真的嗎？太好了……我、我會繼續做下去的。嗯、嗯嗯——嗯啊、啊、啊……嗯、嗯嗯！」
+sprite0 change ev218a/Ca+ev218a/Ch>545.5,260
+execute
+␂【Masaomi】：Haah, haah... Aaah M-Mako, can you try squeezing harder?␂【将臣】：「はぁ、はぁ……ぁぁっ、ま、茉子……もっと、もっと強く、太ももで挟んで」␂【将臣】：「啊、啊……啊啊、茉、茉子……用你的大腿夹得更紧、再紧一点」␂【將臣】：「啊、啊……啊啊、茉、茉子……用妳的大腿夾得更緊、再緊一點」
+voice0 ０２・茉子/mak211_080
+␂【Mako】：Like this? Mm, nn, nngh! Ah, haah, haah! Nngh! Haah, haah, haah! Ah, ahh!␂【茉子】：「こうですよね、んっ、んーーーーっ！　んぁ、はぁ、はぁ……んっ、んぅぅっ、ぁぁっ、はぁ、はぁ、はぁ、あああぁぁあッ」␂【茉子】：「是这样对吧、嗯、嗯————！嗯啊、啊、啊……嗯、嗯唔唔、啊啊、啊、啊、啊、啊、啊啊啊啊啊啊」␂【茉子】：「是這樣對吧、嗯、嗯————！嗯啊、啊、啊……嗯、嗯唔唔、啊啊、啊、啊、啊、啊、啊啊啊啊啊啊」
+␂Mako squeezes her thighs together as hard as she can.␂太ももに力を籠め、必死に身体を揺する茉子。␂茉子大腿发力，拼命晃动着身子。␂茉子大腿出著力，拚命晃動著身子。
+␂But she's not only trying to make me feel good.␂だが、俺を気持ちよくさせようとするだけではない。␂不过，她这么做不仅仅是为了让我舒服。␂不過，她這麼做不僅僅是為了讓我舒服。
+␂She's also trying to rub her clit against my dick at the same time.␂むしろそれは、クリトリスにペニスを押し当て、擦ろうとしているみたいだ。␂我反而觉得她是想把阴蒂压在阴茎上用力摩擦。␂我反而覺得她是想把陰蒂壓在陰莖上用力摩擦。
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：That's perfect... Keep going like that...␂【将臣】：「いいよ、茉子……そのまま、そのまま……」␂【将臣】：「很棒，茉子……就这样，就这样……」␂【將臣】：「很棒，茉子……就這樣，就這樣……」
+voice0 ０２・茉子/mak211_081
+␂【Mako】：Ahah, your voice is so cute. And your expression too... Haah... Just wait, I'll make you feel even better. Mmmmm.␂【茉子】：「あは、将臣さんの声……可愛い。それにその顔も……はぁ、はぁ……もっと気持ちよくしてあげますからね、んんーーっ」␂【茉子】：「哈哈，将臣的声音……好可爱。而且那副表情也……啊、啊……我会让你更舒服的，嗯嗯————」␂【茉子】：「哈哈，將臣的聲音……好可愛。而且那副表情也……啊、啊……我會讓你更舒服的，嗯嗯————」
+sprite0 change ev218a/Ca+ev218a/Cd>546.5,265
+execute
+␂【Masaomi】：Mako... Aaah!␂【将臣】：「茉っ、子……ぅぅあっ」␂【将臣】：「茉子……唔唔啊」␂【將臣】：「茉子……嗚嗚啊」
+voice0 ０２・茉子/mak211_082
+␂【Mako】：Hehe, you're trembling. Does it really feel that good?␂【茉子】：「ふふっ、震えてます。気持ちいいんですよね、こうして擦られるのが」␂【茉子】：「呵呵，你在发抖呢。这样摩擦很舒服吧」␂【茉子】：「呵呵，你在發抖呢。這樣摩擦很舒服吧」
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：Yeah... Ridiculously good.␂【将臣】：「気持ちいい……気持ちよすぎて、もう……」␂【将臣】：「好舒服……舒服过头了，我已经……」␂【將臣】：「好舒服……舒服過頭了，我已經……」
+sprite0 change ev218a/Ca+ev218a/Cd>546.5,265
+execute
+voice0 ０２・茉子/mak211_083
+␂【Mako】：Your dick's twitching. Are you about to cum? Go ahead, I don't mind. Haah... Nngh!␂【茉子】：「ピクピクしてます。出ちゃいそうなら、出しちゃっていいんですよ、はぁ、んっ、んんっ」␂【茉子】：「它一直在抽动呢。如果想射出来的话就射吧，啊、嗯、嗯嗯」␂【茉子】：「它一直在抽動呢。如果想射出來的話就射吧，啊、嗯、嗯嗯」
+voice0 ０２・茉子/mak211_084
+␂【Mako】：Let your semen fly. Go on, cum all over me.␂【茉子】：「このまま精液、ぴゅーって出しちゃいましょう、ね？　ね？　ワタシの身体で、射精して下さい」␂【茉子】：「就这样把精液咻——地射出来吧？好不好？请用我的身体射精吧」␂【茉子】：「就這樣把精液咻——地射出來吧？好不好？請用我的身體射精吧」
+voice0 ０２・茉子/mak211_085
+␂【Mako】：All of me belongs to you, Masaomi-san. My thighs, my boobs, my pussy―they're all for you.␂【茉子】：「全部、将臣さんの物ですから。太ももも、おっぱいも、おま●こも、好きなようにしてくれていいんです」␂【茉子】：「因为我的全部都是属于你的。无论是大腿、胸部还是小穴，你都可以随意使用」␂【茉子】：「因為我的全部都是屬於你的。無論是大腿、胸部還是小穴，你都可以隨意使用」
+sprite0 change ev218a/Ca+ev218a/Cf>546.5,261.5
+execute
+␂【Masaomi】：Y-Yeah... I-I'm gonna cum, Mako.␂【将臣】：「あ、ああ……もう出る、精液を出すよ、茉子」␂【将臣】：「啊、啊啊……我要射了，要射精了，茉子」␂【將臣】：「啊、啊啊……我要射了，要射精了，茉子」
+voice0 ０２・茉子/mak211_086
+␂【Mako】：Go ahead... Let it all out. Cover me with your sticky semen. Ngh, ah! Haah, haah!␂【茉子】：「はい……出して下さい、いっぱい、ドロドロの精液、びゅびゅーって……はぁ、はぁ……」␂【茉子】：「好……请射出来吧，把大量的粘稠精液，咻咻咻——地……啊、啊……」␂【茉子】：「好……請射出來吧，把大量的黏稠精液，咻咻咻——地……啊、啊……」
+␂Mako doesn't let up at all. In fact, she speeds up.␂茉子は一切力を抜かず、それどころか動きをさらに激しくした。␂茉子完全没有松劲，动作反而越发激烈起来。␂茉子完全沒有鬆勁，動作反而越來越激烈起來。
+␂She shakes her hips with a single-minded intensity, rubbing her spats against my dick.␂カクカクと腰を動かし、スパッツで激しく何度も擦り上げてくる。␂她不停抖动腰部，用紧身裤激烈摩擦着我。␂她不停抖動腰部，用緊身褲激烈摩擦著我。
+␂At this rate, I'm about to blow!␂そんなに、大きく動かれると――っ！？␂动得这么激烈的话——！？␂動得這麼激烈的話——！？
+sprite0 change ev218a/Ca+ev218a/Cg>545,266
+execute
+␂【Masaomi】：M-Mako... I'm already about to cum...!␂【将臣】：「ま、茉子……すごいよ、もうイきそう……ッッ」␂【将臣】：「茉、茉子……太爽了，我要射了……」␂【將臣】：「茉、茉子……太爽了，我要射了……」
+voice0 ０２・茉子/mak211_087
+␂【Mako】：Ahah... I'm glad. I want you to feel good with my body... Ngh, nnn!␂【茉子】：「あは……嬉しいです。気持ちよくなって下さい。ワタシの身体で、もっともっと気持ちよく……んんぅっ」␂【茉子】：「哈哈……我好开心。请享受快感吧。用我的身体获得更多快感……嗯嗯」␂【茉子】：「哈哈……我好開心。請享受快感吧。用我的身體獲得更多快感……嗯嗯」
+sprite0 change ev218a/Da+ev218a/Dg>545,266
+execute
+␂【Masaomi】：Mako, not so fast! Nngh, aahh! I-I'm cumming!␂【将臣】：「茉子っ、激しすぎ……んんっ、ぁぁぁっ！　あ、イ、イく……で、出るっ」␂【将臣】：「茉子，太激烈了……嗯嗯、啊啊啊！啊、要、要射了……射、射了」␂【將臣】：「茉子，太激烈了……嗯嗯、啊啊啊！啊、要、要射了……射、射了」
+sprite0 change ev218a/Da+ev218a/Df>546.5,261.5
+execute
+␂*spurt* *spurt*!␂――ビュル！　ビュルルルッ！␂——咻噜！咻噜噜噜！␂——咻嚕！咻嚕嚕嚕！
+voice0 ０２・茉子/mak211_088
+␂【Mako】：Nhaah!? Ah, aah! It's going everywhere! Ah, ah! There's so much! Wow... Nngh!␂【茉子】：「んぁっ！？　あっ、あっ、精液、びゅっ！　びゅっ！　って……あ、あ、あ、いっぱいでてる、すごぃ……んんっ」␂【茉子】：「嗯啊！？啊、啊、精液、咻咻咻地射出来……啊、啊、啊、射了好多、好厉害……嗯嗯」␂【茉子】：「嗯啊！？啊、啊、精液、咻咻咻地射出來……啊、啊、啊、射了好多、好厲害……嗯嗯」
+sprite0 change ev218a/Da+ev218a/Dd>546.5,265
+execute
+␂*spurt* *spurt*!␂――ビュルッ！　ビュルッ！␂——咻噜！咻噜！␂——咻嚕！咻嚕！
+voice0 ０２・茉子/mak211_089
+␂【Mako】：Your orgasm's still going... Ehehe. Don't hold back. Let it all out～␂【茉子】：「まだ止まらない……ふふふっ、全部出してしまいましょう\nねぇ～♪」␂【茉子】：「还没停下来……呵呵呵，全都射出来吧」␂【茉子】：「還沒停下來……呵呵呵，全都射出來吧」
+␂Smiling, Mako continues rocking her hips.␂笑いながら、茉子が身体を揺すり続ける。␂茉子一边笑一边继续晃动身体。␂茉子一邊笑一邊繼續晃動身體。
+␂【Masaomi】：Uwaaaah!?␂【将臣】：「ぅぅああっ！？」␂【将臣】：「唔唔啊啊！？」␂【將臣】：「嗚嗚啊啊！？」
+␂Unable to resist, I let Mako squeeze every last drop out of me.␂搾り取るような茉子の動きに逆らえず、太ももからはみ出た真っ赤な亀頭から精液が幾度となく飛び散った。␂茉子这种奋力榨取的动作令人难以抵挡，从她的大腿缝冒出来的朱红色龟头一次又一次喷溅出精液。␂茉子這種奮力榨取的動作令人難以抵擋，從她的大腿縫冒出來的朱紅色龜頭一次又一次噴濺出精液。
+␂As always, I let out way more than usual when doing it with Mako.␂相変わらず、茉子に気持ちよくしてもらうと凄い量が出る。␂一旦被茉子弄得太舒服，就会射出如此大量的精液。␂一旦被茉子弄得太舒服，就會射出如此大量的精液。
+␂There's so much cum that Mako's spats have been dyed white and her lower half is coated in cum.␂黒いスパッツに白いシミができ、茉子の下半身はすっかりドロドロに汚れてしまった。␂黑色的紧身裤上留下了白色的印迹，茉子的下半身已经被弄得一片黏糊。␂黑色的緊身褲上留下了白色的印漬，茉子的下半身已經被弄得一片黏糊。
+voice0 ０２・茉子/mak211_090
+␂【Mako】：Ahah... Haah, haah... You came so much.␂【茉子】：「あは……はぁ、はぁ……い～っぱい出しちゃいましたね」␂【茉子】：「哈哈……啊、啊……射了好多啊」␂【茉子】：「哈哈……啊、啊……射了好多啊」
+␂【Masaomi】：Haah... Haah... That felt amazing... Haah, haah...␂【将臣】：「はぁ……はぁ……すごい、気持ちよかった……はぁ、\nはぁ……」␂【将臣】：「啊……啊……太、爽了……啊、啊……」␂【將臣】：「啊……啊……太、爽了……啊、啊……」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+@CloseArchive ev218a
+@OpenArchive ev217a
+.sprite0 ev217a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_091
+␂【Mako】：Your dick's all sticky now. Don't worry, I'll clean it up.␂【茉子】：「ベトベトになっちゃいましたね。今、綺麗にしてあげますからね」␂【茉子】：「全都变得黏糊糊的了。我这就帮你弄干净」␂【茉子】：「全都變得黏糊糊的了。我現在就幫你弄乾淨」
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+␂Mako looks down at my cum-covered dick with unbridled lust.␂ねばねばの精液で汚れたペニスを、茉子は相変わらずのうっとりした目で見つめていた。␂茉子依然眼神迷离，她直勾勾地盯着沾满了粘稠精液的阴茎。␂茉子依然眼神迷離，她直勾勾地盯著沾滿了黏稠精液的陰莖。
+␂After seeing that expression of hers, there's no way I'd go limp.␂茉子のその表情を見ていると……のぼせ上がったペニスの熱が、治まるはずもない。␂看到茉子的那种表情……下半身的狂热已经上头，根本无法抑制。␂看到茉子的那種表情……下半身的狂熱已經上癮，根本無法抑制。
+voice0 ０２・茉子/mak211_092
+␂【Mako】：Ahah... Its smell is so strong...␂【茉子】：「あは……すごい匂いですねぇ。こんなにねとねとさせて……」␂【茉子】：「哈哈……好厉害的味道。弄得这么粘稠……」␂【茉子】：「哈哈……好厲害的味道。弄得這麼黏稠……」
+.sprite0 ev217a/Aa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂She says that, but Mako nonetheless starts licking my penis.␂と言いながら、茉子が俺のペニスを舐め上げる。␂茉子边说边舔起了我的阴茎。␂茉子邊說邊舔起了我的陰莖。
+voice0 ０２・茉子/mak211_093
+␂【Mako】：Mmph... Mm, mm... *slurp* Mm, haah... Fresh semen tastes so good♪ Mm, mmph, mm...␂【茉子】：「んっ、ちゅ……れるれろれるれろ……んはぁぁ、搾りたての精液、おいし♪　んっ、れちょれちょ、れるる」␂【茉子】：「嗯、啾……滋溜滋溜滋溜滋溜……啊啊，鲜榨的精液真美味♪嗯、滋噜滋噜、滋溜溜」␂【茉子】：「嗯、啾……啾嚕啾嚕啾嚕啾嚕……啊啊，現榨的精液真美味♪嗯、滋嚕滋嚕、啾嚕溜」
+␂【Masaomi】：Haah, haah... Nngh!␂【将臣】：「はぁ、はぁ……んっ」␂【将臣】：「啊、啊……嗯」␂【將臣】：「啊、啊……嗯」
+voice0 ０２・茉子/mak211_094
+␂【Mako】：You're still so hard. I can't believe you're always able to go for so long. Mm, mmph, mm... *slurp* Mm, ahh... *slurp*␂【茉子】：「まだ硬いまま。いつもいつも本当に元気なんですから……ん、ちゅ、ちゅ、れるれろ……れろれろっ、れるんっ」␂【茉子】：「还很硬。它真的总是这么有精神……嗯、啾、啾、滋溜滋溜……滋溜滋溜、滋噜」␂【茉子】：「還這麼硬。它真的總是這麼有精神……嗯、啾、啾、啾嚕啾嚕……啾嚕啾嚕、滋嚕」
+voice0 ０２・茉子/mak211_095
+␂【Mako】：I'll clean this up nice and good... Mmph, mm... Mm, mm... *slurp* Mm, mm! *lick*␂【茉子】：「これは念入りに、お掃除しないといけませんねぇ……んちゅ、ちゅっ、ちゅぅぅぅ……れちゃれちゃ、ちゅっ、ちゅぅぅぅ」␂【茉子】：「这个必须仔细清理干净才行……嗯啾、啾、啾唔唔唔……滋噜滋噜、啾、啾唔唔唔」␂【茉子】：「這個必須仔細清理乾淨才行……嗯啾、啾、啾唔唔唔……滋嚕滋嚕、啾、啾唔唔唔」
+sprite0 change ev217a/Aa+ev217a/Ad>-523,86
+execute
+␂【Masaomi】：Ahh! M-Mako... You've gotten even better at blowjobs.␂【将臣】：「ぅあっ、ま……茉子……ますます上手になってる」␂【将臣】：「唔啊、茉……茉子……你越来越熟练了」␂【將臣】：「嗚啊、茉……茉子……妳越來越熟練了」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+voice0 ０２・茉子/mak211_096
+␂【Mako】：Thank you very much. Cleaning is my specialty, so leave this job to me♪␂【茉子】：「ありがとうございます。お掃除は得意ですから、お任せください♪」␂【茉子】：「谢谢夸奖。我最擅长打扫了，所以一切都交给我吧♪」␂【茉子】：「謝謝誇獎。我最擅長打掃了，所以一切都交給我吧♪」
+voice0 ０２・茉子/mak211_097
+␂【Mako】：Naughty kids who get things dirty need to be punished... Omm... Mmph, mm... Mm! *slurp* Mm, mmph...␂【茉子】：「もう、こんなにいっぱい汚しちゃって、いけない子なんですから……はぁぁむ……んぐ、ちゅっ、じゅるじゅる……じゅるるる……ッ」␂【茉子】：「真是的，弄得这么脏，真是个坏孩子啊……啊啊唔……嗯咕、啾、啾噜啾噜……啾噜噜噜……」␂【茉子】：「真是的，弄得這麼髒，真是個壞孩子啊……啊啊唔……嗯咕、啾、啾嚕啾嚕……啾嚕嚕嚕……」
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：Haah haah... Nnn! Your mouth feels so good.␂【将臣】：「はぁ、はぁ……んんっ、茉子の口、本当に気持ちいい」␂【将臣】：「啊、啊……嗯嗯、茉子的嘴，真的好舒服」␂【將臣】：「啊、啊……嗯嗯、茉子的嘴，真的好舒服」
+voice0 ０２・茉子/mak211_098
+␂【Mako】：Thank you very much. Mm, mmm... *lick* Mmph... *slurp* Mm, mmgh! Mmph... *slurp*␂【茉子】：「ありがとうございます。んじゅる、じゅるっ、じゅぷぷっ……んぐっ、ぐぽぐぽっ、ぢゅちゅぅぅぅーーーー」␂【茉子】：「谢谢夸奖、嗯啾、啾噜、啾噗噗……嗯咕、咕噗咕噗、啾啾唔唔唔————」␂【茉子】：「謝謝誇獎、嗯啾、啾嚕、啾噗噗……嗯咕、咕噗咕噗、啾啾唔唔唔————」
+␂After licking my dick clean, Mako starts sucking out the semen left in my urethra.␂ペニスに付着していた精液を舐めとった茉子は、そのまま尿道に残った精液までも吸い上げる。␂茉子把粘在阴茎上的精液舔干净，连留在尿道里的精液都不放过，直接开始吸吮起来。␂茉子把黏在陰莖上的精液舔乾淨，連留在尿道裡的精液都不放過，直接開始吸吮起來。
+␂【Masaomi】：Ah, aaahh...␂【将臣】：「うっ、ぁぁぁっ……」␂【将臣】：「唔、啊啊啊……」␂【將臣】：「嗚、啊啊啊……」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂I grit my teeth to try and resist the building pleasure.␂思わず身体が震えるほどの刺激に、俺は歯を食いしばって耐える。␂足以让身体震颤的强烈刺激突然袭来，我咬紧牙关拼命忍耐。␂足以讓身體震顫的強烈刺激突然襲來，我咬緊牙關拚命忍耐。
+voice0 ０２・茉子/mak211_099
+␂【Mako】：Mgh, mmph! Mm... *smack* Mmph... *slurp* *suck* *slurp*␂【茉子】：「んっ、んんーー……じゅるじゅる、ぢゅぷっ、ぢゅぽぢゅぽっ、んぢゅっ、んぢゅっ……ぢゅるるる……ッッ！」␂【茉子】：「嗯、嗯嗯——啾噜啾噜、啾噗、啾啵啾啵、嗯啾、嗯啾……啾噜噜噜……！」␂【茉子】：「嗯、嗯嗯——啾嚕啾嚕、啾噗、啾啵啾啵、嗯啾、嗯啾……啾嚕嚕嚕……！」
+sprite0 change ev217a/Ca+ev217a/Cc>-521.5,111
+execute
+␂【Masaomi】：Ah, ah, aahh! M-Mako, you're sucking too hard...␂【将臣】：「あっ、あっ、あっ……ま、茉子、吸い過ぎ……」␂【将臣】：「啊、啊、啊……茉、茉子、吸过头了……」␂【將臣】：「啊、啊、啊……茉、茉子、吸過頭了……」
+voice0 ０２・茉子/mak211_100
+␂【Mako】：Hm? Do you not like it? Does it hurt?␂【茉子】：「んむ？　嫌いですか？　吸われるのは。もしかして……痛いですか？」␂【茉子】：「嗯唔？不喜欢被吸吗？难不成……会痛？」␂【茉子】：「嗯唔？不喜歡被吸嗎？難不成……會痛？」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂【Masaomi】：No, it doesn't hurt. It just feels too good.␂【将臣】：「痛くない、もちろん気持ちいい。けど、気持ちよすぎるから」␂【将臣】：「当然不会痛，也很舒服、不过舒服过头了」␂【將臣】：「當然不會痛，也很舒服、不過實在是舒服過頭了」
+sprite0 change ev217a/Ba
+execute
+voice0 ０２・茉子/mak211_101
+␂【Mako】：Oh, good. Mmm... Mmph... *slurp* Mm, mm, mmph! *lick*␂【茉子】：「よかったです……んーーーーー……じゅるじゅる、じゅぷぷぷぷ……んっ、ちゅっ、ぢゅぅぅぅーーー……」␂【茉子】：「太好了……嗯————啾噜啾噜、啾噗噗噗噗……嗯、啾、啾唔唔唔————」␂【茉子】：「太好了……嗯————啾嚕啾嚕、啾噗噗噗噗……嗯、啾、啾唔唔唔————」
+voice0 ０２・茉子/mak211_102
+␂【Mako】：Pwah! Haah, haah... Mmph... *lick* *slurp* Hehe, it's all clean now.␂【茉子】：「んぷぁ、はぁ、はぁ……んんっ、れろれろれろれろれろれろ……んんっ、ふふ、綺麗になりましたね」␂【茉子】：「嗯噗、啊、啊……嗯嗯、滋溜滋溜滋溜滋溜滋溜滋溜……嗯嗯、呵呵，清理干净了」␂【茉子】：「嗯噗、啊、啊……嗯嗯、啾嚕啾嚕啾嚕啾嚕啾嚕啾嚕……嗯嗯、呵呵，清理乾淨了」
+␂Mako smiles happily, wiping the drool off her face.␂口元のヨダレを拭いながら、茉子が嬉しそうな微笑みを浮かべる。␂茉子擦去嘴边的口水，露出了欣喜的微笑。␂茉子擦去嘴邊的口水，露出了欣喜的微笑。
+␂Like she said, my dick is now completely clean.␂確かに精液は茉子に飲み干され、ペニスはすっかり綺麗になった。␂精液被茉子舔干喝尽之后，阴茎确实变得非常干净。␂精液被茉子舔乾喝盡之後，陰莖確實變得非常乾淨。
+␂But thanks to her amazing blowjob... I'm left with a burning desire to cum again.␂でも舐められていた分、俺の昂りは高まっていて……こんな中途半端な状態じゃ、満足できるわけない。␂但是被舔了一通之后，我的兴奋只增不减……这种不上不下的状态根本无法让我满足。␂但是被舔了一通之後，我的興奮只增不減……這種不上不下的狀態根本無法讓我滿足。
+sprite0 change ev217a/Ba+ev217a/Bd>-523,86
+execute
+␂【Masaomi】：Mako...␂【将臣】：「茉子……」␂【将臣】：「茉子……」␂【將臣】：「茉子……」
+voice0 ０２・茉子/mak211_103
+␂【Mako】：Yes? What is it?␂【茉子】：「はい？　なんですかぁ？」␂【茉子】：「嗯？怎么了？」␂【茉子】：「嗯？怎麼了？」
+␂Mako gives me a provocative look.␂まるで茉子は、俺を試すように見上げてくる。␂茉子用试探的眼神抬头望着我。␂茉子用試探的眼神抬頭望著我。
+␂As I am now, there's no way I can resist.␂その視線に逆らうことなんて……今の俺に、できるはずがない。␂现在的我……根本无法反抗她的视线。␂現在的我……根本無法反抗她的視線。
+sprite0 change ev217a/Ba
+execute
+␂【Masaomi】：Please... I want you to keep sucking my dick.␂【将臣】：「もっと、舐めて……俺のを、もっと舐めて欲しい。お願いだ……」␂【将臣】：「继续舔吧……我想要你再继续舔。拜托你……」␂【將臣】：「繼續舔吧……我想要妳再繼續舔。拜託妳……」
+voice0 ０２・茉子/mak211_104
+␂【Mako】：Ahah... What a naughty boy♪␂【茉子】：「あは……やーらしー♪」␂【茉子】：「哈哈……好淫荡♪」␂【茉子】：「哈哈……好下流♪」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂Mako gives me a satisfied smile before licking my shaft again.␂満足げな微笑みを浮かべた茉子は、下品なぐらいに口を開け、そのまま再び舌を伸ばし始めた。␂茉子的脸上浮现出满足的微笑，她又开始张开小嘴伸出嫩舌，动作下流至极。␂茉子的臉上浮現出滿足的微笑，她又開始張開小嘴伸出嫩舌，動作淫蕩至極。
+voice0 ０２・茉子/mak211_105
+␂【Mako】：Omm, mmph... *lick* *slurp* Mm, mmph... Mmm... *slurp*␂【茉子】：「ん、ちゅ、ちゅ……ぴちゃれちゃ、ちゅるちゅる、ちゅっ、ちゅっ……んっ、んっ……ちゅぅぅぅ」␂【茉子】：「嗯、啾、啾……噗滋溜、啾噜啾噜、啾、啾……嗯、嗯……啾唔唔唔」␂【茉子】：「嗯、啾、啾……噗啾嚕、啾嚕啾嚕、啾、啾……嗯、嗯……啾唔唔唔」
+sprite0 change ev217a/Ba
+execute
+␂【Masaomi】：Ah, ah, ahh! Mako... That's the spot...␂【将臣】：「あ、あっ、あっ、茉子……そこ……」␂【将臣】：「啊、啊、啊、茉子……那里……」␂【將臣】：「啊、啊、啊、茉子……那裡……」
+voice0 ０２・茉子/mak211_106
+␂【Mako】：Here? Mm, mmph... *lick* Mm, mmm... *slurp*␂【茉子】：「ここですか？　れる、れろれろ……ちゅぅーーーーーっ、\nちゅっ、ちゅっ、れるれるれろれろ」␂【茉子】：「这里吗？滋溜、滋溜滋溜……啾—————啾、啾、滋溜滋溜滋溜」␂【茉子】：「這裡嗎？啾嚕、啾嚕啾嚕……啾—————啾、啾、啾嚕啾嚕啾嚕」
+␂Mako runs her tongue all over my shaft, as if savoring its taste.␂まるで性器の味を確認するように、茉子の舌がねっとりとした動きで這い回る。␂茉子的舌头在性器上七绕八缠，仿佛是在辨别它的滋味。␂茉子的舌頭在性器上七繞八纏，彷彿是在辨別它的滋味。
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂I can tell how much she loves me from the way she's licking it.␂その動きには、本当に愛が込められているみたいで……その愛が、ち●こから伝わってくるみたいだ。␂我的肉棒似乎感受到了……她在那些动作中倾注的浓浓爱意。␂我的肉棒似乎感受到了……她在那些動作中傾注的濃濃愛意。
+voice0 ０２・茉子/mak211_107
+␂【Mako】：Ommph... Mm, mm, mmph... *lick* Mm, mmm... *slurp*␂【茉子】：「はぁぁむっ……んっ、んっ、ちゅぽっ、ぢゅぽっ、ぢゅるっ、ぢゅぷぷ……んっ、んっ……ぢゅるるる……っ」␂【茉子】：「啊啊嗯……嗯、嗯、啾噗、啾噗、啾噜、啾噗噗……嗯、嗯……啾噜噜噜……」␂【茉子】：「啊啊嗯……嗯、嗯、啾噗、啾噗、啾嚕、啾噗噗……嗯、嗯……啾嚕嚕嚕……」
+␂【Masaomi】：M-Mako... If you keep sucking like that, I'm gonna cum.␂【将臣】：「ま、茉子……それ、そんなに吸われたら、痺れる」␂【将臣】：「茉、茉子……那个，吸得那么用力的话，会麻掉的」␂【將臣】：「茉、茉子……那個，吸得那麼用力的話，會麻掉的」
+sprite0 change ev217a/Ca
+execute
+voice0 ０２・茉子/mak211_108
+␂【Mako】：Mmph, mmm... I can taste your cum already. There's still some left inside. Hehe, mmph... It's delicious. Mmph...␂【茉子】：「んんっ……ぢゅるる……精液の味、します……まだ中に残ってましたね、んっんっ……おいしぃ、じゅるる」␂【茉子】：「嗯嗯……啾噜噜……有精液的味道……里面还有残留呢，嗯嗯……好美味，啾噜噜」␂【茉子】：「嗯嗯……啾嚕嚕……有精液的味道……裡面還有殘留呢，嗯嗯……好美味，啾嚕嚕」
+voice0 ０２・茉子/mak211_109
+␂【Mako】：You're going to cum again, aren't you? Mm, mmph... *lick* *slurp* Mmm!␂【茉子】：「全部、出しちゃいましょうね………んっ、ちゅぽちゅぽっ……じゅるっ、ちゅぶぶっ……んんっ」␂【茉子】：「全部射出来吧……嗯、啾噗啾噗……啾噜、啾噗噗……嗯嗯」␂【茉子】：「全部射出來吧……嗯、啾噗啾噗……啾嚕、啾噗噗……嗯嗯」
+␂A girl's sucking on my dick, begging for my cum.␂精液を求めて、ち●こにしゃぶりつく女の子。␂为了得到精液而吸着肉棒不放的女孩。␂為了得到精液而吸著肉棒不放的女孩。
+sprite0 change ev217a/Ba+ev217a/Bc>-521.5,87
+execute
+␂There's nothing more erotic than this... I never imagined Mako would become this much of a pervert.␂マジでエロ過ぎ……茉子、まさかここまでエロくなるなんて。␂真的太色情了……没想到茉子竟然会色到这种地步。␂真的太色情了……沒想到茉子竟然會色到這種地步。
+voice0 ０２・茉子/mak211_110
+␂【Mako】：Hmm? Mm, mmph, mm... Pwah, haah... What's wrong?␂【茉子】：「んむ？　んんっ、ちゅるんっ、ぱぁ……はぁ、はぁ……どうか、しましたか？」␂【茉子】：「嗯唔？嗯嗯、啾噜、噗啊……啊、啊……怎么了吗？」␂【茉子】：「嗯唔？嗯嗯、啾嚕、噗啊……啊、啊……怎麼了嗎？」
+␂【Masaomi】：Nothing, it's just that watching you suck on my dick makes my heart pound.␂【将臣】：「いや、茉子がエッチな顔でち●こにしゃぶりついてるのを見てると、心臓がドキドキする」␂【将臣】：「不，看到你一脸淫荡地吸着肉棒的样子，让我的心脏跳得厉害」␂【將臣】：「不，看到妳一臉淫蕩地吸著肉棒的樣子，讓我的心臟跳得厲害」
+voice0 ０２・茉子/mak211_111
+␂【Mako】：...Do I really look that lewd?␂【茉子】：「……そんなにえっちでした？」␂【茉子】：「……有那么淫荡吗？」␂【茉子】：「……有那麼淫蕩嗎？」
+sprite0 change ev217a/Ba
+execute
+␂【Masaomi】：Yes. Extremely yes.␂【将臣】：「思わず見とれるぐらいには」␂【将臣】：「淫荡到我差点都要看呆了」␂【將臣】：「淫蕩到我差點都要看呆了」
+voice0 ０２・茉子/mak211_112
+␂【Mako】：I see... Well, it's your fault for having such a delicious dick. Mmph... *slurp* Mm, mm!␂【茉子】：「そうですか……それもこれも全部、おち●ちんが美味しいからいけないんですよぉ、ん……れるれる、ちゅぅぅぅ」␂【茉子】：「是这样啊……那全都要怪你下面太好吃了哦，嗯……滋溜滋溜、啾唔唔唔唔」␂【茉子】：「是這樣啊……那全都要怪你的小雞雞太好吃了哦，嗯……啾嚕啾嚕、啾唔唔唔唔」
+voice0 ０２・茉子/mak211_113
+␂【Mako】：I'm only like this because it tastes so good... Mmph... *lick* Mm, mm... *slurp*␂【茉子】：「美味しいから、どんどんやらしい気持ちになるんです……れるれるれろれろ、ちゅっ、ちゅぅぅーーーぅぅっ」␂【茉子】：「因为太好吃了，我才会越变越淫荡……滋溜滋溜滋溜滋溜、啾、啾唔唔———唔唔」␂【茉子】：「因為太好吃了，我才會越變越淫蕩……啾嚕啾嚕啾嚕啾嚕、啾、啾唔唔———唔唔」
+␂【Masaomi】：Don't worry, I'm just as turned on as you.␂【将臣】：「俺も、やらしい気持ちになってる」␂【将臣】：「我也已经淫性大发了」␂【將臣】：「我也已經淫性大發了」
+␂And not just because Mako's sucking my dick.␂……舐められてるだけじゃない。␂……我不仅仅是在被茉子舔。␂……我不僅僅是在被茉子舔。
+␂Her expression is just so lascivious.␂茉子はその表情でも、俺に刺激を与える。␂她的那种表情也在不断地刺激着我。␂她的那種表情也在不斷地刺激著我。
+␂Just watching her is enough to bring me close to orgasm again.␂そんなエロい顔を見せられたら、また限界を迎えてしまいそうだ。␂看到这么淫荡的表情，让我好像又要迎来高潮。␂看到這麼淫蕩的表情，讓我好像又要迎來高潮。
+sprite0 change ev217a/Ca+ev217a/Cd>-523,112.5
+execute
+␂【Masaomi】：Haah, haah... Nngh! M-Mako...␂【将臣】：「はぁ、はぁ……んんっ、ま、茉子……」␂【将臣】：「啊、啊……嗯嗯、茉、茉子」␂【將臣】：「啊、啊……嗯嗯、茉、茉子」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+voice0 ０２・茉子/mak211_114
+␂【Mako】：Ahh... You're making that face again. Seeing you feeling so good is turning me on, too... Ommph...␂【茉子】：「あ……やらしい顔してます。そんなに喜んでもらえると、ワタシもっとえっちになっちゃう……あぁぁむっ」␂【茉子】：「啊……好下流的表情。看到你这么喜欢，害得我也要变得更淫荡了……啊啊啊唔」␂【茉子】：「啊……好下流的表情。看到你這麼喜歡，害得我也要變得更淫蕩了……啊啊啊唔」
+voice0 ０２・茉子/mak211_115
+␂【Mako】：Mmpah, mmph... *lick* Mm, mm... *slurp* Mm, mm, mmph! *slurp*␂【茉子】：「んじゅるっ、じゅるっ、じゅるっ……んぐっ、ぐぽっ、ぐぽっ……ぢゅぱぢゅぽっ、ぢゅぶぶぶっ」␂【茉子】：「啾噜、啾噜、啾噜……嗯咕、咕噗、咕噗……啾噗啾噗、啾噗噗噗」␂【茉子】：「啾嚕、啾嚕、啾嚕……嗯咕、咕噗、咕噗……啾噗啾噗、啾噗噗噗」
+␂Mako wiggles her cute ass back and forth as she devours my cock.␂スパッツに包まれたお尻を振りながら、茉子がペニスにむしゃぶりつく。␂茉子一边摇晃着包裹在紧身裤中的屁股，一边舔舐着阴茎。␂茉子一邊搖晃著包裹在緊身褲中的屁股，一邊舔舐著陰莖。
+voice0 ０２・茉子/mak211_116
+␂【Mako】：Mmwah, haah, mmph, mm... *slurp* Mm, mmgh... It's so big... *slurp*␂【茉子】：「はぁぁ、はぁぁ、んぶ、ぢゅるっ、ぢゅるぅぅぅぅ……んぐぅ、んんっ、おっきぃ……じゅるっ、ぢゅぷぢゅぷっ」␂【茉子】：「啊啊、啊啊、嗯噗、啾噜、啾噜噜噜辘轳……嗯咕、嗯嗯、好大……啾噜、啾噗啾噗」␂【茉子】：「啊啊、啊啊、嗯噗、啾嚕、啾嚕嚕嚕轆轤……嗯咕、嗯嗯、好大……啾嚕、啾噗啾噗」
+␂I can't take my eyes off her mesmerizing ass.␂いやらしく揺れるお尻から、目が離せない。␂我的眼睛无法从她摇晃的浪臀上移开。␂我的眼睛無法從她搖晃的浪臀上移開。
+␂How is it that everything she does turns me on...?␂茉子はどこまで俺を興奮させれば気がすむのか……。␂茉子到底要让我兴奋到什么程度才肯罢休……␂茉子到底要讓我興奮到什麼程度才肯罷休……
+␂【Masaomi】：Aah! Ghh! M-Mako... You're gonna make me cum again.␂【将臣】：「あっ、くぅぅ……ま、茉子……そんなにされると、また俺、イきそうかも」␂【将臣】：「啊、呃唔唔……茉、茉子……这么激烈的话，我好像又要、射了」␂【將臣】：「啊、呃唔唔……茉、茉子……這麼激烈的話，我好像又要、射了」
+voice0 ０２・茉子/mak211_117
+␂【Mako】：Mmm? That's fine. I want you to cum... Mmph, mm... *slurp* Mm, mm, mm!␂【茉子】：「ん、んんーー？　いいですよ、イって。ううん、イかせてあげますからね……ちゅぅぅぅぅっ、じゅぽじゅぽ」␂【茉子】：「嗯、嗯嗯——？可以哦，射吧。嗯嗯，我会让你射出来的……啾唔唔唔唔唔、啾噗啾噗」␂【茉子】：「嗯、嗯嗯——？可以哦，射吧。嗯嗯，我會讓你射出來的……啾唔唔唔唔唔、啾噗啾噗」
+sprite0 change ev217a/Ca+ev217a/Cc>-521.5,111
+execute
+␂【Masaomi】：Aaagh!? B-But... at this rate, you won't... Ahh!␂【将臣】：「ぅあっ！？　け、けど……このままだと茉子が……ぅぁっ」␂【将臣】：「唔啊！？可、可是……这样下去的话你就……呃啊」␂【將臣】：「唔啊！？可、可是……這樣下去的話妳就……呃啊」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+voice0 ０２・茉子/mak211_118
+␂【Mako】：Surely you won't be done after cumming twice? I know you have a third round in you.␂【茉子】：「きっと、２回でも満足できませんよね？　きっと３回目もありますよね？」␂【茉子】：「两次肯定没法让你满足吧？一定还有第三次吧？」␂【茉子】：「兩次肯定沒辦法讓你滿足吧？一定還有第三次吧？」
+voice0 ０２・茉子/mak211_119
+␂【Mako】：So feel free to cum from my blowjob. Mmph... Mm, mm, mm.. *slurp*␂【茉子】：「だから今度は、ワタシの口で、思いっきりイっちゃって下さい……んちゅ、んちゅ、んぢゅるるる」␂【茉子】：「所以这次就在我的嘴里尽情释放吧……嗯啾、嗯啾、嗯啾噜噜噜」␂【茉子】：「所以這次就在我的嘴裡盡情釋放吧……嗯啾、嗯啾、嗯啾嚕嚕嚕」
+␂【Masaomi】：Uwaaah!?␂【将臣】：「ぅぁっ！？」␂【将臣】：「唔啊！？」␂【將臣】：「嗚啊！？」
+sprite0 change ev217a/Ca+ev217a/Cc>-521.5,111
+execute
+voice0 ０２・茉子/mak211_120
+␂【Mako】：Hehehe. This is... not your cum, is it? Mmph, mm, mm... *slurp* *gulp*␂【茉子】：「んふふ、また精液……じゃないのかな？　ん、ちゅっ、ちゅぅぅぅぅぅ……ゴクンッ」␂【茉子】：「嗯呼呼、精液又……不是吗？嗯、啾、啾唔唔唔唔……咕嘟」␂【茉子】：「嗯呼呼、精液又……不是嗎？嗯、啾、啾唔唔唔唔……咕嘟」
+voice0 ０２・茉子/mak211_121
+␂【Mako】：Mmm... Yep, I'm sure of it now. The juice you're leaking right now isn't cum, is it?␂【茉子】：「んんー……やっぱり違う。さっきからおつゆ、出てるの……精液とは違うんですか？」␂【茉子】：「嗯嗯——果然不是。刚才一直冒出来的汁液……不是精液吗？」␂【茉子】：「嗯嗯——果然不是。剛才一直冒出來的汁液……不是精液嗎？」
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：It's probably precum.␂【将臣】：「多分、それは我慢汁とか、先走り汁って呼ばれるものじゃないかな」␂【将臣】：「那大概是被称为先走液的液体吧」␂【將臣】：「那大概是被稱為先走汁的液體吧」
+voice0 ０２・茉子/mak211_122
+␂【Mako】：So that's what this is... Mmph, mm... *gulp* It's quite good too.␂【茉子】：「これが……んちゅ、コクっ……ゴクゴクッ……んんっ、でも、これはこれで」␂【茉子】：「这就是……嗯啾、咕嘟……咕嘟咕嘟……嗯嗯、不过，这味道也不赖」␂【茉子】：「這就是……嗯啾、咕嘟……咕嘟咕嘟……嗯嗯、不過，這味道也不賴」
+␂Mako pushes my precum around her tongue before swallowing.␂茉子は、俺の先走りと自分の唾液を口の中でミックスさせて、ゆっくりと喉に流し込む。␂茉子把我的先走液和自己的唾液在口中混合，然后慢慢地咽了下去。␂茉子把我的先走液和自己的唾液在口中混合，然後慢慢地嚥了下去。
+␂It's like she's tasting wine.␂まるでワインか何か、テイスティングしてるみたいだ。␂简直像在品鉴红酒之类的饮品。␂簡直像在品鑑紅酒之類的飲品。
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂【Masaomi】：Mako... harder. Suck harder.␂【将臣】：「茉子……もっと、もっとしゃぶって」␂【将臣】：「茉子……继续、继续吸」␂【將臣】：「茉子……繼續、繼續吸」
+voice0 ０２・茉子/mak211_123
+␂【Mako】：Mmmph... Mm, mm... *lick* Mmph, mm... *slurp* Mmmm...␂【茉子】：「んんーっ……んじゅるっ、ちゅっ、ちゅぅぅ……じゅぽじゅぽっ、んんーーーっ」␂【茉子】：「嗯嗯——嗯啾、啾、啾唔唔……啾噗啾噗、嗯嗯——」␂【茉子】：「嗯嗯——嗯啾、啾、啾唔唔……啾噗啾噗、嗯嗯——」
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：Y-Yeah... Just like that...!␂【将臣】：「そ、それ……いいよ、茉子、それいい……っ」␂【将臣】：「这、这样……很棒，茉子，这样好爽……」␂【將臣】：「這、這樣……很棒，茉子，這樣好爽……」
+voice0 ０２・茉子/mak211_124
+␂【Mako】：Mmph... Your sticky precum is tasty too... Mmph, mm... *slurp* Mm... *gulp*␂【茉子】：「んー……粘っこくて、えっちなおつゆ……おいし……ちゅ、ちゅぅぅ、じゅるる……コクっ、コクっ」␂【茉子】：「嗯——粘乎乎的淫汁……好美味……啾、啾唔唔、啾噜噜……咕嘟、咕嘟」␂【茉子】：「嗯——黏答答的淫汁……好美味……啾、啾唔唔、啾嚕嚕……咕嘟、咕嘟」
+␂Mako trembles every time she gulps.␂茉子が喉を鳴らす度、その身体をぶるっと震わせる。␂茉子每次发出吞咽声，她的身体都会随之一颤。␂茉子每次發出吞嚥聲，她的身體都會隨之一顫。
+sprite0 change ev217a/Ba+ev217a/Bd>-523,86
+execute
+␂It's like she's having light orgasms just by drinking my precum...␂まるで先走りを飲むことで、軽い絶頂を迎えているみたいだ……。␂就好像因为喝了先走液而迎来了轻微高潮一样……␂就好像因為喝了先走汁而迎來了輕微高潮一樣……
+voice0 ０２・茉子/mak211_125
+␂【Mako】：Mmgh, mmhaah... Haah... Your dick is so cute and tasty.␂【茉子】：「ぷぁっ、はぁーっ……はぁーっ……おち●ちんってすごい……可愛くて、美味しくて」␂【茉子】：「噗啊、啊——啊——这东西好厉害……又可爱又可口」␂【茉子】：「噗啊、啊——啊——這東西好厲害……又可愛又可口」
+sprite0 change ev217a/Ba
+execute
+voice0 ０２・茉子/mak211_126
+␂【Mako】：But once it goes inside me, it becomes a beast... Haah, haah... Ahh... Just looking at it makes me excited. I keep remembering all our past times.␂【茉子】：「中に挿れると、凶暴で……はぁ、はぁ……ああもぉ、見てるだけでドキドキして……気持ちいいの、思い出しちゃいます」␂【茉子】：「插进身体里之后又很凶残……啊、啊……啊真是的，光是看着就脸红心跳……让人回想起舒服的事情」␂【茉子】：「插進身體裡之後又很兇殘……啊、啊……啊真是的，光是看著就臉紅心跳……讓人回想起舒服的事情」
+voice0 ０２・茉子/mak211_127
+␂【Mako】：I love it. I love it so much. Haah, haah... Mmph... Mm, mm... *slurp*␂【茉子】：「好き、大好き……はぁ、はぁ……れる、れろれろ……ちゅるっ、ちゅぅぅぅぅ……んっ」␂【茉子】：「喜欢，最喜欢了……啊、啊……滋溜、滋溜滋溜……啾噜、啾唔唔唔……嗯」␂【茉子】：「喜歡，最喜歡了……啊、啊……啾嚕、啾嚕啾嚕……啾嚕、啾唔唔唔……嗯」
+␂【Masaomi】：Mako... I love your pussy too.␂【将臣】：「茉子……俺も、茉子のおま●こ、大好きだよ」␂【将臣】：「茉子……我也最喜欢茉子的小穴了」␂【將臣】：「茉子……我也最喜歡茉子的小穴了」
+sprite0 change ev217a/Ba+ev217a/Bc>-521.5,87
+execute
+␂【Masaomi】：I bet it's sopping wet right now, isn't it?␂【将臣】：「きっと、もうトロトロになってるんだよね？」␂【将臣】：「那里一定已经洪水泛滥了吧」␂【將臣】：「那裡一定已經洪水泛濫了吧」
+voice0 ０２・茉子/mak211_128
+␂【Mako】：*lick* *slurp* Yes, it is. Just sucking your dick is enough to get me wet.␂【茉子】：「れるんっ、ちゅ、ちゅぅ……はい、トロトロですよ。舐めてるだけで、トロトロになっちゃってます」␂【茉子】：「滋溜、啾、啾……没错，洪水泛滥了。只是舔着你下面，我就已经湿成一片了」␂【茉子】：「啾嚕、啾、啾……沒錯，洪水泛濫了。只是舔著你下面，我就已經濕成一片了」
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂【Masaomi】：I wanna stick it in... I wanna stick it in your pussy!␂【将臣】：「挿れたい……そのトロトロおま●こに、挿れたい」␂【将臣】：「我想插进去……我想插你那个湿答答的小穴」␂【將臣】：「我想插進去……我想插進妳那個濕答答的小穴」
+voice0 ０２・茉子/mak211_129
+␂【Mako】：Ommph... *slurp* Mm... *slurp* *lick*␂【茉子】：「あぁむ……じゅるっ、じゅぽっ、じゅぽっ……じゅるるるっ」␂【茉子】：「啊啊唔……啾噜、啾噗、啾噗……啾噜噜噜」␂【茉子】：「啊啊唔……啾嚕、啾噗、啾噗……啾嚕嚕嚕」
+␂Mako ignores my statement and resumes sucking my dick.␂俺の意思を無視するように、再びペニスにしゃぶりつく茉子。␂茉子没有理会我的要求，再度吸吮起阴茎。␂茉子沒有理會我的要求，再度吸吮起陰莖。
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：Uwaaah! M-Mako!?␂【将臣】：「ぅっ、ぁぁぁっ、まっ、茉子！？」␂【将臣】：「呃、啊啊啊、茉、茉子！？」␂【將臣】：「呃、啊啊啊、茉、茉子！？」
+voice0 ０２・茉子/mak211_130
+␂【Mako】：Too bad, hehe... Mmph... *slurp* You have to cum in my mouth first. Mm! *suck*␂【茉子】：「ダメですよ……ふふ……んじゅるっ、じゅぷぷぷ……まず、お口でイってから♪　ちゅ、ぢゅぅぅぅぅぅ……っ」␂【茉子】：「不可以啊……呵呵……啾噜、啾噗噗噗……要先在嘴里发射才行♪啾、啾唔唔唔唔唔……」␂【茉子】：「不可以啊……呵呵……啾嚕、啾噗噗噗……要先在嘴裡發射才行♪啾、啾唔唔唔唔唔……」
+␂【Masaomi】：Nghh!␂【将臣】：「くぅぅぅ……っ」␂【将臣】：「咕唔唔唔……」␂【將臣】：「咕唔唔唔……」
+voice0 ０２・茉子/mak211_131
+␂【Mako】：Hehehe... *lick* Don't hold back. Mmph... *slurp* Mm, mmm...␂【茉子】：「んふふ……ぢゅるる、我慢しなくていいですよ？　じゅるっ、ぐちゅぐちゅ、ぐぽぐぽっ」␂【茉子】：「嗯呵呵……啾噜噜，你不用忍着的。啾噜、咕啾咕啾、咕噗咕噗」␂【茉子】：「嗯呵呵……啾嚕嚕，你不用忍著的。啾嚕、咕啾咕啾、咕噗咕噗」
+␂Seeing me desperately try to hold in my orgasm, Mako takes my dick in all the way to the base.␂必死で我慢し、快感に苦しむ俺を見つめながら、茉子はペースを速めていく。␂我正受到快感的煎熬，拼命忍耐着。茉子看着我这样，加快了动作。␂我正受到快感的煎熬，拚命忍耐著。茉子看著我這樣，加快了動作。
+sprite0 change ev217a/Ca+ev217a/Cb>-529,112.5
+execute
+␂【Masaomi】：Y-You're taking it so deep... Aahh!␂【将臣】：「そっ、そんなにされたら……ぅぁあっ」␂【将臣】：「这、这么激烈的话……唔啊啊」␂【將臣】：「這、這麼激烈的話……唔啊啊」
+voice0 ０２・茉子/mak211_132
+␂【Mako】：*slurp* *slurrrp*! Go ahead and cum. *lick*␂【茉子】：「ちゅ、ちゅ、じゅぷじゅぽっ、ほら出しちゃいましょう……じゅるっ、ぢゅるるっ」␂【茉子】：「啾、啾、啾噗啾噗、快射出来吧……啾噜、啾噜噜」␂【茉子】：「啾、啾、啾噗啾噗、快射出來吧……啾嚕、啾嚕嚕」
+␂【Masaomi】：Nnngahh!␂【将臣】：「ぅぅくぅぅ……」␂【将臣】：「唔唔呃唔唔……」␂【將臣】：「唔唔呃唔唔……」
+sprite0 change ev217a/Ca+ev217a/Ce>-515.5,107.5
+execute
+␂Damn, I'm gonna cum again before sticking it in Mako.␂うわぁっ、茉子の中に挿れる前に、またイきそうだ……ッ。␂唔哇，在插进茉子体内之前，我又要射了……␂唔哇，在插進茉子體內之前，我又要射了……
+voice0 ０２・茉子/mak211_133
+␂【Mako】：Let it all out. I want to see you cum again.␂【茉子】：「このまま、気持ちいいのをいっぱい出しましょうね。またい～っぱい出しちゃいましょうね」␂【茉子】：「就这样把舒服的东西一口气射出来吧。再尽情射出来吧」␂【茉子】：「就這樣把舒服的東西一口氣射出來吧。再盡情射出來吧」
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：But...␂【将臣】：「けどっ」␂【将臣】：「可是」␂【將臣】：「可是」
+sprite0 change ev217a/Ba+ev217a/Bc>-521.5,87
+execute
+voice0 ０２・茉子/mak211_134
+␂【Mako】：Even if you cum, we can just go again. Omm... Mm, mmph... *slurp* Mm, mmph!␂【茉子】：「出しても、またしますから、大丈夫です……ん、ぢゅっ、ぢゅるっ、ぢゅぽぢゅるっ」␂【茉子】：「射完了还会继续做的，不用担心……嗯、啾、啾噜、啾噗啾噜」␂【茉子】：「射完了還會繼續做的，不用擔心……嗯、啾、啾嚕、啾噗啾嚕」
+voice0 ０２・茉子/mak211_135
+␂【Mako】：Pwah, haah, haah... Mm... I don't plan on letting things end here, either...␂【茉子】：「ぱっ、はぁーっ、はぁーっ……んっ、ワタシだって、このまま終わったら、お預け状態ですから……」␂【茉子】：「噗、啊……啊……嗯、因为我也一样，就这样结束的话会欲求不满的……」␂【茉子】：「噗、啊……啊……嗯、因為我也一樣，就這樣結束的話會欲求不滿的……」
+␂Mako brings her hand up and starts stroking my shaft.␂そう言っている間も、茉子はペニスをしごく手を止めない。␂说话的时候，茉子搓弄阴茎的手也没停下。␂說話的時候，茉子搓弄陰莖的手也沒停下。
+␂My dick's covered in her drool, so her hands make wet squelching noises as they stroke it.␂その手の中では、にちゅっにちゅっと、粘液の淫らな音が奏でられる。␂从她的手中发出了粘液“滋拉滋拉”的淫荡声响。␂從她的手中發出了黏液“啾拉啾拉”的淫蕩聲響。
+voice0 ０２・茉子/mak211_136
+␂【Mako】：Hurry up and cum... I want your dick inside me already. Nngh!␂【茉子】：「早くイって下さい……この熱いの、ワタシの中に早く……んっ」␂【茉子】：「请赶紧射出来吧……快让滚烫的精液流进我体内……嗯」␂【茉子】：「請趕快射出來吧……快讓滾燙的精液流進我體內……嗯」
+␂Mako's looks like she's drowning in ecstasy.␂俺を見上げる茉子の顔は、本当に蕩けきっている。␂茉子那仰望着我的表情，真的很放荡。␂茉子那仰望著我的表情，真的很放蕩。
+␂But even so, she doesn't slow down her blowjob at all.␂そうしている間も、手のペースはどんどん速くなってきて……。␂在这个过程中，她手上的动作还在不断加速……␂在這個過程中，她手上的動作還在不斷加速……
+␂It feels like she's sucking out my very soul.␂なんだかもう、全身を茉子にしごき上げられてるみたいだ。␂我都开始觉得茉子搓弄的好像是自己的全身了。␂我都開始覺得茉子搓弄的好像是自己的全身了。
+sprite0 change ev217a/Ba+ev217a/Bd>-523,86
+execute
+␂【Masaomi】：Nngh, nnngh!␂【将臣】：「……んっ、んんっ」␂【将臣】：「……嗯、嗯嗯」␂【將臣】：「……嗯、嗯嗯」
+voice0 ０２・茉子/mak211_137
+␂【Mako】：You look like you want to cum so bad. Don't stop yourself.␂【茉子】：「ほら、もうイっちゃいそうな顔してますよ。我慢しないでイっちゃいましょう」␂【茉子】：「你看看你的表情，你是快要射了吧。别忍了快射出来吧」␂【茉子】：「你看看你的表情，你是快要射了吧。別忍了快射出來吧」
+voice0 ０２・茉子/mak211_138
+␂【Mako】：Let me see you cum again.␂【茉子】：「また精液ぴゅーって出して下さい。ちゃんとワタシが見ててあげますからね」␂【茉子】：「再让精液咻——地射出来吧。我会好好看着的」␂【茉子】：「再讓精液咻——地射出來吧。我會好好看著的」
+sprite0 change ev217a/Ba+ev217a/Bc>-521.5,87
+execute
+␂【Masaomi】：Gah! I-I can't take it anymore. I'm gonna cum!␂【将臣】：「くぅぅ……も、もう無理だ。イきそう」␂【将臣】：「呃唔唔……我、我忍不住了。要射了」␂【將臣】：「呃唔唔……我、我忍不住了。要射了」
+voice0 ０２・茉子/mak211_139
+␂【Mako】：Do you want to cum on my face? Or... in my mouth?␂【茉子】：「このまま出しますか？　それとも……ワタシのお口に出しますか？」␂【茉子】：「就这样射出来吗？还是……在我的嘴里射？」␂【茉子】：「就這樣射出來嗎？還是……在我的嘴裡射？」
+@CloseArchive ev217a
+
+
+mak_part_11_sel:
+@OpenArchive ev217a
+␅select 0:"Cum in her mouth of course!" 1:"Cum on her face!"␅select 0:"もちろんお口に！" 1:"このまま出したい！"␅select 0:"当然射嘴里！" 1:"还是射外面吧！"␅select 0:"當然射嘴裡！" 1:"還是射外面吧！"
+if lwrk[0] == 0
+	jump :211_01A
+endif
+if lwrk[0] == 1
+	jump :211_01B
+endif
+
+211_01A:
+.sprite0 ev217a/Ca+ev217a/Cb>-529,112.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：P-Please... Drink my cum.␂【将臣】：「の、飲んでくれ……俺の精液、飲んで」␂【将臣】：「喝、喝下去……喝下我的精液」␂【將臣】：「喝、喝下去……喝下我的精液」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_140
+␂【Mako】：As you wish. Ommph... Mgh, mm, mmph! Mgh, mmm, mm!␂【茉子】：「はい、もちろんいいですよ。はぁむ……っ、んぐっ、んっんっんーーーーーーッッ」␂【茉子】：「嗯，当然没问题哦。啊唔……嗯咕、嗯嗯嗯——————」␂【茉子】：「嗯，當然沒問題哦。啊唔……嗯咕、嗯嗯嗯——————」
+␂Mako takes my dick in all the way to the base again.␂再び茉子の口に、ペニスが咥えこまれる。␂茉子的嘴再度含住了阴茎。␂茉子的嘴再度含住了陰莖。
+␂I can't resist the stimulation anymore. Her tongue just feels too goddamn good.␂ネチョネチョと絡みつく唾液と、茉子の舌の刺激に、限界が迫った今の俺に抵抗なんてできるはずもない。␂濒临极限的我，根本不可能抵抗粘稠缠绕的唾液，以及茉子舌头的刺激。␂瀕臨極限的我，根本不可能抵抗黏稠纏繞的唾液，以及茉子舌頭的刺激。
+voice0 ０２・茉子/mak211_141
+␂【Mako】：Mmph, mgh, mmph! *lick* *slurp* Mm, mmph, mmm! *slurp* *suck*␂【茉子】：「れるっ、れろれろ、れろれろれろれろ………んむっ、んじゅるっ、じゅるるるるるる……ンンッ！」␂【茉子】：「滋溜、滋溜滋溜、滋溜滋溜滋溜滋溜……嗯唔、嗯啾、啾噜噜噜噜噜……嗯嗯！」␂【茉子】：「啾嚕、啾嚕啾嚕、啾嚕啾嚕啾嚕啾嚕……嗯唔、嗯啾、啾嚕嚕嚕嚕嚕……嗯嗯！」
+.sprite0 ev217a/Ca+ev217a/Cc>-521.5,111 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Ah, aah... Mako, I'm cumming!␂【将臣】：「あ、あ……茉子、もう出るッ」␂【将臣】：「啊、啊……茉子，我要射了」␂【將臣】：「啊、啊……茉子，我要射了」
+voice0 ０２・茉子/mak211_142
+␂【Mako】：Mgh, mm, mmph! *lick* Mm, mmph, mm! Mm, mm, mm! *slurp*␂【茉子】：「んっ、んんっ、じゅるっ、じゅぽじゅぽっ、じゅぷぷ……んぐっ、ぢゅぽぢゅぽ、ちゅっ、ちゅぅぅぅーーーーッ」␂【茉子】：「嗯、嗯嗯、啾噜、啾噗啾噗、啾噗噗……嗯咕、啾噗啾噗、啾、啾唔唔唔————」␂【茉子】：「嗯、嗯嗯、啾嚕、啾噗啾噗、啾噗噗……嗯咕、啾噗啾噗、啾、啾唔唔唔————」
+sprite0 change ev217a/Ca
+execute
+␂【Masaomi】：Uwaaaah! M-Mako!␂【将臣】：「ぅぅぅあああっ、ま、茉子！」␂【将臣】：「唔唔唔啊啊啊、茉、茉子！」␂【將臣】：「唔唔唔啊啊啊、茉、茉子！」
+sprite0 change ev217a/Da
+execute
+voice0 ０２・茉子/mak211_143
+␂【Mako】：Mm, mgh! Mmm, mmmmph!␂【茉子】：「んっ、んんんんんーーーーーーーーーッッ」␂【茉子】：「嗯、嗯嗯嗯嗯嗯————————」␂【茉子】：「嗯、嗯嗯嗯嗯嗯————————」
+sprite0 change ev217a/Da+ev217a/Db>-529,112.5
+execute
+␂I deliver my load inside Mako's mouth.␂絶頂を迎えた俺のペニスから、茉子の口の中いっぱいに精液が放たれる。␂我的阴茎迎来高潮，在茉子的嘴里射出了大量的精液。␂我的陰莖迎來高潮，在茉子的嘴裡射出了大量的精液。
+sprite0 change ev217a/Ea+ev217a/Ec>-521.5,87
+execute
+voice0 ０２・茉子/mak211_144
+␂【Mako】：Mm, mmph! Mm, mgh! Mm, mmph, mm... Mmph! *gulp* Mm... *gulp*␂【茉子】：「んぐっ、んっ、んむぅ……んっ、んふぅーっ、んふぅーっ……んんぐっ、ゴク……ゴク……ゴクンッ」␂【茉子】：「嗯咕、嗯、嗯唔……嗯、嗯呼——嗯呼——嗯嗯咕、咕嘟……咕嘟……咕嘟」␂【茉子】：「嗯咕、嗯、嗯唔……嗯、嗯呼——嗯呼——嗯嗯咕、咕嘟……咕嘟……咕嘟」
+voice0 ０２・茉子/mak211_145
+␂【Mako】：Mm, mmm... Pwah! Haah! *cough* *cough* Haah, haah... Your cum has such an interesting taste.␂【茉子】：「んんんっ。ぷぁ！　はっ、けほっ、けほっ……はぁー……はぁー……やっぱり精液は、一味違います……んんっ」␂【茉子】：「嗯嗯嗯、噗啊！哈、咳咳、咳咳……啊——啊——精液的味道果然不一样……嗯嗯」␂【茉子】：「嗯嗯嗯、噗啊！哈、咳咳、咳咳……啊——啊——精液的味道果然不一樣……嗯嗯」
+sprite0 change ev217a/Ea+ev217a/Ee>-515.5,86
+execute
+␂【Masaomi】：Interesting how?␂【将臣】：「違うって、どんなふうに？」␂【将臣】：「怎么不一样？」␂【將臣】：「怎麼不一樣？」
+voice0 ０２・茉子/mak211_146
+␂【Mako】：It's so much thicker and stickier than your precum... Nnn, haah...␂【茉子】：「ネバネバの具合や、濃さが全然違います……んんっ、はぁーっ……はぁーっ……」␂【茉子】：「粘稠度和浓度完全不同……嗯嗯、啊——啊——」␂【茉子】：「黏稠度和濃度完全不同……嗯嗯、啊——啊——」
+␂【Masaomi】：Which do you like better?␂【将臣】：「茉子は、どっちの方が好きなの？」␂【将臣】：「你喜欢哪种？」␂【將臣】：「妳喜歡哪種？」
+sprite0 change ev217a/Ea+ev217a/Eb>-529,78.5
+execute
+voice0 ０２・茉子/mak211_147
+␂【Mako】：Your semen tastes best, obviously... Haah, haahh... My mouth's full of happiness... Haah...␂【茉子】：「それはもちろん濃い精液の方が好きです、美味しいですし……はぁ、はぁ……お口、しあわせ……はぁぁぁ」␂【茉子】：「我当然喜欢浓稠的精液啦，而且也很好吃……啊、啊……嘴巴好幸福……啊啊啊」␂【茉子】：「我當然喜歡濃稠的精液啦，而且也很好吃……啊、啊……嘴巴好幸福……啊啊啊」
+voice0 ０２・茉子/mak211_148
+␂【Mako】：Thank you for cumming in my mouth.␂【茉子】：「ワタシの口にいっぱい出してくれて、ありがとうございます」␂【茉子】：「非常感谢你在我嘴里射了这么多出来」␂【茉子】：「非常感謝你在我嘴裡射了這麼多出來」
+
+
+␂【Masaomi】：Haah... Haah... Mako, I'm sorry... I can't hold back anymore.␂【将臣】：「はぁ……はぁ……茉子、ゴメン……やっぱりダメだ」␂【将臣】：「呼……呼……茉子、对不起……还是不行」␂【將臣】：「呼……呼……茉子、對不起……還是不行」
+␂【Masaomi】：I want you. I want to stick my dick in your sopping wet pussy.␂【将臣】：「茉子を感じたい。トロトロおま●こを、俺のち●こで感じたいんだ」␂【将臣】：「我想感受茉子。我想用我的肉棒感受你湿答答的小穴」␂【將臣】：「我想感受茉子。我想用我的肉棒感受你濕答答的小穴」
+	.sprite0 ev217a/Ea+ev217a/Ec>-521.5,87 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：I don't think my hard-on will ever go away until I stick it in.␂【将臣】：「もう茉子に挿れないと、このガチガチが治まらないから」␂【将臣】：「除非插进你体内，不然我已经软不下来了」␂【將臣】：「除非插進妳體內，不然我已經軟不下來了」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+jump :211_01com
+211_01B:
+.sprite0 ev217a/Ba+ev217a/Be>-515.5,86 X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂【Masaomi】：I wanna cum on your face!␂【将臣】：「顔で受けてくれ。俺の精液を、茉子の顔で」␂【将臣】：「用脸接着吧。用你的脸接我的精液」␂【將臣】：「用臉接著吧。用妳的臉來接我的精液」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_149
+␂【Mako】：Very well. Go ahead and let it all out. Haah, haah...␂【茉子】：「わかりました。精液いっぱい出して下さい……はぁ、はぁ……」␂【茉子】：「我明白了。请射出大量的精液吧……啊、啊……」␂【茉子】：「我明白了。請射出大量的精液吧……啊、啊……」
+␂Mako happily resumes stroking my dick.␂俺の願いを聞いた茉子が嬉しそうに、ペニスをしごく。␂听到我请求的茉子开心地搓弄着阴茎。␂聽到我請求的茉子開心地搓弄著陰莖。
+.sprite0 ev217a/Ba+ev217a/Bc>-521.5,87 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂She brings my tip right up to her face, ready for me to cum.␂自分の顔の前に亀頭を持ってきて、俺の言葉通りに顔で受け止めようとしてくれる。␂她把龟头放到自己的面前，准备按照我的请求用脸接受射精。␂她把龜頭放到自己的面前，準備按照我的請求用臉接受射精。
+voice0 ０２・茉子/mak211_150
+␂【Mako】：Cum anytime you want. I'm ready to take it all...␂【茉子】：「いつでもいいですよ、ワタシの顔に精液を好きなだけ、かけて下さい……」␂【茉子】：「随时都可以哦，请把精液尽情喷在我的脸上吧……」␂【茉子】：「隨時都可以哦，請把精液盡情噴在我的臉上吧……」
+␂【Masaomi】：M-Mako, I-I'm cumming!␂【将臣】：「ま、茉子、イく、イくよ」␂【将臣】：「茉、茉子，要、要射了哦」␂【將臣】：「茉、茉子，我要、要射了哦」
+voice0 ０２・茉子/mak211_151
+␂【Mako】：Yes, go ahead... Hurry and do it. Please cum all over my face!␂【茉子】：「はい、きて……はやくきて……ワタシの顔、精液でドロドロにしちゃって下さい」␂【茉子】：「嗯，射吧……快点射吧……用精液沾满我的脸吧」␂【茉子】：「嗯，射吧……快點射吧……用精液沾滿我的臉吧」
+sprite0 change ev217a/Fa+ev217a/Fb>-529,78.5 TIME:300
+execute
+␂【Masaomi】：Cumming!␂【将臣】：「出るっ！」␂【将臣】：「射了！」␂【將臣】：「射了！」
+voice0 ０２・茉子/mak211_152
+␂【Mako】：Ngh, ah, ahnn! Nn, nnnn!␂【茉子】：「んぶっ、んっ、んっ、んんーーーーー……ッ」␂【茉子】：「嗯噗、嗯、嗯、嗯嗯——————」␂【茉子】：「嗯噗、嗯、嗯、嗯嗯——————」
+␂I coat Mako's face with my thick semen.␂ビュッ！　ビュルルッ！　と、精液が糸を引きながら飛び、茉子の顔に降り注いだ。␂咻！咻噜噜！牵着丝的精液喷射而出，灌注在茉子的脸上。␂咻！咻嚕嚕！牽著絲的精液噴射而出，灌注在茉子的臉上。
+voice0 ０２・茉子/mak211_153
+␂【Mako】：Nn, nngh, gh... Ahh, haah, haah! It's so hot... and so thick.␂【茉子】：「っん、んむ、んむ……んんんーー……っは、はぁ、はぁ……あつくて、ドロドロ……それに匂いも」␂【茉子】：「嗯、嗯唔、嗯唔……嗯嗯嗯——啊、啊、啊……好烫、好粘……味道也好重」␂【茉子】：「嗯、嗯唔、嗯唔……嗯嗯嗯——啊、啊、啊……好燙、好黏……味道也好重」
+␂I came so much that I'm worried Mako won't be able to open her eyes.␂目も開けられないんじゃ、と心配になるぐらい、茉子の顔がドロドロになる。␂茉子的脸上一片狼藉，我甚至担心她能不能睁开眼睛。␂茉子的臉上一片狼藉，我甚至擔心她能不能睜開眼睛。
+voice0 ０２・茉子/mak211_154
+␂【Mako】：Haah! Haahnn! It feels like my mind's full of cum... Nngh!␂【茉子】：「はっ、んんっ……精液に、頭の中までドロドロにされちゃいそうです……んんっ」␂【茉子】：「啊、嗯嗯……好像连脑袋里都被精液糊满了……嗯嗯」␂【茉子】：「啊、嗯嗯……好像連腦袋裡都被精液糊滿了……嗯嗯」
+␂【Masaomi】：Haah... Haah... Mako, I'm sorry... I can't hold back anymore.␂【将臣】：「はぁ……はぁ……茉子、ゴメン……やっぱりダメだ」␂【将臣】：「呼……呼……茉子、对不起……还是不行」␂【將臣】：「呼……呼……茉子、對不起……還是不行」
+␂【Masaomi】：I want you. I want to stick my dick in your sopping wet pussy.␂【将臣】：「茉子を感じたい。トロトロおま●こを、俺のち●こで感じたいんだ」␂【将臣】：「我想感受茉子。我想用我的肉棒感受你湿答答的小穴」␂【將臣】：「我想感受茉子。我想用我的肉棒感受你濕答答的小穴」
+	.sprite0 ev217a/Fa+ev217a/Fc>-521.5,87 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：I don't think my hard-on will ever go away until I stick it in.␂【将臣】：「もう茉子に挿れないと、このガチガチが治まらないから」␂【将臣】：「除非插进你体内，不然我已经软不下来了」␂【將臣】：「除非插進妳體內，不然我已經軟不下來了」
+.sprite0 erase ORDER:100 TIME:300 TP:0
+jump :211_01com
+211_01com:
+@CloseArchive ev217a
+@OpenArchive ev218a
+.sprite0 ev218a/Ea X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０２・茉子/mak211_155
+␂【Mako】：O-Okay... I want you inside me too...␂【茉子】：「は、はい……ワタシも、欲しい……挿れて欲しいです……」␂【茉子】：「嗯、嗯……我也想要……你插进来……」␂【茉子】：「嗯、嗯……我也想要……你插進來……」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_156
+␂【Mako】：There we go...␂【茉子】：「んしょ……と」␂【茉子】：「诶咻……」␂【茉子】：「欸咻……」
+␂Mako pulls down her spats and clambers on top of me once more.␂スパッツをずり下ろした茉子が、再び俺の上に腰を下ろす。␂茉子把紧身裤往下一褪，重新坐上了我的身体。␂茉子把緊身褲往下一褪，重新坐上了我的身體。
+.sprite0 ev218a/Ea+ev218a/Ec>546.5,263 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Wow... Your pussy really is soaked.␂【将臣】：「茉子のアソコ……本当にトロトロになってる……すごいよ」␂【将臣】：「你的私处……真的已经泛滥成灾了……好厉害」␂【將臣】：「妳的私處……真的已經泛濫成災了……好厲害」
+voice0 ０２・茉子/mak211_157
+␂【Mako】：Like you're one to talk. Even though you came twice, you're still, haah, haah... so hard...␂【茉子】：「そんな、将臣さんだって。もう２回も出してるのに……はぁ……はぁ……んんっ、おっきぃまま……」␂【茉子】：「怎么这么说，将臣你不也一样。明明已经连射了两次……啊……啊……嗯嗯、还这么大……」␂【茉子】：「怎麼這麼說，將臣你不也一樣。明明已經連射了兩次……啊……啊……嗯嗯、還這麼大……」
+␂【Masaomi】：How can I possibly go limp with you in front of me?␂【将臣】：「そりゃ、茉子のそんな姿を見せられたら……萎えてる暇なんてないよ」␂【将臣】：「那还不是因为你这幅勾人的样子……我哪有空软掉啊」␂【將臣】：「那還不是因為妳這副誘人的樣子……我哪有空軟掉啊」
+␂【Masaomi】：I bet you're not satisfied yet, either.␂【将臣】：「茉子だって、そうでしょ？」␂【将臣】：「你也一样吧？」␂【將臣】：「妳也一樣吧？」
+␂This time I rub my dick directly against Mako's slit.␂勃起の治まらないペニスで、今度は直接茉子のワレメを擦り上げる。␂没办法软下去的阴茎，这回直接摩擦起茉子的肉缝。␂沒辦法軟下去的陰莖，這回直接摩擦起茉子的肉縫。
+voice0 ０２・茉子/mak211_158
+␂【Mako】：Ahh!? Nn, nngh! Haah, haah... Nn, nngh... It's so hot...␂【茉子】：「あっ！？　やっ、んっ、んんん……ッ、はぁ、はぁ、んっ、んぅぅ……あっ、あつぅい……んっ、んんっ」␂【茉子】：「啊！？讨厌、嗯、嗯嗯嗯……啊、啊、嗯、嗯唔唔……啊、好烫……嗯、嗯嗯」␂【茉子】：「啊！？討厭、嗯、嗯嗯嗯……啊、啊、嗯、嗯唔唔……啊、好燙……嗯、嗯嗯」
+␂Mako's so wet that every time I shake my hips, the sounds of our crotches rubbing together echoes through the air.␂熱い粘液がペニスに絡みつき、上下に揺する度にぬちゅぬちゅと粘ついた水音が響く。␂滚烫的粘液缠绕着阴茎，每次上下摇晃都发出滋啾滋啾的水声。␂滾燙的黏液纏繞著陰莖，每次上下搖晃都發出啾嚕啾嚕的水聲。
+␂Losing myself in the melody, I start rubbing my dick against her faster.␂性器同士で奏でる音を楽しみつつ、小刻みにペニスの位置をずらしながら、茉子の膣口を刺激する。␂我一边欣赏两个性器一同奏响的音色，一边小幅挪动阴茎，刺激茉子的穴口。␂我一邊欣賞兩個性器一同奏響的音色，一邊小幅挪動陰莖，刺激茉子的穴口。
+voice0 ０２・茉子/mak211_159
+␂【Mako】：Ah, ahh! Haah... All you're doing is rubbing against me. Mm... You need to put it in here.␂【茉子】：「あっ、はぁ、はぁ、さっきから擦ってばっかり……んんんっ……ほら、ココですよ、ココ」␂【茉子】：「啊、啊、啊、从刚才开始就一直只是在摩擦……嗯嗯嗯……来，对准这里，这里」␂【茉子】：「啊、啊、啊、從剛才開始就一直只是在摩擦……嗯嗯嗯……來，對準這裡，這裡」
+␂Mako takes matters into her own hands and aligns her pussy with my dick.␂茉子は自ら腰を揺らして、濡れたおま●こで反り立ったち●こに狙いを定める。␂茉子自己晃动腰部，把湿润的小穴对准高高翘起的肉棒。␂茉子自己晃動腰部，把濕潤的小穴對準高高翹起的肉棒。
+␂But I pull my hips back, making her miss.␂だが、俺が腰をずらすせいか、なかなか呑み込むことが出来ずにいた。␂但因为我一直在挪动腰部，她一直没法顺利让它插入。␂但因為我一直在挪動腰部，她一直沒辦法順利讓它插入。
+voice0 ０２・茉子/mak211_160
+␂【Mako】：Ah, ahnn! I want you to stick it in already. Hurry and do it... Nnn...␂【茉子】：「あっ、あぁぁんっ……上手く入りません、ああ、早く挿れて欲しいのに……んんんっ」␂【茉子】：「啊、啊啊啊嗯……一直对不准，啊啊，明明想让它赶紧插进来啊……嗯嗯嗯」␂【茉子】：「啊、啊啊啊嗯……一直對不準，啊啊，明明想讓它趕緊插進來啊……嗯嗯嗯」
+␂【Masaomi】：Mako...␂【将臣】：「茉子……」␂【将臣】：「茉子……」␂【將臣】：「茉子……」
+voice0 ０２・茉子/mak211_161
+␂【Mako】：Aaah... Stop teasing me! Haah, haah, haah... Hurry... Hurry and do it! Nnn!␂【茉子】：「ぁっ、ぅぅ……焦らさないで下さい。はぁ、はぁ、はぁ……ぁぁんっ……早く、ぁぁ、早くぅ……んっ」␂【茉子】：「啊、唔唔……别捉弄人家了。啊、啊、啊……啊啊嗯……快点、啊啊、快点……嗯」␂【茉子】：「啊、唔唔……別捉弄人家了。啊、啊、啊……啊啊嗯……快點、啊啊、快點……嗯」
+␂Mako shakes her hips longingly.␂切なそうに身体をくねらせる茉子。␂茉子难受地扭动着娇躯。␂茉子難受地扭動著嬌軀。
+␂Ahh, it's no good. I can't wait any longer, either.␂ああ……ダメだ。俺も、これ以上は我慢できない。␂啊啊……不行了。我也没办法再忍下去了。␂啊啊……不行了。我也沒辦法再忍下去了。
+␂Even after coming twice, my dick's still rock hard... Mako spurs on my libido like no one else.␂２回出しても治まらないなんて……茉子とのセックスだと、俺は本当に性欲の塊みたいになるな。␂连射２次居然都软不下来……跟茉子一起做爱的时候，我简直成了性欲的化身。␂連射２次居然都軟不下來……跟茉子一起做愛的時候，我簡直成了性慾的化身。
+␂【Masaomi】：Haah... Haah... Nngh!␂【将臣】：「はぁ……はぁ……んんっ」␂【将臣】：「呼……呼……嗯嗯」␂【將臣】：「呼……呼……嗯嗯」
+␂I push my dick against Mako's soaked entrance.␂熱く濡れた茉子の入り口に、自分のペニスをあてがった。␂我将自己的阴茎搭在茉子炙热潮湿的入口。␂我將自己的陰莖搭在茉子炙熱潮濕的入口。
+voice0 ０２・茉子/mak211_162
+␂【Mako】：Ngh! Ah... Haah, haah, ahh!␂【茉子】：「ひぃんっ、あっ……はぁー……はぁー……んんっ」␂【茉子】：「呀嗯、啊……啊——啊——嗯嗯」␂【茉子】：「呀嗯、啊……啊——啊——嗯嗯」
+sprite0 change ev218a/Ea+ev218a/Ed>546.5,265
+execute
+␂【Masaomi】：Mako...␂【将臣】：「茉子……」␂【将臣】：「茉子……」␂【將臣】：「茉子……」
+voice0 ０２・茉子/mak211_163
+␂【Mako】：Haah, haah, ahh... I can feel you about to go inside me... Haah, haah, haah!␂【茉子】：「はぁ、はぁ……ああ、来ちゃうんですね……ワタシの中に……はぁーっ、はぁーっ、はぁーっ……」␂【茉子】：「啊、啊……啊啊、要进来了……进入我的体内……啊——啊——啊——」␂【茉子】：「啊、啊……啊啊、要進來了……進入我的體內……啊——啊——啊——」
+␂Mako pants expectantly.␂期待で息を荒くする茉子。␂茉子因为期待而呼吸急促。␂茉子因為期待而呼吸急促。
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂I thrust my hips upward and part her lower lips.␂そしてついに、茉子の中の濡れた肉を、俺のペニスが押しひろげて――␂最后我的阴茎终于挤进了茉子体内湿润的肉中——␂最後我的陰莖終於擠進了茉子體內濕潤的肉中——
+voice0 ０２・茉子/mak211_164
+␂【Mako】：Nghh, ahh! Aaaaaaahhh!␂【茉子】：「んっ、んんんんぁぁああああぁぁぁぁあぁぁッッ……！！」␂【茉子】：「嗯、嗯嗯嗯嗯啊啊啊啊啊啊啊啊啊啊啊啊啊……！！」␂【茉子】：「嗯、嗯嗯嗯嗯啊啊啊啊啊啊啊啊啊啊啊啊啊……！！」
+sprite0 change ev218a/Fa+ev218a/Fd>546.5,265
+execute
+␂My dick slides into her pussy without any resistance.␂大した抵抗もなく、一気にペニスが呑み込まれてしまった。␂没遇到什么阻力，阴茎一口气没入其中。␂沒遇到什麼阻力，陰莖一口氣沒入其中。
+voice0 ０２・茉子/mak211_165
+␂【Mako】：Ah, haah, haah! You're finally inside me... Ahah... It's so big..␂【茉子】：「あっ、はっ、はぁーっ……はぁーっ……入ってきたぁ、えっちなの……あは、おっきぃ……んんっ」␂【茉子】：「啊、哈、啊——啊——进来了、好淫荡……啊啊、好大……嗯嗯」␂【茉子】：「啊、哈、啊——啊——進來了、好淫蕩……啊啊、好大……嗯嗯」
+␂Mako's pussy squeezes down around me, unwilling to let its long-awaited prey go.␂待ち構えていたかのように茉子の粘膜が、キュッ、キュッ、と俺を締め上げてくる。␂茉子体内恭候多时的粘膜，一抽一抽地把我紧紧裹住。␂茉子體內恭候多時的黏膜，一抽一抽地把我緊緊裹住。
+sprite0 change ev218a/Fa+ev218a/Ff>546.5,261.5
+execute
+␂【Masaomi】：Haah, haah! Your pussy's so tight!␂【将臣】：「はぁ、はぁぁ……今日も吸い付いてくるよ、茉子のおま●こ」␂【将臣】：「啊、啊啊……你的小穴今天也吸得好紧啊」␂【將臣】：「啊、啊啊……妳的小穴今天也吸得好緊啊」
+voice0 ０２・茉子/mak211_166
+␂【Mako】：Because it wanted your dick so badly... Nn, ngh! Nnn! Ever since I squeezed it between my thighs.␂【茉子】：「だって、挿れて欲しかったんです……ぁぁっ、んっ、んんっ……太ももで挟んでるときから、ずっと……」␂【茉子】：「因为小穴太想被插了啊……啊啊、嗯、嗯嗯……从用大腿夹你那里的时候就一直想着……」␂【茉子】：「因為小穴太想被插了啊……啊啊、嗯、嗯嗯……從用大腿夾你那裡的時候就一直想著……」
+voice0 ０２・茉子/mak211_167
+␂【Mako】：Ah, ngh! Is it just me... Haah, haah... Or is it even bigger than before?␂【茉子】：「ぁっ、んんっ……でも、おっきぃ……はぁ、はぁ、んんっ！　前より、大きくなってませんか？」␂【茉子】：「啊、嗯嗯……不过，好大……啊、啊、嗯嗯！好像比之前还大？」␂【茉子】：「啊、嗯嗯……不過，好大……啊、啊、嗯嗯！好像比之前還大？」
+␂【Masaomi】：Is it? I think you're just tighter than usual.␂【将臣】：「そうかな？　俺のがというより……茉子の中が、いつもより狭い気がする」␂【将臣】：「是吗？与其说我的大……其实是你里面比平时更紧吧」␂【將臣】：「是嗎？與其說我的大……其實是妳裡面比平時更緊吧」
+␂I might be imagining it, but it really does feel like Mako's clamping down harder than normal.␂錯覚かもしれないが、そう思ってしまうぐらい粘膜が強く抱きしめてくる。␂可能是我的错觉吧，可她的粘膜收缩力度之强让我产生了这种想法。␂可能是我的錯覺吧，可是她的黏膜收縮力度之強讓我產生了這種想法。
+␂【Masaomi】：It's like your whole body's begging for my dick.␂【将臣】：「茉子が全身で、欲しい欲しいって言ってるみたいだ」␂【将臣】：「你的全身好像都在对我说想要我插进来」␂【將臣】：「妳的全身好像都在對我說想要我插進來」
+voice0 ０２・茉子/mak211_168
+␂【Mako】：Yeah, nngh... Because it is. I wanted to feel you inside me so badly. Haah, haah!␂【茉子】：「それは……んんっ、欲しいと思ってましたから。早く、中で感じたいって……はぁ、はぁ……」␂【茉子】：「那是……嗯嗯、因为我真的想要啊。好想快点、在体内感受到……啊、啊……」␂【茉子】：「那是……嗯嗯、因為我真的想要啊。好想快點、在體內感受到……啊、啊……」
+sprite0 change ev218a/Fa+ev218a/Fe>545.5,233.5
+execute
+voice0 ０２・茉子/mak211_169
+␂【Mako】：Ahh, ahh... When did I become such a pervert? Even though it should be embarrassing...␂【茉子】：「あぁぁ、んんっ……ワタシ、いつからこんなにえっちになっちゃったんでしょうか……恥ずかしいことってわかってるのに」␂【茉子】：「啊啊啊、嗯嗯……我是什么时候变得这么淫荡的呢……明明知道这种事很难为情」␂【茉子】：「啊啊啊、嗯嗯……我是什麼時候變得這麼淫蕩的呢……明明知道這種事很難為情」
+voice0 ０２・茉子/mak211_170
+␂【Mako】：I can't stop myself... Nngh... Ah, ahh... Nn, nnngh! Ahh!␂【茉子】：「でも……どうしても止められなくて……んんっ、ぁっ、ぁっ、んんっ、んんぅぅぅ……んんっ」␂【茉子】：「但是……怎么都停不下来……嗯嗯、啊、啊、嗯嗯、嗯嗯唔唔唔……嗯嗯」␂【茉子】：「但是……怎麼都停不下來……嗯嗯、啊、啊、嗯嗯、嗯嗯唔唔唔……嗯嗯」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂Mako starts shaking her hips without waiting for me to start.␂そう言って、茉子は自ら身体を揺り、ペニスの抜き差しを始めた。␂茉子边说边摆动自己的身体，让阴茎开始抽插。␂茉子邊說邊擺動自己的身體，讓陰莖開始抽插。
+voice0 ０２・茉子/mak211_171
+␂【Mako】：Ah, ahh... Nn, nngh! Haah, haah! Nnn, ahh!␂【茉子】：「ぁっ、ぁっ……んんっ、んんっ……はぁーっ、はぁーっ……んんっ、んんん……ッッ！」␂【茉子】：「啊、啊……嗯嗯、嗯嗯……啊——啊——嗯嗯、嗯嗯嗯……！」␂【茉子】：「啊、啊……嗯嗯、嗯嗯……啊——啊——嗯嗯、嗯嗯嗯……！」
+␂I start thrusting too, filling the air around us with wet squelching noises.␂荒い呼吸と共に茉子の腰が上下に動く度、いやらしい音が響く。␂伴随着急促的呼吸，茉子的腰每次上下摆动都会响起下流的声音。␂伴隨著急促的呼吸，茉子的腰每次上下擺動都會響起下流的聲音。
+sprite0 change ev218a/Fa+ev218a/Ff>546.5,261.5
+execute
+␂That's proof of just how tight her pussy is right now.␂そんな水音が響くぐらい、茉子のおま●この締め付けがいつもよりもキツイ……。␂就是因为茉子的小穴比平时还紧，才会发出这样的水声……␂就是因為茉子的小穴比平時還緊，才會發出這樣的水聲……
+voice0 ０２・茉子/mak211_172
+␂【Mako】：Ah, haah! Nn, nngh! Ah, haah, haah... Amazing... This feels so good! Nngh!␂【茉子】：「はぁ、はぁ、んっ、んんーーっ！　あっ、はぁ、はぁ……すごい……これ、気持ちいい……んんっ」␂【茉子】：「啊、啊、嗯、嗯嗯——！啊、啊、啊……好棒……这样好舒服……嗯嗯」␂【茉子】：「啊、啊、嗯、嗯嗯——！啊、啊、啊……好棒……這樣好舒服……嗯嗯」
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂【Masaomi】：It feels really good for me too... You're so tight.␂【将臣】：「茉子の中も、気持ちいいよ……。いつもより吸い付いてくるみたい……」␂【将臣】：「你体内好舒服啊……感觉好像比平时吸得还紧……」␂【將臣】：「妳體內好舒服啊……感覺好像比平時吸得還緊……」
+voice0 ０２・茉子/mak211_173
+␂【Mako】：This feels... Ngh, ah! Ah, haah! Ah, ah, ah! What's happening!? Aah!␂【茉子】：「ワタシも、なんだか、いつもより……んっ、んんーーっ！　ぁっぁっぁっ、なにこれぇ……ぁぁあっ！」␂【茉子】：「我也好像……比平时……嗯、嗯嗯——！啊啊啊、这是什么……啊啊啊！」␂【茉子】：「我也好像……比平時……嗯、嗯嗯——！啊啊啊、這是什麼……啊啊啊！」
+sprite0 change ev218a/Fa+ev218a/Fe>545.5,233.5
+execute
+␂【Masaomi】：Does it really feel that good?␂【将臣】：「そんなに？」␂【将臣】：「有这么爽吗？」␂【將臣】：「有這麼爽嗎？」
+voice0 ０２・茉子/mak211_174
+␂【Mako】：Yes! Ngh, ahh! Haah, haah... It feels different from usual... Nhaah! Nnngh!␂【茉子】：「はい、んっ、んんっ！　んぁ、はぁ、はぁ……なんだか、\nいつもと違うところが、こすれて……んぁっ、\nんんーーーーっ！」␂【茉子】：「是的、嗯、嗯嗯！嗯啊、啊、啊……感觉摩擦到了跟平时不一样的地方……嗯啊、嗯嗯————！」␂【茉子】：「是的、嗯、嗯嗯！嗯啊、啊、啊……感覺摩擦到了跟平時不一樣的地方……嗯啊、嗯嗯————！」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：How about this?␂【将臣】：「例えば、こんな感じ？」␂【将臣】：「比如，像这样？」␂【將臣】：「比如，像這樣？」
+voice0 ０２・茉子/mak211_175
+␂【Mako】：Hyaahh!? Ngh, nn, ah, ahh! Ahh, nngh!␂【茉子】：「んひぃぃッ！？　んっ、んぁっんぁっ、やっ、やぁぁんッ、んんん……ッッ！」␂【茉子】：「嗯呀！？嗯、嗯啊嗯啊、讨、讨厌、嗯嗯……！」␂【茉子】：「嗯呀！？嗯、嗯啊嗯啊、討、討厭、嗯嗯……！」
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂I try changing the angle of my thrusts. Mako starts moaning louder in response.␂試しに腰の角度を変えてみると、たちまち茉子の声が蕩けだす。␂我试着改变了一下腰的角度，结果茉子的声音立刻放荡了起来。␂我試著改變了一下腰的角度，結果茉子的聲音立刻放蕩了起來。
+voice0 ０２・茉子/mak211_176
+␂【Mako】：Hnngh, nnnnngh! Aaahh! Haah, haahh! Nngh!␂【茉子】：「んんんんぅぅぅぅーーーぅぅ……っ！　あっ、はぁぁ……はぁぁーーーー……んんんッッ」␂【茉子】：「嗯嗯嗯嗯唔唔唔唔———唔唔……！啊、啊啊……啊啊————嗯嗯嗯」␂【茉子】：「嗯嗯嗯嗯唔唔唔唔———唔唔……！啊、啊啊……啊啊————嗯嗯嗯」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：Ah, sounds like you liked that.␂【将臣】：「あ、気持ちよさそう」␂【将臣】：「啊，好像很舒服」␂【將臣】：「啊，好像很舒服」
+voice0 ０２・茉子/mak211_177
+␂【Mako】：Ah, ahh, ahh... I can feel it rubbing against the back of my stomach... Nn, nngh, nnn!␂【茉子】：「あっ、あっ、あっ、擦れてるっ、お腹の裏、こすれて……るっ、んんんぅぅぅぅーーーんっ！」␂【茉子】：「啊、啊、啊、碰到了、肚子的内侧、在摩擦……嗯嗯嗯唔唔唔唔———嗯！」␂【茉子】：「啊、啊、啊、碰到了、肚子的內側、在摩擦……嗯嗯嗯唔唔唔唔———嗯！」
+␂【Masaomi】：How about here? How does this feel?␂【将臣】：「ここかな？　ここを、集中的に」␂【将臣】：「这里吗？那就集中摩擦这里」␂【將臣】：「這裡嗎？那就集中摩擦這裡」
+␂I change angles again and thrust deeper.␂狙いを定め、激しく茉子を突き上げる。␂我对准位置，猛烈地向茉子顶去。␂我對準位置，猛烈地向茉子頂去。
+voice0 ０２・茉子/mak211_178
+␂【Mako】：Ahh! Ah, ah, aaahh! Hold on! Not so fast! Ah, hyaaahh!?␂【茉子】：「あっ、あっ、あっあっあっそんな、まって、待って下さい……早くしちゃダメ……あ、あ、んんひぃぃあああぁぁっ！？」␂【茉子】：「啊、啊、啊啊啊、这怎么行、等等、等一下……不可以太快……啊、啊、嗯嗯呀啊啊啊啊啊！？」␂【茉子】：「啊、啊、啊啊啊、這怎麼行、等等、等一下……不可以太快……啊、啊、嗯嗯呀啊啊啊啊啊！？」
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂Mako screams in ecstasy as my swollen member grinds against her pussy's walls.␂膨らんだ先っぽが熱く潤った粘膜を擦り、茉子は大きく悦びの声を上げる。␂胀大的龟头摩擦着湿热的粘膜，这让茉子发出了响亮而愉悦的呻吟。␂脹大的龜頭摩擦著濕熱的黏膜，這讓茉子發出了響亮而愉悅的呻吟。
+voice0 ０２・茉子/mak211_179
+␂【Mako】：Hyah! Haah, haah! Nnngh!? Amazing... it's hitting that spot! Ah, aah, aaaahh!␂【茉子】：「はっ、はぁーっ、はぁーっ……んんっ！？　ひゅごぃ……変なトコロに、当たってまひゅ……あーっ、あーっ、ああぁぁーーっ！」␂【茉子】：「哈、啊——啊——嗯嗯！？好厉害……碰到了奇怪的地方……啊——啊——啊啊啊啊——！」␂【茉子】：「哈、啊——啊——嗯嗯！？好厲害……碰到了奇怪的地方……啊——啊——啊啊啊啊——！」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：Seems like you're really enjoying it.␂【将臣】：「茉子の声、気持ちよさそう」␂【将臣】：「从声音听起来你好像很舒服」␂【將臣】：「從聲音聽起來妳好像很舒服」
+voice0 ０２・茉子/mak211_180
+␂【Mako】：Hyaahn!? Nhaah, aah... There! Right there! It's so good! Nngh!␂【茉子】：「ひゃんっ！　んぁっ、ああーー……そこっ、そこそこっ、ひょこ、ひゅごぃ、しびれる……んぅぅぅぅっ！」␂【茉子】：「呀嗯！嗯啊、啊啊——那里、那里那里、那里、好厉害、好酥麻……嗯唔唔唔唔！」␂【茉子】：「呀嗯！嗯啊、啊啊——那裡、那裡那裡、那裡、好厲害、好酥麻……嗯唔唔唔唔！」
+␂Without slowing down her hips, Mako writhes in pleasure.␂腰を動かしながら身悶え、激しく喘ぐ茉子。␂茉子一边摆腰一边扭动身躯，口中发出剧烈的喘息。␂茉子一邊擺腰一邊扭動身軀，口中發出劇烈的喘息。
+␂I can't believe how sexy she looks right now.␂その姿は、信じられないぐらいに、艶めかしかった。␂她的模样妖艳得令人难以置信。␂她的模樣妖艷得令人難以置信。
+voice0 ０２・茉子/mak211_181
+␂【Mako】：Ah, ahh, ah, aahh! You're gonna make my mind go blank! Ahh, nn, nngh!␂【茉子】：「あっ、あっ、あっ、あっ！　ひょんなにされたら、とけちゃいますよぉ……んぁっ！　んんっ、んんーーーッ！」␂【茉子】：「啊、啊、啊、啊！那么激烈的话，人家会融化的啦……嗯啊！嗯嗯、嗯嗯———！」␂【茉子】：「啊、啊、啊、啊！那麼激烈的話，人家會融化的啦……嗯啊！嗯嗯、嗯嗯———！」
+␂Mako tenses up in an effort to fight against the pleasure.␂必死に快感に耐える茉子が、全身をキューッと縮める。␂拼命忍耐快感的茉子，忽然全身缩成一团。␂拚命忍耐快感的茉子，忽然全身縮成一團。
+␂In doing so, she squeezes my cock tight.␂と同時に、その動きに合わせたように、キュゥゥゥッ……と、ち●こが強く抱きしめられた。␂伴随着这个动作，我的肉棒也被紧紧地裹了起来。␂伴隨著這個動作，我的肉棒也被緊緊地裹了起來。
+␂【Masaomi】：Nnnngh!␂【将臣】：「くぅぅぅ……」␂【将臣】：「呃唔唔唔……」␂【將臣】：「呃唔唔唔……」
+␂Shit, at this rate I'll be the one to cum first...␂これは、ヤバい……俺の方が不利かも……っ。␂这情况不妙……对我可能更不利……␂這情況不妙……對我可能更不利……
+␂Mako's trained muscles are way stronger than I expected.␂さすが健康美とでもいうべきか、想像の範疇を超えた快感が俺を襲う。␂所谓的健康美果然够厉害，一阵超乎想象的快感朝我袭来。␂真不愧是所謂的健康美，一陣超乎想像的快感朝我襲來。
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂Just thinking about what would happen if I thrust when she's this tight is almost enough to make me cum. I reflexively pull back, seeking escape.␂こんな締め付けで、ペニスをしごかれたら……そう考えた瞬間、逃げるように腰を引いていた。␂在这么紧的肉穴里，阴茎被如此揉搓的话……一想到此，我就立刻抽腰想要逃脱。␂在這麼緊的肉穴裡，陰莖被如此揉搓的話……一想到此，我就立刻抽腰想要逃脫。
+voice0 ０２・茉子/mak211_182
+␂【Mako】：Nhaaaahh!? Ahh, hyaaah! Aah, haaaahh!?␂【茉子】：「んんぁぁあっ！？　あっ、きゃぁんっ！　ぁっぁっぁっ、ひぃぃあああんっ！？」␂【茉子】：「嗯嗯啊啊啊！？啊、呀啊！啊啊啊、呀咿咿啊啊啊啊！？」␂【茉子】：「嗯嗯啊啊啊！？啊、呀啊！啊啊啊、呀咿咿啊啊啊啊！？」
+␂The moment I do, Mako moans louder than ever.␂その時、今までのなかでも一際大きな声が上がる。␂此时茉子发出了迄今为止最最响亮的叫声。␂此時茉子發出了迄今為止最最響亮的叫聲。
+sprite0 change ev218a/Fa+ev218a/Fe>545.5,233.5
+execute
+␂【Masaomi】：M-Mako? What happened?␂【将臣】：「ま、茉子？　どうかした？」␂【将臣】：「茉、茉子？出什么事了吗？」␂【將臣】：「茉、茉子？出什麼事了嗎？」
+sprite0 change ev218a/Fa
+execute
+voice0 ０２・茉子/mak211_183
+␂【Mako】：Haah! Haah, haah... That just now, was amazing... Nnn!␂【茉子】：「はっ、はぁーっ……はぁーっ……んっ、今の、すごい……んんっ」␂【茉子】：「啊、啊——啊——嗯、刚才的、好棒……嗯嗯」␂【茉子】：「啊、啊——啊——嗯、剛才的、好棒……嗯嗯」
+voice0 ０２・茉子/mak211_184
+␂【Mako】：It felt like you were dragging across my stomach... Haah, haah... What was that?␂【茉子】：「さっき、お腹の中を引きずり出されるみたいになって……はぁ、はぁ……今、何をしたんですか？」␂【茉子】：「刚才的感觉就像肚子里被扯出来一样……啊、啊……你刚才做了什么？」␂【茉子】：「剛才的感覺就像肚子裡被扯出來一樣……啊、啊……你剛才做了什麼？」
+␂【Masaomi】：I just pulled out a little...␂【将臣】：「俺は腰を引いただけだけど……」␂【将臣】：「我只是抽腰而已啊……」␂【將臣】：「我只是抽腰而已啊……」
+voice0 ０２・茉子/mak211_185
+␂【Mako】：But it was so different. I've never felt anything like that before. Nngh, ahh, haah, haah...␂【茉子】：「でも、いつもと全然違いました。こんなの、初めてで……んっ、ぁっ、はぁー……はぁー……」␂【茉子】：「但是感觉跟平时完全不同。这种事是第一次……嗯、啊、啊——啊——」␂【茉子】：「但是感覺跟平時完全不同。這種事是第一次……嗯、啊、啊——啊——」
+␂【Masaomi】：Maybe it's because you're clamping down harder than usual?␂【将臣】：「いつもより、中がキツイからかな……？」␂【将臣】：「可能是因为你的里面比平时都紧吧……？」␂【將臣】：「可能是因為妳的裡面比平時更緊吧……？」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂As a test, I try pulling out until just the tip's in.␂試しに俺が、茉子の中からギリギリまでペニスを抜いてみると――␂我试着把阴茎抽到茉子的穴口边缘——␂我試著把陰莖抽到茉子的穴口邊緣——
+voice0 ０２・茉子/mak211_186
+␂【Mako】：Aaaahh! Nnhaah, ah, aaahhh! Yes, that! Haaaahh!␂【茉子】：「ああぁぁっ、んんぁぁあああぁぁ……っ、それ、それそれ……んんぁぁぁっ！」␂【茉子】：「啊啊啊啊、嗯嗯啊啊啊啊啊啊啊……就是这个、这个这个……嗯嗯啊啊啊！」␂【茉子】：「啊啊啊啊、嗯嗯啊啊啊啊啊啊啊……就是這個、這個這個……嗯嗯啊啊啊！」
+voice0 ０２・茉子/mak211_187
+␂【Mako】：So good... Just pulling out feels so good! Nhaaah! Ah, aah, aaaahh!␂【茉子】：「ひゅごっ……抜くとき、気持ちいいぃぃぃ……んんぁぁぁぁあああっ！　あっ、あっ、ああーーーっ！」␂【茉子】：「好厉害……抽出去的时候好爽啊啊啊啊……嗯嗯啊啊啊啊啊啊啊！啊、啊、啊啊———！」␂【茉子】：「好厲害……抽出去的時候好爽啊啊啊啊……嗯嗯啊啊啊啊啊啊啊！啊、啊、啊啊———！」
+␂Once I'm almost completely out, I thrust up as hard as I can.␂抜ける一歩手前まで引き抜いてから、今度は再び奥まで差し込んでいく。␂抽到快要拔出来的位置之后，再度插入深处。␂抽到快要拔出來的位置之後，再度插入深處。
+voice0 ０２・茉子/mak211_188
+␂【Mako】：Hngh, ah... Ah, ah, ahh! I can feel you so deep inside me.... Nnngh!␂【茉子】：「んひっ、あっあっあっあっ……く、くるぅ、中、こひゅられながら、奥にくる……んっ、んんんーーっ！」␂【茉子】：「嗯咿、啊啊啊啊……来、来了、里面、一边摩擦一边顶到深处……嗯、嗯嗯嗯——！」␂【茉子】：「嗯咿、啊啊啊啊……來、來了、裡面、一邊摩擦一邊頂到深處……嗯、嗯嗯嗯——！」
+voice0 ０２・茉子/mak211_189
+␂【Mako】：Ah, ah, aaahh! But I think... I like it when you pull out more. Ngh, nnnhh!␂【茉子】：「あっ、あっ、ああーーっ！　でも、抜くときの方が……すきかも……んんっ、んんっ」␂【茉子】：「啊、啊、啊啊——！不过好像还是抽出去的时候……更爽……嗯嗯、嗯嗯」␂【茉子】：「啊、啊、啊啊——！不過好像還是抽出去的時候……更爽……嗯嗯、嗯嗯」
+␂Mako's clit is completely stiff and engorged with blood.␂真っ赤に充血したクリトリスが、見てわかるぐらいに勃起していた。␂阴蒂因为充血而变得通红，一眼就能看出已经勃起。␂陰蒂因為充血而變得通紅，一眼就能看出已經勃起。
+␂Meanwhile, juices cascade out of her pussy like a waterfall.␂ペニスを咥えこんだ穴からは、ダラダラと粘液が垂れ流しになっている。␂粘液不断从吞着阴茎的肉穴中流出来。␂黏液不斷從吞著陰莖的肉穴中流出來。
+␂【Masaomi】：I'm gonna keep going, Mako!␂【将臣】：「このまま続けるからね、茉子」␂【将臣】：「我就继续这样插了哦，茉子」␂【將臣】：「我就繼續這樣插了哦，茉子」
+voice0 ０２・茉子/mak211_190
+␂【Mako】：Yes, please! Ngh, aahh! Ah, ah, ah, ahh! Hnngh! Ah, aaahh!␂【茉子】：「はい、お願いします……ぅぅぁっ！　あっあっあっあっ、ひっ、ひぃん……ッ、んんんーーーーーッ……！！」␂【茉子】：「嗯，拜托你了……呜呜啊！啊啊啊啊、咿、咿嗯……嗯嗯嗯————！！」␂【茉子】：「嗯，拜託你了……嗚嗚啊！啊啊啊啊、咿、咿嗯……嗯嗯嗯————！！」
+␂Enduring the building pleasure, I start thrusting my hips.␂痛いぐらいに締め付けてくる粘膜の快感に耐えながら、俺は必死で腰を動かした。␂我拼命挺动腰部，忍耐着紧到生疼的粘膜所带来的快感。␂我拚命挺動腰部，忍耐著緊到發痛的黏膜所帶來的快感。
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+␂I churn up Mako's juices and push in as far as I can.␂ドロドロの白く濁った愛液をかきだしては、再びペニスを奥まで差し込む。␂白色浑浊的粘稠爱液被阴茎刮出，接着再度被顶入深处。␂白色渾濁的黏稠愛液被陰莖拉出，接著再度被頂入深處。
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+voice0 ０２・茉子/mak211_191
+␂【Mako】：Ah, aaaahh! Yes, that! I can't take it anymore! Aaaahh!␂【茉子】：「あ、あーーーっ……それっ、それぇ！　だめそこっ、だめだめ……ぅぅぅあああーーーっ！」␂【茉子】：「啊、啊——就是这个、这个！那里不行、不行不行……唔唔唔啊啊啊——！」␂【茉子】：「啊、啊——就是這個、這個！那裡不行、不行不行……唔唔唔啊啊啊——！」
+voice0 ０２・茉子/mak211_192
+␂【Mako】：Ah, ahh, ahh! I'm going to cum! Ah, ah, ah, aaaahh!␂【茉子】：「あっ、あっ、あっ、イっちゃうっ！　それ、イっちゃいますからっ、あっあっあっあっあぁぁぁーーーー……ッ！」␂【茉子】：「啊、啊、啊、要去了！那里、要去了啦、啊啊啊啊啊啊啊啊啊啊……！」␂【茉子】：「啊、啊、啊、要去了！那裡、要去了啦、啊啊啊啊啊啊啊啊啊啊……！」
+␂【Masaomi】：Go ahead. I've already cum twice, so now it's your turn!␂【将臣】：「イっていいよ。俺はもう２回もイってるから、今度は茉子の番」␂【将臣】：「你尽管去吧。我已经射了两次了，这次该轮到你了」␂【將臣】：「妳儘管去吧。我已經射了兩次了，這次該輪到妳了」
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+voice0 ０２・茉子/mak211_193
+␂【Mako】：But I... Nhaah, aaahh! Aaaaahh! I can't stop it! Nnngh!␂【茉子】：「そんなっ、でもっ……んぁっ、んんんぁぁぁーーーっ！　\nあっ、ああーっ……らめぇ、わたし、おかしくなってる\n……んんっ！」␂【茉子】：「怎么这样、可是……嗯啊、嗯嗯嗯啊啊啊——！啊、啊啊——不行，我变得好奇怪……嗯嗯！」␂【茉子】：「怎麼這樣、可是……嗯啊、嗯嗯嗯啊啊啊——！啊、啊啊——不行，我變得好奇怪……嗯嗯！」
+voice0 ０２・茉子/mak211_194
+␂【Mako】：I can't believe I'm cumming so quickly. Haah, ahh! Even though we do it all the time, it's like it's not enough. Haah, aahh!␂【茉子】：「こんな、すぐにイっちゃうなんて……おかしい……欲求不満みたい、はぁ、はぁ……いっぱいしてるのに……んぁっ、ああーーっ！」␂【茉子】：「怎么会，这么快就就高潮了……太奇怪了……就像欲求不满一样，啊、啊……明明一直都在做啊……嗯啊、啊啊——！」␂【茉子】：「怎麼會，這麼快就就高潮了……太奇怪了……就像慾求不滿一樣，啊、啊……明明一直都在做啊……嗯啊、啊啊——！」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：Maybe that's why. Maybe you're just getting the hang of feeling good from my dick.␂【将臣】：「いっぱいしてるからだよ。俺の身体を、覚えてくれてるんだよ」␂【将臣】：「就是因为你一直在做啊，你已经记住了我的身体了」␂【將臣】：「就是因為妳一直在做啊，妳已經記住了我的身體了」
+voice0 ０２・茉子/mak211_195
+␂【Mako】：But, to cum so easily...! Nhaah! Haah, haah, ahh... Oh no! Nnngh!␂【茉子】：「でもっ……こんな簡単に……んんぁぁ……はぁーっ、はぁーっ……んんっ！　だめだめ、んっ、んんーーー……ッ！」␂【茉子】：「可是……这么轻易就……嗯嗯啊啊……啊——啊——嗯嗯！不行不行、嗯、嗯嗯——！」␂【茉子】：「可是……這麼輕易就……嗯嗯啊啊……啊——啊——嗯嗯！不行不行、嗯、嗯嗯——！」
+␂【Masaomi】：I wanna see you cum, Mako!␂【将臣】：「また、茉子のイくところ、見せて」␂【将臣】：「再让我看看你高潮的样子吧」␂【將臣】：「再讓我看看妳高潮的樣子吧」
+voice0 ０２・茉子/mak211_196
+␂【Mako】：Nnngh, aahh! It's embarrasing to cum so quickly... Nngh, haahh!␂【茉子】：「んんーー……ぅぅああっ！　いやぁ、だめっ……こんな、\nすぐにイくの、恥ずかしいですから……んっ、んぁあっ！」␂【茉子】：「嗯嗯——唔唔啊啊！讨厌、不行……像这样，这么快就高潮，太难为情了……嗯、嗯啊啊！」␂【茉子】：「嗯嗯——唔唔啊啊！討厭、不行……像這樣，這麼快就高潮，太難為情了……嗯、嗯啊啊！」
+␂【Masaomi】：I told you, it's fine. I really wanna see you cum.␂【将臣】：「俺は、茉子のイくところが見たいな」␂【将臣】：「我想看你高潮的样子」␂【將臣】：「我想看妳高潮的樣子」
+␂I start shaking my hips even faster to pleasure Mako.␂ヌポヌポと激しく腰を動かし、茉子をさらに追い込んでいく。␂我激烈地挺动腰部，对茉子步步近逼。␂我激烈地挺動腰部，對茉子步步近逼。
+voice0 ０２・茉子/mak211_197
+␂【Mako】：But―Aaahh! Ah, ahh! No, I don't want to! Ngh! I don't want to cum yet! Hyaaahh!␂【茉子】：「そんなっ、やぁぁぁ……ッ！　ああっ、ああっ、やです、\nやですよぁ……イかない、イったりしなぃぃぃ……\nぃぃぃんんっ！！！」␂【茉子】：「怎么这样、不要啊啊……！啊啊、啊啊、不要、我不要……不会去的、我不会高潮啊啊啊……咿咿嗯嗯嗯！！！」␂【茉子】：「怎麼這樣、不要啊啊……！啊啊、啊啊、不要、我不要……不會去的、我不會高潮啊啊啊……咿咿嗯嗯嗯！！！」
+␂Mako does her best to resist the incoming orgasm, but there's little she can do.␂必死に絶頂を堪えようとする茉子だが、抑えようとしてどうにかなるものでもない。␂拼命想忍耐住高潮的茉子，但这种事不是想忍就忍得住的。␂拚命想忍耐住高潮的茉子，但這種事不是想忍就忍得住的。
+voice0 ０２・茉子/mak211_198
+␂【Mako】：Ngh! Nn, nnnnngh!␂【茉子】：「んぐっ、んんーーーーーー……ッッ！！」␂【茉子】：「唔咕、嗯嗯————————！！」␂【茉子】：「唔咕、嗯嗯————————！！」
+sprite0 change ev218a/Fa
+execute
+␂Mako trembles in the wake of her forced orgasm.␂無理矢理絶頂を迎えさせられた茉子が、俺の上でビクビクと身体を震わせる。␂强行被我推上高潮的茉子，在我身上一抽一抽地颤动着身体。␂強行被我推上高潮的茉子，在我身上一抽一抽地顫動著身體。
+voice0 ０２・茉子/mak211_199
+␂【Mako】：Hahh! Ah, haah, haah! Hyaah, haah, haah...␂【茉子】：「んぷぁっ、はぁーっ……はぁーっ……はひっ、はっ、はっ、はぁぁぁー……」␂【茉子】：「嗯噗、啊——啊——啊、啊、啊、啊啊啊——」␂【茉子】：「嗯噗、啊——啊——啊、啊、啊、啊啊啊——」
+␂【Masaomi】：Did you cum, Mako?␂【将臣】：「茉子、イった？」␂【将臣】：「茉子，你已经去了？」␂【將臣】：「茉子，妳已經去了？」
+voice0 ０２・茉子/mak211_200
+␂【Mako】：I-I didn't... I didn't cum... Haah, haah...␂【茉子】：「い……イってません……よ？　イったりなんて……してませんから、はぁーっ、はぁーっ……」␂【茉子】：「我……我没有……才没有……高潮呢，啊……啊……」␂【茉子】：「我……我沒有……才沒有……高潮呢，啊……啊……」
+␂She does her best to feign composure, but I can tell from how her pussy's convulsing that she definitely did cum.␂どう言い繕っても、茉子のアソコはさっきからギュゥゥゥー……と、ペニスにベッタリ張り付いている。␂再怎么辩解，茉子的穴肉从刚才就一直紧紧地贴在阴茎上。␂再怎麼辯解，茉子的穴肉從剛才就一直緊緊地貼在陰莖上。
+␂However, if she wants to insist she didn't...␂これ……茉子がイったときにある反応だ。でも、まだイってないって本人が言うのなら……。␂这是……茉子高潮的时候才有的反应。但既然她本人说还没有高潮的话……␂這是……茉子高潮的時候才有的反應。但既然她本人說還沒有高潮的話……
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：I see, so you didn't cum?␂【将臣】：「そっか、まだイってないんだ？」␂【将臣】：「这样啊，原来你还没有高潮啊」␂【將臣】：「這樣啊，原來妳還沒有高潮啊」
+voice0 ０２・茉子/mak211_201
+␂【Mako】：Y-Yes. I know I'm sensitive, but even I won't cum that easily... Haah, haah... Ah, ah, aahh!?␂【茉子】：「は、はい。そんな、いくらワタシでもそこまで簡単にイったりなんて……はぁ、はぁ、はぁ、はぁぁんっ！？」␂【茉子】：「是、是啊、即便是我也不可能那么轻易就高潮……啊、啊、啊、啊啊嗯！？」␂【茉子】：「是、是啊、即便是我也不可能那麼輕易就高潮……啊、啊、啊、啊啊嗯！？」
+␂【Masaomi】：Then I guess I can go a bit harder!␂【将臣】：「じゃあ、もっといっぱい擦ってあげるから」␂【将臣】：「那我就再给你多蹭蹭」␂【將臣】：「那我就再幫妳多摩擦摩擦一下」
+voice0 ０２・茉子/mak211_202
+␂【Mako】：Hyaah, ahh!? Aahh! Stop! Stop! If you―Ah, ah, ah, aahh!␂【茉子】：「んひぃぃ！？　あっあっあっ、らめ、らめっ、こひゅっちゃらめ……ぁっあっあっあっああんんっ！」␂【茉子】：「嗯咿！？啊啊啊、不行、不行、不可以蹭那里……啊啊啊啊啊嗯嗯！」␂【茉子】：「嗯咿！？啊啊啊、不行、不行、不可以摩擦那裡……啊啊啊啊啊嗯嗯！」
+sprite0 change ev218a/Fa
+execute
+voice0 ０２・茉子/mak211_203
+␂【Mako】：Nnngh, HAAAAAAAAAHHHH!␂【茉子】：「んんんぃぃぃぃぃぃぃぃーーーーーー………………ッッ！」␂【茉子】：「嗯嗯嗯咿咿咿咿咿咿咿咿—————！」␂【茉子】：「嗯嗯嗯咿咿咿咿咿咿咿咿—————！」
+voice0 ０２・茉子/mak211_204
+␂【Mako】：Hngh, hyah! Haah, haah, haaahh! Hyah, haah, ahh...␂【茉子】：「んんん……ひぁっ！　はっ、はひっ、はっ、はひぁぁぁーー……はっ、はぁ、はぁ……」␂【茉子】：「嗯嗯嗯……呀！啊、啊、啊、啊呀啊啊啊——哈、啊、啊……」␂【茉子】：「嗯嗯嗯……呀！啊、啊、啊、啊呀啊啊啊——哈、啊、啊……」
+␂【Masaomi】：Did you cum, Mako?␂【将臣】：「茉子、イった？」␂【将臣】：「茉子，高潮了吗？」␂【將臣】：「茉子，高潮了嗎？」
+voice0 ０２・茉子/mak211_205
+␂【Mako】：I-I didn't... cum... Haah, haah... Ngh, haah...␂【茉子】：「い、イってにゃんて……にゃいでひゅよ……はひっ、んぁぁぁ……はぁ、はぁ……」␂【茉子】：「没、没有高潮……没有哦……啊、嗯啊啊啊……啊、啊……」␂【茉子】：「沒、沒有高潮……沒有哦……啊、嗯啊啊啊……啊、啊……」
+sprite0 change ev218a/Fa+ev218a/Fe>545.5,233.5
+execute
+␂【Masaomi】：I see. Guess I'll keep going, then.␂【将臣】：「そっか。じゃあ、続けるね」␂【将臣】：「这样啊。那就继续了哦」␂【將臣】：「這樣啊。那就繼續了哦」
+voice0 ０２・茉子/mak211_206
+␂【Mako】：Hyaah!? Ah! Ah, ah, ah! Stop! Stop that! You can't grind against that spot! Haah, haah, aahh!␂【茉子】：「ひにゃ！？　あっ、あーっ、あーっ！　らめっ、らめぇ！　今っ、こひゅっちゃ……はぁ、はぁっ、んっ、んんーーッ！」␂【茉子】：「咿呀！？啊、啊——啊——！不行、不可以！现在不可以蹭……啊、啊、嗯、嗯嗯——！」␂【茉子】：「咿呀！？啊、啊——啊——！不行、不可以！現在不可以摩擦……啊、啊、嗯、嗯嗯——！」
+␂【Masaomi】：Why not?␂【将臣】：「なんで擦っちゃダメなの？」␂【将臣】：「为什么不可以蹭呢？」␂【將臣】：「為什麼不可以摩擦呢？」
+voice0 ０２・茉子/mak211_207
+␂【Mako】：Because I'm... Ngh, ahh! Haah, haah! I'm sensitive right now! Ah, ahh!␂【茉子】：「ひょれは、らって……ああっ、んっ、んんーーッ……びんきゃんっ、でひゅからぁ、あっあっあっ！」␂【茉子】：「那是因为……啊啊、嗯、嗯嗯——太敏感了啦，啊啊啊！」␂【茉子】：「那是因為……啊啊、嗯、嗯嗯——太敏感了啦，啊啊啊！」
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂【Masaomi】：And why is that?␂【将臣】：「なんでそんなに敏感なのかな？」␂【将臣】：「为什么会变得那么敏感呢？」␂【將臣】：「為什麼會變得那麼敏感呢？」
+sprite0 change ev218a/Fa+ev218a/Fh>545.5,260
+execute
+voice0 ０２・茉子/mak211_208
+␂【Mako】：Agh, ah, aahh! Nn, ngh, haaaahh! Meanie! You meanieeeee!␂【茉子】：「ぅっ、ぁっ、ぁぁぁぁあっ……んんっ、んっ、んんーーッ！　イジワル、イジワルぅぅぅーーーっ！！」␂【茉子】：「唔、啊、啊啊啊啊啊……嗯嗯、嗯、嗯嗯——！你好坏，你好坏啊———！！」␂【茉子】：「唔、啊、啊啊啊啊啊……嗯嗯、嗯、嗯嗯——！你好壞，你好壞啊———！！」
+voice0 ０２・茉子/mak211_209
+␂【Mako】：Ahh! Haah, haah, haah! Ngh, haah, ahh, haah...␂【茉子】：「ぅぅぁあっ、はっ、はぁーっ……はぁーっ……はぁぁぁぁーーーーー……ッ」␂【茉子】：「唔唔啊啊、啊、啊——啊——啊啊啊啊—————」␂【茉子】：「唔唔啊啊、啊、啊——啊——啊啊啊啊—————」
+␂Mako's entire body is convulsing now.␂立て続けに身体を痙攣させた茉子。␂茉子的身体不停地发生痉挛。␂茉子的身體不停地發生痙攣。
+␂Her eyes are vacant, and her mouth's hanging open.␂すっかり蕩けきった顔で、だらしなく口を開き、虚ろな目を浮かべる。␂她的表情浪荡到不行，下流地张着嘴，眼神空虚。␂她的表情浪蕩到不行，下流地張著嘴，眼神已然失神。
+voice0 ０２・茉子/mak211_210
+␂【Mako】：Hnngh, nn, nngh... Haah, ah, ahh... This is too much... I can't...␂【茉子】：「はひっ、はひっ、んっ、んんんーーーー……っ！　あっ、\nひゅごい……もう、らめ、らめぇぇ…」␂【茉子】：「哈咿、哈咿、嗯、嗯嗯嗯————！啊、好厉害……已经、不行、不行了…」␂【茉子】：「哈咿、哈咿、嗯、嗯嗯嗯————！啊、好厲害……已經、不行、不行了…」
+␂【Masaomi】：But you still haven't cum yet, right?␂【将臣】：「でも、イってないんでしょう？」␂【将臣】：「但是你还没高潮吧？」␂【將臣】：「但是妳還沒高潮吧？」
+voice0 ０２・茉子/mak211_211
+␂【Mako】：I'm sorry... I'm sorry! I came! I came already, so please!␂【茉子】：「ごめんなひゃい、ごめんなひゃい、イきました、もうイっちゃってまひゅからぁぁ」␂【茉子】：「对不起，对不起，我去了，已经高潮了啊」␂【茉子】：「對不起，對不起，我去了，已經高潮了啊」
+␂【Masaomi】：You admit it?␂【将臣】：「認めちゃうんだ？」␂【将臣】：「你终于承认啦？」␂【將臣】：「妳終於承認啦？」
+voice0 ０２・茉子/mak211_212
+␂【Mako】：Any more, and I'll... Hyah, ngh, haah... Oh god... Ngh, ah, aaahh...␂【茉子】：「らって、これ以上はもう……はひっ、はっ、はぁぁぁ……ああ、すごぃ……んっ、あっ、ああぁぁ……」␂【茉子】：「因为我撑不下去了啊……啊、啊、啊啊啊……啊啊、好厉害……嗯、啊、啊啊啊啊……」␂【茉子】：「因為我撐不下去了啊……啊、啊、啊啊啊……啊啊、好厲害……嗯、啊、啊啊啊啊……」
+voice0 ０２・茉子/mak211_213
+␂【Mako】：But... you still haven't cum, Masaomi-san... Haah, haah...␂【茉子】：「でも……将臣さんはまだイってないですよね……はぁ、はぁ……」␂【茉子】：「可是……你还没有高潮吧……啊、啊……」␂【茉子】：「可是……你還沒有高潮吧……啊、啊……」
+␂【Masaomi】：I'm satisfied just getting to watch you cum, Mako.␂【将臣】：「俺は茉子のイく姿を見るだけでも、十分気持ちいいんだよ」␂【将臣】：「光是欣赏到了你高潮的样子，我就已经很爽了」␂【將臣】：「光是欣賞到了妳高潮的樣子，我就已經很爽了」
+␂Besides... I'm not far off from cumming myself.␂それに……俺にも余裕があるわけでもない。␂而且……我也并没有那么游刃有余。␂而且……我也並沒有那麼游刃有餘。
+␂Every time Mako came, she squeezed down like crazy on my cock.␂茉子が絶頂を迎える度に、俺のペニスを締め付けてくるんだ。␂每次茉子迎来高潮，我的阴茎就会被紧紧裹住。␂每次茉子迎來高潮，我的陰莖就會被緊緊裹住。
+sprite0 change ev218a/Fa+ev218a/Fg>545,266
+execute
+␂Just the slightest movement and I'll probably cum right away.␂これ以上動いたら、俺もすぐに限界を迎えてしまいそうだ。␂如果再抽动下去的话，我大概也很快会到达极限。␂如果再抽動下去的話，我大概也很快會到達極限。
+voice0 ０２・茉子/mak211_214
+␂【Mako】：I won't stop... until you're satisfied. Otherwise you'll be stuck with this erection... Haah, haah... Nn, nnngh! Nnn!␂【茉子】：「満足しないと……やめられないですよね？　こんなにガチガチのままなんですから……はぁ、はぁ……んっ、んんっ、んんんっ」␂【茉子】：「不做到满足的话……是没法停下来的吧？因为你还这么硬呢……啊、啊……嗯、嗯嗯、嗯嗯嗯」␂【茉子】：「不做到滿足的話……是沒辦法停下來的吧？因為你還這麼硬呢……啊、啊……嗯、嗯嗯、嗯嗯嗯」
+␂【Masaomi】：Uwaah!? M-Mako!␂【将臣】：「ぅあっ！？　まっ、茉子……ッ！」␂【将臣】：「唔啊！？茉、茉子……！」␂【將臣】：「唔啊！？茉、茉子……！」
+␂Mako must have realized I'm close to climax too, as she starts shaking her hips again.␂俺が限界間近なのに気付いているのかいないのか、\n茉子はキュッキュッと中を締めながら、上下に動いていく。␂不知道茉子是不是察觉到了我已濒临极限，她体内一阵阵收缩，同时开始上下摆动。␂不知道茉子是不是察覺到了我已瀕臨極限，她體內一陣陣收縮，同時開始上下擺動。
+␂Though, after her consecutive orgasms, she's too weak to move very quickly.␂イったばかりで力が入らないのだろう。␂刚高潮完肯定使不上劲吧。␂剛高潮完肯定使不出力氣吧。
+␂But even this awkward shaking is enough to push me over the edge.␂動きはぎこちないものだが……今の俺には、それでも十分な刺激だった。␂所以她的动作不算流畅……但是对现在的我来说，这种刺激已经绰绰有余。␂所以她的動作不算流暢……但是對現在的我來說，這種刺激已經綽綽有餘。
+voice0 ０２・茉子/mak211_215
+␂【Mako】：Ahh! Nn, nnngh! Nhaah, ahh! I-I can't help it! I-I'm going to cum again! Nn, nnngh!␂【茉子】：「あひっ！　んっ、んんーーッ！　んぁっ、ぁぁぁっ！　やっぱりらめぇ、わたひ、また……またイっちゃう……んっ、んんーーっ」␂【茉子】：「啊咿！嗯、嗯嗯——！嗯啊、啊啊啊！果然不行、我又要……又要去了……嗯、嗯嗯——」␂【茉子】：「啊咿！嗯、嗯嗯——！嗯啊、啊啊啊！果然不行、我又要……又要去了……嗯、嗯嗯——」
+sprite0 change ev218a/Fa+ev218a/Fe>545.5,233.5
+execute
+␂【Masaomi】：Ah, gah... Mako, I'm about to cum too!␂【将臣】：「あっ、くぅ……茉子、俺もイきそう……」␂【将臣】：「啊、呃唔……茉子、我也要射了……」␂【將臣】：「啊、呃唔……茉子、我也要射了……」
+voice0 ０２・茉子/mak211_216
+␂【Mako】：Nhaah, haah... Thank goodness. Let's cum together this time. Haah, haah, ahh... Ah, nnhaaahh!␂【茉子】：「んぁ、んぁぁ……よかった、イきましょう、ワタシと一緒に、きもちよくなって……はぁ、はぁ、はぁ、はぁ、んんんぁぁぁあああ！」␂【茉子】：「嗯啊、嗯啊啊……太好了，和我一起去吧，一起舒服吧……啊、啊、啊、啊、嗯嗯嗯啊啊啊啊啊啊！」␂【茉子】：「嗯啊、嗯啊啊……太好了，和我一起去吧，一起舒服吧……啊、啊、啊、啊、嗯嗯嗯啊啊啊啊啊啊！」
+␂【Masaomi】：Uwaah!? Mako!␂【将臣】：「ぅあっ！？　茉子――」␂【将臣】：「唔啊！？茉子——」␂【將臣】：「唔啊！？茉子——」
+@CloseArchive ev218a
+
+
+mak_part_11_sel2:
+@OpenArchive ev218a
+␅select 0:"Cum inside!" 1:"Cum outside!"␅select 0:"このまま中にドピュドピュ！" 1:"茉子の身体にドピュドピュ！"␅select 0:"往里面biubiubiu！" 1:"往身上biubiubiu！"␅select 0:"往裡面噗咻噗咻！" 1:"往身上噗咻噗咻！"
+if lwrk[0] == 0
+	jump :211_02A
+endif
+if lwrk[0] == 1
+	jump :211_02B
+endif
+
+211_02A:
+.sprite0 ev218a/Fa+ev218a/Fg>545,266 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Mako... I wanna cum inside you! Nngh!␂【将臣】：「茉子……このまま、茉子の中に出したい……くぅぅ」␂【将臣】：「茉子……我想就这样射在里面……呃唔唔」␂【將臣】：「茉子……我想就這樣射在裡面……呃唔唔」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_217
+␂【Mako】：Yes, go ahead! Aaahh! Ah, ah, ah, ah, aaaaahh!␂【茉子】：「はいっ、はいっ……ぁっ、ぁぁぁああっ！　あっあっあっあっ、あああっ、ああああーーーーー……ッッ！」␂【茉子】：「好、好啊……啊、啊啊啊啊啊！啊啊啊啊、啊啊啊、啊啊啊啊—————！」␂【茉子】：「好、好啊……啊、啊啊啊啊啊！啊啊啊啊、啊啊啊、啊啊啊啊—————！」
+␂【Masaomi】：Aaaahh! Mako, I'm cumming!␂【将臣】：「ぅぁあっ！　茉子、で、出る」␂【将臣】：「唔啊啊！茉子、我、我要射了」␂【將臣】：「唔啊啊！茉子、我、我要射了」
+.sprite0 ev218a/Ga+ev218a/Gg>545,266 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_218
+␂【Mako】：Yes, cum inside me! Fill me with your cum. Ngh, nn... Nn, nn, nnnnngh!␂【茉子】：「はひっ、らして、ワタシの中に、どぴゅどぴゅって……んっ、んっ、んんーーーーーーーーーーーーッ！！」␂【茉子】：「好的、快射进来、射进我的体内、咕嘟咕嘟射进来……嗯、嗯、嗯嗯——————————！！」␂【茉子】：「好的、快射進來、射進我的體內、咕嘟咕嘟地射進來……嗯、嗯、嗯嗯——————————！！」
+sprite0 change ev218a/Ga
+execute
+␂I pour every last drop I have left inside Mako.␂俺の中に溜まっていた情欲が、茉子の中に放出されていく。␂积攒在我体内的情欲，不断在茉子体内释放而出。␂積攢在我體內的情慾，不斷在茉子體內釋放而出。
+sprite0 change ev218a/Ga+ev218a/Gh>545.5,260
+execute
+voice0 ０２・茉子/mak211_219
+␂【Mako】：Hnngh, nnnhh! Nnhaah, haah, haah! Nn, nngh, haahh...␂【茉子】：「んんんんーーー……ぃぃぃ……んぁっ、はぁーっ、はぁーっ……んっ、んんぁっ、はぁぁぁ……」␂【茉子】：「嗯嗯嗯嗯——……唔唔唔……嗯啊、啊——啊——嗯、嗯嗯啊、啊啊啊……」␂【茉子】：「嗯嗯嗯嗯——……唔唔唔……嗯啊、啊——啊——嗯、嗯嗯啊、啊啊啊……」
+␂*splurt* *splurt*!␂――ドクンッ！　ドクドクッ！␂——咕嘟！咕嘟咕嘟！␂——咕嘟！咕嘟咕嘟！
+sprite0 change ev218a/Ga
+execute
+␂Every time my dick throbs, Mako spasms. Slowly but surely, I fill her pussy full of cum.␂精液が出る度に茉子は身体を震わせながらも、そのまま精液をおま●こで受け止め続けた。␂每次喷出精液都会让茉子娇躯一震，但她依然继续用自己的小穴接收着精液。␂每次噴出精液都會讓茉子嬌軀一震，但她依然繼續用自己的小穴接收著精液。
+voice0 ０２・茉子/mak211_220
+␂【Mako】：Hahh! Haah! Haah, haah, haah... You're twitching so much inside me. It feels so good... Haah, haah...␂【茉子】：「はぁぁーーっ、はぁぁーーっ……はっ、はぁ、はぁ……んんっ、中で跳ねてるっ……気持ちいぃ……はぁ、はぁ」␂【茉子】：「啊啊——啊啊——哈、啊、啊……嗯嗯、在里面跳动……好舒服……啊、啊」␂【茉子】：「啊啊——啊啊——哈、啊、啊……嗯嗯、在裡面跳動……好舒服……啊、啊」
+␂【Masaomi】：Haah, haah... M-Mako... Haah...␂【将臣】：「はぁ、はぁ……ま、茉子……はぁぁ……」␂【将臣】：「啊、啊……茉、茉子……啊啊……」␂【將臣】：「啊、啊……茉、茉子……啊啊……」
+voice0 ０２・茉子/mak211_221
+␂【Mako】：My stomach's so full... Ngh! Haah, haah... I'm so glad you came inside me...␂【茉子】：「お腹の中、いっぱいに……んんっ！　はぁーっ、はぁーっ……ぁぁ、中で出してもらえて、幸せぇ……」␂【茉子】：「肚子里灌满了……嗯嗯！啊——啊——啊啊，射在里面的感觉好幸福……」␂【茉子】：「肚子裡灌滿了……嗯嗯！啊——啊——啊啊，射在裡面的感覺好幸福……」
+
+
+	.sprite0 ev218a/Ga X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :211_02com
+211_02B:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.sprite0 ev218a/Fa X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Mako... I wanna cum on you!␂【将臣】：「茉子、出したい……茉子の身体にかけたいんだ」␂【将臣】：「茉子，我想射了……我想射在你的身上」␂【將臣】：「茉子，我想射了……我想射在妳的身上」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_222
+␂【Mako】：Ngh, ahh! Go ahead... Cover me with your semen. Haah, haah, haah!␂【茉子】：「んっ、んぁぁ、はい。かけて……いーっぱい、熱いのワタシに、かけて……はぁ、はぁ、はぁ」␂【茉子】：「嗯、嗯啊啊、好的。射上来吧……把热热的全都喷在我身上吧……啊、啊、啊」␂【茉子】：「嗯、嗯啊啊、好的。射出來吧……把熱熱的全都噴在我身上吧……啊、啊、啊」
+.sprite0 ev218a/Fa+ev218a/Fg>545,266 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：I'm cumming, Mako!␂【将臣】：「イくよ、茉子！」␂【将臣】：「要射了哦，茉子！」␂【將臣】：「要射了哦，茉子！」
+sprite0 change ev218a/Ia+ev218a/Ig>545,266 TIME:300
+execute
+voice0 ０２・茉子/mak211_223
+␂【Mako】：Yes, make me sticky with cum! Ahh, haah! Haah, haah, ahh! Aaaaahh!␂【茉子】：「はいっ、かけて下さい。ワタシにドロドロの精液、どぴゅーって……はぁ、はぁ、はぁ、んんんーーーーーー……ッッ！」␂【茉子】：「嗯、请射出来吧。对着我咻地射出粘稠的精液……啊、啊、啊、嗯嗯嗯——————！」␂【茉子】：「嗯、請射出來吧。對著我咻地射出黏稠的精液……啊、啊、啊、嗯嗯嗯——————！」
+␂I pull my dick out at the last second and blow my load all over Mako.␂にゅぽん、とペニスが抜けた瞬間に、俺の精液が飛び散る。␂在滋啵一声拔出阴茎的瞬间，我的精液便喷溅而出。␂在滋啵一聲拔出陰莖的瞬間，我的精液便噴濺而出。
+voice0 ０２・茉子/mak211_224
+␂【Mako】：Hyah! Nngh! Ah, ah, ah! Nn, nnhaahh!␂【茉子】：「んひっ、んっ、んぁっ……あっ、あっ、あっ……んっ、んんっ……んぁぁぁっ」␂【茉子】：「嗯咿、嗯、嗯啊……啊、啊、啊……嗯、嗯嗯……嗯啊啊啊」␂【茉子】：「嗯咿、嗯、嗯啊……啊、啊、啊……嗯、嗯嗯……嗯啊啊啊」
+␂*gush* *gush*!␂――ドピュ！　ドピュ！␂——噗咻！噗咻！␂——噗咻！噗咻！
+sprite0 change ev218a/Ia TIME:300
+execute
+␂My semen coats Mako from head to toe.␂衰えることのない精液が、茉子の身体をベトベトに染め上げていく。␂接连不断的精液渐渐糊满了茉子的身体。。␂接連不斷的精液漸漸糊滿了茉子的身體。。
+voice0 ０２・茉子/mak211_225
+␂【Mako】：Haah, ngh! Ahh, haah, haah... Ah, haah... There's so much cum.␂【茉子】：「はひっ、んっんんんーーっ……んぁっ、はぁーっ、はぁーっ……精液、いっぱい……」␂【茉子】：「哈咿、嗯嗯嗯嗯——嗯啊、啊——啊——好多精液……」␂【茉子】：「哈咿、嗯嗯嗯嗯——嗯啊、啊——啊——好多精液……」
+␂【Masaomi】：Mako...␂【将臣】：「茉子……」␂【将臣】：「茉子……」␂【將臣】：「茉子……」
+voice0 ０２・茉子/mak211_226
+␂【Mako】：You've marked me with your cum... Haah, haah, nngh...␂【茉子】：「ワタシの身体、精液でドロドロにされちゃいました……はぁ、はぁ……んんんっ」␂【茉子】：「我的身体被精液弄得粘乎乎……啊、啊……嗯嗯嗯」␂【茉子】：「我的身體被精液弄得黏糊糊……啊、啊……嗯嗯嗯」
+	.sprite0 ev218a/Ia X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :211_02com
+211_02com:
+execute
+␂【Masaomi】：I haven't cum like that in ages... I think that was everything I had.␂【将臣】：「すごいイった……また全部、出しちゃったよ」␂【将臣】：「射得好猛烈……又全都射出来了」␂【將臣】：「射得好猛烈……又全都射出來了」
+execute
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+voice0 ０２・茉子/mak211_227
+␂【Mako】：I, haah, haah... came again too... It felt so good... Haah, ah, aahh...␂【茉子】：「ワタシも……はぁ、はぁ……またイきました……すごいイって……気持ちよかったぁ……はぁ、はぁ……んんっ」␂【茉子】：「我也……啊、啊……又去了一次……好激烈……好爽……啊、啊……嗯嗯」␂【茉子】：「我也……啊、啊……又去了一次……好激烈……好爽……啊、啊……嗯嗯」
+voice0 ０２・茉子/mak211_228
+␂【Mako】：Mm... I... can't move anymore.␂【茉子】：「んっ、ワタシ……もう動けません」␂【茉子】：「嗯、我……已经动不了了」␂【茉子】：「嗯、我……已經動不了了」
+␂【Masaomi】：Me neither. Let's just rest here for a bit.␂【将臣】：「俺もだよ。だから、もう少しこのままでいようか」␂【将臣】：「我也一样。所以就用这个姿势休息一会儿吧」␂【將臣】：「我也一樣。所以就用這個姿勢休息一會吧」
+voice0 ０２・茉子/mak211_229
+␂【Mako】：Yes, that sounds like a good idea... Nngh...␂【茉子】：「はい、そうさせて下さい……んんっ」␂【茉子】：「好，我赞成……嗯嗯」␂【茉子】：「好，我贊成……嗯嗯」
+.scene 空_青空 TIME:1000
+bgm0 fadeout TIME:1000
+execute
+␂In the distance, I hear a bell ring.␂どこかでチャイムが鳴っていた。␂铃声在某处响起。␂某處響起了鐘聲。
+se0 ♪学院チャイム（古風／遠い）
+␂But the two of us remain resting in each other's arms.␂それでも俺たちは動かずに、２人で折り重なるようにして、しばらくその場で過ごしていた。␂即便如此我们也没有动。我们两人就像折叠在一起，久久没有离去。␂即便如此我們也沒有動。我們兩人就像對折在一起，久久沒有離去。
+.scene 学院_教室休憩A TIME:1000
+bgm0 bgm22
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+execute
+voice0 ０８・廉太郎/ren211_008
+␂【Rentarou】：Ah, that's the bell.␂【廉太郎】：「あっ、チャイムだ」␂【廉太郎】：「啊，打铃了」␂【廉太郎】：「啊，打鐘了」
+.bustshot0 erase TIME:300
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+.bustshot1 芳乃A/制服>0,0+芳乃A/表情/拗ねる>164,1248+芳乃A/髪かぶせ>169,1262.5 Z:0 Y:2353 X:-114 TIME:300
+execute
+voice0 ０１・芳乃/yos211_001
+␂【Yoshino】：Haah... Those two...␂【芳乃】：「はぁ～……あの２人は」␂【芳乃】：「唉……他们俩也真是的」␂【芳乃】：「唉……他們也真是的」
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+execute
+voice0 ０４・レナ/len211_002
+␂【Lena】：Now, now. Isn't it a good thing that they're happy?␂【レナ】：「まあまあ。幸せなのはよいことでありますよ」␂【蕾娜】：「好啦好啦。两个人幸福就好」␂【蕾娜】：「好啦好啦。兩個人幸福就好」
+.bustshot0 erase TIME:300
+.bustshot1 erase TIME:300
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 Z:0 Y:2594 X:-77 TIME:300
+execute
+voice0 ０８・廉太郎/ren211_009
+␂【Rentarou】：Sure, but that's no excuse for skipping class... Are you sure all that happiness isn't getting to their heads?␂【廉太郎】：「かといって、授業をサボるのはなぁ……幸せすぎて、もはや幸せボケっていうんじゃないかな？」␂【廉太郎】：「话是这么说，可是连课都不上的话……我看他们都幸福傻了吧？」␂【廉太郎】：「話是這麼說，可是連課都不上的話……我看他們都幸福傻了吧？」
+.scene 空_青空 TIME:1000
+.bustshot0 erase TIME:300
+execute
+voice0 モブ女/hin211_002
+␂【Hinami】：Not those two agaaaaain!?␂【比奈実】：「まぁぁぁぁぁぁたあの二人ですかぁ～～～～～～～っっ！！」␂【比奈实】：「又又又又又是他们俩吗——————！！」␂【比奈實】：「又又又又又是他們嗎——————！！」
+
+
+@CloseArchive ev218a

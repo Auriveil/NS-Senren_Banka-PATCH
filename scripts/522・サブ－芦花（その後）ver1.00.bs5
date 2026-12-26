@@ -1,0 +1,1309 @@
+﻿rok_part_2:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 8-2
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+scene 街_甘味処A TIME:1000 MASK:rule_3
+.bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/不満げbベースe悲しいm>50,1388+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:500
+execute
+voice0 ０６・芦花/rok522_001
+␂【Roka】：Here it is.␂【芦花】：「よろしくお願いします」␂【芦花】：「拜托了」␂【蘆花】：「拜託了」
+.bustshot0 erase TIME:500
+execute
+␂Roka-nee presents her granita dessert.␂芦花姉が出したグラニテのデザート。␂芦花姐端出她做的水晶冰沙。␂蘆花姊端出她做的格蘭尼塔。
+␂Her dad takes a spoonful of it.␂おじさんはそれをスプーンですくって口に運ぶ。␂叔叔用勺子挖了一勺放入嘴中。␂叔叔用湯匙挖了一匙放入嘴中。
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_001
+␂【Roka's Dad】：Hm...␂【芦花の父親】：「んっ……」␂【芦花的父亲】：「嗯……」␂【蘆花的父親】：「嗯……」
+␂With a grave expression, he closes his eyes to concentrate on the taste.␂厳しい顔つきのまま目をつむり、その味をシッカリと確認する。␂他闭上眼睛细细品尝，表情仍旧严肃。␂他閉上眼睛細細品嚐，表情仍舊嚴肅。
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 IZ:229.12201 IY:2391 IX:-874 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>51.5,1365.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_002
+␂【Roka】：H-How is it?␂【芦花】：「ど……どうですか？」␂【芦花】：「怎……怎么样？」␂【蘆花】：「怎……怎麼樣？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_002
+␂【Roka's Dad】：It's more like shaved ice than sherbet.␂【芦花の父親】：「シャーベットよりもカキ氷に近いんだな」␂【芦花的父亲】：「这与其说是雪葩，吃起来更像是刨冰啊」␂【蘆花的父親】：「這與其說是雪酪，吃起來更像是剉冰啊」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_003
+␂【Roka】：It is. It feels refreshing, doesn't it?␂【芦花】：「そうなの。口当たりも爽やかでしょう？」␂【芦花】：「是的。口感很清爽吧？」␂【蘆花】：「是的。口感很清爽吧？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_003
+␂【Roka's Dad】：Slightly sweet peach, and... is that aftertaste plum?␂【芦花の父親】：「少し甘めの桃に……この余韻は梅か」␂【芦花的父亲】：「偏甜的桃子味……这个余味是梅子吗」␂【蘆花的父親】：「偏甜的桃子味……這個餘味是梅子嗎」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_004
+␂【Roka's Dad】：The use of plum is restrained, balancing out the sweetness of the peach very well. The aftertaste is slightly sweet with a nice tinge of plum.␂【芦花の父親】：「梅の主張は控えめで、桃との甘さもバランスもいい。ほのかに甘く、梅のいい香りが余韻としてあるな」␂【芦花的父亲】：「梅子不会喧宾夺主，和桃子的甜味相得益彰。口中的回味是一股清甜的梅子香气」␂【蘆花的父親】：「梅子不會喧賓奪主，和桃子的甜味相得益彰。口中的回味是一股清甜的梅子香氣」
+.bustshot0 erase TIME:750
+.scene ヒロイン_芦花の部屋A TIME:750 STYLE:8
+.film TYPE:3 TIME:750
+@DisableWindow
+execute
+␂Roka-nee continued with her granita experiments until she came up with something fit to present to her father.␂アレからもずっと芦花姉はグラニテの研究を続けて、ようやくおじさんに出せるものを作り上げた。␂之后芦花姐继续着对水晶冰沙的研究，最后终于做出了让叔叔满意的作品。␂之後蘆花姊繼續著對格蘭尼塔的研究，最後終於做出了讓叔叔滿意的作品。
+␂The dessert uses puree as a fruity base and just enough plum that it doesn't leave too strong an aftertaste.␂少し果肉を味わえるように果物のピューレをベースにしつつ、後味がしつこくならないように梅で調節したもの。␂为了能够尝到果肉的口感，以果泥为底料，并且为了让回味更加清爽而采用梅子调节了口味。␂為了能夠嚐到果肉的口感，以果泥為底料，並且為了讓回味更加清爽而採用梅子調節了口味。
+␂She had me taste test it first, and I had absolutely no complaints.␂俺も試作品を食べさせてもらったが、文句のつけようもない。␂我也有幸品尝了试作品，滋味无可挑剔。␂我也有幸品嚐了試作品，滋味無可挑剔。
+.scene 街_甘味処A TIME:750 STYLE:8
+@SetLight 0,0,256
+.film erase TIME:750
+@DisableWindow
+execute
+␂That being said, I'm no pro.␂といっても、それは素人の舌だ。␂话虽如此，我的舌头也只是门外汉的舌头。␂話雖如此，我的舌頭也只是門外漢的舌頭。
+␂How is it gonna go down with her dad, who has dedicated his entire life to making sweets?␂ずっと甘味を作り続けてきたおじさんを相手に、どこまで通用するか。␂我不确定这样的味道对于长年从事甜品制作的叔叔来说是否合格。␂我不確定這樣的味道對於長年從事甜品製作的叔叔來說是否合格。
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_005
+␂【Roka's Dad】：Is peach the only fruit version you've made?␂【芦花の父親】：「果物は桃だけか？」␂【芦花的父亲】：「水果只有桃子吗？」␂【蘆花的父親】：「水果只有桃子嗎？」
+.bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:500
+execute
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_004
+␂【Roka】：No, I've also been considering watermelon. I want to make it a limited item you can only eat in-store.␂【芦花】：「ううん。あとはスイカとかも考えてる。数もある程度絞って、店内でしか食べられない限定商品にするつもり」␂【芦花】：「不。我正在考虑用西瓜之类的去做。我打算挑几样作为堂食限定的商品」␂【蘆花】：「不。我正在考慮用西瓜之類的去做。我打算挑幾樣作為本店限定的商品」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>59.5,1382.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_005
+␂【Roka】：Then I'll make coffee and matcha granita as non-limited items available for takeout.␂【芦花】：「持ち帰りや限定をしない商品としては、珈琲と抹茶のグラニテを作る」␂【芦花】：「我还打算推出咖啡和抹茶口味的水晶冰沙让客人可以打包带走」␂【蘆花】：「我還打算推出咖啡和抹茶口味的格蘭尼塔讓客人可以外帶」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/寂しい>27.5,1375.5+芦花B/髪かぶせ>39.5,1383 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>27.5,1371+芦花B/髪かぶせ>39.5,1383
+voice0 ０６・芦花/rok522_006
+␂【Roka】：So... what do you think?␂【芦花】：「っていうので……どうかな？」␂【芦花】：「这种做法……你觉得如何？」␂【蘆花】：「這種做法……你覺得如何？」
+.bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>27.5,1371+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:500
+execute
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_006
+␂【Roka's Dad】：......␂【芦花の父親】：「………」␂【芦花的父亲】：「……」␂【蘆花的父親】：「……」
+bgm0 bgm34 TIME:3000
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_007
+␂【Roka's Dad】：Well, why not? I'm sure customers will enjoy a refreshing treat like this in the coming summer months.␂【芦花の父親】：「まあ……いいだろう。これからの季節には、こういうサッパリしたものが喜ばれるからな」␂【芦花的父亲】：「嗯……好吧。毕竟接下来的季节，像这样清爽的甜品会比较受欢迎」␂【蘆花的父親】：「嗯……好吧。畢竟接下來的季節，像這樣清爽的甜品會比較受歡迎」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/驚きbベースe真面目m>33,1381.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_008
+␂【Roka's Dad】：Why don't you give it a shot?␂【芦花の父親】：「試してみてもいいんじゃないか？」␂【芦花的父亲】：「试试看也无妨吧？」␂【蘆花的父親】：「試試看也無妨吧？」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/驚き>32,1376.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot0 change <0 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_007
+␂【Roka】：R-Really? Are you sure?␂【芦花】：「ほ、本当に？　いいの？」␂【芦花】：「真、真的？可以吗？」␂【蘆花】：「真、真的？可以嗎？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_009
+␂【Roka's Dad】：For now, you can sell it over the summer and see how it does.␂【芦花の父親】：「とりあえずな。夏に出してみて、お客さんの反応を見ればいい」␂【芦花的父亲】：「就先这么决定了。你就在夏天推出这款产品看看顾客的反应吧」␂【蘆花的父親】：「就先這麼決定了。妳就在夏天推出這款產品看看顧客的反應吧」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_010
+␂【Roka's Dad】：Whether or not we keep it will depend on the reaction.␂【芦花の父親】：「正式採用するか、通年商品にするかは……まあ、その反応次第だろう」␂【芦花的父亲】：「是否要正式采用，或者纳入常规菜单……嗯，就看大家的反响如何了」␂【蘆花的父親】：「是否要正式採用，或者納入常規菜單……嗯，就看大家的反響如何了」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/悲しい>56.5,1372.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/呆れ>57,1366+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>51.5,1365.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_008
+␂【Roka】：So... what do you think of the taste?␂【芦花】：「それで……味の方は、どうかな？」␂【芦花】：「那么……口味方面如何呢？」␂【蘆花】：「那麼……口味方面如何呢？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_011
+␂【Roka's Dad】：Well, it's not bad.␂【芦花の父親】：「……まあ、悪くはない」␂【芦花的父亲】：「……嗯，还不错」␂【蘆花的父親】：「……嗯，還不錯」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>27.5,1371+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+voice0 ０６・芦花/rok522_009
+␂【Roka】：Is there anything you'd change about it?␂【芦花】：「味の細かい調整は？」␂【芦花】：「味道上需要微调吗？」␂【蘆花】：「味道上需要微調嗎？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_012
+␂【Roka's Dad】：Apple...␂【芦花の父親】：「リンゴ……」␂【芦花的父亲】：「苹果……」␂【蘆花的父親】：「蘋果……」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/驚き>32,1376.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+voice0 ０６・芦花/rok522_010
+␂【Roka】：Huh?␂【芦花】：「え？」␂【芦花】：「哎？」␂【蘆花】：「咦？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_013
+␂【Roka's Dad】：Apple flavor might be nice.␂【芦花の父親】：「リンゴとか……いいかもな」␂【芦花的父亲】：「苹果之类的……可能不错」␂【蘆花的父親】：「蘋果之類的……可能不錯」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_014
+␂【Roka's Dad】：It's good to have a sweet option like peach, but a fresh apple flavor might be nicer for summer.␂【芦花の父親】：「桃みたいな甘いやつとのバランスもいいが、リンゴで爽やかにした方が夏場はスッキリするかもしれない」␂【芦花的父亲】：「虽然搭配桃子那种甜味水果后味道很平衡，不过苹果更加清爽的口味可能也很适合夏天」␂【蘆花的父親】：「雖然搭配桃子那種甜味水果後味道很平衡，不過蘋果更加清爽的口味可能也很適合夏天」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/驚きbベースe真面目m>33,1381.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/寂しいbベースe恥ずかしいm>27.5,1371+芦花B/髪かぶせ>39.5,1383 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>59.5,1382.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_011
+␂【Roka】：O-Okay. You mean, I should make it?␂【芦花】：「わ、わかった……って、もしかしてそれ、アタシがやるの？」␂【芦花】：「我、我明白了……你的意思莫非是，由我来做？」␂【蘆花】：「我、我明白了……你的意思莫非是，由我來做？」
+@SuppressSpeakerThumbnail
+voice0 モブ男/rkc522_015
+␂【Roka's Dad】：You've come this far. You should see this granita thing through to the end on your own.␂【芦花の父親】：「ここまでやったんだ。このグラニテに関しては、最後までお前がやってみろ」␂【芦花的父亲】：「你都做到这一步了。这款水晶冰沙商品，你就试着负责到底吧」␂【蘆花的父親】：「妳都做到這一步了。這款格蘭尼塔商品，妳就試著負責到底吧」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/驚き>32,1376.5+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:2391 X:-574 TIME:300
+voice0 ０６・芦花/rok522_012
+␂【Roka】：......␂【芦花】：「………」␂【芦花】：「……」␂【蘆花】：「……」
+␂Her dad's words are a little curt.␂どこかぶっきらぼうに、おじさんはそう言った。␂叔叔的口气有些生硬。␂叔叔的口氣有些生硬。
+␂But it's not like he's ignoring her request for advice.␂アドバイスをしなかったわけじゃない。␂他并非没有提出建议。␂他並非沒有提出建議。
+␂And in the end, he's leaving the flavor adjustments and which flavors to go with entirely up to Roka-nee.␂それでも、リンゴを採用するかどうか、その味に関することを含め、全部芦花姉に任せた。␂可即便如此，关于要不要用苹果，甚至包括这款商品的口味在内，他都全权交给芦花姐负责。␂可是即便如此，關於要不要用蘋果，甚至包括這款商品的口味在內，他都全權交給蘆花姊負責。
+␂He's never done this before.␂それは……その成長をちゃんと認めたという事。␂这就意味着……他完全认可了她的成长。␂這就代表著……他完全認可了她的成長。
+␂It shows that he's willing to acknowledge her accomplishments.␂今までにはなかったことだ。␂这种事以往从未发生过。␂這種事以往從未發生過。
+.bustshot0 芦花A/甘味処服>0,0+芦花A/表情/笑顔1>62.5,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:500
+execute
+bustshot0 change _54,300
+voice0 ０６・芦花/rok522_013
+␂【Roka】：Okay!␂【芦花】：「うんっ！」␂【芦花】：「嗯！」␂【蘆花】：「嗯！」
+␂Roka-nee nods, her smile shining with the innocence of a child.␂頷く芦花姉は、まるで子供みたいに無邪気な笑顔を浮かべていた。␂芦花姐点了点头，露出像孩子一样的天真笑容。␂蘆花姊點了點頭，露出像孩子一樣的天真笑容。
+.bustshot0 erase TIME:500
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1500 MASK:rule_16
+scene 空_青空 TIME:2000
+bgm0 bgm11 START:p1
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:-2000 X:-34 TIME:300
+voice0 ０６・芦花/rok522_014
+␂【Roka】：～～～♪␂【芦花】：「～～～♪」␂【芦花】：「～～～♪」␂【蘆花】：「～～～♪」
+scene 街_甘味処モブA TIME:2000
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 IZ:229.12201 IY:2391 IX:-334 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_015
+␂【Roka】：Two matcha parfaits, please.␂【芦花】：「抹茶パフェ２つ、お願いします」␂【芦花】：「两份抹茶芭菲，拜托了」␂【蘆花】：「兩份抹茶芭菲，拜託了」
+␂【Masaomi】：On it.␂【将臣】：「わかった」␂【将臣】：「明白」␂【將臣】：「明白」
+.bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383 Z:0 Y:2399 X:-34 TIME:500
+execute
+voice0 ０６・芦花/rok522_016
+␂【Roka】：～～～♪␂【芦花】：「～～～♪」␂【芦花】：「～～～♪」␂【蘆花】：「～～～♪」
+.bustshot0 erase TIME:500
+execute
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 Z:229.12201 Y:2349 X:25 IZ:229.12201 IY:2349 IX:325 TIME:300
+voice0 ０５・小春/koh522_001
+␂【Koharu】：......␂【小春】：「………」␂【小春】：「……」␂【小春】：「……」
+bustshot0 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210 小春A/店服>0,0+小春A/表情/ベース表情>-5,1215.5
+voice0 ０５・小春/koh522_002
+␂【Koharu】：Onee-chan seems to be in a good mood today. Did something happen?␂【小春】：「お姉ちゃん、なんだかご機嫌だね。何かあったの？」␂【小春】：「姐姐好像心情很不错的样子。发生了什么事吗？」␂【小春】：「姊姊好像心情很不錯的樣子。發生了什麼事嗎？」
+␂【Masaomi】：Yeah, you could say that. She's pretty happy.␂【将臣】：「ちょっと、いいことがあったんだ」␂【将臣】：「发生了点好事」␂【將臣】：「發生了點好事」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5 小春B/店服>0,0+小春B/差分表情/笑顔2>-23.5,1191
+voice0 ０５・小春/koh522_003
+␂【Koharu】：Why? Did you give her a present or something?␂【小春】：「なに？　もしかして……お兄ちゃんが何かプレゼントでもしてくれたとか？」␂【小春】：「什么？难不成哥哥送了她什么礼物吗？」␂【小春】：「什麼？難不成哥哥送了她什麼禮物嗎？」
+␂【Masaomi】：Unfortunately not.␂【将臣】：「残念ながら、そういうわけじゃない」␂【将臣】：「很遗憾，不是那种事」␂【將臣】：「很遺憾，不是那種事」
+␂【Masaomi】：Actually, we've been spending less time together recently.␂【将臣】：「むしろ最近は、会う時間も減ってたぐらいだ」␂【将臣】：「最近我们俩的见面时间反而还减少了呢」␂【將臣】：「最近我們倆的見面時間反而還減少了呢」
+bustshot0 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194
+voice0 ０５・小春/koh522_004
+␂【Koharu】：Really? Are things getting stale already?␂【小春】：「そうなの？　もうマンネリ？」␂【小春】：「是吗？已经没新鲜感了？」␂【小春】：「是嗎？已經沒新鮮感了？」
+␂【Masaomi】：No, nothing like that. Just busy with work.␂【将臣】：「そういうんじゃなくて。仕事のことが忙しくてさ」␂【将臣】：「不是啦。只是因为她工作很忙而已」␂【將臣】：「不是啦。只是因為她工作很忙而已」
+␂Roka-nee's always talking with suppliers or working on her granita.␂色々仕入れの相談をしたり、グラニテの研究をしたり。␂她一会儿忙着谈进货事宜，一会儿忙于钻研冰沙制作。␂她一會忙著談進貨事宜，一會忙於鑽研於製作格蘭塔尼。
+␂It's not my place to interfere with her work, so we haven't had many opportunities to have much fun together lately.␂さすがに仕事の邪魔をするわけにはいかず、最近はあまりイチャイチャできていなかった。␂我实在不忍心打搅她工作，所以最近两人亲热的机会很少。␂我實在不忍心打擾她工作，所以最近兩人親熱的機會很少。
+␂But it's been worth it.␂でもその甲斐あって――␂但是这种牺牲是值得的——␂但是這種犧牲是值得的——
+␂【Masaomi】：It's not because of me. She's finally won her dad's approval.␂【将臣】：「俺じゃなくて、おじさんに認めてもらえたんだよ」␂【将臣】：「不光是我，她的作品还得到了叔叔的认可哦」␂【將臣】：「不光是我，她的作品還得到了叔叔的認可哦」
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/驚きbベースｅジト目m>-29,1206
+voice0 ０５・小春/koh522_005
+␂【Koharu】：Huh, did she?␂【小春】：「へー、そうなんだ？」␂【小春】：「哎——是这样啊？」␂【小春】：「嘿——是這樣啊？」
+␂【Masaomi】：It'll still be a little while until she actually releases the product.␂【将臣】：「実際に商品として出すのは、もう少し先だろうけど」␂【将臣】：「虽然实际作为商品推出，应该还要等一段时间」␂【將臣】：「雖然實際作為商品推出，應該還要等一段時間」
+␂【Masaomi】：But she's over the moon that her dad accepted it.␂【将臣】：「そうしておじさんに認めてもらえたことが……嬉しいんだと思う」␂【将臣】：「但是得到了叔叔的认可……对她来说应该是很值得高兴的事」␂【將臣】：「但是得到了叔叔的認可……對她來說應該是很值得高興的事」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/困ったb脇見e恥ずかしいm>-5,1213.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5
+voice0 ０５・小春/koh522_006
+␂【Koharu】：I thought she already won his approval with the coffee?␂【小春】：「でも珈琲のときだって、認めてもらえたんじゃないの？」␂【小春】：「我记得做咖啡的时候，她不也得到认可了吗？」␂【小春】：「我記得弄咖啡的時候，她不也得到認可了嗎？」
+␂【Masaomi】：In the end, her dad was the one to make the final call on the taste with that.␂【将臣】：「あの時は、最終的にはおじさんが味の調整をしてたから」␂【将臣】：「那一次最后还是由叔叔帮忙调整了味道」␂【將臣】：「那一次最後還是由叔叔幫忙調整了味道」
+␂【Masaomi】：But this time he's leaving everything up to her.␂【将臣】：「でも今回は、そこら辺も芦花姉に一任されたんだ」␂【将臣】：「但这次叔叔连这部分的工作都全权交给了芦花姐」␂【將臣】：「但這次叔叔連這部分的工作都全權交給了蘆花姊」
+␂To Roka-nee, it was further acknowledgment of her contributions to the cafe.␂今までよりも、さらに店の戦力として認めてもらえたということだ。␂这说明他进一步认可了芦花姐，认为她足以担任店的支柱。␂這說明他進一步認可了蘆花姊，認為她足以擔任店的支柱。
+␂After feeling powerless for so long, there was no greater joy for her than this.␂自分の力のなさを感じていた芦花姉としては、これ以上の喜びはないだろう。␂对于曾对自己的软弱无力感到自卑的芦花姐来说，没有比这更令人高兴的事了。␂對於曾對自己的軟弱無力感到自卑的蘆花姊來說，沒有比這更令人高興的事了。
+␂【Masaomi】：So this time is different.␂【将臣】：「だから、今までの新商品の時とは違うものなんだよ」␂【将臣】：「所以这次新商品的意义跟以往完全不同哦」␂【將臣】：「所以這次新商品的意義跟以往完全不同哦」
+bustshot0 小春A/店服>0,0+小春A/表情（追加）/恥ずかしいb脇見e脇見m>-2.5,1207.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春A/店服>0,0+小春A/表情（追加）/ベースbベースe笑顔1m>-5,1210
+voice0 ０５・小春/koh522_007
+␂【Koharu】：I wanna know what it is! Do you think she'll make it for me if I ask?␂【小春】：「……なんだか気になるかも。お願いしたら作ってくれるかな？」␂【小春】：「……听得我都有点好奇了。不知道能不能求她给我做一份」␂【小春】：「……聽得我都有點好奇了。不知道能不能求她做一份給我」
+␂【Masaomi】：Yeah, I think so. She'll be experimenting with a lot of different flavors, I think.␂【将臣】：「これからも色々試していくだろうし、頼んでおけば大丈夫じゃないか？」␂【将臣】：「接下来她还会进行各种试制改进的，去要一份来吃应该没问题吧？」␂【將臣】：「接下來她還會進行各種試驗改進，去要一份來吃應該沒問題吧？」
+bustshot0 change 小春A/店服>0,0+小春A/表情/きょとん>-1.5,1213.5
+@SuppressSpeakerThumbnail
+voice0 モブ女/chi522_001
+␂【Chiyo】：Could you two please focus on work?␂【千代】：「ちょっと２人とも。ちゃんと仕事をして頂戴」␂【千代】：「喂喂，你们俩个给我好好工作啊」␂【千代】：「喂喂，你們兩個給我好好工作啊」
+bustshot0 小春B/店服>0,0+小春B/差分表情/驚き>-28.5,1198.5 Z:229.12201 Y:2349 X:25 TIME:300
+bustshot0 change 小春B/店服>0,0+小春B/表情（追加）/考えるbベースe真剣m>-27.5,1194
+voice0 ０５・小春/koh522_008
+␂【Koharu, Masaomi】：Yes, sorry!␂【小春・将臣】：『はいっ、すみません！』␂【小春・将臣】：『是，对不起！』␂【小春・將臣】：『是，對不起！』
+bustshot0 erase TIME:300
+scene 空_青空 TIME:2000
+bgm0 fadeout TIME:5000
+scene 画面_黒 TIME:2000
+scene 空_夜空 TIME:2000
+␂Roka-nee remained in high spirits for the rest of the day, humming to herself while she worked.␂その日はずっと鼻歌交じりの上機嫌で、仕事を続けていた芦花姉。␂那天的芦花姐一直边工作边哼着小曲，心情很是开心。␂那天的蘆花姊一直邊工作邊哼著小曲，心情非常開心。
+␂Even after closing, her good mood remained.␂その様子は夜になっても、店を閉めても、変わらなかった。␂这种状态直到晚上关店打烊都没有改变。␂這種狀態直到晚上關店打烊都沒有改變。
+.scene 街_甘味処D TIME:1000
+@SetLight 0,0,256
+@DisableWindow
+execute
+streamse0 ♪芦花三味線（リバーブ） VOL:96 TIME:0
+␂After closing shop, the two of us are alone in the cafe.␂閉店後の店内で、２人きりの俺たち。␂打烊后的店内只剩下我们俩。␂打烊後的店內只剩下我們。
+␂Roka-nee is happily practicing on her shamisen.␂芦花姉は気分よく三味線の練習を続けている。␂芦花姐愉快地练着三味线。␂蘆花姊愉快地練著三味線。
+␂I watch her absentmindedly, letting the melody flow into my ears.␂俺はその光景をぼんやりと眺めながら、芦花姉の三味線の音に聞き入る。␂我愣愣地望着芦花姐，听着她的三味线的琴声。␂我愣愣地望著蘆花姊，聽著她的三味線的琴聲。
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb納得eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383 Z:0 Y:-2000 X:-34 TIME:300
+voice0 ０６・芦花/rok522_017
+␂【Roka】：......␂【芦花】：「………」␂【芦花】：「……」␂【蘆花】：「……」
+␂Am I just imagining things, or does the tune itself sound happier today, like it's conveying Roka-nee's mood?␂芦花姉の気分が乗っているように、今夜の三味線の音が楽しそうに聞こえたのは……俺の気のせいだろうか？␂今晚三味线的音色欢乐轻快，就像在反映芦花姐的心情……不知是不是我的错觉？␂今晚三味線的音色歡樂輕快，就像在反映蘆花姊的心情……不知是不是我的錯覺？
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Whatever the case, Roka-nee is happy. I'm so glad her father accepted the granita.␂何にせよ芦花姉が嬉しそうで、グラニテが認めてもらえて本当によかった。␂总之芦花姐好像很高兴，她的水晶冰沙能够得到认可真是太好了。␂總之蘆花姊好像很高興，她的格蘭尼塔能夠得到認可真是太好了。
+.bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/驚きbベースe真面目m>33,1381.5+芦花B/髪かぶせ>39.5,1383 Z:0 Y:2399 X:-34 TIME:500
+execute
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_018
+␂【Roka】：Ma-bou? What're you smiling about?␂【芦花】：「……まー坊？　何を笑ってるの？」␂【芦花】：「……阿将？你在笑什么啊？」␂【蘆花】：「……阿將？你在笑什麼啊？」
+␂【Masaomi】：Just thinking how happy I am that you're happy.␂【将臣】：「芦花姉が幸せそうで、よかったと思ってるだけだよ」␂【将臣】：「我只是很高兴看到你这么幸福」␂【將臣】：「我只是很高興看到妳這麼幸福」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情/笑顔1>62.5,1370.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_019
+␂【Roka】：Hehehe, thanks. This is all thanks to you, you know.␂【芦花】：「ふふふ、ありがとう。これも全部、まー坊のおかげだよ」␂【芦花】：「嘿嘿嘿，谢谢你。这一切都要归功于你啦」␂【蘆花】：「嘿嘿嘿，謝謝你。這一切都要歸功於你啦」
+␂【Masaomi】：Nah, this is the result of your own efforts.␂【将臣】：「芦花姉の努力が実っただけだよ」␂【将臣】：「这不过是你自己的努力开花结果罢了」␂【將臣】：「這不過是妳自己的努力開花結果罷了」
+␂【Masaomi】：Finally having your dad's approval must be the peak of happiness for you, right?␂【将臣】：「これ以上ないぐらい、嬉しいでしょう？　おじさんに認めてもらえて」␂【将臣】：「能够得到叔叔的认可，对你来说肯定没有比这更开心的事了吧」␂【將臣】：「能夠得到叔叔的認可，對妳來說肯定沒有比這更開心的事了吧」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>54.5,1363.5+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_020
+␂【Roka】：Hmm. Maybe, but... maybe not.␂【芦花】：「んー……そうかもしれないけど……そうでもないかも」␂【芦花】：「嗯——应该说是又不是吧……」␂【蘆花】：「嗯——應該說是又不是吧……」
+␂【Masaomi】：Oh? Really?␂【将臣】：「あれ？　そうなの？」␂【将臣】：「咦？是这样吗？」␂【將臣】：「咦？是這樣嗎？」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>60,1364.5+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>54.5,1363.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_021
+␂【Roka】：I am happy, but I wouldn't say it's the peak.␂【芦花】：「もちろん嬉しいよ。でも……これ以上ないぐらい、っていうのは違うかも」␂【芦花】：「我当然很高兴的。但要说没有比这更开心的事……可能言过其实了吧」␂【蘆花】：「我當然很高興。但要說沒有比這更開心的事……可能言過其實了吧」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5 Z:0 Y:2399 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_022
+␂【Roka】：There are... other things that make me even happier.␂【芦花】：「他にも嬉しいことは……ちゃんとあるよ」␂【芦花】：「更令人开心的事……也是有的」␂【蘆花】：「更令人開心的事……也是有喔」
+␂【Masaomi】：Like what?␂【将臣】：「例えば？」␂【将臣】：「比如？」␂【將臣】：「像是？」
+.bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>57,1382.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:500
+execute
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/きょとん>57,1383+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情/解説的な>60.5,1370.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困った悲しいm>58.5,1372.5+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_023
+␂【Roka】：Oh, come on, you're really going to ask that? You really are dense as a brick, Ma-bou.␂【芦花】：「おやまあ、それを訊いちゃいますか？　ホント、ニブチンだねぇ、まー坊は」␂【芦花】：「哎哟，这还要问啊？你就不能动动脑子吗」␂【蘆花】：「哎喲，這還要問啊？你就不能動動腦子嗎」
+␂【Masaomi】：...Hey.␂【将臣】：「……むっ」␂【将臣】：「……唔」␂【將臣】：「……唔」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:2391 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_024
+␂【Roka】：Come over here. I wanna teach you how to play.␂【芦花】：「ほら、こっちおいで。三味線、教えたげるから」␂【芦花】：「来，到我这来。我教你弹三味线」␂【蘆花】：「來，到我這來。我教你彈三味線」
+bustshot0 erase TIME:300
+streamse0 fadeout TIME:5000
+bgm0 bgm56 START:p1 TIME:5000
+@OpenArchive ev601a
+@DisableWindow
+.sprite0 ev601a/Aa+ev601a/An>266.5,151.5 X:0 Y:0 Z:0 ORDER:100 TIME:500 TP:0
+execute
+␂I take the shamisen into my hands and feel a familiar pressure against my back.␂俺が三味線を持つと、背中に重みが……。␂我拿起三味线，随即感到后背多了几分重量……␂我拿起三味線，隨即感到後背多了幾分重量……
+␂It's a soft, warm pressure.␂でもそれはとても柔らかで、温かい重み。␂不过那是一种非常柔软温暖的重量。␂不過那是一種非常柔軟溫暖的重量。
+␂Having her so close to me is somehow soothing.␂密着していると、心がほぐれていくみたいだ。␂紧贴在一起之后，内心好像就舒展了开来。␂緊貼在一起之後，內心好像就舒展了開來。
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>54,1370.5+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情/ベース>59.5,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_025
+␂【Roka】：I'm happy to have my dad's approval. But, Ma-bou...␂【芦花】：「お父さんに認めてもらえるのは嬉しい。でもね、まー坊」␂【芦花】：「我确实很高兴能得到爸爸的认可。不过呢，阿将」␂【蘆花】：「我確實很高興能得到爸爸的認可。不過呢，阿將」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/ベース>31.5,1381+芦花B/髪かぶせ>39.5,1383 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb納得eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383
+sprite0 change ev601a/Aa+ev601a/Am>266.5,151.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_026
+␂【Roka】：Getting together with the man I love, and being intimate with him like this... That's true happiness to me.␂【芦花】：「好きな相手と恋人になれて、こうして密着していられるのは……とっても幸せなことだよ」␂【芦花】：「能够和喜欢的人成为恋人，能够像这样紧紧贴在一起……就是无比幸福的事情」␂【蘆花】：「能夠和喜歡的人成為戀人，能夠像這樣緊緊貼在一起……就是無比幸福的事情」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5
+voice0 ０６・芦花/rok522_027
+␂【Roka】：I love you, Ma-bou. Heheh.␂【芦花】：「まー坊、大好き……ふふ」␂【芦花】：「阿将，我最喜欢你了……嘿嘿」␂【蘆花】：「阿將，我最喜歡你了……嘿嘿」
+␂【Masaomi】：I love you too, Roka-nee.␂【将臣】：「俺も、芦花姉が大好きだよ」␂【将臣】：「我也最喜欢你了」␂【將臣】：「我也最喜歡妳了」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>60,1364.5+芦花A/髪かぶせ>53.5,1232.5
+sprite0 change ev601a/Aa+ev601a/Ai>311.0,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_028
+␂【Roka】：Sorry I've been so busy lately. Have you missed me?␂【芦花】：「ここのところ忙しくてゴメンね、寂しかった？」␂【芦花】：「对不起哦，我这阵子很忙，你一定寂寞了吧？」␂【蘆花】：「對不起哦，我這陣子很忙，你一定寂寞了吧？」
+␂【Masaomi】：I have. But it's okay. It makes me happy to see your efforts paying off.␂【将臣】：「寂しかった。でもいいよ、芦花姉の努力が実ったのは、俺としても嬉しいから」␂【将臣】：「我是很寂寞。但是不要紧，能看到你的努力开花结果，我也非常开心」␂【將臣】：「我是很寂寞。但是不要緊，能看到妳的努力開花結果，我也非常開心」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+sprite0 change ev601a/Aa+ev601a/Am>266.5,151.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_029
+␂【Roka】：Thanks.␂【芦花】：「……ありがとう……」␂【芦花】：「……谢谢你……」␂【蘆花】：「……謝謝你……」
+␂She leans further against my back, increasing the pressure.␂そうして芦花姉の重みが増して、背中に圧し掛かる。␂说罢，芦花姐压在我背上的重量又多了几分。␂說完，蘆花姊壓在我背上的重量又多了幾分。
+␂Of course, this makes the feeling of her boobs squishing against me even more pronounced.␂そうなると当然……背中に当たるおっぱいの感触も、より鮮明になるわけで。␂这样一来……胸部顶在背后的触感当然也越发鲜明。␂這樣一來……胸部頂在背後的觸感當然也越來越鮮明。
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：Roka-nee... you're pressing against me again.␂【将臣】：「……芦花姉……当たってるんだけど？」␂【将臣】：「……芦花姐……顶到了哦？」␂【將臣】：「……蘆花姊……頂到了哦？」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5
+sprite0 change ev601a/Aa+ev601a/An>266.5,151.5 TIME:500
+execute
+voice0 ０６・芦花/rok522_030
+␂【Roka】：I am. And I'm doing it on purpose.␂【芦花】：「当ててるんだよ……わかってるくせに」␂【芦花】：「是我故意在顶你啦……你心里明明很清楚」␂【蘆花】：「是我故意在頂你啦……你心裡明明很清楚」
+␂【Masaomi】：Does that mean...␂【将臣】：「それって……」␂【将臣】：「意思是……」␂【將臣】：「意思是……」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/寂しい>27.5,1375.5+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/寂しいb納得e納得m>27.5,1375.5+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 芦花B/甘味処服>0,0+芦花B/表情（追加）/困り笑いb納得e笑顔2m>32,1375.5+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5
+voice0 ０６・芦花/rok522_031
+␂【Roka】：You're not the only one who's been frustrated.␂【芦花】：「我慢してたのは……まー坊だけじゃない、ってこと」␂【芦花】：「意思是……在忍耐的人不只你一个」␂【蘆花】：「意思是……在忍耐的人不只你一個」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb通常e悲しいm>51.5,1365.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/呆れ>57,1366+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困った悲しいm>58.5,1372.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 芦花A/甘味処服>0,0+芦花A/表情/気まずそう>56,1371+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+sprite0 change ev601a/Aa>0,0 TIME:300
+execute
+voice0 ０６・芦花/rok522_032
+␂【Roka】：I've missed you too, you know. But I knew that if I indulged myself any further, I'd get carried away, so I've been holding myself back.␂【芦花】：「アタシだって寂しかったんだよ……でもね、これ以上甘えちゃうとそのまま流されちゃいそうだったから、ずっと我慢して」␂【芦花】：「我也很寂寞哦……但如果再贪图享乐的话可能就会让努力付之东流，所以我就忍了下来」␂【蘆花】：「我也很寂寞哦……但如果再貪圖享樂的話可能就會讓努力付之東流，所以我就忍了下來」
+␂【Masaomi】：But the ban's been lifted now?␂【将臣】：「でも解禁？」␂【将臣】：「但现在不必忍了？」␂【將臣】：「但現在不必忍了？」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>60,1364.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 芦花B/甘味処服>0,0+芦花B/表情（追加）/困り笑いb困り笑いeベースm>32,1379.5+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5
+sprite0 change ev601a/Aa+ev601a/An>266.5,151.5 TIME:500
+execute
+voice0 ０６・芦花/rok522_033
+␂【Roka】：Doing it once today can't hurt, can it? I'm just so happy right now...␂【芦花】：「今日ぐらいはいいでしょう？　認めてもらえて、嬉しかったんだから……」␂【芦花】：「今天轻松一下应该没关系吧？毕竟能够得到认可我很高兴……」␂【蘆花】：「今天輕鬆一下應該沒關係吧？畢竟能夠得到認可我很高興……」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb納得eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/笑顔2bベースe笑顔2m>27.5,1367.5+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>66,1384+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+execute WAIT:False
+bustshot0 change <0 <0 <0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+sprite0 change ev601a/Aa+ev601a/Am>266.5,151.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_034
+␂【Roka】：We can't deny ourselves all the time. It's important to give yourself a little reward or a break from time to time, to restore your motivation♪␂【芦花】：「我慢するだけじゃなくて、たまにはご褒美というか……リフレッシュは大事だよ。これからのやる気にも繋がるしね♪」␂【芦花】：「不能光忍着，偶尔也要奖励一番……振奋精神是很重要的哦。而且也能让干劲保持下去♪」␂【蘆花】：「不能光忍著，偶爾也要獎勵一番……振奮精神是很重要的哦。而且也能讓幹勁保持下去♪」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>58.5,1375.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/困ったbベースeベースm>51.5,1368.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+sprite0 change ev601a/Aa+ev601a/An>266.5,151.5 TIME:500
+execute
+voice0 ０６・芦花/rok522_035
+␂【Roka】：Don't you feel the same, Ma-bou? Don't you want me to make up for ignoring you?␂【芦花】：「まー坊だってそうでしょう？　今までのお詫び、して欲しいと思わない？」␂【芦花】：「阿将也一样吧？你也想得到前阵子的补偿吧？」␂【蘆花】：「阿將也一樣吧？你也想得到前陣子的補償吧？」
+␂Roka-nee whispers into my ear.␂色っぽい声。␂她的语气色色的。␂她的語氣色色的。
+␂Her voice is sultry.␂きっと目はハートマークみたいになってるんだろう。␂她的眼珠此刻应该已经变成爱心形状了吧。␂她的眼珠此刻應該已經變成愛心形狀了吧。
+␂It's honestly really turning me on.␂そんなのを耳元で聞かされたら……。␂耳边听到了这样的话语……␂耳邊聽到了這樣的話語……
+␂I bet if I could see her eyes, they'd have big shiny hearts in them.␂俺の中の興奮が、もたげ始める。␂我体内的兴奋也渐渐抬头。␂我體內的興奮也漸漸抬頭。
+␂【Masaomi】：I do. Of course I do.␂【将臣】：「思うよ、もちろん思うっ」␂【将臣】：「想啊，当然想啊」␂【將臣】：「想啊，當然想啊」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+sprite0 change ev601a/Aa+ev601a/Ai>311.0,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_036
+␂【Roka】：So let's take a little break, shall we?␂【芦花】：「……リフレッシュ、しちゃおっか？」␂【芦花】：「……来振奋一下精神吧？」␂【蘆花】：「……來振奮一下精神吧？」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂【Masaomi】：You locked the doors, right?␂【将臣】：「戸締り、ちゃんとしたよね？」␂【将臣】：「店门已经关好了吧？」␂【將臣】：「店門已經關好了吧？」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花B/甘味処服>0,0+芦花B/表情（追加）/ベースb納得eベースm>31.5,1381+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5
+sprite0 change ev601a/Aa+ev601a/Am>266.5,151.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_037
+␂【Roka】：Don't worry, no one's going to interrupt us.␂【芦花】：「大丈夫。もう誰も入ってきたりしないから」␂【芦花】：「没问题。已经不会有人再进来了」␂【蘆花】：「沒問題。已經不會有人再進來了」
+bustshot0 芦花B/甘味処服>0,0+芦花B/表情/落ち着いた笑み>32,1371+芦花B/髪かぶせ>39.5,1383+芦花B/頬>36,1316.5 Z:229.12201 Y:-2000 X:-34 TIME:300
+sprite0 change ev601a/Aa+ev601a/An>266.5,151.5 TIME:500
+execute
+voice0 ０６・芦花/rok522_038
+␂【Roka】：So... What do you want to do today?␂【芦花】：「ねえ……今日は、どんなふうにしたい？」␂【芦花】：「我说……今天你想怎么做？」␂【蘆花】：「我說……今天你想怎麼做？」
+␂【Masaomi】：I wanna enjoy the feel of your boobs.␂【将臣】：「芦花姉のおっぱいの感触を、楽しみたい」␂【将臣】：「我要享受芦花姐胸部的触感」␂【將臣】：「我要享受蘆花姊胸部的觸感」
+bustshot0 芦花A/甘味処服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>68,1384+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319 Z:229.12201 Y:-2000 X:-34 TIME:300
+bustshot0 change 芦花A/甘味処服>0,0+芦花A/表情/微笑み>58,1374.5+芦花A/髪かぶせ>53.5,1232.5+芦花A/頬>56.5,1319
+execute WAIT:False
+sprite0 change ev601a/Aa+ev601a/Am>266.5,151.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_039
+␂【Roka】：Heheh, I like it when you're straightforward.␂【芦花】：「ふふ、正直でよろしい……」␂【芦花】：「嘿嘿，很老实，很好……」␂【蘆花】：「嘿嘿，很老實，很好……」
+chapterH2rok:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+@OpenArchive ev605a
+.sprite0 ev605a/Aa>0,0 X:0 Y:0 Z:0 ORDER:100 TIME:500 TP:0
+execute
+voice0 ０６・芦花/rok522_040
+␂【Roka】：Haah, haah... Mm, nn... It's in.␂【芦花】：「はぁ、はぁ、はぁ、はぁ……んっ、んっ、んんっ。んはぁぁ……入ったね」␂【芦花】：「哈啊、哈啊、哈啊、哈啊……嗯、嗯、嗯嗯、嗯哈啊啊……放进来了呢」␂【蘆花】：「哈啊、哈啊、哈啊、哈啊……嗯、嗯、嗯嗯、嗯哈啊啊……放進來了呢」
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev605a/Aa+ev605a/Ab>211.0,145.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０６・芦花/rok522_041
+␂【Roka】：Your cock is so hot...␂【芦花】：「おち●ぽ、すっごく熱くなってる……」␂【芦花】：「肉棒变得好烫……」␂【蘆花】：「肉棒變得好燙……」
+␂I insert my penis into the deep valley between Roka-nee's boobs.␂芦花姉の谷間に突き入れた俺のペニス。␂我的阴茎插入了芦花姐的双峰之间。␂我的陰莖插入了蘆花姊的雙峰之間。
+␂Just the tip pokes out under her eyes.␂その先っぽだけが、芦花姉の眼前にさらされている。␂只有最前端展露在芦花姐眼前。␂只有最前端展露在蘆花姊眼前。
+voice0 ０６・芦花/rok522_042
+␂【Roka】：Heheh... You're already dripping with precum.␂【芦花】：「ふふ……もう、お汁がトロトロ～って漏れてきちゃってるよ？」␂【芦花】：「嘿嘿……稠乎乎的汁液不断流出来了哦？」␂【蘆花】：「嘿嘿……黏答答的汁液不斷流出來了哦？」
+␂【Masaomi】：That shows how desperate I've been for this.␂【将臣】：「それだけ俺も我慢してたってこと」␂【将臣】：「这说明我之前忍得有多么辛苦」␂【將臣】：「這說明我之前忍得有多麼辛苦」
+␂【Masaomi】：And how good your tits feel around me.␂【将臣】：「あと、芦花姉のおっぱいがそれだけ気持ちいいってことでもある」␂【将臣】：「也说明芦花姐的胸脯有多么舒服」␂【將臣】：「也說明蘆花姊的胸部有多麼舒服」
+sprite0 change ev605a/Aa+ev605a/Ad>212.0,154.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_043
+␂【Roka】：Heheh. Lemme lick this up for you. Mm... *lick*␂【芦花】：「んふふ……我慢汁、舐めてあげるね……んっ、んれろ」␂【芦花】：「嗯嘿嘿……我来舔你的预射精液……嗯、滋溜」␂【蘆花】：「嗯嘿嘿……我來舔你的預射液……嗯、滋溜」
+␂Roka-nee raises her chin and extends her tongue to lap at the clear liquid oozing from the head of my cock.␂芦花姉は頭を上げ、舌を伸ばして先っぽの透明な汁を舐めとってしまう。␂芦花姐抬起头，伸长舌头舔起了前端流出的透明汁液。␂蘆花姊抬起頭，伸長舌頭舔起了前端流出的透明汁液。
+sprite0 change ev605a/Aa+ev605a/Ac>212.5,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_044
+␂【Roka】：Ah... It's salty today.␂【芦花】：「んぁ……今日も塩味だ」␂【芦花】：「嗯啊……今天也是咸咸的」␂【蘆花】：「嗯啊……今天也是鹹鹹的」
+␂【Masaomi】：I don't need a review.␂【将臣】：「そういう感想は別にいいから」␂【将臣】：「这种感想就不必说出来了啦」␂【將臣】：「這種感想就不必說出來了啦」
+␂【Masaomi】：Roka-nee... Do you mind if I move?␂【将臣】：「それより芦花姉……動いてもいいかな？」␂【将臣】：「另外芦花姐……我可以动吗？」␂【將臣】：「另外蘆花姊……我可以動嗎？」
+voice0 ０６・芦花/rok522_045
+␂【Roka】：Ah, hold on, you don't need to move. I'll rub your cock with my boobs.␂【芦花】：「あ、待って。まー坊は動かなくてもいいよ。アタシのおっぱいで、おち●ぽをしごいてあげるね」␂【芦花】：「啊，等一下。不用阿将动哦。我用我的胸部来搓你的肉棒」␂【蘆花】：「啊，等一下。不用阿將動哦。我用我的胸部來搓你的肉棒」
+␂【Masaomi】：―――!?␂【将臣】：「―――ッ！？」␂【将臣】：「——！？」␂【將臣】：「——！？」
+voice0 ０６・芦花/rok522_046
+␂【Roka】：Mm, nn... How does this feel?␂【芦花】：「んっ、んんっ……んん……こんな感じで、どうかな？」␂【芦花】：「嗯、嗯嗯……嗯嗯……这样如何？」␂【蘆花】：「嗯、嗯嗯……嗯嗯……這樣如何？」
+␂Roka-nee squeezes her tits inward from both sides, squishing my penis between them.␂おっぱいを左右から挟み込み、ペニスを圧迫する芦花姉。␂芦花姐用自己的胸脯把阴茎从两侧夹紧。␂蘆花姊用自己的胸部把陰莖從兩側夾緊。
+␂She then starts to move her breasts up and down.␂そしてその胸をゆらして、ペニスに刺激を与えていく。␂接着她便晃动胸脯，开始对阴茎施加刺激。␂接著她便晃動胸部，開始對陰莖施加刺激。
+␂【Masaomi】：Ngh, ah... Gh, mm!␂【将臣】：「んっ、ぅぁ……くっ……んんっ」␂【将臣】：「嗯、唔啊……呃……嗯嗯」␂【將臣】：「嗯、唔啊……呃……嗯嗯」
+␂With my dick caught between her breasts, I feel a pleasure unlike any I've ever experienced before.␂ペニスとおっぱいが絡まり合い、俺の知らない刺激を生み出す。␂阴茎和胸脯纠缠在一起，产生了我从未体验过的刺激。␂陰莖和胸部糾纏在一起，產生了我從未體驗過的刺激。
+␂More and more precum gushes from the tip of my cock as I enjoy the soft sensation of her boobs wrapped around it.␂そうして、股間でおっぱいの柔らかな感触を楽しんで行くうちに、我慢汁がどんどん溢れ、流れ出る。␂就这样，在用私处享受胸部柔软触感的过程中，预射液便不断流了出来。␂就這樣，在用私處享受胸部柔軟觸感的過程中，預射液便不斷流了出來。
+sprite0 change ev605a/Aa+ev605a/Ab>211.0,145.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_047
+␂【Roka】：Ah, mmgh... Your precum is making squelchy sounds in my cleavage.␂【芦花】：「あっ、んっ……んんっ……まー坊の我慢汁が、おっぱいの中でヌチャヌチャ言ってるね」␂【芦花】：「啊、嗯……嗯嗯……阿将的淫汁在胸部里发出了咕叽咕叽的声音」␂【蘆花】：「啊、嗯……嗯嗯……阿將的淫汁在胸部裡發出了咕嘰咕嘰的聲音」
+sprite0 change ev605a/Aa+ev605a/Ac>212.5,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_048
+␂【Roka】：There's so much... You've got my boobs all wet and sticky.␂【芦花】：「こんなに出しちゃって、もう……おっぱいが、ベトベトになっちゃったじゃない」␂【芦花】：「居然流这么多，真是的……胸部都变得粘乎乎的了」␂【蘆花】：「居然流這麼多，真是的……胸部都變得黏答答的了」
+␂On the surface, she sounds like she's complaining, but I can tell she's enjoying this.␂文句を言いながらも、芦花姉はどこか嬉しそうだった。␂芦花姐虽然嘴上埋怨，但却露着一副欣喜的表情。␂蘆花姊雖然嘴上埋怨，但卻露著一副欣喜的表情。
+␂In fact, she's squishing her breasts playfully, like she's trying to make the noises as loud as she can.␂むしろ面白がるようにおっぱいを揉みしだき、大きな音を奏でていく。␂她反而调皮地揉弄胸部，弹奏出更大的声响。␂她反而調皮地揉弄胸部，彈奏出更大的聲響。
+␂*squelch* *squelch*␂――ヌチョヌチョ。␂——咕啾咕啾。␂——咕啾咕啾。
+␂Wet sounds emanate from between my cock and her boobs.␂おっぱいとペニスの隙間から漏れる水音。␂从胸部和阴茎的缝隙间漏出阵阵水声。␂從胸部和陰莖的縫隙間漏出陣陣水聲。
+␂Each noise brings with it a wave of pleasure. My desire is rapidly increasing.␂そうされる度に、さらなる快感が俺を襲い……快感が加速度的に増していく。␂每一次搓弄都会让我感到更加强烈的快感……快感成倍增长。␂每一次搓弄都會讓我感到更加強烈的快感……快感成倍增長。
+sprite0 change ev605a/Aa+ev605a/Ae>212.0,154.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_049
+␂【Roka】：Mm, aah... Ah, it's getting nice and lubricated.␂【芦花】：「んっ、ぁぁっ……あっ、なんだか動きが滑らかになってきたかも」␂【芦花】：「嗯、啊啊……啊、动作好像越来越流畅了」␂【蘆花】：「嗯、啊啊……啊、動作好像越來越流暢了」
+␂【Masaomi】：Y-Your boobs feel incredible, Roka-nee.␂【将臣】：「ろ、芦花姉のおっぱい、すっごい気持ちいい」␂【将臣】：「芦、芦花姐的胸脯太爽了」␂【將臣】：「蘆、蘆花姊的胸部太爽了」
+sprite0 change ev605a/Aa+ev605a/Ac>212.5,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_050
+␂【Roka】：Ah, I can tell. You're making that cute face again. Am I turning you on that much? Hehehe.␂【芦花】：「あ、本当だ。また可愛い顔になってる。そんなに感じてるんだ～、ふふふ」␂【芦花】：「啊，真的呢、又冒出可爱的表情了。感觉这么强烈啊～嘿嘿嘿」␂【蘆花】：「啊，真的呢、又冒出可愛的表情了。感覺這麼強烈啊～嘿嘿嘿」
+␂With a mischievous giggle, she ups the pace of her movements.␂悪戯っぽく笑う芦花姉は、さらにおっぱいの動きを大きくする。␂芦花姐露出恶作剧般的笑容，胸脯的动作也越发激烈。␂蘆花姊露出惡作劇般的笑容，胸部的動作也越來越激烈。
+␂Her cleavage is slimy with my fluids.␂もはや芦花姉のおっぱいの隙間は、俺の粘液でトロトロになっていた。␂芦花姐的双峰之间已经被我的粘液搞得一片泥泞。␂蘆花姊的雙峰之間已經被我的黏液搞得一片濕黏。
+sprite0 change ev605a/Aa+ev605a/Ae>212.0,154.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_051
+␂【Roka】：Haah, haah... What's going on? Even though I'm just rubbing your cock with my boobs, it's turning me on, too. Nn!␂【芦花】：「はぁ、はぁ……はぁ、はぁ……ああ、なんだろ……おち●ぽ、おっぱいで擦ってるだけなのに……なんだかアタシまで……んんっ」␂【芦花】：「哈啊、哈啊……哈啊、哈啊……啊啊、怎么搞的……明明只是在用胸部摩擦肉棒而已……怎么连我都……嗯嗯」␂【蘆花】：「哈啊、哈啊……哈啊、哈啊……啊啊、怎麼搞的……明明只是在用胸部摩擦肉棒而已……怎麼連我都……嗯嗯」
+␂【Masaomi】：It feels good for you too?␂【将臣】：「芦花姉も、気持ちいい？」␂【将臣】：「芦花姐也很舒服？」␂【將臣】：「蘆花姊也很舒服？」
+sprite0 change ev605a/Aa>0,0 TIME:500
+execute
+voice0 ０６・芦花/rok522_052
+␂【Roka】：Ngh... I dunno. Does it? It's not like I'm getting pleasure from it.␂【芦花】：「んっ、わ、わかんない……気持ちいいのかな、これ？　快感ってわけじゃないんだよね」␂【芦花】：「嗯、我、我不确定……这样算舒服吗？这应该不是快感吧」␂【蘆花】：「嗯、我、我不確定……這樣算舒服嗎？這應該不是快感吧」
+sprite0 change ev605a/Aa+ev605a/Ae>212.0,154.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_053
+␂【Roka】：But when I knead my boobs like this and rub them over your cock... I start feeling really hot.␂【芦花】：「でもこうしておっぱいをこねくりまわして、おち●ぽを擦ってると……段々、身体が熱くなってきて」␂【芦花】：「但是像这样摆弄胸部，摩擦肉棒之后……身体渐渐热起来了」␂【蘆花】：「但是像這樣擺弄胸部，摩擦肉棒之後……身體漸漸熱起來了」
+sprite0 change ev605a/Aa+ev605a/Ab>211.0,145.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_054
+␂【Roka】：Ah... I don't understand it myself, but I think I like it...␂【芦花】：「あー……自分でもわからなくなってきちゃった……でも、嫌いじゃないよ、これ……」␂【芦花】：「啊——我自己也搞不明白了……但是这种感觉，并不讨厌……」␂【蘆花】：「啊——我自己也搞不明白了……但是這種感覺，並不討厭……」
+sprite0 change ev605a/Aa+ev605a/Ac>212.5,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_055
+␂【Roka】：And you look like you're enjoying it, too.␂【芦花】：「まー坊も可愛い顔してくれてるしね」␂【芦花】：「而且还能看到阿将可爱的表情」␂【蘆花】：「而且還能看到阿將可愛的表情」
+␂It must be plain as day on my face.␂俺の方は……芦花姉が上機嫌になるぐらい、顔に出てしまっているらしい。␂至于我本人……好像已经爽到控制不住表情，让芦花姐一饱眼福了。␂至於我本人……好像已經爽到控制不住表情，讓蘆花姊一飽眼福了。
+␂But I can't help it―it's that friggin' good.␂でも、それぐらい気持ちいいんだから仕方ない。␂不过这也没有办法，毕竟真就是那么舒服。␂不過這也沒有辦法，畢竟真的就是那麼舒服。
+␂At first, her boobs just felt kinda pleasant.␂最初はおっぱいに包まれて『心地いいなー』とか思ってるぐらいだった。␂一开始被乳房裹在其中，还只是觉得“很舒服呢——”而已。␂一開始被乳房裹在其中，還只是覺得“很舒服呢——”而已。
+␂But now that they're slick with my precum, it's another story. This soft, warm sensation is different from her pussy or mouth, but incredible all the same.␂だけど、我慢汁を潤滑油にしてからはどうだ。お口やおま●ことは違う感触と温もりで……これはこれで、素晴らしい。␂但是当预射液产生润滑作用后就不对了。虽然触感和温度与口腔和小穴不同……不过乳交也有其独特的快感。␂但是當預射液產生潤滑作用後就不對了。雖然觸感和溫度與口腔和小穴不同……不過乳交也有其獨特的快感。
+sprite0 change ev605a/Aa+ev605a/Ab>211.0,145.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_056
+␂【Roka】：Haah, haah... Look, your cock's getting all red and swollen as it's squeezed between my boobs.␂【芦花】：「はぁ、はぁ、はぁ……ほらほら、アタシのおっぱいに抱きしめられて、おち●ぽが真っ赤に膨らんでる」␂【芦花】：「哈啊、哈啊、哈啊……快看快看，肉棒在我的胸部的紧抱下，红彤彤地胀大了」␂【蘆花】：「哈啊、哈啊、哈啊……快看快看，肉棒在我的胸部的緊抱下，紅通通地脹大了」
+sprite0 change ev605a/Aa+ev605a/Ad>212.0,154.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_057
+␂【Roka】：It's so cute... Mm, ah... *lick* *slurp*␂【芦花】：「本当に可愛いんだからぁ、ん……れろ、れるん、れちゅ、れろれろれろれろ……」␂【芦花】：「真的好可爱啊、嗯……滋溜、滋噜、滋啾、滋溜滋溜滋溜滋溜……」␂【蘆花】：「真的好可愛啊、嗯……滋溜、滋嚕、滋啾、滋溜滋溜滋溜滋溜……」
+␂She looks like she wants to pat my head, but instead settles for flicking her tongue across the tip of my cock.␂頭を撫でる代わりというように、芦花姉は舌で先っぽを舐める。␂芦花姐用舌头舔舐着龟头，就像在模仿用手摸头的动作。␂蘆花姊用舌頭舔舐著龜頭，就像在模仿用手摸頭的動作。
+␂Her saliva mixes with my precum and dribbles down her cleavage, making the passage even wetter.␂我慢汁に芦花姉の唾液が混じり……おっぱいの隙間を満たす粘液が、さらにドロドロになっていく。␂预射液和芦花姐的唾液混合在一起……让注满了双峰间隙的粘液变得更加粘稠。␂預射液和蘆花姊的唾液混合在一起……讓注滿了雙峰間隙的黏液變得更加黏稠。
+sprite0 change ev605a/Aa+ev605a/Ac>212.5,171.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_058
+␂【Roka】：Ahmm... *slurp* Heheh. It's not just showing on your face―you're twitching down here, too.␂【芦花】：「れるれろれろれろれろ……んっ、ふふふ、顔だけじゃないね。こっちもビクビクしちゃってる」␂【芦花】：「滋溜滋溜滋溜滋溜……嗯、嘿嘿嘿、不光是脸。连这里也在不断抽动」␂【蘆花】：「滋溜滋溜滋溜滋溜……嗯、嘿嘿嘿、不光是臉。連這裡也在不斷抽動」
+␂【Masaomi】：Same goes for you.␂【将臣】：「っっ……それは、芦花姉だって一緒じゃないか」␂【将臣】：「唔呃……你不也一样吗」␂【將臣】：「唔呃……妳不也一樣嗎」
+␂With that, I unhook her bra.␂言いながら、俺は芦花姉のブラのホックを外す。␂我边说边解开了芦花姐的胸罩搭扣。␂我邊說邊解開了蘆花姊的胸罩搭扣。
+sprite0 change ev605a/Ba+ev605a/Bc>212.5,157.5 TIME:300
+execute
+␂Set free from their confines, her huge breasts bounce up and down.␂自由になったおっぱいが俺の下で、プルンと揺れる。␂获得了自由的乳房在我的身下抖动了一下。␂獲得了自由的乳房在我的身下抖動了一下。
+␂The pink nipples on the ends are hard and erect, like they're calling for my attention.␂そしてその先っぽのピンク色の乳首が、まるで自分を主張するようにビンビンに勃っている。␂而点缀在乳房前端的粉色乳头，就像在彰显自己的存在感一般，高高勃起。␂而點綴在乳房前端的粉色乳頭，就像在彰顯自己的存在感一般，高高勃起。
+␂【Masaomi】：Look at the state of your nipples. You're so cute, Roka-nee.␂【将臣】：「ほら、芦花姉の乳首だってこんなになってるじゃないか。可愛いよ、芦花姉」␂【将臣】：「你看，你的乳头不也已经变成这样了吗。芦花姐真可爱」␂【將臣】：「妳看，妳的乳頭不也已經變成這樣了嗎。蘆花姊真可愛」
+␂I pinch one of her pointed nipples between my fingers.␂言いながら、俺はその尖った乳首を指で摘まむ。␂我边说边用手指捏住了高高竖起的乳头。␂我邊說邊用手指捏住了高高豎起的乳頭。
+sprite0 change ev605a/Ca+ev605a/Cf>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_059
+␂【Roka】：Hyaaaaahh!?␂【芦花】：「ひぃぃぃぃぃんんんん……ッッ！？」␂【芦花】：「咿咿咿咿咿嗯嗯嗯嗯……！？」␂【蘆花】：「咿咿咿咿咿嗯嗯嗯嗯……！？」
+␂Her previously amused expression contorts with pleasure.␂今まで楽しそうに笑っていた芦花姉の顔が、快感に歪む。␂之前还带着愉快笑容的芦花姐的脸庞，此刻已被快感所扭曲。␂之前還帶著愉快笑容的蘆花姊的臉龐，此刻已被快感所扭曲。
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_060
+␂【Roka】：N-No! D-Don't play with my nipples. Ah, ahh!␂【芦花】：「や、やぁっ、んっ、んぁぁっ！　ち、乳首、いじっちゃダメぇ……ぁ、ぁ、ぁっ！」␂【芦花】：「讨、讨厌、嗯、嗯啊啊！不、不可以、摆弄乳头……啊、啊、啊！」␂【蘆花】：「討、討厭、嗯、嗯啊啊！不、不可以、擺弄乳頭……啊、啊、啊！」
+␂【Masaomi】：Hey, you've stopped moving your hands. Come on, get back to it.␂【将臣】：「ほら芦花姉、手が止まっちゃってるよ？　ほら、もっと動かして」␂【将臣】：「芦花姐，你的手停下来了哦？来，继续动起来」␂【將臣】：「蘆花姊，妳的手停下來了哦？來，繼續動起來」
+sprite0 change ev605a/Ca+ev605a/Cd>212.0,140.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_061
+␂【Roka】：Nn, ahh... Haah, haah... Nn, nngh!?␂【芦花】：「んっ、んんっ……はぁ、はぁ、はぁ、はぁ……ん、ん、んんんッ！？」␂【芦花】：「嗯、嗯嗯……哈啊、哈啊、哈啊、哈啊……嗯、嗯、嗯嗯嗯！？」␂【蘆花】：「嗯、嗯嗯……哈啊、哈啊、哈啊、哈啊……嗯、嗯、嗯嗯嗯！？」
+␂As she tries to rub my cock with her boobs again, I tug on her erect nipple.␂おっぱいでペニスを擦ろうと動かす度に、俺に指に固定された乳首が引っ張られる。␂每当胸部要搓弄阴茎之时，被我的手指固定的乳头就会遭受拉扯。␂每當胸部要搓弄陰莖之時，被我的手指固定的乳頭就會遭受拉扯。
+␂She must be getting really turned on now, as her movements are sloppier than before.␂かなり感じているのだろうか？　芦花姉の動きが先ほどよりも緩慢になる。␂大概是快感太强烈的缘故吧，芦花姐的动作比刚才更慢了。␂大概是快感太強烈的緣故吧，蘆花姊的動作比剛才更慢了。
+voice0 ０６・芦花/rok522_062
+␂【Roka】：Ah, ah, ah, hyaah! Mm, nhaah! No, not my nipples!␂【芦花】：「あっ、あっ、あっ、ひぃぃぅぅっ！　んんっ、ンぁ！　\nんぁ！　それだめっ、乳首だめぇ」␂【芦花】：「啊、啊、啊、咿咿咿唔唔！嗯嗯、嗯啊！嗯啊！那里不行、乳头不可以」␂【蘆花】：「啊、啊、啊、咿咿咿唔唔！嗯嗯、嗯啊！嗯啊！那裡不行、乳頭不可以」
+sprite0 change ev605a/Ca+ev605a/Cf>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_063
+␂【Roka】：Hyah, nngh! I can't move when you're pinching them! Nnnngh!␂【芦花】：「やっ、んんっ……つねられたら、上手く動けないから……んっ、んんーーっ！」␂【芦花】：「呀、嗯嗯……被捏住的话，就没办法好好做动作了……嗯、嗯嗯——！」␂【蘆花】：「呀、嗯嗯……被捏住的話，就沒辦法好好做動作了……嗯、嗯嗯——！」
+␂【Masaomi】：Then I'll move instead. You just hold your tits in place.␂【将臣】：「じゃあ……俺が動くから、芦花姉はそのままおっぱいを固定してて」␂【将臣】：「那么……由我来动，你就这样固定好胸部」␂【將臣】：「那麼……由我來動，妳就這樣固定好胸部」
+␂With her nipple still held firmly between my fingers, I slowly start to pump my hips back and forth.␂乳首を摘まんだまま、俺はゆっくりと確かめるように腰を前後に振る。␂我一边捏着乳头，一边尝试着慢慢前后摆动腰部。␂我一邊捏著乳頭，一邊嘗試著慢慢前後擺動腰部。
+␂*squelch* *squelch*␂にゅちゅっ、にゅちゅっ、という水音。␂咕啾咕啾的水声在我们之间响起。␂咕啾咕啾的水聲在我們之間響起。
+␂Her cleavage is more than wet enough, allowing my dick to slide along her flesh with no resistance.␂十分すぎるぐらいに粘液で満たされているらしく、おっぱいとペニスの摩擦には何の問題もない。␂双峰之间好像已经被粘液填得满到不能再满了，乳房和阴茎的摩擦没有任何问题。␂雙峰之間好像已經被黏液填得滿到不能再滿了，乳房和陰莖的摩擦沒有任何問題。
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_064
+␂【Roka】：Haah, haah, haah! Nn, nngh! Haah, haah, hyaahh!␂【芦花】：「はぁ、はぁ、はぁ……んっ、んんんーーッ……ぅあっ！　はぁ、はぁ、はぁ、ひゃぁぁ……んんっ！」␂【芦花】：「哈啊、哈啊、哈啊……嗯、嗯嗯嗯——唔啊！哈啊、哈啊、哈啊、呀啊啊……嗯嗯！」␂【蘆花】：「哈啊、哈啊、哈啊……嗯、嗯嗯嗯——唔啊！哈啊、哈啊、哈啊、呀啊啊……嗯嗯！」
+␂It doesn't seem to be hurting her.␂芦花姉も痛くなさそうだ。␂芦花姐看上去也一点都不痛。␂蘆花姊看起來也一點都不痛。
+␂Quite the opposite, in fact. Every time I tug on her nipples, she lets out a rapturous moan.␂むしろ……おっぱいを擦られながら、乳首を引っ張られ、気持ちよさそうな声を漏らしている。␂相反的……在被人摩擦乳房，拉扯乳头情况下，她发出了颇为舒爽的呻吟。␂相反的……在被人摩擦乳房，拉扯乳頭情況下，她發出了頗為舒爽的呻吟。
+␂Judging by her responses, I'm good to go even harder.␂これなら、もっと強く動いても大丈夫そうだ。␂这样的话，再动得更激烈一点应该也没问题。␂這樣的話，再動得更激烈一點應該也沒問題。
+␂【Masaomi】：Ngh, mm, nngh!␂【将臣】：「んっ……んっ……んっ、んんんっ」␂【将臣】：「嗯……嗯……嗯、嗯嗯嗯」␂【將臣】：「嗯……嗯……嗯、嗯嗯嗯」
+sprite0 change ev605a/Ca+ev605a/Cf>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_065
+␂【Roka】：Ah, hyah! Mm, ngh, ghh! Ah, haah, haah, aaahh!␂【芦花】：「あっ、やっ！　んっ、んっ、んぃぃぃ……くぅぅぅ……あっ、はぁ！　はぁ！　はぁ！　はぁ！　あああぁぁぁっ！」␂【芦花】：「啊、不要！嗯、嗯、嗯唔唔唔……咕唔唔唔……啊、哈啊！哈啊！哈啊！哈啊！啊啊啊啊啊啊！」␂【蘆花】：「啊、不要！嗯、嗯、嗯唔唔唔……咕唔唔唔……啊、哈啊！哈啊！哈啊！哈啊！啊啊啊啊啊啊！」
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_066
+␂【Roka】：Y-Your cock is thrusting in and out of my boobs! Haah, ahh! It's like you're having sex with my breasts! Haah, haah, ahh!␂【芦花】：「お、おち●ぽ、おっぱいを出たり入ったり……はぁ、はぁ、まるでおっぱいが犯されてる、みたい……んぁ、んぁ、ああっ」␂【芦花】：「肉、肉棒、在胸部间进进出出……哈啊、哈啊、乳房就像、被强奸了一样……嗯啊、嗯啊、啊啊」␂【蘆花】：「肉、肉棒、在胸部間進進出出……哈啊、哈啊、乳房就像、被強姦了一樣……嗯啊、嗯啊、啊啊」
+␂【Masaomi】：Roka-nee... Your tits feel so good!␂【将臣】：「芦花姉……芦花姉のおっぱい、気持ちいいよっ」␂【将臣】：「芦花姐……你的胸部好爽啊」␂【將臣】：「蘆花姊……妳的胸部好爽啊」
+sprite0 change ev605a/Ca+ev605a/Cd>212.0,140.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_067
+␂【Roka】：Haah, haah, nngh! Ah, me too... Having my boobs fucked feels good! Ah, ah, aah!␂【芦花】：「はぁ、はぁ、んっ、んんっ！　あ、アタシも……おっぱい、犯されると……んぃっ！　ぅぁっ！　あっ！　あっ！　\nああっ！」␂【芦花】：「哈啊、哈啊、嗯、嗯嗯！我。我也……乳房被你强奸……嗯咿！唔啊！啊！啊！啊啊！」␂【蘆花】：「哈啊、哈啊、嗯、嗯嗯！我。我也……胸部被你侵犯……嗯咿！唔啊！啊！啊！啊啊！」
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_068
+␂【Roka】：I told you, not my nipples! Lemme gooo! Nooo, not my nipples!␂【芦花】：「乳首、ダメだってばぁ……はなして、はなしてぇ……やだやだ、乳首やだぁ」␂【芦花】：「都说乳头不可以了啦……快放开、快放开……不行不行、乳头不行」␂【蘆花】：「都說乳頭不可以了啦……快放開、快放開……不行不行、乳頭不行」
+␂【Masaomi】：This is your reward, so I have to make it feel good for you too.␂【将臣】：「これは芦花姉のご褒美でもあるんだから、芦花姉にもちゃんと気持ちよくなってもらわないとね」␂【将臣】：「这也是给你的奖励，所以你也必须舒服起来才行」␂【將臣】：「這也是給妳的獎勵，所以妳也必須舒服起來才行」
+sprite0 change ev605a/Ca+ev605a/Cf>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_069
+␂【Roka】：Hahh, hyahh... Ahh, aaaaahh!␂【芦花】：「はひっ、はひっ……んっ、んんんんーーーーーーぁぁぁぁああああ……ッッ！」␂【芦花】：「哈咿、哈咿……嗯、嗯嗯嗯嗯——————哎哎哎哎哎哎哎哎……！」␂【蘆花】：「哈咿、哈咿……嗯、嗯嗯嗯嗯——————哎哎哎哎哎哎哎哎……！」
+␂Roka-nee reacts to every thrust of my hips.␂俺が腰を振る度に、芦花姉は敏感な反応を示す。␂我一挺动腰部，芦花姐就会表现出敏感的反应。␂我一挺動腰部，蘆花姊就會表現出敏感的反應。
+␂Argh, I can't take it! She's just too friggin' cute!␂ああ、もう……本当に可愛いな、芦花姉は。␂啊啊，真是的……芦花姐实在太可爱了。␂啊啊，真是的……蘆花姊實在太可愛了。
+␂There's no way I can stop now.␂そんな姿を見せられたら、腰が止まるはずない。␂看到她这幅模样，腰怎么可能停得下来。␂看到她這副模樣，腰怎麼可能停得下來。
+␂【Masaomi】：Haah, haah! Nn, mmgh!␂【将臣】：「はぁ、はぁ、んっ……んんっ」␂【将臣】：「哈啊、哈啊、嗯……嗯嗯」␂【將臣】：「哈啊、哈啊、嗯……嗯嗯」
+␂I continue thrusting fervently.␂俺はひたすら腰を振り続ける。␂我一个劲地挺动着腰部。␂我一個勁地挺動腰部。
+␂*squelch* *squelch*␂――ぬっちゃ！　ぬっちゃ！␂——咕叽！咕叽！␂——咕嘰！咕嘰！
+␂The harder I thrust, the louder the wet noises get.␂腰を動かせば動かすほど、水音が大きく響く。␂随着腰的动作越来越大，水声也越来越响。␂隨著腰的動作越來越大，水聲也越來越大聲。
+␂The pleasure washing over me is only growing.␂痛みなんてなくて……俺を襲う快感も増していく一方だ。␂不存在一丁点痛感……向我袭来的快感也是直线上升。␂沒有一丁點的痛感……向我襲來的快感也是直線上升。
+␂My thrusting and nipple tweaking grow more aggressive. Roka-nee's tits bounce even more in response.␂腰の動きが激しくなるにつれ、おっぱいの揺れも大きくなり、芦花姉の乳首がより強く引っ張られていく。␂随着腰部的动作愈发激烈，胸部的晃动也越来越大，芦花姐的乳头被扯得越来越用力。␂隨著腰部的動作越來越激烈，胸部的晃動也越來越大，蘆花姊的乳頭被扯得越來越用力。
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_070
+␂【Roka】：Hnnngh! Nhaah, haah, ah, ah! Haah, haah, nn, nngh!␂【芦花】：「ひぃぃんっ！　んぁっ、んぁっ！　あっあっあっあっ！　はぁ、はぁ、はぁ、んっ、んんんっ」␂【芦花】：「咿咿咿嗯！嗯啊、嗯啊！啊啊啊啊！哈啊、哈啊、哈啊、嗯、嗯嗯嗯」␂【蘆花】：「咿咿咿嗯！嗯啊、嗯啊！啊啊啊啊！哈啊、哈啊、哈啊、嗯、嗯嗯嗯」
+␂【Masaomi】：R-Roka-nee... This feels incredible!␂【将臣】：「ろ、芦花姉……き、気持ちいいよ……」␂【将臣】：「芦、芦花姐……好、好爽啊……」␂【將臣】：「蘆、蘆花姊……好、好爽啊……」
+voice0 ０６・芦花/rok522_071
+␂【Roka】：Mm, nhaah! Y-Yes... Your cock is twitching so much. I can tell it loves this.␂【芦花】：「んっ、んぁっ！　ほ、本当だぁ……おち●ぽ、ヒクヒクしてて……気持ちよさそう……」␂【芦花】：「嗯、嗯啊！真、真的呢……肉棒在抽动……好像很舒服……」␂【蘆花】：「嗯、嗯啊！真、真的呢……肉棒在抽動……好像很舒服……」
+␂【Masaomi】：And your nipples are hard as rocks. They love it too.␂【将臣】：「芦花姉の乳首も、こりこりで本当に気持ちよさそうだよ」␂【将臣】：「芦花姐的乳头也硬梆梆的，好像真的很舒服哦」␂【將臣】：「蘆花姊的乳頭也硬梆梆的，好像真的很舒服呢」
+voice0 ０６・芦花/rok522_072
+␂【Roka】：Y-Yes, yes! It feels so good on my rock-hard nipples. Haah, ahh!␂【芦花】：「う、うんっ、うんっ……乳首をね、コリコリされると、気持ちよくて……はぁ、はぁ、んっんんんっ！」␂【芦花】：「唔、嗯、嗯……乳头被你搓弄、就会很爽……哈啊、哈啊、嗯嗯嗯嗯！」␂【蘆花】：「唔、嗯、嗯……乳頭被你搓弄、就會很爽……哈啊、哈啊、嗯嗯嗯嗯！」
+sprite0 change ev605a/Ca+ev605a/Cp>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_073
+␂【Roka】：Haah, haah, haah! I-I'm doing my best. I'll do my best to make it good for you too! Nn, aahh!␂【芦花】：「はぁ、はぁ、はぁ、あ、アタシも、頑張るね。頑張って気持ちよくするからね、んんっ、んんっ！　んれろぉぉぉ……」␂【芦花】：「哈啊、哈啊、哈啊、啊、我也会努力的。努力让你舒服，嗯嗯、嗯嗯！滋溜噜噜噜……」␂【蘆花】：「哈啊、哈啊、哈啊、啊、我也會努力的。努力讓你舒服，嗯嗯、嗯嗯！滋溜嚕嚕嚕……」
+␂Her expression contorted with ecstasy, she sticks her tongue out as far as it'll go to tease the tip of my cock with it.␂快感で表情を歪めながら、芦花姉は大きく舌を伸ばして、俺の先っぽを舌先でくすぐってくる。␂表情被快感扭曲的芦花姐伸长了舌头，用舌尖挑弄着我的前端。␂表情被快感扭曲的蘆花姊伸長了舌頭，用舌尖挑弄著我的前端。
+sprite0 change ev605a/Ca+ev605a/Cq>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_074
+␂【Roka】：Ah, mm, mmph... Mm, mmgh, mmhaah! Mmph!␂【芦花】：「あっ、んっ……れろ、れろ……んっ、んぁぁっ！　れろ、れろんっ」␂【芦花】：「啊、嗯……滋溜、滋溜……嗯、嗯啊啊！滋溜、滋溜噜」␂【蘆花】：「啊、嗯……滋溜、滋溜……嗯、嗯啊啊！滋溜、滋溜嚕」
+sprite0 change ev605a/Ca+ev605a/Cs>212.0,138.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_075
+␂【Roka】：Mmph... Ahh! Hey, I can't lick it if you keep moving like that. Mm, ahh!␂【芦花】：「んー……れりょれりょ……もう、そんなに動かれたら、上手く舐められないよ……んぁ、んぁぁっ」␂【芦花】：「嗯——滋噜滋噜……真是的，动得这么激烈，还怎么让人好好舔啊……嗯啊、嗯啊啊」␂【蘆花】：「嗯——滋嚕滋嚕……真是的，動得這麼激烈，怎麼讓人好好舔啊……嗯啊、嗯啊啊」
+␂【Masaomi】：Sorry, Roka-nee, but I can't stop. I wanna feel your boobs even more.␂【将臣】：「ゴメン芦花姉。でも、もう止まらない……芦花姉のおっぱいをもっと感じたくて」␂【将臣】：「对不起芦花姐。可我、已经停不下来了……我想更多地感受芦花姐的胸部」␂【將臣】：「對不起蘆花姊。可是我、已經停不下來了……我想更加地感受蘆花姊的胸部」
+sprite0 change ev605a/Ca>0,0 TIME:300
+execute
+voice0 ０６・芦花/rok522_076
+␂【Roka】：Okay, fine... Ah, haah... Fuck my tits.. Fuck them as much as you need.␂【芦花】：「んんっ、いいよぉ……はぁ、はぁ、はぁ……んっ、んんっ！　アタシのおっぱい、犯して……気が済むまで、犯し尽くして」␂【芦花】：「嗯嗯、可以哦……哈啊、哈啊、哈啊……嗯、嗯嗯！快强奸我的胸部……强奸到爽为止」␂【蘆花】：「嗯嗯、可以哦……哈啊、哈啊、哈啊……嗯、嗯嗯！快侵犯我的胸部……侵犯到爽為止」
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_077
+␂【Roka】：Haah, nngh! Nnhaah, haah... Nn, ahh!␂【芦花】：「はっ、んっ、んんっ！　んぁ！　はぁ、はぁ、はぁ……んっ、んんっ！」␂【芦花】：「哈啊、嗯、嗯嗯！嗯啊！哈啊、哈啊、哈啊……嗯、嗯嗯！」␂【蘆花】：「哈啊、嗯、嗯嗯！嗯啊！哈啊、哈啊、哈啊……嗯、嗯嗯！」
+␂【Masaomi】：Roka-nee... Roka-nee!␂【将臣】：「芦花姉……芦花姉……っ」␂【将臣】：「芦花姐……芦花姐……」␂【將臣】：「蘆花姊……蘆花姊……」
+sprite0 change ev605a/Ca+ev605a/Cf>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_078
+␂【Roka】：Hnnngh!? Hyah! Ah, nhaahh! A-Actually, no! It's too much! Aah!␂【芦花】：「んぃぃぃぃっ！？　ひぃっ！　ひぃっ！　んっ、んぁぁぁぁぁ……や、やっぱり、ダメぇ……ぁぁぁっ」␂【芦花】：「嗯咿咿咿咿！？咿！咿！嗯、嗯啊啊啊啊啊……果、果然、不行……啊啊啊」␂【蘆花】：「嗯咿咿咿咿！？咿！咿！嗯、嗯啊啊啊啊啊……果、果然、不行……啊啊啊」
+voice0 ０６・芦花/rok522_079
+␂【Roka】：My nipples are on fire! Ahh! They're tingling like crazy! Ah, ah, aahhh!␂【芦花】：「乳首、痺れちゃうぅぅぅ……んんんんっ！　ビリビリ、するの、乳首がビリビリって……ぁっぁっぁっああーーーッッ！」␂【芦花】：「乳头麻掉了啊啊啊啊……嗯嗯嗯嗯！酥麻酥麻的、乳头酥麻酥麻的……啊啊啊啊啊——！」␂【蘆花】：「乳頭麻掉了啊啊啊啊……嗯嗯嗯嗯！酥酥麻麻的、乳頭酥酥麻麻的……啊啊啊啊啊——！」
+␂As Roka-nee lets out a scream, she presses her tits down even harder.␂悲鳴のような喘ぎを上げながらも、芦花姉は自分のおっぱいを圧迫したまま。␂芦花姐发出了如同悲鸣般的喘息声，同时还不忘用手挤压自己的胸部。␂蘆花姊發出了如同悲鳴般的喘息聲，同時還不忘用手擠壓自己的胸部。
+␂My cock is snugly enveloped in her pillowy mounds.␂シッカリと俺のペニスをおっぱいで抱きしめている。␂她用胸部紧紧裹着我的阴茎。␂她用胸部緊緊裹著我的陰莖。
+␂【Masaomi】：Roka-nee, I-I'm gonna cum soon.␂【将臣】：「芦花姉、い、イきそう……」␂【将臣】：「芦花姐，我、我要射了……」␂【將臣】：「蘆花姊，我、我要射了……」
+sprite0 change ev605a/Ca+ev605a/Cg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_080
+␂【Roka】：Mm, mmgh, yes, do it! Reward me with your hot, creamy cum! Mm, nn, nhaah!␂【芦花】：「んっ、んんっ、うん……いいよぉ、頂戴。アタシの頑張ったご褒美にドロドロの精液いっぱい……んっ、んっ、んぁぁっ！」␂【芦花】：「嗯、嗯嗯、好……可以哦，快给我。快把我努力的奖励，粘乎乎的精液全给我……嗯、嗯、嗯啊啊！」␂【蘆花】：「嗯、嗯嗯、好……可以哦，快給我。快把我努力的獎勵，黏乎乎的精液全給我……嗯、嗯、嗯啊啊！」
+␂【Masaomi】：Nnngh...!␂【将臣】：「ぅぅぅっ、くぅぅ……ッ！」␂【将臣】：「唔唔唔唔、唔呃呃……！」␂【將臣】：「唔唔唔唔、唔呃呃……！」
+␂My cock is still firmly sandwiched between her breasts as she opens her mouth wide, ready and waiting for my load.␂芦花姉はしっかりとペニスを抱きしめたまま、大きく口を開け、俺の射精を今か今かと待ち構える。␂芦花姐牢牢夹着阴茎，小嘴张得大大的，急切地等待着我的射精。␂蘆花姊牢牢夾著陰莖，小嘴張得大大的，急切地等待著我的射精。
+sprite0 change ev605a/Ca+ev605a/Co>212.5,147.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_081
+␂【Roka】：Come on, give it to me! Give me your best shot! I'll take it all.␂【芦花】：「ほら、ね？　いいよ、出しちゃお、頑張っていっぱい出しちゃお。アタシが受け止めてあげるから」␂【芦花】：「快给我，好不好？可以哦，射出来吧，努力全都射出来吧。我会全部接下来的」␂【蘆花】：「快給我，好不好？可以哦，射出來吧，努力全都射出來吧。我會全部接下來的」
+␂【Masaomi】：Roka-nee, I'm... gonna cum!␂【将臣】：「芦花姉、イく……出すから！」␂【将臣】：「芦花姐，我要射了……要射了！」␂【將臣】：「蘆花姊，我要射了……要射了！」
+sprite0 change ev605a/Ca+ev605a/Cn>211.0,138.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_082
+␂【Roka】：Yes, cum for me, don't hold back―give me your cum! Haah, haah, mm.␂【芦花】：「ああ、出して……精液いっぱい、遠慮なんてしなくていいよ……はぁ、はぁ、はぁ、んんっ」␂【芦花】：「啊啊，射吧……精液越多越好，不用客气的哦……哈啊、哈啊、哈啊、嗯嗯」␂【蘆花】：「啊啊，射吧……精液越多越好，不用客氣的哦……哈啊、哈啊、哈啊、嗯嗯」
+␂【Masaomi】：...!␂【将臣】：「―――ッ！！」␂【将臣】：「——！！」␂【將臣】：「——！！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev605a/Da+ev605a/Dd>212.0,140.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_083
+␂【Roka】：HYAAAAAAAAAAAHHHHNNN!␂【芦花】：「ひゃっ、ぁぁぁぁぁぁぁぁぁあああああんんッ！」␂【芦花】：「呀、啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊嗯嗯！」␂【蘆花】：「呀、啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊嗯嗯！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+voice0 ０６・芦花/rok522_084
+␂【Roka】：Mmgh!? Nhaah, ahh! Mm, nngh, haah, haah, ahh!␂【芦花】：「んぶっ！？　んぁっ、んぁぁっ！　んっ、んぶ……んぁっ、はっ、はぁ、はぁ、はぁ、はぁ……」␂【芦花】：「嗯噗！？嗯啊、嗯啊啊！嗯、嗯噗……嗯啊、哈、哈啊、哈啊、哈啊、哈啊……」␂【蘆花】：「嗯噗！？嗯啊、嗯啊啊！嗯、嗯噗……嗯啊、哈、哈啊、哈啊、哈啊、哈啊……」
+␂My cum spurts out like a fountain from her cleavage.␂おっぱいの隙間から、俺の精液が勢いよく飛び散っていく。␂我的精液从双乳的缝隙间飞溅而出。␂我的精液從雙乳的縫隙間飛濺而出。
+␂My twitching cock sprays its load not just in her mouth, but all over her face and hair.␂ビクビクと震えながら射精した精液は、芦花姉の口だけではなく、顔や髪の毛までもドロドロに汚していった。␂在抽动中被喷射而出的精液，不光溅到了芦花姐的嘴上，还糊满了她的脸庞和秀发。␂在抽動中被噴射而出的精液，不光濺到了蘆花姊的嘴上，還糊滿了她的臉龐和秀髮。
+sprite0 change ev605a/Da+ev605a/Dg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_085
+␂【Roka】：Nhaah! It's still coming. Wow... Nn, nngh, ahh!␂【芦花】：「んあぁっ、んんっ……まだでてる……すごぃ……んぁ、んっ、んんんっ」␂【芦花】：「嗯啊啊、嗯嗯……还在射……好厉害……嗯啊、嗯、嗯嗯嗯」␂【蘆花】：「嗯啊啊、嗯嗯……還在射……好厲害……嗯啊、嗯、嗯嗯嗯」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev605a/Da+ev605a/Dd>212.0,140.5 TIME:300
+execute
+␂My cock shoots out a seemingly endless amount of cum.␂そして何度痙攣をしたんだろう？␂而我到底痉挛了多少回呢？␂而我到底痙攣了多少回呢？
+␂I've lost count of how many spurts it's been now. It feels like it's been minutes.␂数分も精液を吐き出していたんじゃないかと錯覚を起こすぐらいの激しい射精。␂这次射精之激烈，甚至让我以为自己已经连续喷了好几分钟的精液。␂這次射精之激烈，甚至讓我以為自己已經連續噴了好幾分鐘的精液。
+␂Eventually, my orgasm comes to an end, and I'm left gasping for air.␂全てを出し終えたとき、肩で大きく息をしていた。␂全部射完之时，我大口大口地喘着气。␂全部射完之時，我大口大口地喘著氣。
+␂【Masaomi】：Haah... Haah... Haah...␂【将臣】：「はぁ……はぁ……はぁ……」␂【将臣】：「哈啊……哈啊……哈啊……」␂【將臣】：「哈啊……哈啊……哈啊……」
+sprite0 change ev605a/Da+ev605a/Dc>212.5,157.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_086
+␂【Roka】：Haah, haah... Haah, haah... So much cum... You got my face all sticky.␂【芦花】：「はっ、はぁーっ……はぁーっ……はぁーっ……んんっ、ぁぁ、精液、いっぱいだね……んっ……顔、ドロドロになっちゃった」␂【芦花】：「哈、哈啊——哈啊——哈啊——嗯嗯、啊啊、好多精液啊……嗯……脸上变得粘乎乎的了」␂【蘆花】：「哈、哈啊——哈啊——哈啊——嗯嗯、啊啊、好多精液啊……嗯……臉上變得黏答答的了」
+␂【Masaomi】：Your boobs felt way too good...␂【将臣】：「芦花姉のおっぱい……気持ちよすぎる……」␂【将臣】：「芦花姐的胸部……舒服过头了……」␂【將臣】：「蘆花姊的胸部……太過舒服了……」
+sprite0 change ev605a/Da+ev605a/Dg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_087
+␂【Roka】：Your semen is so thick... Ah, it's all sticky and smelly. It's like you're filling my head up with cum. Haah, haah...␂【芦花】：「精液は、濃すぎるよ……ぁぁ、ベトベトして、匂いも濃くて……ああ、頭の中が精液いっぱいになっちゃう……はぁ、はぁ」␂【芦花】：「精液太浓了啦……啊啊、稠稠的，味道也很浓郁……啊啊、整个脑袋都要塞满精液了……哈啊、哈啊」␂【蘆花】：「精液太濃了啦……啊啊、稠稠的，味道也很濃郁……啊啊、整個腦袋都要塞滿精液了……哈啊、哈啊」
+sprite0 change ev605a/Da+ev605a/Df>212.0,146.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_088
+␂【Roka】：Mm, mm... Ah, haah, haah, haah, haah... Nnn!?␂【芦花】：「んっ、んんっ……あっ、はぁ……はぁ……はぁ……はぁ……んんっ、んんっ！？」␂【芦花】：「嗯、嗯嗯……啊、哈啊……哈啊……哈啊……哈啊……嗯嗯、嗯嗯！？」␂【蘆花】：「嗯、嗯嗯……啊、哈啊……哈啊……哈啊……哈啊……嗯嗯、嗯嗯！？」
+␂Suddenly realizing that I still have her nipples in my grasp, I start to play with them again.␂乳首をつねったままだったことを思い出すように、俺は再び指の中で弄ぶ。␂仿佛忽然想起自己的手指间还捏着乳头，我又把玩了起来。␂彷彿忽然想起自己的手指間還捏著乳頭，我又把玩了起來。
+voice0 ０６・芦花/rok522_089
+␂【Roka】：Ah! No! I thought I told you not there!␂【芦花】：「あっ！　やっ！　だめ、それだめだってば……っ！」␂【芦花】：「啊！讨厌！不行、那里不行啦……！」␂【蘆花】：「啊！討厭！不行、那裡不行啦……！」
+␂【Masaomi】：But I'm the only one who came so far. I want you to get off, too.␂【将臣】：「でも、イったのは俺だから。芦花姉にも気持ちよくなって欲しいんだ」␂【将臣】：「不过高潮的是我啊。我想要让你也舒服起来」␂【將臣】：「剛才高潮的是我啊。我想要讓妳也舒服起來」
+sprite0 change ev605a/Da+ev605a/Dg>212.0,139.0 TIME:300
+execute
+voice0 ０６・芦花/rok522_090
+␂【Roka】：But... Mm, nngh, aahh! Not my nipples! haah, ahh, nnn!␂【芦花】：「それは、でも……んっ、んんっ、ぁぁあああっ……乳首じゃダメなのぉ……はぁ、はぁ、はぁ、んんっ！」␂【芦花】：「这个，可是……嗯、嗯嗯、啊啊啊啊啊……乳头不可以的……哈啊、哈啊、哈啊、嗯嗯！」␂【蘆花】：「這個，可是……嗯、嗯嗯、啊啊啊啊啊……乳頭不可以的……哈啊、哈啊、哈啊、嗯嗯！」
+␂【Masaomi】：Then what do you want? What do you want me to do to you, Roka-nee?␂【将臣】：「じゃあ、どうしたい？　芦花姉は、どうして欲しいの？」␂【将臣】：「那要怎么做？你想要我怎么做？」␂【將臣】：「那要怎麼做？妳想要我怎麼做？」
+voice0 ０６・芦花/rok522_091
+␂【Roka】：I, well... Um, I... Haah, ah, haah... I want your c-cock.␂【芦花】：「それは、だから……あの、あのね……はぁ、はぁ、はぁ……欲しいの、お、おち●ぽ……」␂【芦花】：「这个，所以说……就、就是说……哈啊、哈啊、哈啊……我、我想要，肉棒……」␂【蘆花】：「這個，所以說……就、就是說……哈啊、哈啊、哈啊……我、我想要，肉棒……」
+␂【Masaomi】：...!␂【将臣】：「っ！」␂【将臣】：「唔！」␂【將臣】：「唔！」
+voice0 ０６・芦花/rok522_092
+␂【Roka】：I don't want it on my nipples... I want it you-know-where. So, come on, give me your cock.␂【芦花】：「乳首じゃなくて、したいの……だからね、いいでしょ？　おち●ぽ、ちょうだい」␂【芦花】：「不是玩弄乳头，我想做……可不可以？把肉棒给我吧」␂【蘆花】：「不是玩弄乳頭，我想做……可不可以？把肉棒給我吧」
+␂Roka-nee begs me, her expression rapturous. It's as though the desire for my seed is the only thing on her mind.␂本当に頭の中まで精液でいっぱいになったみたいに、蕩けきった表情で芦花姉が俺に懇願する。␂芦花姐用放荡至极的表情恳求我，仿佛整个脑袋真的灌满了精液一样。␂蘆花姊用放蕩至極的表情懇求我，彷彿整個腦袋真的灌滿了精液一樣。
+␂There's no way my lust―or my cock―are going to subside after seeing that look on her face.␂そんな顔を見せられたら、俺の欲望が萎えるはずもなかった。␂看到那样的表情，我的欲望怎么可能平息得下去。␂看到那樣的表情，我的慾望怎麼可能平息得下去。
+.sprite0 erase ORDER:100 TIME:300 TP:0
+@CloseArchive ev605a
+@OpenArchive ev606a
+.sprite0 ev605a/Da+ev605a/Dg>212.0,139.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂I quickly clamber up to her.␂即座に俺は、身体を起こした。␂我立刻坐了起来。␂我立刻坐了起來。
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev606a/Aa>0,0 X:0 Y:0 Z:0 ORDER:100 TIME:500 TP:0
+execute
+␂【Masaomi】：R-Roka-nee...␂【将臣】：「……ろ、芦花姉……」␂【将臣】：「……芦、芦花姐……」␂【將臣】：「……蘆、蘆花姊……」
+voice0 ０６・芦花/rok522_093
+␂【Roka】：Haah, haah... It's still rock hard. Such a lively boy.␂【芦花】：「はぁ、はぁ……はぁ、はぁ……まだガッチガチだね……元気なんだから」␂【芦花】：「哈啊、哈啊……哈啊、哈啊……还硬梆梆的呢……真是太有精神了」␂【蘆花】：「哈啊、哈啊……哈啊、哈啊……還硬梆梆的呢……真的是太有精神了」
+␂【Masaomi】：That just proves how sexy you are.␂【将臣】：「芦花姉がそれだけ魅力的だってことだよ」␂【将臣】：「还不是因为你太有魅力了」␂【將臣】：「還不是因為妳太有魅力了」
+␂【Masaomi】：Besides, you're one to talk. You're as wet as ever down here.␂【将臣】：「それに、芦花姉だって……相変わらず、ココは本当に濡れやすいんだ」␂【将臣】：「而且你不也一样……这里还是那么容易湿呢」␂【將臣】：「而且妳不也一樣……這裡還是那麼容易濕呢」
+voice0 ０６・芦花/rok522_094
+␂【Roka】：Yeah. I mean, you showered me with all that hot cum. Why wouldn't I be turned on?␂【芦花】：「ん、うん……だって、あんなに熱い精液を浴びたから……アタシも、興奮しちゃう」␂【芦花】：「唔、嗯……因为被那么滚烫的精液淋了一身……我也兴奋起来了」␂【蘆花】：「唔、嗯……因為被那麼滾燙的精液淋了一身……我也興奮起來了」
+voice0 ０６・芦花/rok522_095
+␂【Roka】：So hurry up and put it in already. I'm ready and waiting for you.␂【芦花】：「だからね、早く挿れちゃお。アタシの中、もうドロドロになっちゃってるから」␂【芦花】：「所以啊，快点插进来吧。我的里面都已经一片泛滥了」␂【蘆花】：「所以啊，快點插進來吧。我的裡面都已經一片泛濫了」
+␂【Masaomi】：Yeah, okay. I can't wait a second longer, either. Here it comes...␂【将臣】：「ああ、わかってる。俺ももう我慢できない……挿れるから」␂【将臣】：「嗯，我知道。我也忍不住了……这就插进来」␂【將臣】：「嗯，我知道。我也忍不住了……現在就插進來」
+␂Aiming for the hole her juices are gushing from, I push forward.␂トロトロの愛液を流すそこに狙いをつけて、俺はググッと腰を押し上げた。␂我对准了爱液横流的私处，用力挺腰。␂我對準了愛液橫流的私處，用力挺腰。
+␂Forcing open her fleshy walls, I insert my penis into her moist passage.␂柔肉を力強く広げ、にゅるっ！　とペニスが芦花姉の身体に侵入する。␂把软肉用力顶开，阴茎“滋噜”的一下，入侵到了芦花姐体内。␂把軟肉用力頂開，陰莖“滋嚕”的一下，入侵到了蘆花姊體內。
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_096
+␂【Roka】：Nn, nnhaaahh! Ah, haah, hahh! It's in!␂【芦花】：「んっ、んんんーーーーーーー……ッッ！！　んぁっ！　はっ、はぁーっ、はぁーっ……はいったぁ」␂【芦花】：「嗯、嗯嗯嗯——————！！嗯啊！哈、哈啊——哈啊——进来了」␂【蘆花】：「嗯、嗯嗯嗯——————！！嗯啊！哈、哈啊——哈啊——進來了」
+␂【Masaomi】：Not all the way yet. Still more to go...␂【将臣】：「芦花姉、まだ全部じゃないから。もっと奥まで……」␂【将臣】：「芦花姐，这还不是全部。还要更深……」␂【將臣】：「蘆花姊，這還不是全部。還要更深……」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_097
+␂【Roka】：Huh? Ah, ah, ah! I-It really is going all the way! Nngh!␂【芦花】：「え？　あっ、あっ、あっ……ほ、本当だっ、奥まで、くるぅ……んんっ！」␂【芦花】：「哎？啊、啊、啊……真、真的呢、插到了深处……嗯嗯！」␂【蘆花】：「咦？啊、啊、啊……真、真的呢、插到了深處……嗯嗯！」
+␂Her mouth hangs open as she gasps for air.␂必死に口を開けて、空気を貪る芦花姉。␂芦花姐拼命张大嘴，贪婪地呼吸着空气。␂蘆花姊拚命張大嘴，貪婪地索求著空氣。
+␂Looking down, I see my cock being swallowed up by her pussy as I push it in all the way to the hilt.␂そんな彼女の姿を見下ろしながら、そのまま先っぽが膣奥に食い込むぐらい、ペニスを奥までねじ込んだ。␂我一边俯视着她的羞人姿态一边让阴茎长驱直入，势要将前端顶到阴道底部。␂我一邊俯視著她的羞人姿態一邊讓陰莖長驅直入，一鼓作氣要將前端頂到陰道底部。
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_098
+␂【Roka】：Ahh! Haah, haah, aaahh! I-It's going so deep! Nngh!␂【芦花】：「ぅあっ！　はっ、はぁっ、はぁっ、はぁぁーーーーーっ、あぁぁぁ……奥、奥にきてるぅ……んんっ」␂【芦花】：「唔啊！哈、哈啊、哈啊、哈啊啊——————、啊啊啊啊……插、插得好深……嗯嗯」␂【蘆花】：「唔啊！哈、哈啊、哈啊、哈啊啊——————、啊啊啊啊……插、插得好深……嗯嗯」
+␂【Masaomi】：Your pussy's so hot and wet. It feels amazing.␂【将臣】：「芦花姉のおま●こ、トロトロで熱くて、気持ちいいよ……」␂【将臣】：「芦花姐的小穴又湿又热，好爽啊……」␂【將臣】：「蘆花姊的小穴又濕又熱，好爽啊……」
+sprite0 change ev606a/Ba>0,0 TIME:300
+execute
+voice0 ０６・芦花/rok522_099
+␂【Roka】：Ah, ah... It feels amazing for me too. I can feel your cock spreading me open. Ahh! It's rubbing inside me.␂【芦花】：「あ、あ、アタシも……気持ちいい……アソコがね、おち●ぽに広げられて……ぁぁ、んっ、んんっ！　中で擦れてる」␂【芦花】：「啊、啊、我也……很爽……私处被肉棒顶开……啊啊、嗯、嗯嗯！在里面摩擦」␂【蘆花】：「啊、啊、我也……很爽……私處被肉棒頂開……啊啊、嗯、嗯嗯！在裡面摩擦」
+␂【Masaomi】：And you're squeezing down around me. Haah, haah...␂【将臣】：「芦花姉のは、吸いついてくる……はぁ、はぁ……」␂【将臣】：「芦花姐的里面吸上来了……哈啊、哈啊……」␂【將臣】：「蘆花姊的裡面吸上來了……哈啊、哈啊……」
+␂Her pussy walls clamp down tightly around my shaft.␂きつく締め付けてくる芦花姉の膣肉。␂芦花姐的穴肉紧紧吸了上来。␂蘆花姊的穴肉緊緊吸了上來。
+␂She's so tight I feel like I'll blow my load again the second I start to move.␂あまりにもキュウキュウと締め付けてきて、このまま動かすとまたすぐにイくかも……。␂她吸得实在太紧了，以至于我可能一动起来就会立刻把持不住……␂她吸得實在太緊了，以至於我可能一動起來就會立刻把持不住……
+voice0 ０６・芦花/rok522_100
+␂【Roka】：Haah, haah! Nnn... You're so big. Hey, don't you think you're even bigger than usual today?␂【芦花】：「はぁ、はぁ、はぁ……んんんっ、おっきぃ……ねえ、今日は特におっきくなってない？」␂【芦花】：「哈啊、哈啊、哈啊……嗯嗯嗯、好大……我说，今天是不是胀得特别大？」␂【蘆花】：「哈啊、哈啊、哈啊……嗯嗯嗯、好大……我說，今天是不是脹得特別大？」
+␂【Masaomi】：I don't think so...␂【将臣】：「そんなことはないと思うけど……」␂【将臣】：「应该不至于吧……」␂【將臣】：「應該沒到那種地步吧……」
+␂【Masaomi】：I'm always at full mast with you.␂【将臣】：「いつでも俺は、芦花姉に対しては全開のはずだ」␂【将臣】：「我对芦花姐，应该每一次都是毫无保留的才对」␂【將臣】：「我對蘆花姊，應該每一次都是毫無保留的才對」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_101
+␂【Roka】：Really? But―mm, nn, nnyaahh! Ah, ah, ahh!␂【芦花】：「そうなの？　でも……んっ、んんひぃぃぃっ！　あっ、あっ、あつ……んんっ！」␂【芦花】：「是这样吗？可是……嗯、嗯嗯咿咿咿咿！啊、啊、啊……嗯嗯！」␂【蘆花】：「是這樣嗎？可是……嗯、嗯嗯咿咿咿咿！啊、啊、啊……嗯嗯！」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_102
+␂【Roka】：M-Maybe I got tighter while we were apart. Maybe my pussy forgot the shape of your cock?␂【芦花】：「も、もしかして……ちょっと会えない間に、狭くなっちゃったのかな？　忘れちゃったのかな？」␂【芦花】：「难、难不成……一段时间没见，我里面变窄了？还是我忘了？」␂【蘆花】：「難、難不成……一段時間沒見，我裡面變窄了？還是我忘了？」
+␂【Masaomi】：I'm not sure about that...␂【将臣】：「そんなことはないと思うけど……」␂【将臣】：「应该不会吧……」␂【將臣】：「應該不會吧……」
+sprite0 change ev606a/Ba>0,0 TIME:300
+execute
+voice0 ０６・芦花/rok522_103
+␂【Roka】：So... please, make it remember.␂【芦花】：「ねえ……お願い、アタシのココに……ちゃんと覚えさせて」␂【芦花】：「喂……拜托你，让我的这里……好好记住吧」␂【蘆花】：「喂……拜託你，讓我的這裡……好好記住吧」
+voice0 ０６・芦花/rok522_104
+␂【Roka】：I want you to teach my pussy so it'll never forget again.␂【芦花】：「大好きな人の感覚、二度と忘れないように、アタシのおま●こに教え込んで欲しい……」␂【芦花】：「请你教教我的小穴，让它牢记最喜欢的人的形状，永远不再忘记」␂【蘆花】：「請你教教我的小穴，讓它牢記最喜歡的人的形狀，永遠不再忘記」
+␂【Masaomi】：―――!!␂【将臣】：「―――ッッ！！」␂【将臣】：「——！！」␂【將臣】：「——！！」
+␂Ah, fuck! How can she say something so seductive!?␂あーもう！　なんでこんなに可愛いことを言うのかな！？␂啊——真是的！为什么要说这么可爱的话啊！？␂啊——真是的！為什麼要說這麼可愛的話啊！？
+␂There's no way I can restrain myself after hearing that.␂そんなこと言われたら……自分を抑えきれない……ッ。␂听到这样的话……我根本控制不住自己了……␂聽到這樣的話……我根本控制不住自己了……
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_105
+␂【Roka】：Ngh, hyaaahh!? Ah, ah, ah, aaahh! Haah, haah, haah, aah!␂【芦花】：「んっ、んあああぁっ！？　あっ、あっ、あっ、あああーーーっ、はぁ、はぁ、はぁ……あああっ！」␂【芦花】：「嗯、嗯啊啊啊啊！？啊、啊、啊啊啊啊——哈啊、哈啊、哈啊……啊啊啊！」␂【蘆花】：「嗯、嗯啊啊啊啊！？啊、啊、啊啊啊啊——哈啊、哈啊、哈啊……啊啊啊！」
+␂Unable to wait any longer, I start to thrust.␂我慢しきれずに俺が腰を動かすと、にゅぽっ、にゅぽっ……と、奇妙な摩擦音が聞こえてきた。␂经受不住的我终于挺动腰部，“啾噗、啾噗……”的奇怪摩擦声随即响了起来。␂承受不住的我終於挺動腰部，“啾噗、啾噗……”的奇怪摩擦聲隨即響了起來。
+␂Her inner walls are so tight around me that the friction of my cock sliding in and out is audible.␂こんな音がするぐらい、芦花姉の粘膜は俺を締め付けてきているんだ……。␂芦花姐的阴道已经紧到会发出这种声响了啊……␂蘆花姊的陰道已經緊到會發出這種聲響了啊……
+␂Her viscous fluids coat my length as it moves through her wet passage.␂抜き差しをする度に、トロトロの粘膜と粘液が俺のペニスに絡みついてくる。␂每次抽插，粘稠的粘膜和粘液都会纠缠住我的阴茎。␂每次抽插，黏稠的黏膜和黏液都會糾纏住我的陰莖。
+␂【Masaomi】：Nngh! Roka-nee, your pussy is so tight. Nn!␂【将臣】：「んんっ……芦花姉の中、締め付けキツイ……んっ」␂【将臣】：「嗯嗯……芦花姐的里面好紧……嗯」␂【將臣】：「嗯嗯……蘆花姊的裡面好緊……嗯」
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_106
+␂【Roka】：D-Does it hurt? Haah, ahh!␂【芦花】：「い、痛いかな……？　はぁ、はぁ……んっ」␂【芦花】：「会、会痛吗……？哈啊、哈啊……嗯」␂【蘆花】：「會、會痛嗎……？哈啊、哈啊……嗯」
+␂【Masaomi】：No, it feels good. Your pussy feels even better than before.␂【将臣】：「いや……むしろ気持ちいい。芦花姉の中、前よりも……気持ちいい」␂【将臣】：「不……很舒服。芦花姐的里面，比之前……还要舒服」␂【將臣】：「不……很舒服。蘆花姊的裡面，比之前……還要舒服」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_107
+␂【Roka】：Really? Good... Ah, haah! I want you to feel good. Haah, nngh!␂【芦花】：「本当？　よかった……はぁ、はぁ……も、もっとね、気持ちよくなっていいからね……はぁ、はぁ、んんっ」␂【芦花】：「真的吗？太好了……哈啊、哈啊……你可以、让自己更舒服一点的……哈啊、哈啊、嗯嗯」␂【蘆花】：「真的嗎？太好了……哈啊、哈啊……你可以、讓自己更舒服一點的……哈啊、哈啊、嗯嗯」
+voice0 ０６・芦花/rok522_108
+␂【Roka】：It feels good for me too, so don't hold back. Nn, nn! Haah, ah, haah...␂【芦花】：「アタシも気持ちいいから、遠慮しないでいいよ……んっ、んぁ、はぁ、はぁはぁ……」␂【芦花】：「因为我也很舒服，不用顾虑我的……嗯、嗯啊、哈啊、哈啊哈啊……」␂【蘆花】：「因為我也很舒服，不用顧慮我的……嗯、嗯啊、哈啊、哈啊哈啊……」
+␂Her narrow, fleshy passage relaxes and contracts with every breath she takes.␂芦花姉が肩で息をする度に、芦花姉の肉の隘路が広がったり狭まったりを繰り返す。␂伴随芦花姐每次急促的呼吸，她的狭窄肉穴时而放松时而收缩。␂伴隨蘆花姊每次急促的呼吸，她的狹窄肉穴時而放鬆時而收縮。
+␂It's like it's begging me to fuck her harder.␂その動きはまるで、もっと気持ちよくなりたいとおねだりをしているようだ。␂她的那种动作就像在撒娇央求得到更多的快感。␂她的那種動作就像在撒嬌央求得到更多的快感。
+␂【Masaomi】：Ngh, gahh!␂【将臣】：「……んっ、くぅぅ……っ」␂【将臣】：「……嗯、呃唔唔……」␂【將臣】：「……嗯、呃唔唔……」
+␂At this rate, I'm gonna cum in no time.␂このままじゃあ、またイってしまう。␂这样下去的话又会射出来的。␂這樣下去的話又會射出來的。
+␂I shove my cock in as far inside as it'll go and then pause for a moment.␂……俺は腰を大きく動かすのを止めて、グッと奥まで差し込み直す。␂……我停下大力挺腰的动作，猛地把阴茎插回深处。␂……我停下大力挺腰的動作，猛地把陰莖插回深處。
+␂I take the opportunity to shift to a less intense angle. When I start again, it's with a quick, rocking motion instead of the big thrusts of earlier.␂そして、自分の一番楽な角度で、素早く小刻みなピストンに切り替えた。␂然后便用自己最轻松的角度，开始小幅度的快速抽插。␂然後便用自己最輕鬆的角度，開始小幅度的快速抽插。
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_109
+␂【Roka】：Nhaaahh!? Aaaahh! Haah, ah, ah, ah! This is new! What is this!? Aahh!␂【芦花】：「んああぁっ！？　あ、あ、あーーーっ！　はぁぁ……あっあっあっ、なにこれ、知らない……こんなの、しらないぃぃぃ……ああっ！」␂【芦花】：「嗯啊啊啊！？啊、啊、啊——！哈啊啊……啊啊啊、这是什么、没体验过……没体验过这样的……啊啊！」␂【蘆花】：「嗯啊啊啊！？啊、啊、啊——！哈啊啊……啊啊啊、這是什麼、沒體驗過……沒體驗過這樣的……啊啊！」
+␂Roka-nee's moans instantly turn more sultry.␂一瞬にして、芦花姉の声が蕩けていく。␂芦花姐的声音一下子变得放荡不堪。␂蘆花姊的聲音一下子變得放蕩不堪。
+␂I thought I was getting good reactions out of her before, but this is on another level!␂今までも十分反応がいいと思ってたけど……これは、これまで以上だ。␂我本以为之前的反应已经相当强烈了……但这次却更甚于前。␂我本以為之前的反應已經相當強烈了……但這次卻更甚於前。
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_110
+␂【Roka】：Nnnnghhh! Aaahh! Haah, haah, ah! Haaaaahh!␂【芦花】：「んんんんぅぅぅぅぅううう……ッ！　あっあっあっ、はぁぁ……はぁぁ、はぁぁぁぁーーー……ッッ！」␂【芦花】：「嗯嗯嗯嗯唔唔唔唔唔唔唔唔唔……！啊啊啊、哈啊啊……哈啊啊、哈啊啊啊啊————！」␂【蘆花】：「嗯嗯嗯嗯唔唔唔唔唔唔唔唔唔……！啊啊啊、哈啊啊……哈啊啊、哈啊啊啊啊————！」
+␂Wanting to see her expression melt with ecstasy, I continue my quicker fucking.␂蕩ける芦花姉の顔をもっと見ていたくて、俺はそのまま素早いピストンを続けていく。␂为了看到芦花姐更多放荡的表情，我继续快速抽插。␂為了看到蘆花姊更多放蕩的表情，我繼續快速抽插。
+␂Roka-nee's pussy squeezes down on me even tighter, clinging to my cock as it rocks in and out.␂にゅぽにゅぽと抜き差しを繰り返す度に、芦花姉の中が先ほどよりも激しい収縮を繰り返す。␂随着滋噗滋噗的反复抽插，芦花姐的体内也产生了比之前更强烈的反复收缩。␂隨著滋噗滋噗的反覆抽插，蘆花姊的體內也產生了比之前更強烈的反覆收縮。
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_111
+␂【Roka】：Hyah, nn, nnngh! Ah, ah, ah... Not so fast! It's tingling! I don't understand!␂【芦花】：「んぃ！　んぃ！　んぃぃぃぃっ！　あ、あ、あ、あっ、そんなに早くしちゃダメ、痺れて……わかんなくなるっ」␂【芦花】：「嗯咿！嗯咿！嗯咿咿咿咿！啊、啊、啊、啊、不可以这么快，麻掉了……头脑要变得一片空白了」␂【蘆花】：「嗯咿！嗯咿！嗯咿咿咿咿！啊、啊、啊、啊、不可以這麼快，麻掉了……頭腦要變得一片空白了」
+␂【Masaomi】：That means you're getting off, right?␂【将臣】：「それだけ、気持ちよくなってるってことだよね？」␂【将臣】：「这证明了你有多舒服对吧？」␂【將臣】：「這證明了妳有多舒服對吧？」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_112
+␂【Roka】：Does it? Nn, nn, nnngh! Nhaah, haah, haah, ahh!␂【芦花】：「それは……んっ、んっ、んんんーーーーッ……んぁっ！　はっ、はぁーっ、はぁーっ……んんっ！」␂【芦花】：「这个……嗯、嗯、嗯嗯嗯————嗯啊！哈、哈啊——哈啊——嗯嗯！」␂【蘆花】：「這個……嗯、嗯、嗯嗯嗯————嗯啊！哈、哈啊——哈啊——嗯嗯！」
+␂【Masaomi】：Which do you like best, Roka-nee? When I thrust normally, like this?␂【将臣】：「芦花姉は、どっちが好き？　こうして普通に擦られるのと」␂【将臣】：「你喜欢哪一种？像这样正常地摩擦」␂【將臣】：「妳喜歡哪一種？像這樣正常地摩擦」
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_113
+␂【Roka】：Nngh! Ah, ah, ah, aaahh!␂【芦花】：「んん、あ、あ、あ、あ、ああーーーーッ」␂【芦花】：「嗯嗯、啊、啊、啊、啊、啊啊————」␂【蘆花】：「嗯嗯、啊、啊、啊、啊、啊啊————」
+␂【Masaomi】：Or when I go in deep like this?␂【将臣】：「もっと深いところを擦られるの――」␂【将臣】：「还是摩擦深的地方——」␂【將臣】：「還是摩擦深的地方——」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_114
+␂【Roka】：Hyah!? Hnnngh! Ah, ahh! Haah, haah, aaaahhh!␂【芦花】：「んっ！？　ひぃぃぃっ！　んぁ、んぁっ！　あっあっあっあーーーーーーッ！」␂【芦花】：「嗯！？咿咿咿咿！嗯啊、嗯啊！啊啊啊啊——————！」␂【蘆花】：「嗯！？咿咿咿咿！嗯啊、嗯啊！啊啊啊啊——————！」
+␂Although the answer is obvious from her reactions, I stop and question her again.␂この反応で答えはわかったようなものだが……それでも俺は腰を止め、改めて芦花姉に問いかける。␂虽然她的这种反应等于揭晓了答案……但我还是停下腰的动作，重新对芦花姐问道。␂雖然她的這種反應等於揭曉了答案……但我還是停下腰的動作，重新對蘆花姊問道。
+␂【Masaomi】：Which do you prefer?␂【将臣】：「どっちの方が好き？」␂【将臣】：「你喜欢哪一种？」␂【將臣】：「妳喜歡哪一種？」
+␂Roka-nee glares up at me, her huge breasts heaving up and down.␂そのおっぱいを大きく上下させながら、芦花姉は恨めしそうな目で俺を見上げてきた。␂胸部剧烈起伏的芦花姐，用一种幽怨的眼神仰视我。␂胸部劇烈起伏的蘆花姊，用一種幽怨的眼神仰視我。
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_115
+␂【Roka】：Hyah, haah, haah, haah... Haah, ahh... You already know the answer to that. Do I really have to say it?␂【芦花】：「はひっ、はっ、はぁーっ、はぁーっ……はっ、はぁっ、はぁっ……知ってるくせに。言わなきゃダメ？」␂【芦花】：「哈呼、哈、哈啊——哈啊——哈、哈啊、哈啊……明知故问。我不能不回答吗？」␂【蘆花】：「哈呼、哈、哈啊——哈啊——哈、哈啊、哈啊……明知故問。我不能不回答嗎？」
+␂【Masaomi】：Yep, you really have to say it.␂【将臣】：「うん、言わなきゃダメ」␂【将臣】：「嗯，不能不答」␂【將臣】：「嗯，不能不答」
+voice0 ０６・芦花/rok522_116
+␂【Roka】：Ngh, nnn... Wh-When you do it normally?␂【芦花】：「んんっ……んんん……ふ、普通に、擦られる方……？」␂【芦花】：「嗯嗯……嗯嗯嗯……喜、喜欢正常地摩擦……？」␂【蘆花】：「嗯嗯……嗯嗯嗯……喜、喜歡正常地摩擦……？」
+␂【Masaomi】：Liar.␂【将臣】：「嘘吐き」␂【将臣】：「骗人」␂【將臣】：「騙人」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_117
+␂【Roka】：Hnnngh!? Ah, aahh! Aaahh! Oh god, no! You're going in so deep! Nnhaahh!␂【芦花】：「んぃぃぃぃぃぃ！？　あっ、あーっ！　あーっ！　それ違う、違うよっ、深いところを擦ってるぅぅ……んんぁぁぁっ！！」␂【芦花】：「嗯咿咿咿咿咿咿咿！？啊、啊——啊——！这样不对，不对啦，你摩擦的是深处……嗯嗯啊啊啊！！」␂【蘆花】：「嗯咿咿咿咿咿咿咿！？啊、啊——啊——！這樣不對，不對啦，你摩擦的是深處……嗯嗯啊啊啊！！」
+␂【Masaomi】：Because you lied.␂【将臣】：「芦花姉が嘘を吐くからだよ」␂【将臣】：「还不是因为你说谎」␂【將臣】：「還不是因為妳說謊」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_118
+␂【Roka】：Ah, ahh! Aaahh! S-Sorry! I'm sorry for lying!␂【芦花】：「あっ、あーっ！　あーっ！　ご、ゴメンナサイ、嘘吐いてゴメンナサイっ」␂【芦花】：「啊、啊——！啊——！对、对不起、对不起我说谎了」␂【蘆花】：「啊、啊——！啊——！對、對不起、對不起我說謊了」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_119
+␂【Roka】：I actually like it deep... I love it when you shove it deep in my pussy. Nn, haahh! Aahh!␂【芦花】：「本当は、深いところの方が好き……深い方が気持ちよくて……んっ、んぁぁ！　ああああっ！」␂【芦花】：「其实我喜欢摩擦更深的地方……摩擦深处更舒服……嗯、嗯啊啊！啊啊啊啊！」␂【蘆花】：「其實我喜歡摩擦更深的地方……摩擦深處更舒服……嗯、嗯啊啊！啊啊啊啊！」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_120
+␂【Roka】：Wh-Why!? Why're you pounding so hard!? Ah, ah! I said not so deeeep!␂【芦花】：「な、なんでぇ！？　なんでまた強くしちゃうのぉ！？　あっあっあっあっ深いの、ダメだってばっ！」␂【芦花】：「为、为什么！？为什么又插得那么用力！？啊啊啊啊、不可以那么深啦！」␂【蘆花】：「為、為什麼！？為什麼又插得那麼用力！？啊啊啊啊、不可以那麼深啦！」
+␂【Masaomi】：It's your reward for being honest.␂【将臣】：「正直に言ってくれたご褒美」␂【将臣】：「这是你诚实的奖励」␂【將臣】：「這是妳誠實的獎勵」
+voice0 ０６・芦花/rok522_121
+␂【Roka】：Aaah! You're going deep no matter what I say... You idiooot! Aaahh!␂【芦花】：「ああああっ……どっちにしても、深いの、するんじゃない……ばかばかぁっ、ああぁぁあっ！」␂【芦花】：「啊啊啊啊……不管选哪个都是往深处插嘛……笨蛋笨蛋、啊啊啊啊啊！」␂【蘆花】：「啊啊啊啊……不管選哪個都是往深處插嘛……笨蛋笨蛋、啊啊啊啊啊！」
+␂Fluids gush out from where we're joined.␂ピストンを繰り返していくうちに、グチュグチュと中から溢れる粘液の量が増していく。␂在反复抽插的过程中，从小穴内淌出的粘稠液体也不断增加。␂在反覆抽插的過程中，從小穴內淌出的黏稠液體也不斷增加。
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_122
+␂【Roka】：Ah! Ahh! You're pounding my pussy, and it's tingling! Aaahh!␂【芦花】：「あーっ！　あーっ！　ずぼずぼってされたら、痺れちゃうよぉ……ああああっ！」␂【芦花】：「啊——！啊——！被这么用力地不停抽插的话，会麻掉的啊……啊啊啊啊！」␂【蘆花】：「啊——！啊——！被這麼用力地不停抽插的話，會麻掉的啊……啊啊啊啊！」
+␂【Masaomi】：Your pussy's really doing a number on me.␂【将臣】：「芦花姉の中、凄いことになってる」␂【将臣】：「芦花姐的里面已经泛滥得不成样子了」␂【將臣】：「蘆花姊的裡面已經泛濫得不成樣子了」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_123
+␂【Roka】：Hyah, ah, aaah! Oh god! It's tingling so much it can't memorize your cock!␂【芦花】：「はひっ、はひっ！　ああああ、だめだめ、こんなに痺れたら、おち●ぽ覚えられないっ」␂【芦花】：「哈咿、哈咿！啊啊啊啊、不行不行，麻成这样的话就记不住肉棒了」␂【蘆花】：「哈咿、哈咿！啊啊啊啊、不行不行，麻成這樣的話就記不住肉棒了」
+␂【Masaomi】：Then I'll keep doing it until it does remember.␂【将臣】：「覚えるまで、何度でもやってあげるから」␂【将臣】：「我会一直干到你记住为止的」␂【將臣】：「我會一直幹到妳記住為止」
+voice0 ０６・芦花/rok522_124
+␂【Roka】：Aahnn! If you do that... I'll lose my mind!␂【芦花】：「ああんっ、そんなことされたら……アタシ、おかしくなっちゃうっ」␂【芦花】：「啊啊嗯、要是被那样弄的话……我会疯掉的」␂【蘆花】：「啊啊嗯、要是被那樣弄的話……我會變奇怪的」
+␂【Masaomi】：Go ahead and lose it―I'm already losing mine. So come on and join me.␂【将臣】：「おかしくなっていいよ。俺なんて、もうとっくにおかしくなってる。だから芦花姉もおかしくなって――」␂【将臣】：「疯掉也罢。像我早就已经疯了。所以芦花姐也跟我一起陷入疯狂——」␂【將臣】：「變奇怪也罷。像我早就已經變得奇怪了。所以蘆花姊也跟我一起陷入瘋狂——」
+␂【Masaomi】：No, I'll make you lose it! I'll drive you crazy!␂【将臣】：「いや、俺がおかしくさせる。芦花姉のこと、おかしくさせるから」␂【将臣】：「不，我来让你陷入疯狂。我会让芦花姐如痴如狂的」␂【將臣】：「不，我來讓妳陷入瘋狂。我會讓蘆花姊如痴如醉的」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_125
+␂【Roka】：Nnnhaaaahh! Ah, no, not so deep! It's so good!␂【芦花】：「んんああぁぁぁぁッ！　あっ、あっ、だめ、深いのだめぇ、気持ちいいのやだぁ……」␂【芦花】：「嗯嗯啊啊啊啊啊啊啊！啊、啊、不行、不可以那么深、不可以那么爽……」␂【蘆花】：「嗯嗯啊啊啊啊啊啊啊！啊、啊、不行、不可以那麼深、不可以那麼舒服……」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_126
+␂【Roka】：Ah, haah, haah! I feel weird! It feels weird inside! Ah, ah, ah, ah, aaaaahhh!␂【芦花】：「あっ、あーっ！　あーっ！　変なの、身体の奥の方が変で、あっあっあっあっああぁぁああぁぁッッ！」␂【芦花】：「啊、啊——！啊——！好奇怪，身体的深处感觉好奇怪，啊啊啊啊啊啊啊啊啊啊啊啊！」␂【蘆花】：「啊、啊——！啊——！好奇怪，身體的深處感覺好奇怪，啊啊啊啊啊啊啊啊啊啊啊啊！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_127
+␂【Roka】：Nnngh! Agh, ah, ah, ah... Ah, haah, haah, haahh...␂【芦花】：「んんんん！　んぐ……ッ、ひぐっ、んぁ……はッ、はぁ、はぁ、はぁ、はうぅぅ……ぅんっ」␂【芦花】：「嗯嗯嗯嗯！嗯咕……呃咕、嗯啊……哈、哈啊、哈啊、哈啊、哈唔唔唔……唔嗯」␂【蘆花】：「嗯嗯嗯嗯！嗯咕……呃咕、嗯啊……哈、哈啊、哈啊、哈啊、哈唔唔唔……唔嗯」
+␂Roka-nee spasms wildly.␂何度も何度も、ビクンビクンッと激しく身体を痙攣させる芦花姉。␂芦花姐的身体一次又一次地剧烈痉挛。␂蘆花姊的身體一次又一次地劇烈痙攣。
+␂At the same time, her inner walls clamp down so tightly it almost hurts.␂同時に、中の粘膜がキューーーッと痛いぐらいにベッタリと締め付けて来る。␂同时体内的粘膜也紧紧裹上来，我甚至有种被勒得生疼的感觉。␂同時體內的黏膜也緊緊裹上來，我甚至有種被勒得發痛的感覺。
+␂I've never felt such pressure before. I have no choice but to stop until it subsides.␂今までに経験したことのない締め付けに、思わず俺は動きを止めてしまう。␂从未体验过的紧度，让我不由地停下了动作。␂從未體驗過的緊度，讓我不由自主地停下了動作。
+voice0 ０６・芦花/rok522_128
+␂【Roka】：Nn, nn, nnnngh! Hwaah, haah, haah... Haaahh...␂【芦花】：「んっ……んッ……んんんーーーー……ぷぁ、はっ、はぁ、はぁ、はぁ、はぁ、はぁぁぁぁ……」␂【芦花】：「嗯……嗯……嗯嗯嗯————噗啊、哈、哈啊、哈啊、哈啊、哈啊、哈啊啊啊啊……」␂【蘆花】：「嗯……嗯……嗯嗯嗯————噗啊、哈、哈啊、哈啊、哈啊、哈啊、哈啊啊啊啊……」
+␂【Masaomi】：R-Roka-nee, you okay?␂【将臣】：「ろ、芦花姉……大丈夫？」␂【将臣】：「芦、芦花姐……你没事吧？」␂【將臣】：「蘆、蘆花姊……妳沒事吧？」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_129
+␂【Roka】：N-No... I'm not okay at all. Haah, haah... Your pounding made my tummy feel all weird.␂【芦花】：「だ……大丈夫じゃない……全然大丈夫じゃないよ、はぁ、はぁ……ずぽずぽするから、お腹が変になっちゃったじゃない」␂【芦花】：「怎……怎么可能没事……完全就是出大事了，哈啊、哈啊……都怪你插得这么用力，肚子里感觉好怪啊」␂【蘆花】：「怎……怎麼可能沒事……完全就是出大事了，哈啊、哈啊……都怪你插得這麼用力，肚子裡感覺好怪啊」
+␂【Masaomi】：Weird in what way?␂【将臣】：「変って、どんな風に？」␂【将臣】：「怎么个怪法？」␂【將臣】：「怎麼個怪法？」
+voice0 ０６・芦花/rok522_130
+␂【Roka】：It's like it's burning deep inside... Like the tingles are spreading out across my whole body. Haah, haah...␂【芦花】：「なんか、奥の方から熱くなって……全身に痺れが広がるみたいで……はぁ、はぁ…」␂【芦花】：「好像有股热量从里面冒出来……酥麻的感觉扩散到了全身……哈啊、哈啊…」␂【蘆花】：「好像有股熱量從裡面冒出來……酥麻的感覺擴散到了全身……哈啊、哈啊…」
+voice0 ０６・芦花/rok522_131
+␂【Roka】：It feels like my pussy's melting. Haah, haah... It's not actually melting, is it?␂【芦花】：「もうね、なんかおま●こ、溶けちゃったみたいなの……はぁ、はぁ……本当に、溶けちゃってないよね？」␂【芦花】：「感觉啊，小穴好像真的像溶化了一样……哈啊、哈啊……其实应该并没有溶化吧？」␂【蘆花】：「感覺啊，小穴好像真的像溶化了一樣……哈啊、哈啊……其實應該並沒有溶化吧？」
+␂【Masaomi】：No, it's not melting.␂【将臣】：「溶けてないよ」␂【将臣】：「没有溶化哦」␂【將臣】：「沒有溶化哦」
+␂In fact, it's tighter around me than ever before.␂むしろ逆だ。今までにないぐらい。締め付けてくれてるんだから。␂事实正好相反。她的小穴从没有这么紧过。␂事實正好相反。她的小穴從沒有這麼緊過。
+␂Looking down to where we're joined, I see cloudy white fluid leaking out.␂改めて、芦花姉のソコを確認すると……白く濁った粘液が溢れていた。␂我再看了看芦花姐的私处……那里冒着白色浑浊的粘液。␂我再看了看蘆花姊的私處……那裡冒著白色渾濁的黏液。
+␂Unlike the clear juices from before, this looks more like my semen...␂芦花姉が今まで出していた透明な粘液とは違う、まるで俺の精液みたいだ……。␂这跟她之前淌出来的透明粘液不同，看着就像我的精液一样……␂這跟她之前淌出來的透明黏液不同，看起來就像我的精液一樣……
+␂But I haven't cum yet, which means this is from her.␂でも、俺はまだイっていないから……これを出したのは、芦花姉という事になる。␂但是我还没有射……所以这些粘液是芦花姐自己流出来的。␂但是我還沒有射……所以這些黏液是蘆花姊自己流出來的。
+␂【Masaomi】：Roka-nee... Do you think you came?␂【将臣】：「芦花姉……もしかして、これってイったんじゃないの？」␂【将臣】：「芦花姐……你下面流出来的……你不会已经高潮了吧？」␂【將臣】：「蘆花姊……這是從妳下面流出來的……妳不會已經高潮了吧？」
+voice0 ０６・芦花/rok522_132
+␂【Roka】：Huh? I... came?␂【芦花】：「え……？　アタシ……イっちゃったの？」␂【芦花】：「哎……？我……高潮了吗？」␂【蘆花】：「哎……？我……高潮了嗎？」
+␂【Masaomi】：I dunno, but it felt different from before, right?␂【将臣】：「わかんないけど……今までとは全然違うんでしょ？」␂【将臣】：「我也不确定……但是感觉跟以往完全不同吧？」␂【將臣】：「我也不確定……但是感覺跟以往完全不同吧？」
+␂【Masaomi】：If it's that different, then maybe it was an orgasm?␂【将臣】：「そんなに違うのなら、イったってことなんじゃ……？」␂【将臣】：「既然差别那么大，那可能就是高潮了吧……？」␂【將臣】：「既然差別那麼大，那可能就是高潮了吧……？」
+voice0 ０６・芦花/rok522_133
+␂【Roka】：Haah, haah... Nn, ahh... Haah, haah...␂【芦花】：「はぁ……はぁ……んっ、んぁぁ……はぁ……はぁ……」␂【芦花】：「哈啊……哈啊……嗯、嗯啊啊……哈啊……哈啊……」␂【蘆花】：「哈啊……哈啊……嗯、嗯啊啊……哈啊……哈啊……」
+␂【Masaomi】：Roka-nee... Wanna test it out again?␂【将臣】：「芦花姉……もう一回、試してみようか？」␂【将臣】：「芦花姐……再试一次吧？」␂【將臣】：「蘆花姊……再試一次吧？」
+voice0 ０６・芦花/rok522_134
+␂【Roka】：Test it? As in, right now? Haah, haah... I'm kinda scared.␂【芦花】：「試すって……今の、もう一回……するの？　はぁ、はぁ……んっ、ちょっと怖いかも」␂【芦花】：「你是指……刚才的事……要再做一次？哈啊、哈啊……嗯、我有点害怕」␂【蘆花】：「你是指……剛才的事……要再做一次？哈啊、哈啊……嗯、我有點害怕」
+␂【Masaomi】：It's okay, I've got you.␂【将臣】：「ちゃんと俺が支えててあげる」␂【将臣】：「我会好好扶着你的」␂【將臣】：「我會好好扶著妳的」
+␂【Masaomi】：Or do you not want to experience it again?␂【将臣】：「それとも、もう二度と味わいたくない？」␂【将臣】：「还是说你再也不想体验那种感觉了？」␂【將臣】：「還是說妳再也不想體驗那種感覺了？」
+voice0 ０６・芦花/rok522_135
+␂【Roka】：I... do, but... Haah, haah...␂【芦花】：「そんな、ことは……ないけど……はぁ、はぁ……」␂【芦花】：「那倒……不是……哈啊、哈啊……」␂【蘆花】：「那倒……不是……哈啊、哈啊……」
+voice0 ０６・芦花/rok522_136
+␂【Roka】：But it was so much more intense than anything I've felt before... My mind went totally blank. Haah, haah... It was scary.␂【芦花】：「でも今までに経験したことないぐらい気持ちよくて……頭が真っ白になっちゃって……はぁ、はぁ、怖いぐらい」␂【芦花】：「不过我从未体验过这么舒服的感觉……脑子都变得一片空白……哈啊、哈啊、舒服到让人后怕」␂【蘆花】：「不過我從未體驗過這麼舒服的感覺……腦子都變得一片空白……哈啊、哈啊、舒服到讓人害怕」
+␂【Masaomi】：I-It was that intense?␂【将臣】：「そ、そんなに？」␂【将臣】：「有、有这么爽？」␂【將臣】：「有、有這麼離譜？」
+voice0 ０６・芦花/rok522_137
+␂【Roka】：But it did feel good. I dunno... Now I kinda do wanna try it again. Haah, ahh!␂【芦花】：「でも、気持ちよくて……ああ、どうしよう……そう言われたら試したくなってきちゃう、はぁ、はぁ……はぁ、はぁ……」␂【芦花】：「但是真的很舒服……啊啊、怎么办……听你这么一说我又想试了、哈啊、哈啊……哈啊、哈啊……」␂【蘆花】：「但是真的很舒服……啊啊、怎麼辦……聽你這麼一說我又想試了、哈啊、哈啊……哈啊、哈啊……」
+␂There's a tinge of heated anticipation to her heavy breathing.␂芦花の荒い息に、どこか期待するような熱が混じり始める。␂芦花姐的喘息开始变得急促而火热，混入了一丝期待之情。␂蘆花姊的喘息開始變得急促而火熱，混入了一絲期待之情。
+␂【Masaomi】：Okay, I'm gonna start moving again.␂【将臣】：「じゃあ、また動くよ？」␂【将臣】：「那我继续动了哦？」␂【將臣】：「那我繼續動了哦？」
+voice0 ０６・芦花/rok522_138
+␂【Roka】：Haah, haah, haah, haah... Mm, okay.␂【芦花】：「はぁ、はぁ、はぁ、はぁ……んっ……うん……」␂【芦花】：「哈啊、哈啊、哈啊、哈啊……唔……嗯……」␂【蘆花】：「哈啊、哈啊、哈啊、哈啊……唔……嗯……」
+␂Looking up at me with watery eyes, she slowly nods her consent.␂芦花姉は、潤んだ瞳を浮かべて、ゆっくりと頷いて答えた。␂芦花姐睁着水灵灵的双眸，慢慢地点头答道。␂蘆花姊睜著水靈靈的雙眸，慢慢地點頭答道。
+voice0 ０６・芦花/rok522_139
+␂【Roka】：You won't get your satisfaction staying still, so go ahead and move.␂【芦花】：「………まー坊も、このままじゃ治まりつかないもんね……動いて、いいよ」␂【芦花】：「………毕竟现在这样阿将也没法尽兴啊……你可以，动了哦」␂【蘆花】：「………畢竟現在這樣阿將也沒辦法盡興啊……你可以，動了哦」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_140
+␂【Roka】：Haah, haah, haah, haah... Hahh! Ahnnnn!␂【芦花】：「はぁ、はぁ、はぁ、はぁ……んんっ！　んんっ！　んんんんーーーーーー……ッッ！！」␂【芦花】：「哈啊、哈啊、哈啊、哈啊……嗯嗯！嗯嗯！嗯嗯嗯嗯——————！！」␂【蘆花】：「哈啊、哈啊、哈啊、哈啊……嗯嗯！嗯嗯！嗯嗯嗯嗯——————！！」
+␂I shove my hips forward to meet hers.␂芦花姉の腰に自分の腰を押し付ける。␂我把自己的腰顶向芦花姐的腰。␂我把自己的腰頂向蘆花姊的腰。
+␂Then I push even further, forcing my way into her depths.␂そして、さらにそこから奥の粘膜を押し上げるように、グイグイと腰を常に押し出していく。␂然后开始奋力挺动腰部，就像要把深处的粘膜继续往上顶。␂然後開始奮力挺動腰部，就像要把深處的黏膜繼續往上頂。
+␂I've learned that I can hold myself back from orgasming if I refrain from thrusting in and out.␂今まで動いてきた中で、少しわかった……ピストンみたいに激しく腰を引き抜かない方が、射精は我慢できる。␂之前的动作让我明白了一件事……只要不用像活塞一样用腰激烈抽插的方式，就能忍住射精冲动。␂之前的動作讓我明白了一件事……只要不用像活塞一樣用腰激烈抽插的方式，就能忍住射精衝動。
+␂This time I grind into her, stimulating her pussy while enjoying its wet heat around my length.␂俺はより長く、芦花姉の温もりを味わうために、ピストンではなく、おま●こを揺さぶるように刺激を与えていく。␂为了能够更长时间地体味芦花姐的温暖，我不再激烈抽插，而是像晃动小穴一样对她施加刺激。␂為了能夠更長時間地感受蘆花姊的溫暖，我不再激烈抽插，而是像晃動小穴一樣對她施加刺激。
+voice0 ０６・芦花/rok522_141
+␂【Roka】：Ayee, hnngh! Ah, haah, haah, ahh!␂【芦花】：「んぃ！　んぃっ！　んっ！　んんっ！　あっ、はぁっ、はぁっ、はぁっ、はぁっ」␂【芦花】：「嗯咿！嗯咿！嗯！嗯嗯！啊、哈啊、哈啊、哈啊、哈啊」␂【蘆花】：「嗯咿！嗯咿！嗯！嗯嗯！啊、哈啊、哈啊、哈啊、哈啊」
+␂【Masaomi】：How's it feel, Roka-nee? Does it hurt?␂【将臣】：「どう、芦花姉？　痛くない？」␂【将臣】：「感觉怎么样，芦花姐？会痛吗？」␂【將臣】：「感覺怎麼樣，蘆花姊？會痛嗎？」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_142
+␂【Roka】：Ngh! I'm fine. It doesn't hurt... Haah, haah, haah, nnngh!␂【芦花】：「んっ……へいき……いたくなんて……はぁ、はぁ、はぁ……んっ、んーーーっ」␂【芦花】：「嗯……没事……一点不痛……哈啊、哈啊、哈啊……嗯、嗯——」␂【蘆花】：「嗯……沒事……一點都不痛……哈啊、哈啊、哈啊……嗯、嗯——」
+␂Just seconds ago she was calm, but now she's already in disarray again.␂少しは落ち着き始めていた芦花姉が、再び乱れていく。␂稍微有些恢复平静的芦花姐，再度乱了阵脚。␂稍微有些恢復平靜的蘆花姊，再度亂了陣腳。
+␂I think it's probably okay to keep going like this.␂このまま続けて……大丈夫っぽいな。␂用这个方式继续下去……好像没问题。␂用這個方式繼續下去……好像沒問題。
+␂I gradually pick up the pace.␂そうして俺は、少しずつ速度を上げていく。␂而我开始逐渐提升速度。␂而我開始逐漸提升速度。
+voice0 ０６・芦花/rok522_143
+␂【Roka】：Ah, haah, ahh! Haahh, ahh! Haah, haah, nngh!␂【芦花】：「ああっ、はぁっ、はぁっ……へぁぁ、あはぁ、はぁ、へぁぁぁ……んんっ」␂【芦花】：「啊啊、哈啊、哈啊……诶啊啊、啊哈啊、哈啊、嘿啊啊啊……嗯嗯」␂【蘆花】：「啊啊、哈啊、哈啊……欸啊啊、啊哈啊、哈啊、嘿啊啊啊……嗯嗯」
+␂She's losing the strength to even moan as I stir up her pussy with my cock.␂おま●こを揺らされる度に、芦花姉の声から力が失われていく。␂在小穴一次次的摇晃下，芦花姐的呻吟渐渐没了力道。␂在小穴一次次的搖晃下，蘆花姊的呻吟漸漸失去了力道。
+␂Her skin is flushed, and her expression is going slack. It's like her cognitive abilities have left her.␂肌は紅く染まり、その瞳からは意思の光が失われていくみたいに、蕩け出していた。␂她的肌肤染成一片红通，眼神涣散，瞳孔好像在逐渐失去神志。␂她的肌膚染成一片紅通，眼神渙散，瞳孔好像在逐漸失去神志。
+␂【Masaomi】：Looks like you're enjoying this.␂【将臣】：「芦花姉……気持ちよさそうだ……」␂【将臣】：「芦花姐……你好像很舒服的样子……」␂【將臣】：「蘆花姊……妳好像很舒服的樣子……」
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_144
+␂【Roka】：Yeah, it feels good. Ah, ahh! Yes, like that!␂【芦花】：「ん、うん……気持ちいいの……あ、はぁ、はぁ……それ、いいの……」␂【芦花】：「唔、嗯……好舒服啊……啊、哈啊、哈啊……这样、好棒……」␂【蘆花】：「唔、嗯……好舒服啊……啊、哈啊、哈啊……這樣、好棒……」
+␂【Masaomi】：Here? Like this?␂【将臣】：「ここ？　ここら辺が、気持ちいい？」␂【将臣】：「这里？是这边很舒服吗？」␂【將臣】：「這裡？是這邊很舒服嗎？」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_145
+␂【Roka】：Ah, aaahh! Yes, there! Right there! Nnhaah, ah, ah, ahh, aaahh!␂【芦花】：「あっあっああーーっ！　そこ、そこそこっ……んぁっ、はぁ、はぁ、あひぃっ……はぁぁぁぁ……」␂【芦花】：「啊啊啊啊——！那里、那里那里……嗯啊、哈啊、哈啊、啊咿咿……哈啊啊啊啊啊……」␂【蘆花】：「啊啊啊啊——！那裡、那裡那裡……嗯啊、哈啊、哈啊、啊咿咿……哈啊啊啊啊啊……」
+␂I push up into her tight passage, gyrating my hips to grind into her.␂絡みつく粘膜をさらに押し込むように、腰をズンズンと押し込み続ける。␂我继续用力顶腰，好像要把紧紧裹住的粘膜往里推。␂我繼續用力頂腰，好像要把緊緊裹住的黏膜往裡推。
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_146
+␂【Roka】：Hyah, hnngh! There! I love it when you shove it in like that!␂【芦花】：「んぃ！　んぃぃ！　それ、あっ、あッ……ズンズンって、ぁぁぁ……それ、すきかもぉ」␂【芦花】：「嗯咿！嗯咿咿！那里、啊、啊……好用力、啊啊啊……这感觉，我可能很喜欢」␂【蘆花】：「嗯咿！嗯咿咿！那裡、啊、啊……好用力、啊啊啊……這感覺，我可能很喜歡」
+␂【Masaomi】：I know. I can tell from how your face is going slack. You look so cute.␂【将臣】：「知ってる。だって芦花姉の顔、蕩けて、ますます可愛くなってるから」␂【将臣】：「我知道。因为你的表情放荡不堪，变得越来越可爱了」␂【將臣】：「我知道。因為妳的表情放蕩不已，變得越來越可愛了」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_147
+␂【Roka】：Hyah, ah, aahh! It feels so good! There, do it harder! Nngh!␂【芦花】：「んぁ、はひっ、はひぃ……ぁぁぁぁ……ズンズンくるの、ぎもぢぃぃぃぃ……ッッ。そこ、もっと……んんっ」␂【芦花】：「嗯啊、哈咿、哈咿……啊啊啊啊……用力顶进来，好舒服……那里、再用力……嗯嗯」␂【蘆花】：「嗯啊、哈咿、哈咿……啊啊啊啊……用力頂進來，好舒服……那裡、再用力……嗯嗯」
+␂【Masaomi】：I know just how you like it, Roka-nee.␂【将臣】：「わかってるよ、芦花姉」␂【将臣】：「我明白，芦花姐」␂【將臣】：「我明白，蘆花姊」
+voice0 ０６・芦花/rok522_148
+␂【Roka】：Aaaahh! Yes, there! Haah, hyah ah, ahnnn!␂【芦花】：「ああああああッ！　それ、それぇ……はぁぁ、はひっ、はひぃ……んぃぃぃ……ッ！」␂【芦花】：「啊啊啊啊啊啊！就、就是那样……哈啊啊、哈咿、哈咿……嗯」␂【蘆花】：「啊啊啊啊啊啊！就、就是那樣……哈啊啊、哈咿、哈咿……嗯」
+voice0 ０６・芦花/rok522_149
+␂【Roka】：I'm a dirty girl, aren't I? I can't believe I'm begging for it. I'm sorry I'm so lewd.␂【芦花】：「アタシ、えっちだよね。おねだりするなんて、いやらしいよね……ごめんね、えっちでごめんね」␂【芦花】：「我真淫荡啊。居然主动求欢，太下流了……对不起，对不起我这么淫荡」␂【蘆花】：「我真淫蕩啊。居然主動求歡，太下流了……對不起，對不起我這麼淫蕩」
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_150
+␂【Roka】：But I want it... I want you to fuck me! Ahh, I can't take it!␂【芦花】：「でも、して欲しいの……ズンズンってして欲しい……ぁぁぁっ、もうやだぁ……」␂【芦花】：「但是，我想要……要你用力插……啊啊啊、真讨厌……」␂【蘆花】：「但是，我想要……要你用力插……啊啊啊、真討厭……」
+␂【Masaomi】：What do you mean? I love my dirty Onee-san. So feel free to get even wilder.␂【将臣】：「何言ってるんだよ。エッチなお姉さんは、大好きだよ。だからもっと乱れていいぐらいだ」␂【将臣】：「你在说什么啊。我最喜欢淫荡的芦花姐了。所以你再浪一点才更好」␂【將臣】：「妳在說什麼啊。我最喜歡淫蕩的蘆花姊了。所以妳再淫亂一點更好」
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_151
+␂【Roka】：Ah, haah, ahh! Then, fuck me harder! Ngh, nhaahh!␂【芦花】：「んひっ、はぁ、はぁ……じゃあもっと、あああ、もっとズポズポって……んっ、んぁぁぁあっ！」␂【芦花】：「嗯咿、哈啊、哈啊……那就继续，啊啊啊，继续插我……嗯、嗯啊啊啊啊！」␂【蘆花】：「嗯咿、哈啊、哈啊……那就繼續，啊啊啊，繼續插我……嗯、嗯啊啊啊啊！」
+␂Gladly responding to her request, I continue grinding hard into her.␂リクエストに応えて、芦花姉の奥を強く揺らし続ける。␂我如她所愿，不停地用力撼动芦花姐的深处。␂我如她所願，不停地用力撼動蘆花姊的深處。
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_152
+␂【Roka】：Ngh, nn! Ah, haah, haah, haahh! Ah, aah! What is this... This is unbelievable!␂【芦花】：「んぐっ、んんんっ……ぅあっ、はぁ、はぁ、はぁ……あ、ああ、どうしよう……これ、とんでもないよぉ」␂【芦花】：「嗯咕、嗯嗯嗯……唔啊、哈啊、哈啊、哈啊……啊、啊啊，怎么办……要出大事了啦」␂【蘆花】：「嗯咕、嗯嗯嗯……唔啊、哈啊、哈啊、哈啊……啊、啊啊，怎麼辦……要出大事了啦」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_153
+␂【Roka】：Ah, I knew it, I can't take this! I really can't! Ah, ah, ahh! Hnnnngh!␂【芦花】：「あっ、やっぱりダメっ……ほんと、だめっ……あっ、あっ、あっ！　んっ、んんぃぃぃぃっっ！！」␂【芦花】：「啊，果然不行……真的不行了……啊、啊、啊！嗯、嗯嗯咿咿咿咿！！」␂【蘆花】：「啊，果然不行……真的不行了……啊、啊、啊！嗯、嗯嗯咿咿咿咿！！」
+␂While her expression is loose and pliant, her body is tensing up and flailing as though trying to escape the onslaught of pleasure.␂顔の蕩け具合に比例するように、快感から逃げるようにジタバタと暴れ始める芦花姉。␂随着表情越来越放荡，芦花姐开始手忙脚乱地想要逃脱快感。␂隨著表情越來越放蕩，蘆花姊開始手忙腳亂地想要逃脫快感。
+␂I lean in against her to pin her down.␂俺は腰に体重をかけて芦花姉の動きを封じてしまう。␂我把体重压在腰上，制止了芦花姐的动作。␂我把體重壓在腰上，制止了蘆花姊的動作。
+sprite0 change ev606a/Ba+ev606a/Bc>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_154
+␂【Roka】：Mm, nnngh! Nn, nnhaahh! Ah, ah, ah! My mind's going blank agaiiin! Nnngh!␂【芦花】：「んっ、んんーーーーッ！　んぁ、んぁぁぁ！　\nあっあっあっ！　また、まっしろになっちゃぅぅ\n……んんっ！」␂【芦花】：「嗯、嗯嗯————！嗯啊、嗯啊啊啊！啊啊啊！又、又要一片空白了……嗯嗯！」␂【蘆花】：「嗯、嗯嗯————！嗯啊、嗯啊啊啊！啊啊啊！又、又要一片空白了……嗯嗯！」
+␂【Masaomi】：Haah, haah! Nngh! Your pussy's sucking me in!␂【将臣】：「はぁ、はぁ……んっ、芦花姉、吸い付いてきてる……っ」␂【将臣】：「哈啊、哈啊……嗯，芦花姐吸上来了……」␂【將臣】：「哈啊、哈啊……嗯，蘆花姊吸上來了……」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_155
+␂【Roka】：Ah, aaahh! I can't help it! I'm a mess. I can't think of anything but your cock. It's turning my mind to mush!␂【芦花】：「あっ、あぁぁあーー……っ、わかんないっ、わかんないの……あたまの中まで、ドロドロ……おち●ぽでドロドロになっちゃってる」␂【芦花】：「啊、啊啊啊啊——没法思考，没法思考了啊……连脑袋里都是粘乎乎的……被肉棒弄成粘乎乎的啦」␂【蘆花】：「啊、啊啊啊啊——沒辦法思考，沒辦法思考了啊……連腦袋裡都是黏答答的……被肉棒弄成黏答答的啦」
+␂While her outer body struggles, her inner walls tell a different story.␂身体は快感から逃げるように暴れる芦花姉だが、中の粘膜は様子が違う。␂芦花姐的身体为了逃脱快感而拼命挣扎，然后她体内粘膜的情形却大不相同。␂蘆花姊的身體為了逃脫快感而拚命掙扎，然後她體內黏膜的情形卻大不相同。
+␂Her pussy is squeezing down with incredible pressure, like it's begging me for more.␂『もっともっと』とねだるように、キュゥッ……と締め上げてきている。␂粘膜就像在求我继续做下去一样，紧紧地裹了上来。␂黏膜就像在求我繼續做下去一樣，緊緊地裹了上來。
+␂【Masaomi】：R-Roka-nee... You're so tight!␂【将臣】：「ろっ、芦花姉……キツっ……」␂【将臣】：「芦、芦花姐……好紧……」␂【將臣】：「蘆、蘆花姊……好緊……」
+␂Even without thrusting, the pressure is so good that I'm on the verge of cumming.␂そんなに締められると、ピストン運動しなくても気持ちよすぎて……出そうになる。␂这么紧的话，就算不做活塞运动也爽过头了……感觉要射出来了。␂這麼緊的話，就算不做活塞運動也爽過頭……感覺要射出來了。
+␂Yet Roka-nee seems to be in an even more desperate state than me.␂だが、芦花姉は俺以上に、余裕がないらしい。␂但是芦花姐的状况好像比我还狼狈。␂但是蘆花姊的狀況好像比我還狼狽。
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_156
+␂【Roka】：Mm, NNNGH! No, nooo! I can't mooove! Ah, ah, ahh!␂【芦花】：「んっ、んんんーーーッッ！　ああんっ、だめ、だめーーぇ……また、力がはいらなくなってぇ……あ、あっ、あーっ」␂【芦花】：「嗯、嗯嗯嗯———！啊啊嗯、不行、不行——又、又使不上劲了……啊、啊、啊——」␂【蘆花】：「嗯、嗯嗯嗯———！啊啊嗯、不行、不行——又、又使不出力氣了……啊、啊、啊——」
+sprite0 change ev606a/Ba+ev606a/Bd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_157
+␂【Roka】：It's happening again, the same as before! Ah, ah, ah, ahh!␂【芦花】：「きちゃう、さっきのまたきちゃうぅ……あ、あ、あ、あ……っ」␂【芦花】：「要来了、刚才的又要来了……啊、啊、啊、啊……」␂【蘆花】：「要來了、剛才的又要來了……啊、啊、啊、啊……」
+␂【Masaomi】：G-Go ahead, Roka-nee! Let it happen!␂【将臣】：「い、いいよ、芦花姉……このまま」␂【将臣】：「可、可以哦，芦花姐……就这样」␂【將臣】：「可、可以哦，蘆花姊……就這樣」
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_158
+␂【Roka】：Ah, ah! My tummy is burning again... Ah, ah, ahh! Ah, ahh, nnhaaaahh!␂【芦花】：「あ、あ、また、奥のほうが、熱くなってる、あっあっあっあっ、あぃっ、あぃッ、んんぁぁぁーーー……ッ！」␂【芦花】：「啊、啊、里面、又热起来了、啊啊啊啊、啊唔、啊唔、嗯嗯啊啊啊————！」␂【蘆花】：「啊、啊、裡面、又熱起來了、啊啊啊啊、啊唔、啊唔、嗯嗯啊啊啊————！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+␂Roka-nee spasms wildly with my cock embedded in her pussy to the base.␂びくびくっ！　と、俺のペニスを深く咥えこんだまま、芦花姉の身体が痙攣を起こした。␂身体深处还插着我的阴茎，芦花姐便开始了一阵阵的痉挛。␂身體深處還插著我的陰莖，蘆花姊便開始了一陣陣的痙攣。
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_159
+␂【Roka】：Hyah, haah, ah! Haah, haah, nn, nnnngh!␂【芦花】：「はひっ、はっ、はぁーっ……はーっ……んっ、\nんんん……ッッ！」␂【芦花】：「哈咿、哈、哈啊——哈——嗯、嗯嗯嗯……！」␂【蘆花】：「哈咿、哈、哈啊——哈——嗯、嗯嗯嗯……！」
+␂At the same time, her pussy walls clamp down like they're trying to wring the cum out of me.␂同時にまた中の粘膜が激しく収縮をして、俺のペニスを搾り上げる。␂与此同时，里面的粘膜再度激烈收缩，用力挤压我的阴茎。␂與此同時，裡面的黏膜再度激烈收縮，用力擠壓我的陰莖。
+␂I reach the crest of my wave just seconds after Roka-nee.␂そうして、わずかに遅れながらも、限界が俺にも押し寄せてきた──。␂就这样，虽然稍晚一步，但我也迎来了极限——␂就這樣，雖然稍晚一步，但我也迎來了極限——
+␂【Masaomi】：Aaagh! I can't hold back any longer!␂【将臣】：「ぅぅぁあ……もう、無理だっ」␂【将臣】：「唔唔啊啊……已经不行了」␂【將臣】：「唔唔啊啊……已經不行了」
+rok_part_2_sel:
+␅select 0:"Cum inside her twitching pussy" 1:"Cum on her flushed skin"␅select 0:"痙攣する子宮に精液をかける" 1:"紅く火照った肌に精液をかける"␅select 0:"往痉挛的小穴里注入精液" 1:"在火热的肌肤上泼洒精液"␅select 0:"往痙攣的小穴裡注入精液" 1:"在火熱的肌膚上潑灑精液"
+if lwrk[0] == 0
+jump :522_01A
+endif
+if lwrk[0] == 1
+	jump :522_01B
+endif
+522_01A:
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+.sprite0 ev606a/Ba+ev606a/Bc>-623.0,284.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０６・芦花/rok522_160
+␂【Roka】：Nhaaahh!? W-Wait, wait! You can't, not now! I'll go crazy if you dooo!␂【芦花】：「んんんぁあぁ！？　ま、まって、まって！　いまはむり、だめ、おかしくなっちゃうからっ」␂【芦花】：「嗯嗯嗯啊啊啊！？等、等等，等一下！现在不可以，不行，会疯掉了啦」␂【蘆花】：「嗯嗯嗯啊啊啊！？等、等等，等一下！現在不可以，不行，要變奇怪了啦」
+␂【Masaomi】：Roka-nee, I'm gonna cum too! So...␂【将臣】：「芦花姉、俺も出そうなんだ。だから……だから……」␂【将臣】：「芦花姐，我也要憋不住了。所以……所以……」␂【將臣】：「蘆花姊，我也要憋不住了。所以……所以……」
+execute
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_161
+␂【Roka】：No, but...Ugh, ah, ahh! Haahh!␂【芦花】：「そんなっ、でも……ぅぅぅああっ、あーっ！　あーっ！」␂【芦花】：「怎么这样，可是……唔唔唔啊啊、啊——！啊——！」␂【蘆花】：「怎麼這樣，可是……唔唔唔啊啊、啊——！啊——！」
+@SetChapterName chapter　8-2␂chapter　8-2␂chapter　8-2␂chapter　8-2
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.sprite0 ev606a/Ba+ev606a/Bb>-623.0,284.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Roka-nee, I'm gonna cum inside you!␂【将臣】：「芦花姉、中で、このまま中で」␂【将臣】：「芦花姐，我要射在里面了，直接射在里面」␂【將臣】：「蘆花姊，我要射在裡面了，直接射在裡面」
+execute
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_162
+␂【Roka】：Ah, ah, hahh! It's swelling up! Ah, ah, ah, ah! Aaahhh!␂【芦花】：「あ、あ、あっ……また、おっきくなって……んっ、んぃ！　あっあっあっあっああああああ――」␂【芦花】：「啊、啊、啊……又变大了……嗯、嗯！啊啊啊啊啊啊啊啊啊啊——」␂【蘆花】：「啊、啊、啊……又變大了……嗯、嗯！啊啊啊啊啊啊啊啊啊啊——」
+voice0 ０６・芦花/rok522_163
+␂【Roka】：AAAAAAAAAAAAAAAAAHHHHH!␂【芦花】：「ああぁあああああぁあぁああッッ！！！」␂【芦花】：「啊啊啊啊啊啊啊啊啊啊啊啊啊！！！」␂【蘆花】：「啊啊啊啊啊啊啊啊啊啊啊啊啊！！！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev606a/Ca+ev606a/Ce>-623.0,283.5 TIME:300
+execute
+␂*spurt* *squirt*␂ドクンッ、ドクッ……ドクッ……！␂咕嘟、咕嘟……咕嘟……！␂咕嘟、咕嘟……咕嘟……！
+␂I pour out my lust into Roka-nee.␂芦花姉の中に、ありったけの精液を流し込む。␂所有的精液都注入了芦花姐的体内。␂所有的精液都注入了蘆花姊的體內。
+sprite0 change ev606a/Ca+ev606a/Cd>-623.0,282.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_164
+␂【Roka】：Nhaahh! Ah, ah, aaah! It's hot, so hot... And there's so much. Nngh...␂【芦花】：「んぁ、あっ、あっ、あぁぁぁ……あづぃ……あづぃの、いっぱいでてる……んんんっ」␂【芦花】：「嗯啊、啊、啊、啊啊啊啊……好烫……烫烫的射进来好多……嗯嗯嗯」␂【蘆花】：「嗯啊、啊、啊、啊啊啊啊……好燙……燙燙的射進來好多……嗯嗯嗯」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev606a/Ca+ev606a/Cb>-623.0,284.5 TIME:300
+execute
+␂*spurt* *sploosh*!␂ドクドク……ッ！␂咕嘟咕嘟……！␂咕嘟咕嘟……！
+␂I keep cumming and cumming, emptying load after load of cum into her.␂止まらない射精。幾度となく芦花姉の中に打ち出されていく。␂射精止都止不住。我一次又一次地在芦花姐体内喷射而出。␂射精止都止不住。我一次又一次地在蘆花姊體內噴射而出。
+	.sprite0 ev606a/Ca+ev606a/Cf>-623.0,283.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :522_01com
+522_01B:
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+.sprite0 ev606a/Ba+ev606a/Bc>-623.0,284.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０６・芦花/rok522_160
+␂【Roka】：Nhaaahh!? W-Wait, wait! You can't, not now! I'll go crazy if you dooo!␂【芦花】：「んんんぁあぁ！？　ま、まって、まって！　いまはむり、だめ、おかしくなっちゃうからっ」␂【芦花】：「嗯嗯嗯啊啊啊！？等、等等，等一下！现在不可以，不行，会疯掉了啦」␂【蘆花】：「嗯嗯嗯啊啊啊！？等、等等，等一下！現在不可以，不行，要變奇怪了啦」
+␂【Masaomi】：Roka-nee, I'm gonna cum too! So...␂【将臣】：「芦花姉、俺も出そうなんだ。だから……だから……」␂【将臣】：「芦花姐，我也要憋不住了。所以……所以……」␂【將臣】：「蘆花姊，我也要憋不住了。所以……所以……」
+execute
+sprite0 change ev606a/Ba+ev606a/Bb>-623.0,284.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_161
+␂【Roka】：No, but...Ugh, ah, ahh! Haahh!␂【芦花】：「そんなっ、でも……ぅぅぅああっ、あーっ！　あーっ！」␂【芦花】：「怎么这样，可是……唔唔唔啊啊、啊——！啊——！」␂【蘆花】：「怎麼這樣，可是……唔唔唔啊啊、啊——！啊——！」
+.sprite0 ev606a/Ba+ev606a/Bb>-623.0,284.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Roka-nee... I'm gonna cum again!␂【将臣】：「芦花姉……でる、また出るから」␂【将臣】：「芦花姐……我要射了，又要射了」␂【將臣】：「蘆花姊……我要射了，又要射了」
+execute
+sprite0 change ev606a/Ba+ev606a/Be>-623.0,283.5 TIME:300
+execute
+voice0 ０６・芦花/rok522_165
+␂【Roka】：Nn, nnhaah, ah, ah, ah, ahh! Not again! Nn, nnhaaahh!␂【芦花】：「んんっ、んぁ！　んぁ！　あっあっあっ、またくる、くるくりゅっ、んっ、んぁぁあぁああ――」␂【芦花】：「嗯嗯、嗯啊！嗯啊！啊啊啊、又要来了、来了来了、嗯、嗯啊啊啊啊啊啊——」␂【蘆花】：「嗯嗯、嗯啊！嗯啊！啊啊啊、又要來了、來了來了、嗯、嗯啊啊啊啊啊啊——」
+voice0 ０６・芦花/rok522_166
+␂【Roka】：AAAAAAAAAAAAAAHHHH!␂【芦花】：「ぁぁぁぁぁぁああああああーーーーーーーーー……ッッ！！」␂【芦花】：「啊啊啊啊啊啊啊啊啊啊啊啊————————！！」␂【蘆花】：「啊啊啊啊啊啊啊啊啊啊啊啊————————！！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev606a/Ea+ev606a/Ee>-623,283.5 TIME:300
+execute
+␂*splash* *splurt*␂ビュルッ！　ビュルルル！␂噗咻！噗咻咻咻！␂噗咻！噗咻咻咻！
+␂Just before climaxing, I pull my cock out and empty my white load across her flushed, red skin.␂絶頂の直前、芦花姉の中から引き抜き、その真っ赤に火照った肌を白く染めていく。␂在高潮之前，我从芦花姐的体内拔了出来，把她那红通通的炙热肌肤染成一片白色。␂在高潮之前，我從蘆花姊的體內拔了出來，把她那紅通通的炙熱肌膚染成一片白色。
+sprite0 change ev606a/Ea+ev606a/Ef>-623,283 TIME:300
+execute
+voice0 ０６・芦花/rok522_167
+␂【Roka】：Nhaah, ah, ah... Ah, ngh, haah! Haah, haah, haah, haah...␂【芦花】：「んあっ……あっ、あっ……んぅっ、んぁ！　はぁ、はぁ、はぁ、はぁ」␂【芦花】：「嗯啊……啊、啊……嗯唔、嗯啊！哈啊、哈啊、哈啊、哈啊」␂【蘆花】：「嗯啊……啊、啊……嗯唔、嗯啊！哈啊、哈啊、哈啊、哈啊」
+␂The surging fountain of white liquid showers her twitching body, leaving behind splotches of milky globules.␂痙攣する芦花姉の身体に向かって迸る大量の白濁液が、その身体をまだらに染めていった。␂朝着芦花姐不断痉挛的身体迸射而出的大量白浊液，在她身上留下了星星点点的印迹。␂朝著蘆花姊不斷痙攣的身體迸射而出的大量白濁液，在她身上留下了星星點點的印漬。
+	.sprite0 ev606a/Ea+ev606a/Ef>-623,283 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :522_01com
+522_01com:
+execute
+voice0 ０６・芦花/rok522_168
+␂【Roka】：Hyah, haah, haah... Ahh... I'm done for. My head's a mess... Haaah...␂【芦花】：「はひっ、はっ、はぁーっ……はぁーっ……もうだめ、頭の中、ぐちゃぐちゃだよぉ……はぁぁぁあ……」␂【芦花】：「哈咿、哈、哈啊——哈啊——不行了，脑袋里乱成了一团……哈啊啊啊……」␂【蘆花】：「哈咿、哈、哈啊——哈啊——不行了，腦袋裡亂成了一團……哈啊啊啊……」
+␂【Masaomi】：Roka-nee...␂【将臣】：「芦花姉……」␂【将臣】：「芦花姐……」␂【將臣】：「蘆花姊……」
+voice0 ０６・芦花/rok522_169
+␂【Roka】：Haah, haah, haah... But I like it when you mess me up. I love it.␂【芦花】：「はぁ、はぁ、はぁ……でも、ぐちゃぐちゃにされても、好き……大好きなの」␂【芦花】：「哈啊、哈啊、哈啊……不过就算被弄得一团乱，我也喜欢……我最喜欢你了」␂【蘆花】：「哈啊、哈啊、哈啊……不過就算被弄得一團亂，我也喜歡……我最喜歡你了」
+␂【Masaomi】：I love it too, Roka-nee.␂【将臣】：「俺も大好きだよ、芦花姉……」␂【将臣】：「我也最喜欢你了，芦花姐……」␂【將臣】：「我也最喜歡妳了，蘆花姊……」
+@CloseArchive ev606a
+@CloseArchive ev601a
+jump :chapterEProk
+chapterEProk:
+@SetChapterName EPILOGUE␂エピローグ␂尾声␂尾聲
+scene 空_夜空 TIME:2000
+@SetLight 265283ff,-32,226
+bgm0 fadeout TIME:5000
+bustshot0 芦花A/私服>0,0+芦花A/表情/困った>128,1364.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:-2000 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/困ったb照れるe悲しいm>122.5,1365.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_170
+␂【Roka】：Haah... I thought I was gonna die.␂【芦花】：「はぁ……もう死んじゃうかと思った……」␂【芦花】：「哈啊……还以为要死了呢……」␂【蘆花】：「哈啊……還以為要死了呢……」
+scene 街_目抜き通りC TIME:2000
+bgm0 bgm56
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いbベースe困り笑いm>102.5,1373+芦花B/髪かぶせ>110,1383 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いb納得e笑顔2m>102.5,1375.5+芦花B/髪かぶせ>110,1383
+voice0 ０６・芦花/rok522_171
+␂【Roka】：You're too rough, Ma-bou. Seriously, go easy on me next time, would you?␂【芦花】：「まー坊、激し過ぎ……本当、今度からはもうちょっと加減してよ？」␂【芦花】：「阿将你太激烈了……说真的，从下次开始要稍微控制一下才行哦」␂【蘆花】：「阿將你太激烈了……說真的，從下次開始要稍微控制一下才行哦」
+␂【Masaomi】：So there's gonna be a next time?␂【将臣】：「また、今度があるんだ？」␂【将臣】：「还有下次啊？」␂【將臣】：「還有下次啊？」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>127.5,1382.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情/きょとん>127.5,1383+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_172
+␂【Roka】：Huh? Obviously.␂【芦花】：「え？　そりゃあるでしょう」␂【芦花】：「哎？那当然有啊」␂【蘆花】：「咦？那當然有啊」
+␂【Masaomi】：I just thought maybe I went too far...␂【将臣】：「いや、もしかしたらやり過ぎたかなって……」␂【将臣】：「不，我就是在担心是不是做得太过火了……」␂【將臣】：「不，我只是在擔心是不是做得太過火了……」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/不満げb解説的なe不満げm>127,1388+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情/微笑み>128.5,1374.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_173
+␂【Roka】：You definitely did. But... that's not going to turn me off it.␂【芦花】：「やり過ぎなのは間違いない。でも……それで嫌いになるなんてことはないよ、絶対に」␂【芦花】：「过火肯定是过火了。不过……我绝对不会因此讨厌你的」␂【蘆花】：「當然是做過火了。不過……我絕對不會因此討厭你」
+␂【Masaomi】：I-I see... Good to know.␂【将臣】：「そ、そっか……ならよかった」␂【将臣】：「是、是这样啊……那太好了」␂【將臣】：「是、是這樣啊……那太好了」
+bustshot0 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いbベースe困り笑いm>102.5,1373+芦花B/髪かぶせ>110,1383+芦花B/頬>106.5,1316.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いb納得e笑顔2m>102.5,1375.5+芦花B/髪かぶせ>110,1383+芦花B/頬>106.5,1316.5
+voice0 ０６・芦花/rok522_174
+␂【Roka】：Besides, I discovered something new about myself today.␂【芦花】：「だって、今日また新しい発見をしたんだから」␂【芦花】：「因为今天我又有了新的发现啊」␂【蘆花】：「因為今天我又有了新的發現啊」
+␂【Masaomi】：You did?␂【将臣】：「新しい発見？」␂【将臣】：「新发现？」␂【將臣】：「新發現？」
+.bustshot0 芦花A/私服腕差分>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>125,1363.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 Z:0 Y:2410 X:-87 TIME:500
+execute
+bustshot0 change 芦花A/私服腕差分>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>129,1375.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>130.5,1364.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319
+voice0 ０６・芦花/rok522_175
+␂【Roka】：I'm sure that actually was an orgasm. I came.␂【芦花】：「あれがきっと絶頂……イくってことだよ」␂【芦花】：「那种感觉一定就是绝顶……一定就是高潮」␂【蘆花】：「那種感覺一定就是絕頂……一定就是高潮」
+bustshot0 芦花A/私服腕差分>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>125,1363.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 Z:0 Y:2410 X:-87 TIME:300
+bustshot0 change 芦花A/私服腕差分>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>136.5,1384+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情（追加）/悲しいb困ったeベースm>129,1375.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情/ベース>130,1384+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情/微笑み>128.5,1374.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319
+voice0 ０６・芦花/rok522_176
+␂【Roka】：The tingling was a bit much, but... it made me so happy. So... I want you to make me cum like that again.␂【芦花】：「身体が痺れて大変なんだけど……すっごく幸せなんだよ、アレ。だから……また、イかせて欲しい」␂【芦花】：「虽然全身上下麻得不得了……但是那种感觉非常幸福哦。所以……我想让你再让我高潮」␂【蘆花】：「雖然全身上下麻得不得了……但是那種感覺非常幸福哦。所以……我想讓你再讓我高潮」
+␂【Masaomi】：I-I'll do my best.␂【将臣】：「が、頑張る」␂【将臣】：「我、我会努力的」␂【將臣】：「我、我會努力的」
+bustshot0 芦花A/私服腕差分>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>124.5,1370.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 Z:0 Y:2410 X:-87 TIME:300
+bustshot0 change 芦花A/私服腕差分>0,0+芦花A/表情/笑顔1>133,1370.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>136.5,1384+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服腕差分>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319
+voice0 ０６・芦花/rok522_177
+␂【Roka】：I'll do my best for you too. You know, I think I might be getting the hang of sex.␂【芦花】：「その分、アタシも頑張る。なんかねー……ちょっとコツがつかめてきたかも」␂【芦花】：「当然我也会加油的。总觉得……好像抓到一点诀窍了」␂【蘆花】：「當然我也會加油。總覺得……好像抓到一點訣竅了」
+␂【Masaomi】：......␂【将臣】：「………」␂【将臣】：「……」␂【將臣】：「……」
+␂Roka-nee's actually pretty aggressive when it comes to sex, huh?␂芦花姉って……なかなかエロに積極的だな。␂芦花姐……对情色之事还挺积极的啊。␂蘆花姊……對情色之事還挺積極的啊。
+␂Not that there's anything wrong with that. I approve.␂いや、その方が俺も嬉しいからそれでいいんだけど。␂不，这样我也喜闻乐见，所以也没什么。␂不，這樣我也喜聞樂見，所以也沒什麼。
+.bustshot0 芦花B/私服>0,0+芦花B/表情（追加）/笑顔2bベースe笑顔2m>98,1367.5+芦花B/髪かぶせ>110,1383 Z:229.12201 Y:2402 X:-87 TIME:500
+execute
+bustshot0 change 芦花B/私服>0,0+芦花B/表情/ベース>102,1381+芦花B/髪かぶせ>110,1383 芦花B/私服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>102,1381+芦花B/髪かぶせ>110,1383
+voice0 ０６・芦花/rok522_178
+␂【Roka】：Hey, Ma-bou, wanna go out together sometime?␂【芦花】：「ねえ、まー坊。今度、一緒にお出かけしない？」␂【芦花】：「我说啊，阿将。下次我们一起出门吧？」␂【蘆花】：「我說啊，阿將。下次我們一起出門吧？」
+␂【Masaomi】：Sure. Where do you wanna go?␂【将臣】：「それはもちろんいいけど、どこに行くの？」␂【将臣】：「当然可以，不过你要去哪？」␂【將臣】：「當然可以，不過妳要去哪？」
+bustshot0 芦花B/私服>0,0+芦花B/表情（追加）/ベースb納得eベースm>102,1381+芦花B/髪かぶせ>110,1383 Z:229.12201 Y:2402 X:-87 TIME:300
+voice0 ０６・芦花/rok522_179
+␂【Roka】：Fruit hunting.␂【芦花】：「果物を探しにね」␂【芦花】：「去找水果」␂【蘆花】：「去找水果」
+␂【Masaomi】：For the granita?␂【将臣】：「それって、グラニテの？」␂【将臣】：「你是指用在水晶冰沙上的？」␂【將臣】：「妳是指用在格蘭尼塔上的？」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change _54,300 芦花A/私服>0,0+芦花A/表情/ベース>130,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_180
+␂【Roka】：Yep. I want to get your opinions on stuff.␂【芦花】：「うん。まー坊の意見を聞かせて欲しいの」␂【芦花】：「嗯。我想听一听你的意见」␂【蘆花】：「嗯。我想聽一聽你的意見」
+␂【Masaomi】：I'd be happy to, but keep in mind I'm no expert.␂【将臣】：「それはもちろんいいんだけど……俺なんて素人だよ？」␂【将臣】：「那当然可以啊……不过我可是个门外汉哦？」␂【將臣】：「那當然可以啊……不過我可是個門外漢哦？」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>136.5,1384+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_181
+␂【Roka】：That's fine! The customers won't be experts, either.␂【芦花】：「いいのいいの。お客さんだって、専門家じゃないんだから」␂【芦花】：「没事没事。顾客也不是专家嘛」␂【蘆花】：「沒事沒事。顧客也不是專家嘛」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>124.5,1370.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 芦花B/私服>0,0+芦花B/表情/落ち着いた笑み>102.5,1371+芦花B/髪かぶせ>110,1383 芦花B/私服>0,0+芦花B/表情（追加）/ベースb納得eベースm>102,1381+芦花B/髪かぶせ>110,1383
+voice0 ０６・芦花/rok522_182
+␂【Roka】：Sometimes a layperson's opinion is more useful. Plus... I think you might be, like, a lucky charm for me.␂【芦花】：「そういう意見の方が重要ってこともあるの。それにね……まー坊はアタシにとって、幸運の神様みたいなものだから」␂【芦花】：「有时候非专业人士的意见更加重要。而且……你对我来说就像是幸运之神一样」␂【蘆花】：「有時候非專業人士的意見更加重要。而且……你對我來說就像是幸運之神一樣」
+␂【Masaomi】：A lucky charm?␂【将臣】：「幸運の……神様？」␂【将臣】：「幸运……之神？」␂【將臣】：「幸運……之神？」
+bustshot0 芦花B/私服>0,0+芦花B/表情（追加）/寂しいb納得e納得m>98,1375.5+芦花B/髪かぶせ>110,1383 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いbベースe困り笑いm>102.5,1373+芦花B/髪かぶせ>110,1383 芦花B/私服>0,0+芦花B/表情（追加）/ベースb笑顔2eベースm>102,1381+芦花B/髪かぶせ>110,1383
+voice0 ０６・芦花/rok522_183
+␂【Roka】：I've spent my whole life worrying. But after you came back, it's like my whole world suddenly opened up.␂【芦花】：「アタシはずっと悩んでた。でもまー坊と出会えてから、急に世界が開けたみたいになったの」␂【芦花】：「过去我一直很烦恼。但是自从遇到了你，世界就好像变得豁然开朗了」␂【蘆花】：「過去我一直很煩惱。但是自從遇到了你，世界就好像變得豁然開朗了」
+␂She must be talking about what happened with the coffee and the granita.␂それはきっと……珈琲やグラニテの事だろう。␂她一定是指……咖啡和水晶冰沙的事吧。␂她一定是指……咖啡和格蘭尼塔的事吧。
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/困ったb笑顔1e微笑みm>130.5,1364.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_184
+␂【Roka】：It's not like I think I can do anything now.␂【芦花】：「まー坊がいてくれたら、何でも上手くいくとは思ってないよ」␂【芦花】：「我并不是觉得有你在身边就会万事顺利」␂【蘆花】：「我並不是覺得有你在身邊就會萬事順利」
+.bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 Z:0 Y:2410 X:-87 TIME:500
+execute
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>125,1363.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情/微笑み>128.5,1374.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>136.5,1384+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_185
+␂【Roka】：But if you're here with me, I can at least try my best. It's like I'm brimming with motivation.␂【芦花】：「でもね、まー坊が側にいてくれたら……アタシ、頑張れるんだよね。身体に活力がみなぎる感じ」␂【芦花】：「但如果有你陪在我身边……我就能够努力下去。我就会感觉身体充满了活力」␂【蘆花】：「但如果有你陪在我身邊……我就能夠努力下去。我就會感覺身體充滿了活力」
+␂【Masaomi】：I don't recall doing anything special, though.␂【将臣】：「特に大したことをした覚えはないけどね」␂【将臣】：「我并不觉得自己帮了什么大忙啊」␂【將臣】：「我並不覺得自己幫了什麼大忙啊」
+bustshot0 芦花B/私服>0,0+芦花B/表情/ベース>102,1381+芦花B/髪かぶせ>110,1383 Z:0 Y:2410 X:-87 TIME:300
+voice0 ０６・芦花/rok522_186
+␂【Roka】：Just being beside me is more than enough.␂【芦花】：「側で支えてくれるのが、重要なんだよ」␂【芦花】：「你能够在身旁支持我就很重要了」␂【蘆花】：「你能夠在身旁支持我就很重要了」
+␂【Masaomi】：Having you with me is really important to me too, Roka-nee. I can put my mind to anything if it means I get to see you smile.␂【将臣】：「……俺にとっても、芦花姉は重要な存在だよ。芦花姉の喜ぶ顔を見るためなら、頑張れる」␂【将臣】：「……对我来说，你也是我最重要的人。为了看到你开心的表情，我会努力的」␂【將臣】：「……對我來說，妳也是我最重要的人。為了看到妳開心的表情，我會努力的」
+bustshot0 芦花B/私服>0,0+芦花B/表情/落ち着いた笑み>102.5,1371+芦花B/髪かぶせ>110,1383 Z:0 Y:2410 X:-87 TIME:300
+bustshot0 change 芦花B/私服>0,0+芦花B/表情（追加）/ベースb納得eベースm>102,1381+芦花B/髪かぶせ>110,1383 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/笑顔1bベースｅ笑顔1m>124.5,1370.5+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_187
+␂【Roka】：Me too... I love seeing you smile. I know I can work my hardest if it'll bring you joy too.␂【芦花】：「アタシも……まー坊の笑う顔が好きだから。まー坊がね、一緒に喜んでくれるから、頑張れるんだよ」␂【芦花】：「我也一样……我喜欢看到你的笑容。就是因为你会为我感到高兴，我才能够努力下去」␂【蘆花】：「我也一樣……我喜歡看到你的笑容。就是因為你會為我感到高興，我才能夠努力下去」
+␂【Masaomi】：Yeah.␂【将臣】：「うん……」␂【将臣】：「嗯……」␂【將臣】：「嗯……」
+bustshot0 芦花A/私服>0,0+芦花A/表情/微笑み>128.5,1374.5+芦花A/髪かぶせ>124,1232.5 Z:0 Y:2410 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情（追加）/ベースb解説的なeベースm>136.5,1384+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_188
+␂【Roka】：I love you. I love you so much. You mean so much to me.␂【芦花】：「好きだよ……大好き。愛してる」␂【芦花】：「我喜欢你……最喜欢你了。我爱你」␂【蘆花】：「我喜歡你……最喜歡你了。我愛你」
+␂【Masaomi】：Me too. I love you, Roka-nee.␂【将臣】：「俺だってそうさ。芦花姉のことが大好きだ」␂【将臣】：「我也一样。我最喜欢你了」␂【將臣】：「我也一樣。我最喜歡妳了」
+␂Who knew being with the person you love could bring such uninhibited joy?␂好きな人と一緒にいられるって……こんなにも幸せなことだったんだな。␂能跟喜欢的人在一起……原来是这么幸福的事情。␂能跟喜歡的人在一起……原來是這麼幸福的事情。
+␂I've had so many new experiences, thanks to Murasamemaru.␂叢雨丸のおかげで、俺は本当にいろんな経験ができた。␂多亏了丛雨丸，让我真的体验到了很多东西。␂多虧了叢雨丸，讓我真的體驗到了很多東西。
+␂I have nothing but gratitude toward this town.␂この町には感謝してもしきれないな。␂我对这座小镇实在是感激不尽。␂我對這座小鎮實在是感激不盡。
+.bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>130,1382.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:500
+execute
+␂【Masaomi】：Hey, do you have any days off?␂【将臣】：「芦花姉ってさ、完全に休日の日ってあるの？」␂【将臣】：「我说芦花姐，你有一整天的休假吗？」␂【將臣】：「我說蘆花姊，妳有一整天的休假嗎？」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/きょとんb焦るe不満げm>127.5,1382.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情/きょとん>127.5,1383+芦花A/髪かぶせ>124,1232.5 芦花A/私服>0,0+芦花A/表情/考える>127,1266.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_189
+␂【Roka】：Huh? The cafe is open every day, but I guess New Year's?␂【芦花】：「え？　お店は基本的には無休だけど……お正月とかなら？」␂【芦花】：「哎？店里基本是没有休假的……但过年的时候应该能休息？」␂【蘆花】：「咦？店裡基本是沒有休假的……但過年的時候應該能休息？」
+␂【Masaomi】：New Year's, huh? That's still a ways away.␂【将臣】：「正月か……まだまだ先だなぁ」␂【将臣】：「过年啊……还很久啊」␂【將臣】：「過年啊……還很久呢」
+␂【Masaomi】：Maybe it'd be quicker to ask my parents to come visit.␂【将臣】：「それならいっそ、ウチの両親を呼び寄せる方が早いかも」␂【将臣】：「既然如此，干脆把我爸妈叫来比较方便吧」␂【將臣】：「既然如此，乾脆把我爸媽叫來比較方便吧」
+bustshot0 芦花A/私服>0,0+芦花A/表情/きょとん>127.5,1383+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情（追加）/ベースbベースe考えるm>130,1382.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_190
+␂【Roka】：Why? Is there something you need to do?␂【芦花】：「なに？　何か用事でもある？」␂【芦花】：「怎么了？有什么事吗？」␂【蘆花】：「怎麼了？有什麼事嗎？」
+␂【Masaomi】：Well, I've gotta introduce them to my fiancee.␂【将臣】：「結婚の約束をした相手ができたこと、ちゃんと紹介しないとさ」␂【将臣】：「我现在都有未婚妻了，必须跟他们好好介绍一下才行」␂【將臣】：「我現在都有未婚妻了，必須跟他們好好介紹一下才行」
+bustshot0 芦花B/私服>0,0+芦花B/表情/驚き>102.5,1376.5+芦花B/髪かぶせ>110,1383+芦花B/頬>106.5,1316.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いb納得e笑顔2m>102.5,1375.5+芦花B/髪かぶせ>110,1383+芦花B/頬>106.5,1316.5 芦花B/私服>0,0+芦花B/表情（追加）/困り笑いbベースe困り笑いm>102.5,1373+芦花B/髪かぶせ>110,1383+芦花B/頬>106.5,1316.5 芦花A/私服>0,0+芦花A/表情（追加）/困ったbベースeベースm>122,1368.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319 芦花A/私服>0,0+芦花A/表情（追加）/困ったb気まずそうe笑顔1m>125,1363.5+芦花A/髪かぶせ>124,1232.5+芦花A/頬>127,1319
+voice0 ０６・芦花/rok522_191
+␂【Roka】：Ah... Honestly, Ma-bou, how do you always manage to say the exact right thing? You know me too well.␂【芦花】：「……あっ……もう、まー坊ってば、アタシを喜ばせるの、上手過ぎだよ」␂【芦花】：「……啊……你也真是的，太会讨我开心了」␂【蘆花】：「……啊……你也真是的，太會討我開心了」
+␂【Masaomi】：I think it's more that you're easy to please.␂【将臣】：「俺が上手いというよりは、芦花姉が単純なだけなんじゃ――」␂【将臣】：「与其说我会讨你开心，其实只是你太单纯了吧——」␂【將臣】：「與其說我會討妳開心，其實只是妳太單純了吧——」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/不満げbベースe焦るm>120.5,1380.5+芦花A/髪かぶせ>124,1232.5 Z:229.12201 Y:2402 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情/不満げ>123,1388+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_192
+␂【Roka】：What did you say!? You grew up into such a smarmy brat!␂【芦花】：「なんだとぉ！？　そういうところばっかりナマイキに育っちゃって！」␂【芦花】：「你说什么！？你只有这方面像个人精一样！」␂【蘆花】：「你說什麼！？你只有這方面像個小鬼頭一樣！」
+.bustshot0 芦花B/私服>0,0+芦花B/表情/笑顔2>98,1367.5+芦花B/髪かぶせ>110,1383 Z:0 Y:2410 X:-87 TIME:500
+execute
+voice0 ０６・芦花/rok522_193
+␂【Roka】：...But I still love you.␂【芦花】：「でも好きだよ」␂【芦花】：「但是我喜欢」␂【蘆花】：「但是我喜歡」
+␂【Masaomi】：Ahaha. What the heck was that?␂【将臣】：「あはは、なんだそりゃ」␂【将臣】：「哈哈，瞧你说的」␂【將臣】：「哈哈，什麼嘛」
+␂My heart always feels light when I'm around Roka-nee.␂芦花姉といると、本当に楽しくて、心が安らぐ。␂只要跟芦花姐在一起，我就会觉得心情愉悦又放松。␂只要跟蘆花姊在一起，我就會覺得心情愉悅又放鬆。
+␂But more importantly than that, she gives me courage.␂そして……力が湧いてくる。␂而且……力量不断涌现而出。␂而且……力量不斷湧現而出。
+␂I'm sure I'll experience plenty of hardships out in the adult world.␂これから俺は社会に出て、色々苦労することもあると思う。␂今后走上社会，我想自己一定会遇到很多艰难险阻。␂今後走上社會，我想自己一定會遇到很多艱難險阻。
+␂But I know I can overcome them so long as I have her by my side.␂でも側に芦花姉がいてくれるのなら……どんな障害だって乗り越えられる。␂但只要有芦花姐陪在我身边……无论什么障碍我都能跨过去。␂但只要有蘆花姊陪在我身邊……無論什麼障礙我都能跨過去。
+␂She gives me the faith I need in myself to face the world.␂それだけの自信を与えてもらえる。␂她能为我带来这样的自信。␂她能為我帶來這樣的自信。
+␂【Masaomi】：Anyway, let's find you the perfect fruit together.␂【将臣】：「とりあえず、果物探しを一緒に頑張ろうか」␂【将臣】：「总之，咱们一起去找水果吧」␂【將臣】：「總之，我們一起去找水果吧」
+bustshot0 芦花A/私服>0,0+芦花A/表情（追加）/ベースb笑顔1eベースm>138.5,1384+芦花A/髪かぶせ>124,1232.5 Z:0 Y:2410 X:-87 TIME:300
+bustshot0 change 芦花A/私服>0,0+芦花A/表情/笑顔1>133,1370.5+芦花A/髪かぶせ>124,1232.5
+voice0 ０６・芦花/rok522_194
+␂【Roka】：Yeah! You and me, together♪␂【芦花】：「うんっ！　２人で一緒にね♪」␂【芦花】：「嗯！要一起去哦♪」␂【蘆花】：「嗯！要一起去哦♪」
+bgm0 fadeout TIME:5000
+.bustshot0 erase TIME:1000
+.scene 空_夜空 TIME:1000
+@DisableWindow
+execute
+wait 1500 CLICK:True
+.scene 画面_白 TIME:1500
+@DisableWindow
+execute
+gflg[5] = TRUE
+streamse0 fadeout TIME:1000
+streamse1 fadeout TIME:1000
+bgm0 fadeout TIME:1000
+@DisableWindow
+@ZoomCamera 0,100,False
+@DisableWindow
+cancelskipping
+execute
+@UnlockItem SongED6
+movie ED6_Roka
+scene 画面_白 TIME:0
+cancelskipping
+@DisableWindow
+@ZoomCamera 0,100,False
+wait 2000 CLICK:True
+@UnlockTrophy endrok
+gflg[10] = TRUE
+@OpenTitleMenu

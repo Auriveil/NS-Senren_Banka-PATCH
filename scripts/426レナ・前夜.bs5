@@ -1,0 +1,1656 @@
+﻿len_part_12:
+clear
+quakeex stop
+se0 stop
+se1 stop
+se2 stop
+se3 stop
+@SetChapterName 8-1
+scene 画面_黒 TIME:0
+@SetLight 0,0,256
+scene 街_通学路A TIME:1000 MASK:rule_3
+bgm0 bgm34
+␂【Masaomi】：They told us to take it easy, but it's not like we can just go on vacation or something. We've still got school.␂【将臣】：「とはいえ、学院もあるし、どこかへ出掛けるわけにもいかないよな」␂【将臣】：「但毕竟还要上学，总不能跑出去玩」␂【將臣】：「但畢竟還要上學，總不能跑出去玩」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_001
+␂【Lena】：I want to keep up my research since we don't have that much time left.␂【レナ】：「わたしはまだ、もう少し勉強する時間が欲しいですね」␂【蕾娜】：「我还想抽一些时间来学习」␂【蕾娜】：「我還想抽一些時間來念書」
+␂Oh yeah.␂そうだった。␂说的也是。␂說的也是。
+␂Lena spent all of last night poring over the texts Komakawa-san gave her.␂レナは昨日の夜も、遅くまで古文書と睨めっこをしていたのだ。␂蕾娜昨晚一直在研究那本古书，研究到很晚才睡。␂蕾娜昨晚一直在研究那本古書，研究到很晚才睡。
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/はにかみ笑いb日本語むずかしい2eきょとんm>-111.5,1297+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_002
+␂【Lena】：But I guess since everyone told us to take the day off, maybe we should spend the whole day flirting.␂【レナ】：「せっかく、自由な一日をもらったんですから、マサオミと……ずっとイチャイチャするべきかもしれませんが」␂【蕾娜】：「好不容易有一天自由时间……我还挺想跟你好好亲热亲热的」␂【蕾娜】：「好不容易有一天自由時間……我還滿想跟你好好親熱親熱的」
+␂【Masaomi】：Hahaha, we can save that for later.␂【将臣】：「ははは、それは後に取っておくことにしない？」␂【将臣】：「哈哈，还是等正事办完之后再说吧」␂【將臣】：「哈哈，還是等正事辦完之後再說吧」
+␂【Masaomi】：Right now, it's more important that everyone gets out of this safely.␂【将臣】：「まずは全部終わりにしてベストエンドを迎えよう」␂【将臣】：「当务之急是解除诅咒，为一切画上一个完美的句号」␂【將臣】：「當務之急是解除詛咒，為一切畫上一個完美的句號」
+␂【Masaomi】：We can flirt to our heart's content once it's all over.␂【将臣】：「その方が、心置きなくイチャイチャできるはずだよね？」␂【将臣】：「这样我们才能毫无顾虑地在一起做想做的事」␂【將臣】：「這樣我們才能毫無顧慮地在一起做想做的事」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情/はにかみ笑い>-104,1294.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_003
+␂【Lena】：Hmm... Ehehe, I guess you're right.␂【レナ】：「んー……えへへ、それもそうですね」␂【蕾娜】：「嗯……嘿嘿，说的也是」␂【蕾娜】：「嗯……嘿嘿，說的也是」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/困ったb通常2e通常2m>-81,1294+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_004
+␂【Lena】：In that case, sorry, but I think I'll spend my free time researching.␂【レナ】：「では申し訳ないですが、わたしは勉強の時間にあてさせてもらいますね」␂【蕾娜】：「那我就去学习啦，先失陪一会儿」␂【蕾娜】：「那我就去念書啦，先失陪一會」
+␂【Masaomi】：I'll do what I can to help.␂【将臣】：「俺も、できる限り手伝うよ」␂【将臣】：「有什么我能帮忙的就尽管说」␂【將臣】：「有什麼我能幫忙的就儘管說」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Oh yeah, I slept together with Lena again last night, but we didn't share a dream.␂そうそう、昨日もレナと一緒に寝たはずだが、夢の続きを見ることはなかった。␂昨晚我也是跟蕾娜一起睡的，但是并没有进入那个梦境。␂昨晚我也是跟蕾娜一起睡的，但是並沒有進入那個夢境。
+␂According to Komakawa-san and Murasame-chan, we'll only be able to see the conclusion after making the medium whole again.␂駒川さんやムラサメちゃんによると、この先を見れるとしたら欠片が１つに戻ってからではないか、ということだ。␂驹川大夫和小雨都说，如果想看梦境的后续，恐怕得等到宿体复原之后。␂駒川大夫和小雨都說，如果想看夢境的後續，恐怕得等到宿體復原之後。
+bgm0 bgm39 TIME:3000
+.scene 画面_黒 TIME:750 STYLE:8
+@DisableWindow
+execute
+.scene 神社_神社内D TIME:750 STYLE:8
+@SetLight 0,0,256
+.bustshot0 みづはA/私服>0,0+みづはA/表情/考える顔>-45.5,1427+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:750
+.film TYPE:3 TIME:750
+@DisableWindow
+execute
+wait 500 CLICK:True
+.film erase TIME:1000
+@DisableWindow
+execute
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b困る3e訝しむ2m>-45.5,1419.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 みづはA/私服>0,0+みづはA/表情/真面目な顔>-45,1421.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz426_001
+␂【Mizuha】：This is just speculation, but I suspect that when the medium was fragmented, so too were its memories.␂【みづは】：『おそらくだが、今までの憑代の記憶も欠片と一緒にバラバラになっていたんだろう』␂【美津叶】：『宿体分裂成许多个碎片之后，宿体中的记忆可能也碎得七零八落了』␂【美津葉】：『宿體分裂成許多個碎片之後，宿體中的記憶可能也碎得七零八落了』
+bustshot0 みづはA/私服>0,0+みづはA/表情/説明顔>-58,1413.5+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434 Z:229.12201 Y:2464 X:13 TIME:300
+bustshot0 change みづはA/私服>0,0+みづはA/表情（追加）/訝しむ2b真面目な顔eきょとんm>-44,1420+みづはA/メガネ>-38.5,1415+みづはA/髪かぶせ>-45.5,1434
+voice0 ０７・みづは/miz426_002
+␂【Mizuha】：The fragments needed to be rejoined again before the medium's memories could be accessed.␂【みづは】：『１つに戻ることで、再生が可能になったのではないかと推測される』␂【美津叶】：『只要宿体能够复原，其中的记忆或许也就能完整地再现了』␂【美津葉】：『只要宿體能夠復原，其中的記憶或許也能完整再現了』
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 ムラサメB/刀服>0,0+ムラサメB/表情/達観>0.5,1100+ムラサメB/かぶせ>-10.5,1134.5 Z:0 Y:2175 X:2 TIME:500
+execute
+bustshot0 change ムラサメB/刀服>0,0+ムラサメB/表情/真剣>-1,1057.5+ムラサメB/かぶせ>-10.5,1134.5 ムラサメB/刀服>0,0+ムラサメB/表情/真面目な顔2>-1,1060.5+ムラサメB/かぶせ>-10.5,1134.5
+voice0 ０３・ムラサメ/mur426_001
+␂【Murasame】：Meaning it's possible the final memory is stored within the fragment inside your body, Master.␂【ムラサメ】：『つまりこの先は、レナではなく、ご主人の欠片に記憶が残っているのかもしれん』␂【丛雨】：『也就是说，剩下的记忆可能并不是在蕾娜的那块碎片里，而是在主人那里』␂【叢雨】：『也就是說，剩下的記憶可能並不是在蕾娜的那塊碎片裡，而是在主人那裡』
+bgm0 bgm34 START:p1 TIME:3000
+.film TYPE:3 TIME:1000
+@DisableWindow
+execute
+wait 500 CLICK:True
+.bustshot0 erase TIME:750
+.bg enlarge MAG:256 TIME:750 BGOX:0 BGOY:0 BLUR:0
+.scene 画面_黒 TIME:750 STYLE:8
+@SetLight 0,0,256
+.film erase TIME:750
+execute
+.scene 街_通学路A TIME:750 STYLE:8
+execute
+␂Well, we already have all the info we need.␂まあ、必要な情報はすでに得られたと思っている。␂重要的信息应该已经全部获取到了。␂重要的情報應該已經全部獲取到了。
+␂Regardless of whether their theory's right or wrong, our job won't change.␂この説が当たっていても、外れていても、やることに変わりはない。␂无论我们的猜想是对的还是错的，我们要做的事也不会有什么变化。␂無論我們的猜想是對是錯，我們要做的事也不會有什麼變化。
+␂【Masaomi】：In the end, we're spending our day off like every other day, huh.␂【将臣】：「結局は、基本いつも通り過ごそうってことかな」␂【将臣】：「也就是说，目前不用做什么特别的事，跟平常一样就行了」␂【將臣】：「也就是說，目前不用特別做什麼，跟平常一樣就行了」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b笑顔1e通常1m>-107,1290+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 IZ:229.12201 IY:2356 IX:362 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_005
+␂【Lena】：Yep! Which is why... we should do this, Masaomi.␂【レナ】：「ですね！　でしたら……マサオミ？」␂【蕾娜】：「是呀！所以……将臣」␂【蕾娜】：「是呀！所以……將臣」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+␂Lena grabs my arm and sidles up next to me.␂レナが腕を組んで、ぴったり寄り添ってくる。␂蕾娜靠了过来，紧紧地挽住了我的胳膊。␂蕾娜靠了過來，緊緊地挽住了我的手臂。
+␂【Masaomi】：H-Huh? Don't we usually just hold hands?␂【将臣】：「あ……あれ？　いつも通りなら、手を繋ぐだけじゃない？」␂【将臣】：「哎……哎？跟平常一样的话，不是只用牵手就行了吗？」␂【將臣】：「咦……咦？跟平常一樣的話，不是只要牽手就好了嗎？」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_006
+␂【Lena】：I want to focus on studying this material once we get to school.␂【レナ】：「学院へ着いたら、自分の勉強に集中したいですから」␂【蕾娜】：「到了学校之后，我得专心学习」␂【蕾娜】：「到了學校之後，我得專心上課」
+bustshot0 レナB/制服>0,0+レナB/表情/笑顔1>-83,1265+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/困った>-81,1284+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/照れる1>-85.5,1289+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_007
+␂【Lena】：So I want to be as close to you as possible until then... Or do you not want me clinging to you?␂【レナ】：「その分、今のうちにたくさん引っ付きたかったのですが……ダメでしたかぁ、マサオミ？」␂【蕾娜】：「所以，到学校之前，我想再多感受下你的体温……不行吗？」␂【蕾娜】：「所以，到學校之前，我想再多感受一下你的體溫……不行嗎？」
+␂【Masaomi】：No, it's okay. I-It's just a little hard to walk like this.␂【将臣】：「ダメじゃないけど、ちょ、ちょっと歩きにくいかな」␂【将臣】：「怎么会不行呢，就、就是有点不好走路」␂【將臣】：「怎麼會不行呢，就、就是不太好走路」
+bustshot0 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_008
+␂【Lena】：It'll be fine if you go slow. Don't worry, the school's not going anywhere.␂【レナ】：「ゆっくり歩けばいいですよ？　学院は、逃げたりしませんから」␂【蕾娜】：「慢慢走就行啦。反正学校也不会逃走」␂【蕾娜】：「慢慢走就行啦。反正學校也不會逃走」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Ah well, I guess I shouldn't complain.␂まあいいか、これくらいは。␂也罢，这点小事不算什么。␂也罷，這點小事不算什麼。
+␂Lena's the one who's gonna have it the hardest tomorrow.␂明日、一番頑張らなくちゃいけないのは、レナなんだ。␂明天，蕾娜就要去执行最重要的任务了。␂明天，蕾娜就要去執行最重要的任務了。
+␂So I may as well indulge her for now.␂ここはもう、レナの好きにさせてあげよう。␂所以今天就满足下她的小心愿吧。␂所以今天就滿足下她的小心願吧。
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 学院_学院前A TIME:1000 MASK:rule_3
+wait 500 CLICK:True
+scene 画面_黒 TIME:1000 MASK:rule_3
+scene 学院_教室休憩A TIME:1000 MASK:rule_3
+bgm0 bgm37
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492
+voice0 ０８・廉太郎/ren426_001
+␂【Rentarou】：Hey, is the Shrine Princess absent today?␂【廉太郎】：「なんだ、今度は巫女姫様達が休んでるのか？」␂【廉太郎】：「怎么了，今天巫女大人她们都请假了吗？」␂【廉太郎】：「怎麼了，今天巫女大人她們都請假了嗎？」
+␂【Masaomi】：Yeah, she's got some family stuff to deal with.␂【将臣】：「ああ、家のことでちょっと忙しいみたい」␂【将臣】：「嗯，她们家里有点事」␂【將臣】：「嗯，她們家裡有點事」
+␂Rentarou comes up to my desk at lunch.␂昼休みになって、俺達の席へ廉太郎がやってきた。␂到了中午，廉太郎来到了我的座位上。␂到了中午，廉太郎來到了我的座位上。
+␂Tomotake-san and Hitachi-san are back at the shrine working on the final preparations.␂みんなは今も神社に残って、作業を進めてくれているはずだ。␂今天大家都留在神社，忙着做最后的准备。␂今天大家都留在神社，忙著做最後的準備。
+␂I don't exactly know what those preparations entail, but I wasn't gonna pry. They said they wanted to do it all themselves.␂ただ任せると決めた以上、俺もあまり首を突っ込まないようにしていたから、何をしてるかまではよく知らない。␂毕竟昨天说好了把接下来的准备都交给她们，所以我也不好多问，到现在都完全不知道她们在干什么。␂畢竟昨天說好了把接下來的準備都交給她們，所以我也不好多問，到現在都完全不知道她們在幹什麼。
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんb考えるeきょとんm>150,1493 Z:229.12201 Y:2632 X:-77 TIME:300
+voice0 ０８・廉太郎/ren426_002
+␂【Rentarou】：You and Lena-chan ditched afternoon classes the other day too.␂【廉太郎】：「こないだは、お前とレナちゃんが早退してたし」␂【廉太郎】：「之前你跟蕾娜也早退了」␂【廉太郎】：「之前你跟蕾娜也早退了」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb困った2eベースm>156.5,1495 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5
+voice0 ０８・廉太郎/ren426_003
+␂【Rentarou】：And now she's reading this really complicated-looking book.␂【廉太郎】：「そのレナちゃんは、なんか難しそうな本読んでるしな」␂【廉太郎】：「而且蕾娜现在还在读一本看上去超难的书」␂【廉太郎】：「而且蕾娜現在還在讀一本看起來超難的書」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:600 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 <45>45 TIME:300 WAIT:False
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情（追加）/はにかみ笑いb日本語むずかしい2eきょとんm>-111.5,1297+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情/ジト目2>-101.5,1297+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_009
+␂【Lena】：Hrrrmm... If that phrase is modifying this, and this one's... Nnn...␂【レナ】：「んむむむむむぅ～～……ここがそうで、あれがこうなると、んんぅ～……」␂【蕾娜】：「唔～～～～这里是这样，所以那里就是这个意思，唔……」␂【蕾娜】：「唔～～～～這裡是這樣，所以那裡就是這個意思，唔……」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/考える>151.5,1492.5 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/きょとん>150,1493
+voice0 ０８・廉太郎/ren426_004
+␂【Rentarou】：Also, she asked our classical lit teacher a bunch of questions last period, didn't she?␂【廉太郎】：「さっきもなんか、古典の先生に質問したりしてなかった？」␂【廉太郎】：「她刚才还去找古文老师问问题了吧」␂【廉太郎】：「她剛才還去找古文老師問問題了吧」
+␂【Masaomi】：Yeah.␂【将臣】：「みたいだな」␂【将臣】：「好像是的」␂【將臣】：「好像是的」
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 erase TIME:500
+.bustshot0 レナB/制服>0,0+レナB/表情（追加）/驚きb通常2e真面目な顔m>-81,1292+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:500
+execute
+␂I pick up some lotus root with my chopsticks and bring it to Lena's mouth.␂言いながらお弁当箱からレンコンの挟み揚げを取って、レナの口へ運んであげる。␂我一边说着，一边夹起一块藕夹，递到蕾娜嘴边。␂我一邊說著，一邊夾起一塊蓮藕，遞到蕾娜嘴邊。
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 ^27 TIME:300 WAIT:False
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_010
+␂【Lena】：Aaah... Om nom...␂【レナ】：「あ～ん……んむっ、んむっ」␂【蕾娜】：「啊～嗯，唔」␂【蕾娜】：「啊～嗯，唔」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/呆れ顔>149.5,1494 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/呆れ顔3>159,1498
+voice0 ０８・廉太郎/ren426_005
+␂【Rentarou】：...I can't believe you'd flirt in front of your best friend like this.␂【廉太郎】：「……お前、よく友達の目の前でイチャイチャできるな」␂【廉太郎】：「……你这家伙，在朋友面前也敢公然秀恩爱啊」␂【廉太郎】：「……你這傢伙，在朋友面前也敢公然放閃啊」
+␂【Masaomi】：Huh? I'm just helping her study.␂【将臣】：「え？　これは、勉強を手伝ってるだけだよ」␂【将臣】：「哎？我这只是在协助她学习而已啊」␂【將臣】：「咦？我這只是在協助她念書而已啊」
+␂【Masaomi】：Lena said she didn't want to waste any time eating.␂【将臣】：「食べてる時間ももったいないんだって」␂【将臣】：「她说她连吃饭的时间都想利用起来」␂【將臣】：「她說她連吃飯的時間都想利用」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/呆れ顔b呆れ顔e呆れ顔m>149.5,1494 Z:229.12201 Y:2632 X:-77 TIME:300
+voice0 ０８・廉太郎/ren426_006
+␂【Rentarou】：Is that so?␂【廉太郎】：「そうなのか？」␂【廉太郎】：「是吗？」␂【廉太郎】：「是嗎？」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナB/制服>0,0+レナB/表情/驚き>-80,1286+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナB/制服>0,0+レナB/表情/困った>-81,1284+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔1>-83,1265+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279
+voice0 ０４・レナ/len426_011
+␂【Lena】：Masaomi, more glucose! My brain needs energy!␂【レナ】：「マサオミっ、ブドウ糖を！　脳が、ブドウ糖を欲してますっ」␂【蕾娜】：「将臣，给我葡萄糖！我的大脑在渴求葡萄糖」␂【蕾娜】：「將臣，給我葡萄糖！我的大腦在渴求葡萄糖」
+␂【Masaomi】：Got it! This sweet potato ought to do the trick. Alright, open wide.␂【将臣】：「ＯＫ、甘い物なら、ちょうど大学芋があるから、はい……あ～んして」␂【将臣】：「ＯＫ，想吃甜食的话，这里刚好有大学芋，来，张嘴～」␂【將臣】：「ＯＫ，想吃甜食的話，這裡剛好有拔絲地瓜，來，張嘴～」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 ^27 TIME:300 WAIT:False
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔2>-92,1269.5+レナB/髪かぶせ(笑顔1・笑顔2専用)>-77,1279
+voice0 ０４・レナ/len426_012
+␂【Lena】：Aaah... Mmm! Delicious♪␂【レナ】：「あ～ん……んぅ～～っ、美味しいですね♪」␂【蕾娜】：「啊～唔～～～真好吃啊」␂【蕾娜】：「啊～唔～～～真好吃啊」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_013
+␂【Lena】：Everything tastes ten times better when you're feeding it to me, Masaomi.␂【レナ】：「マサオミに食べさせてもらうと、いつもの倍はあま～く感じます！」␂【蕾娜】：「有你喂我吃，这甜味都比平时浓郁了两倍～」␂【蕾娜】：「有你餵我吃，這甜味都比平時濃郁了兩倍～」
+␂【Masaomi】：Ahaha. I wonder if that's because I'm so damn good at feeding you.␂【将臣】：「あはは、俺がレナにあ～んしながら、美味しくなりますようにって念じてるからかな？」␂【将臣】：「哈哈，可能是因为我喂你的时候，在心里念了美味加倍的咒语」␂【將臣】：「哈哈，可能是因為我餵你的時候，在心裡念了美味加倍的咒語」
+bustshot0 レナA/制服>0,0+レナA/表情/はにかみ笑い>-104,1294.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 ^63^63 TIME:150 WAIT:False
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b笑顔1e通常1m>-107,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_014
+␂【Lena】：Ehehe. That has to be it!␂【レナ】：「えへへ、ならきっとそうですね！」␂【蕾娜】：「嘿嘿，难怪这么好吃！」␂【蕾娜】：「嘿嘿，難怪這麼好吃！」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:512 TIME:500 BGOX:-600 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/呆れ顔>149.5,1494 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 廉太郎A/制服>0,0+廉太郎A/表情/喧嘩>150.5,1482
+voice0 ０８・廉太郎/ren426_007
+␂【Rentarou】：You're totally flirting!␂【廉太郎】：「って、絶対イチャイチャしてるだろ！」␂【廉太郎】：「这不是秀恩爱是什么啊！」␂【廉太郎】：「這不是放閃是什麼啊！」
+␂【Masaomi】：Huh? This is completely normal, ain't it?␂【将臣】：「え？　普段通り、普通にしてるだけじゃない？」␂【将臣】：「啊？我们这不是跟平时一样吗？」␂【將臣】：「啊？我們這不是跟平時一樣嗎？」
+␂...Ain't it?␂……たぶん。␂……大概。␂……大概。
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Well, Rentarou will just have to put up with us for today.␂まあ、今日ばかりは多少のことは目をつむって欲しい。␂不过，今天情况特殊，还是希望廉太郎不要见怪。␂不過，今天情況特殊，還是希望廉太郎不要見怪。
+␂Lena's so serious about her research that she's been poring over these texts instead of her textbooks.␂なにせレナは、授業中も教科書ではなく、古文書を開いてることがあるくらいなのだ。␂毕竟蕾娜上课的时候连教科书都没工夫看，一直在研究那本古书。␂畢竟蕾娜上課的時候連教科書都沒工夫看，一直在研究那本古書。
+␂She's willing to let her grades suffer a little to help the cause.␂その分、学院の勉強が疎かになっているけど、これはもう仕方ないだろう。␂尽管这会影响到她的成绩，但也是没办法的事。␂儘管這會影響到她的成績，但也是沒辦法的事。
+␂Surely, she deserves to be spoiled a little for all her hard work.␂多少甘やかすくらいは、充分許容範囲だと思う。␂所以比平时多慰劳她一下，也是应该的。␂所以比平時多慰勞她一下，也是應該的。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/困った2>157,1498 Z:0 Y:2594 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5
+voice0 ０８・廉太郎/ren426_008
+␂【Rentarou】：Your definition of normal's getting more and more messed up. Ah well.␂【廉太郎】：「お前の普通に対する感覚は狂ってきていると思うが、まあいいよ」␂【廉太郎】：「我觉得你的常识已经混乱了。不过，好吧」␂【廉太郎】：「我覺得你的常識已經混亂了。不過，好吧」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b考えるeベースm>152.5,1495 Z:0 Y:2594 X:-77 TIME:300
+voice0 ０８・廉太郎/ren426_009
+␂【Rentarou】：I'll leave you two alone for today.␂【廉太郎】：「邪魔しない方がよさそうだしな」␂【廉太郎】：「我就不打扰你们了」␂【廉太郎】：「我就不打擾你們了」
+␂【Masaomi】：Sorry, man.␂【将臣】：「なんかごめんな」␂【将臣】：「抱歉啦」␂【將臣】：「抱歉啦」
+␂【Masaomi】：I know I haven't been hanging out with you much recently.␂【将臣】：「最近あんまり廉太郎とは、遊べてないからさ」␂【将臣】：「最近都没怎么陪你玩」␂【將臣】：「最近都沒怎麼陪你玩」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490 Z:0 Y:2594 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren426_010
+␂【Rentarou】：It's fine. That's how it is sometimes between guys.␂【廉太郎】：「いーよ、男同士でそういうのは」␂【廉太郎】：「没事啦，你跟一大老爷们说这干什么」␂【廉太郎】：「沒事啦，你跟男生說這幹什麼」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/きょとんbきょとんe考えるm>150,1492 Z:0 Y:2594 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495
+voice0 ０８・廉太郎/ren426_011
+␂【Rentarou】：Besides, it looks like you've been busy with something for the past few days.␂【廉太郎】：「なんか、将臣が忙しそうにしてるのはわかってるつもりだしな」␂【廉太郎】：「怎么说呢，我也知道你最近很忙」␂【廉太郎】：「怎麼說呢，我也知道你最近很忙」
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 Z:229.12201 Y:2632 X:-77 TIME:500
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいb困った2eベースm>156.5,1495 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487
+voice0 ０８・廉太郎/ren426_012
+␂【Rentarou】：And you said you'd tell us when the time was right, right?␂【廉太郎】：「それにこないだ言ってたろ？　ちゃんと話せるときってのが来たら、話してくれよな」␂【廉太郎】：「而且你之前也说过吧，等到能说的时候，会全部告诉我们的」␂【廉太郎】：「而且你之前也說過吧，等到能說的時候，會全部告訴我們的」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5
+voice0 ０８・廉太郎/ren426_013
+␂【Rentarou】：We've known each other too long to let this get in the way.␂【廉太郎】：「俺とお前の間なら、それで充分じゃねーの？」␂【廉太郎】：「也不想想咱俩谁跟谁，这些我都理解」␂【廉太郎】：「也不想想你我都是誰，這些我當然懂」
+␂【Masaomi】：Yeah. Thanks, Rentarou.␂【将臣】：「うん、ありがとう廉太郎」␂【将臣】：「嗯，谢谢你，廉太郎」␂【將臣】：「嗯，謝謝你，廉太郎」
+␂【Masaomi】：Once everything's over, how about we have some quality bro time together?␂【将臣】：「終わったら今度、男の友情も温め直しとく？」␂【将臣】：「等我这边忙完了，咱们再重温下友情？」␂【將臣】：「等我這邊忙完了，我們再重溫下男人間的友情？」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/笑顔1>156,1485.5 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 ^63^63 TIME:150 WAIT:False
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490
+voice0 ０８・廉太郎/ren426_014
+␂【Rentarou】：Hahaha! Dude, it's fine.␂【廉太郎】：「ハハハ！　だから、そういうのいーって」␂【廉太郎】：「哈哈哈！不用跟我搞这些」␂【廉太郎】：「哈哈哈！不用跟我玩這些」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 Z:229.12201 Y:2632 X:-77 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/にやにや>149.5,1493.5
+voice0 ０８・廉太郎/ren426_015
+␂【Rentarou】：If I get a new girlfriend, I'll totally prioritize her over you anyway.␂【廉太郎】：「俺も新しい彼女できたら、絶対お前より優先するに決まってるしな」␂【廉太郎】：「要是哪天我有新女朋友了，肯定也会把你晾在一边，优先陪女朋友」␂【廉太郎】：「要是哪天我有新女朋友了，一定也會把你晾在一邊，優先陪女朋友」
+␂【Masaomi】：Ahaha. Alright, so we're still cool?␂【将臣】：「あはは、じゃあお互い言いっこなしってことでいい？」␂【将臣】：「哈哈，那咱们就扯平了啊」␂【將臣】：「哈哈，那我們就扯平了啊」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1b寂しい_悲しいeベースm>156,1495 Z:229.12201 Y:2632 X:-77 TIME:300
+voice0 ０８・廉太郎/ren426_016
+␂【Rentarou】：Obviously!␂【廉太郎】：「トーゼンっ」␂【廉太郎】：「那还用说」␂【廉太郎】：「那還用說」
+bustshot0 erase X:>@300 TIME:300
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/デフォルメ1>-127.5,1279.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 <45>45 TIME:300 WAIT:False
+bustshot0 change レナA/制服>0,0+レナA/表情/日本語むずかしい1>-116.5,1289+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/デフォルメ2>68.5,1314+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_015
+␂【Lena】：Masaomiiii.... I need more glucose!␂【レナ】：「マーサーオーミーっ、んぬぬ……またブドウ糖が足りません、んぬぬぬぅ～」␂【蕾娜】：「将——臣！唔……我的大脑又缺葡萄糖了……」␂【蕾娜】：「將——臣！唔……我的大腦又缺葡萄糖了……」
+␂【Masaomi】：Crap, sorry! Here, say aaah.␂【将臣】：「ああ、ごめんごめん……はい、レナ、あーんして？」␂【将臣】：「啊，抱歉抱歉……给，张开嘴巴～」␂【將臣】：「啊，抱歉抱歉……來，張開嘴巴～」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 ^27 TIME:300 WAIT:False
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_016
+␂【Lena】：Aaah... Mmph! Mmm... Hehehe, sho good♪␂【レナ】：「あーん、んむっ……んむっ、んふふっ、美味しいですね♪」␂【蕾娜】：「啊～唔……唔，嗯，真好吃♪」␂【蕾娜】：「啊～唔……唔，嗯，真好吃♪」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂By the time I turn back around, Rentarou's gone.␂振り返ると、廉太郎はいなくなっていた。␂回过头来，发现廉太郎已经去了别处。␂回過頭來，發現廉太郎已經去了別處。
+␂He can be flippant at times, but he's a good guy and is fun to hang out with.␂あいつは軽いところもあるけど、その分、素直で気軽に付き合えるいいところもある。␂虽然他有些方面很轻浮，但也正因如此，我们交流起来才可以这么随性。␂雖然他有些方面很輕浮，但也正因如此，我們交流起來才可以這麼隨性。
+␂But a new girlfriend, huh?␂新しい彼女か。␂新的女朋友……␂新的女朋友……
+␂I'm sure someday Rentarou will find someone who can appreciate his good points...␂いずれ、廉太郎の良さをわかってくれる女の子も、きっと現れ……␂有朝一日，廉太郎应该也能找到理解他优点的女生……␂有朝一日，廉太郎應該也能找到理解他優點的女生……
+.sprite0 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:400 IX:0
+@ShowCutin 10,cut_x_lef,0,0,1,Scroll,0,-50,300,False
+.bustshot0 廉太郎A/制服>0,0+廉太郎A/表情/笑顔1>156,1485.5 Z:126.82799 Y:2614 X:-77 ORDER:405
+@ShowCutin 0,cut_x_lef,-715,106,0.85,Scroll,-715,56,300,True
+execute
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しい2b笑顔1eにやにやm>159,1490
+voice0 ０８・廉太郎/ren426_017
+␂【Rentarou's Voice】：Hey, what's up? You use Line? Nice, nice!␂【廉太郎の声】：「ねえねえ、君、Ｌ○ＮＥやってる？　いいじゃんいいじゃん」␂【廉太郎的声音】：「嘿，你有ＬＩＮＥ吗？加一个嘛」␂【廉太郎的聲音】：「嘿，你有ＬＩＮＥ嗎？加一個嘛」
+bustshot0 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 Z:126.82799 Y:2614 X:-77 ORDER:405 TIME:300
+bustshot0 change 廉太郎A/制服>0,0+廉太郎A/表情/感嘆>151.5,1488 廉太郎A/制服>0,0+廉太郎A/表情（追加）/寂しい_悲しいベースeベースm>154,1496.5 廉太郎A/制服>0,0+廉太郎A/表情（追加）/ベースb笑顔1eベースm>160.5,1498.5
+voice0 ０８・廉太郎/ren426_018
+␂【Rentarou's Voice】：Wanna exchange IDs? Aww, come on, what's the harm?␂【廉太郎の声】：「ＩＤ交換しようよ、えー？　そんなこと言わないでさ、いーじゃん、いーじゃん！」␂【廉太郎的声音】：「来加个ＬＩＮＥ呗，哎？别这么说嘛，加一下加一下」␂【廉太郎的聲音】：「來加個ＬＩＮＥ吧，咦？別這麼說嘛，加一下加一下」
+␂【Masaomi】：......␂【将臣】：「……」␂【将臣】：「……」␂【將臣】：「……」
+@HideCutin 10,Scroll,0,-50,300
+@HideCutin 0,Scroll,-715,56,300
+execute
+@DeleteCutin 10
+@DeleteCutin 0
+␂This guy! I leave him for two seconds, and he starts hitting on our classmates!␂あいつ！　学内でナンパしてやがるッ！！␂这家伙，竟然在学校里面勾搭女生！！␂這傢伙，竟然在學校裡面把妹！！
+.sprite0 画面_黒_カットイン X:0 Y:0 Z:0 TP:106 ORDER:401 IZ:0 IY:0 IX:400
+@ShowCutin 10,cut_y_cen,0,0,1,Scroll,50,0,300,False
+.bustshot0 小春A/制服>0,0+小春A/表情/焦る>-23.5,1210 Z:126.82799 Y:2348 X:42 ORDER:405
+@ShowCutin 0,cut_y_cen,479,-75,0.85,Scroll,529,-75,300,True
+execute
+bustshot0 change 小春A/制服>0,0+小春A/表情（追加）/わたわたb不満げ2e不満げm>-28,1202.5 小春A/制服>0,0+小春A/表情（追加）/不満げ2bベースeふんっm>-23,1204.5 小春A/制服>0,0+小春A/表情/不満げ2>-23,1194
+voice0 ０５・小春/koh426_001
+␂【Koharu's Voice】：Ren-nii, what are you DOING!? I hate you! You suck so much!␂【小春の声】：「廉兄ッ、なにやってるの！？　最低ッ、最低！　本当に\n最低っ！！」␂【小春的声音】：「廉哥，你在干什么啊！？人渣，人渣！你真是个人渣！！」␂【小春的聲音】：「廉哥，你在幹什麼啊！？人渣，人渣！你真是個人渣！！」
+.bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/喧嘩>150.5,1482 Z:126.82799 Y:2614 X:-77 ORDER:405
+@ShowCutin 1,cut_y_cen,-562,106,0.85,Scroll,-512,106,300,True
+execute
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情/寂しい_悲しい>156.5,1493 廉太郎A/制服>0,0+廉太郎A/表情/驚き_焦る>149.5,1486.5 廉太郎A/制服>0,0+廉太郎A/表情/驚愕(強)2>153,1487
+voice0 ０８・廉太郎/ren426_019
+␂【Rentarou's Voice】：Geh, Koharu!? Oww, that hurts! It's not what it looks like!␂【廉太郎の声】：「ゲッ、小春！？　いてっ、痛いって！　違うんだって」␂【廉太郎的声音】：「呃，小春！？好疼，好疼啊！不是你想的那样啊」␂【廉太郎的聲音】：「呃，小春！？好痛，好痛啊！不是你想的那樣啊」
+bustshot1 廉太郎A/制服>0,0+廉太郎A/表情/ベース>154,1498.5 Z:126.82799 Y:2614 X:-77 ORDER:405 TIME:300
+bustshot1 change 廉太郎A/制服>0,0+廉太郎A/表情（追加）/笑顔1bベースe笑顔1m>154,1487 廉太郎A/制服>0,0+廉太郎A/表情/喧嘩2>150.5,1487
+voice0 ０８・廉太郎/ren426_020
+␂【Rentarou's Voice】：I just thought I should be more proactive if I―Whoa!?␂【廉太郎の声】：「俺ももっと、学院でも積極的になるべきだと反省し……\nぐほぁっ！？」␂【廉太郎的声音】：「我只是反思了下自己，觉得在学校里面也应该表现得积极一点……唔啊！？」␂【廉太郎的聲音】：「我只是反思了一下自己，覺得在學校裡面也應該表現得積極一點……唔啊！？」
+@HideCutin 10,Scroll,50,0,300
+@HideCutin 0,Scroll,529,-75,300
+@HideCutin 1,Scroll,-512,106,300
+execute
+@DeleteCutin 10
+@DeleteCutin 0
+@DeleteCutin 1
+␂Never mind. Rentarou's not getting a girlfriend anytime soon.␂やっぱり、廉太郎に彼女ができる日は遠そうだ。␂廉太郎找到女朋友的日子，恐怕还很遥远。␂廉太郎找到女朋友的日子，恐怕還很遙遠。
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情/しょんぼり>-100,1293+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/はにかみ笑いb日本語むずかしい2eきょとんm>-111.5,1297+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_017
+␂【Lena】：I'm sorry, Masaomi.␂【レナ】：「……ごめんなさいです、マサオミ」␂【蕾娜】：「……抱歉，将臣」␂【蕾娜】：「……抱歉，將臣」
+␂【Masaomi】：Hm, where'd that come from?␂【将臣】：「ん、どうしたの、急に？」␂【将臣】：「嗯？怎么了」␂【將臣】：「嗯？怎麼了」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/困ったb通常2e通常2m>-81,1294+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情/困り笑い>-87.5,1286.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_018
+␂【Lena】：I know I've been taking up all of your free time recently. It's fine, you can go hang out with your other friends.␂【レナ】：「わたしにつき合わせてばかりになってますから、遊んできてくれても平気ですよ？」␂【蕾娜】：「一直让你陪我感觉也不太好，你可以去陪他玩一会儿的」␂【蕾娜】：「一直要你陪我感覺也不太好，你可以去陪他玩的」
+␂【Masaomi】：Oh, no, there's no way I'd want to tag along for whatever Rentarou's doing!␂【将臣】：「いやいや、あれには付き合えないでしょ！」␂【将臣】：「不不不，你没看见他刚才在干什么吗！」␂【將臣】：「不不不，你沒看見他剛才在幹什麼嗎！」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/はにかみ笑いb日本語むずかしい2eきょとんm>-111.5,1297+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい2b考えるe日本語むずかしい2m>-108,1292+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_019
+␂【Lena】：Of course, if you're going to hang out with Rentarou, I'd prefer it if you did something other than hit on people...␂【レナ】：「もちろん、レンタロウと遊んでくるなら、他のことで遊んで欲しいですが……」␂【蕾娜】：「当然了，你要是跟廉太郎一起玩的话，我肯定希望你们玩点别的……」␂【蕾娜】：「當然了，你如果是要跟廉太郎一起玩，我還是希望你們能玩點別的……」
+␂【Masaomi】：Don't worry. I'm having more than enough fun feeding you.␂【将臣】：「気にしなくていいよ、これはこれでけっこう楽しいからさ」␂【将臣】：「你不用在意的，我现在这样也挺开心」␂【將臣】：「你不用在意的，我現在這樣也很開心」
+bustshot0 レナA/制服>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/寂しい>-99,1289.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_020
+␂【Lena】：Mm... But this might take a while.␂【レナ】：「うむむ……まだまだ、けっこうかかってしまいそうですよ？」␂【蕾娜】：「唔……可是我感觉，我还需要很久」␂【蕾娜】：「唔……可是我感覺，我還需要很久」
+␂【Masaomi】：That's fine, I don't mind!␂【将臣】：「ＯＫ、むしろドンと来い！」␂【将臣】：「没事，多久我都ＯＫ！」␂【將臣】：「沒事，多久我都ＯＫ！」
+␂【Masaomi】：It just means I get to spend more time with you.␂【将臣】：「だってその間、ずっとレナと一緒にいてもいいんだよね？」␂【将臣】：「毕竟你看书的时候，我可以一直陪着你嘛」␂【將臣】：「畢竟你看書的時候，我可以一直陪著你嘛」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/驚きb驚きe訝しむm>-80,1293.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+voice0 ０４・レナ/len426_021
+␂【Lena】：Masaomi...␂【レナ】：「マサオミ……」␂【蕾娜】：「将臣……」␂【蕾娜】：「將臣……」
+␂【Masaomi】：It's not too hard to concentrate if I'm around, is it?␂【将臣】：「あー、でもそれじゃ集中できないかな？」␂【将臣】：「不过，我在身边你会不会很难集中注意力？」␂【將臣】：「不過，我在身邊你會不會很難集中注意力？」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+voice0 ０４・レナ/len426_022
+␂【Lena】：No...␂【レナ】：「……いいえ」␂【蕾娜】：「……不会的」␂【蕾娜】：「……不會的」
+bustshot0 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_023
+␂【Lena】：It's better if you're here.␂【レナ】：「わたしも……マサオミと一緒の方がいいです」␂【蕾娜】：「我也希望……你能陪在我身边」␂【蕾娜】：「我也希望……你能陪在我身邊」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b笑顔1e通常1m>-107,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_024
+␂【Lena】：I feel like I'm more motivated when you're around.␂【レナ】：「マサオミと一緒の方が、いっぱい頑張れそうですからっ」␂【蕾娜】：「只有跟你在一起，我才能拿出全部的实力」␂【蕾娜】：「只有跟你在一起，我才能拿出全部的實力」
+␂【Masaomi】：Glad to hear it.␂【将臣】：「よかった」␂【将臣】：「那就太好了」␂【將臣】：「那就太好了」
+␂I gently pat Lena's head.␂軽くレナの頭を撫でてみる。␂我摸了摸蕾娜的头。␂我摸了摸蕾娜的頭。
+␂I actually really like doing that. Her hair is so soft.␂レナの髪は、ふわふわして柔らかいんだよな。␂她的头发实在是太柔顺了。␂她的頭髮實在是太柔順了。
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/肩目閉じで笑顔>-101.5,1305.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_025
+␂【Lena】：Once I'm done, though, we can do something together.␂【レナ】：「けどこれが終わったら、ちゃんと二人だけの時間も作りますので」␂【蕾娜】：「不过，等我看完之后，我会安排一段二人时间的」␂【蕾娜】：「不過，等我看完之後，我會安排一段二人時間的」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_026
+␂【Lena】：So just wait until then.␂【レナ】：「それまで待ってて欲しいです」␂【蕾娜】：「在那之前你就稍微等等吧」␂【蕾娜】：「在那之前你就稍微等等吧」
+␂【Masaomi】：Really? Alright, I'll wait as long as you need, so do your best.␂【将臣】：「本当に？　じゃあ、期待しておくから頑張って」␂【将臣】：「真的吗？那我就先期待着吧，你加油啊」␂【將臣】：「真的嗎？那我就先期待著吧，你加油啊」
+bustshot0 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 _54 TIME:300 WAIT:False
+bustshot0 change レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 レナA/制服腕差分>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_027
+␂【Lena】：Sure! Hehehe. Look forward to it, okay?␂【レナ】：「はいっ、マサオミ！　ふふふ、期待しててくださいね？」␂【蕾娜】：「好的！嘿嘿，你就好好期待吧」␂【蕾娜】：「好的！嘿嘿，你就好好期待吧」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+bgm0 fadeout TIME:3000
+scene 画面_黒 TIME:1500 MASK:rule_16
+@SetLight eca48bff,-20,264
+scene 学院_教室B TIME:1500 MASK:rule_16
+bgm0 bgm05
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/制服>0,0+レナA/表情（追加）/真面目な顔2b日本語難しい1e真面目な顔2m>-121.5,1301.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:500
+execute
+bustshot0 <45>45 TIME:300 WAIT:False
+bustshot0 change レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_028
+␂【Lena】：Hrrrrmm... Done! That's everything!␂【レナ】：「んむむむぅ～……よしっ、たぶんこれで、よしっです！」␂【蕾娜】：「唔唔唔……好了，应该是搞定了！」␂【蕾娜】：「唔唔唔……好了，應該是搞定了！」
+␂Lena gets to her feet, the old manuscript still in her hands.␂原稿用紙を手にレナが勢いよく立ち上がる。␂蕾娜攥着稿纸，高兴地站了起来。␂蕾娜拿著稿紙，高興地站了起來。
+␂Outside, the sun's just beginning to set.␂外は日が暮れかけ、斜陽が濃くなっていた。␂窗外已近日暮，斜阳渐浓。␂窗外已近日暮，斜陽漸濃。
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+.bustshot0 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 Z:229.12201 Y:2356 X:62 TIME:500
+execute
+␂【Masaomi】：Nice! You did good.␂【将臣】：「お疲れ様！　よく頑張ったねっ」␂【将臣】：「辛苦了！感觉你也是相当用功啊」␂【將臣】：「辛苦了！感覺你也是相當用功啊」
+bustshot0 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377 Z:229.12201 Y:2356 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_029
+␂【Lena】：Ooh, sorry for making you wait, Masaomi!␂【レナ】：「おーマサオミ！　お待たせしましたっ」␂【蕾娜】：「将臣！让你久等了」␂【蕾娜】：「將臣！讓你久等了」
+bustshot0 erase X:<@300 TIME:300
+wait 250 CLICK:True
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 IZ:0 IY:2364 IX:-337 TIME:300
+␂I give Lena a hug as a reward for all her hard work. She hugs me right back.␂まずはハグを交わして、努力を労う。␂我来了个热烈的拥抱，又摸了摸她的头，以示慰劳。␂我來了個熱烈的擁抱，又摸了摸她的頭，以示慰勞。
+␂I then start patting her head again.␂そのまま頭を撫でてやると、レナはくすぐったそうにしながらも、ぎゅっと強く抱き返してきた。␂她也面带羞色，紧紧地抱住了我。␂她也面帶羞色，緊緊地抱住了我。
+bustshot0 レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/通常1>-100,1290+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_030
+␂【Lena】：Ehehe. Keep patting my head. I really worked hard, you know?␂【レナ】：「えへへ、たくさん頑張ったので、いっぱい褒めて欲しいですよ？」␂【蕾娜】：「嘿嘿。今天我可用功了，你可要好好夸奖下我才行哦」␂【蕾娜】：「嘿嘿。今天我可是很用功，你可要好好誇獎一下我才行哦」
+␂【Masaomi】：You got it. You did good.␂【将臣】：「いいよ……よしよし」␂【将臣】：「可以呀……真棒真棒」␂【將臣】：「可以呀……真棒真棒」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_031
+␂【Lena】：Hehehehe. I love it when you do that.␂【レナ】：「ふふふふっ、マサオミのよしよしは優しいから大好きです♪」␂【蕾娜】：「嘻嘻嘻，每到这时你都会特别温柔，我最喜欢这样了」␂【蕾娜】：「嘻嘻嘻，每到這時你都會特別溫柔，我最喜歡這樣了」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 <45>45 TIME:300 WAIT:False
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_032
+␂【Lena】：I wish we could stay like this forever and ever and ever.␂【レナ】：「もっと、もぉ～～っと……ずっとこのままでいたくなっちゃいますよ」␂【蕾娜】：「继续，继续啦～～我真想永远保持这样」␂【蕾娜】：「繼續，繼續啦～～我真想永遠保持這樣」
+␂【Masaomi】：Hahaha. We could, but you still have to memorize what you've read, right?␂【将臣】：「ははは、でもその原稿、まだ暗記しなくちゃいけないんじゃないの？」␂【将臣】：「哈哈，但你手里的稿子，还要全部背下来才行吧？」␂【將臣】：「哈哈，但你手裡的稿子，還要全部背下來才行吧？」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情/日本語むずかしい2>-116.5,1292+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+voice0 ０４・レナ/len426_033
+␂【Lena】：Mrrr...␂【レナ】：「……んぅ～～～～っ」␂【蕾娜】：「……嗯～～～～」␂【蕾娜】：「……嗯～～～～」
+␂Lena looks conflicted.␂あ、ちょっと悩んでるみたい。␂蕾娜看上去有点伤脑筋。␂蕾娜看起來有點傷腦筋。
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/笑顔1>-104,1308.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_034
+␂【Lena】：I can probably manage that tonight.␂【レナ】：「たぶん、夜になってからでも大丈夫ですよ」␂【蕾娜】：「我觉得，等到晚上再背应该也没问题」␂【蕾娜】：「我覺得，等到晚上再背應該也沒問題」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/慌てるb訝しむe照れる2m>-83,1288+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/驚きb通常2e真面目な顔m>-81,1292+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_035
+␂【Lena】：I went over everything with Komakawa-sensei the first time, and now that I've finished reading the manuscript, I realized there isn't all that much on here.␂【レナ】：「だいたいの内容は駒川先生と相談して決めたのですが、読み返してみるとたったこれだけの内容だったです」␂【蕾娜】：「而且，这些内容基本都是跟驹川大夫一边商量一边定下来的，仔细一看，其实也就这一点」␂【蕾娜】：「而且，這些內容基本都是跟駒川大夫一邊商量一邊定下來的，仔細一看，其實也就一點點」
+␂True, the whole thing fits on a single sheet of paper.␂確かに、原稿用紙一枚に収まってしまっている。␂确实，一张稿纸就已经写下了所有的内容。␂的確，一張稿紙就已經寫下了所有的內容。
+␂But there are a lot of obscure characters on it. Honestly, I'm impressed Lena was able to copy it all down.␂けど難しい漢字が多く、これをレナが書いたんだと思えば、その苦労もひとしおだろう。␂但是上面写着很多难懂的汉字，一想到这些全都是蕾娜写的，就知道她写得多么辛苦了。␂但是上面寫著很多難懂的漢字，一想到這些全都是蕾娜寫的，就知道她寫得多麼辛苦了。
+␂Of course, she started the day before yesterday, so it's taken her two and a half days to get here.␂なにより俺は、レナが一昨日から作業を始めて、二日半、ほとんどこの原稿に費やしてきたのを知っている。␂而且我知道，蕾娜从前天就开始写了，整整两天半的时间，她都在准备这个东西。␂而且我知道，蕾娜從前天就開始寫了，整整兩天半的時間，她都在準備這個東西。
+bustshot0 レナB/制服>0,0+レナB/表情/困り笑い>-87.5,1286.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_036
+␂【Lena】：It was really hard, but I feel this huge sense of accomplishment.␂【レナ】：「すごく、大変でしたが……達成感もありますし」␂【蕾娜】：「真的是，累得不行……不过也很有成就感」␂【蕾娜】：「真的是，累到不行……不過也很有成就感」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情/考える>-105,1298.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_037
+␂【Lena】：Anyway, it's evening now, right?␂【レナ】：「なにより、もう夕方になってしまいましたよね？」␂【蕾娜】：「而且，现在都傍晚了吧」␂【蕾娜】：「而且，現在都傍晚了吧」
+␂【Masaomi】：Hm? Yeah, why?␂【将臣】：「ん？　ああ、そうみたいだけど？」␂【将臣】：「嗯？啊，确实」␂【將臣】：「嗯？啊，的確」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服>0,0+レナA/表情/肩目閉じで笑顔>-101.5,1305.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_038
+␂【Lena】：I was just thinking we should get to flirting right away since we lost so much time.␂【レナ】：「せっかく、たくさん待ってもらいましたから、急いでイチャイチャしなくてはいけないですね」␂【蕾娜】：「毕竟让你等了那么久，现在不好好亲热下可不行」␂【蕾娜】：「畢竟讓你等了那麼久，現在不好好親熱下可不行」
+␂【Masaomi】：It's not that big a deal, really.␂【将臣】：「それは、そんなに気にしなくてもいいよ？」␂【将臣】：「你不用在意啦」␂【將臣】：「你不用在意啦」
+␂【Masaomi】：I'm happy just getting to spend the day by your side.␂【将臣】：「俺は一日中、レナの側にいられただけで、割と満足だからさ」␂【将臣】：「我能一整天陪在你身边，就已经很满足了」␂【將臣】：「我能一整天陪在你身邊，就已經很滿足了」
+bustshot0 レナA/制服>0,0+レナA/表情/デフォルメ2>68.5,1314+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 <45>45 TIME:300 WAIT:False
+bustshot0 change レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情（追加）/はにかみ笑いb日本語むずかしい2eきょとんm>-111.5,1297+レナA/前髪かぶせ>-184.5,1377 レナA/制服>0,0+レナA/表情/真面目な顔2>-100.5,1301.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_039
+␂【Lena】：It IS a big deal! Spending time with you is VERY important!␂【レナ】：「だーめーでーすーっ！　マサオミとの時間も、と～～～っても大事なものですよ」␂【蕾娜】：「那——可——不——行！咱们的二人时光，也是非～～常宝贵的」␂【蕾娜】：「那——可——不——行！我們的二人時光，也是非～～常寶貴的」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/困ったb照れる2e通常2m>-85.5,1294+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/照れる1b笑顔e通常2m>-85.5,1295.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/困ったb通常2e通常2m>-81,1294+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_040
+␂【Lena】：Even if I'm busy, even if there are other things going on... we should make time for each other.␂【レナ】：「忙しくても、なにがあっても……大切にしたい時間ですよ？」␂【蕾娜】：「就算很忙，就算有什么事情……我也不愿意将就」␂【蕾娜】：「就算很忙，就算有什麼事情……我也不願意將就」
+␂【Masaomi】：Lena...␂【将臣】：「……レナ」␂【将臣】：「……蕾娜」␂【將臣】：「……蕾娜」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情/寂しい>-99,1289.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_041
+␂【Lena】：Or... do you think otherwise?␂【レナ】：「それとも……マサオミは違いましたか？」␂【蕾娜】：「难道……你不这么觉得吗？」␂【蕾娜】：「難道……你不這麼覺得嗎？」
+␂【Masaomi】：Of course not.␂【将臣】：「まさか」␂【将臣】：「怎么会呢」␂【將臣】：「怎麼會呢」
+␂I hug Lena harder.␂俺も、レナを抱く腕に力を込めてやる。␂我也紧紧地抱住了蕾娜。␂我也緊緊地抱住了蕾娜。
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/驚きb驚きe訝しむm>-80,1293.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_042
+␂【Lena】：Wah! Ehehe. That tells me everything about how you feel.␂【レナ】：「ふあっ！　……えへへ、これは、いっぱい……マサオミの気持ちが伝わってきます」␂【蕾娜】：「呜啊～！嘿嘿……从你的举动中，我感受到了你的心情」␂【蕾娜】：「嗚啊～！嘿嘿……從你的舉動中，我感受到了你的心情」
+bustshot0 レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-97,1308.5+レナA/前髪かぶせ>-184.5,1377 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-115,1308.5+レナA/前髪かぶせ>-184.5,1377 レナA/制服腕差分>0,0+レナA/表情/肩目閉じで笑顔>-101.5,1305.5+レナA/前髪かぶせ>-184.5,1377
+voice0 ０４・レナ/len426_043
+␂【Lena】：But I still want to hear you say it.␂【レナ】：「けど、ここははっきり言葉にして欲しいところですね」␂【蕾娜】：「不过，现在还是希望你能明确地说出来」␂【蕾娜】：「不過，現在還是希望你能明確地說出來」
+␂【Masaomi】：Sure... I love you, Lena.␂【将臣】：「うん……愛してるよ、レナ」␂【将臣】：「嗯……我爱你，蕾娜」␂【將臣】：「嗯……我愛你，蕾娜」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_044
+␂【Lena】：I love you too, Masaomi. I'd even swear my love for you in front of God.␂【レナ】：「わたしも、愛してますよマサオミ？　神様に誓ってもいいくらいです」␂【蕾娜】：「我随时都可以向上帝发誓，我也爱着你～」␂【蕾娜】：「我隨時都可以向上帝發誓，我也愛著你～」
+␂I lean in for a light kiss, but then...␂そのまま、軽く唇を合わせた……んだけど？␂轻轻地，我们双唇相接……不过——␂輕輕地，我們雙唇相接……不過——
+bgm0 bgm54 TIME:3000
+.bustshot0 erase TIME:1000
+@OpenArchive ev403a
+@DisableWindow
+execute
+@SetBackgroundMoan loop/レナ/lena_loop_404
+.sprite0 ev403a/Ba X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+voice0 ０４・レナ/len426_045
+␂【Lena】：Mmph, mmwah... Mm, mmpah... Mm, mmph, mmm...␂【レナ】：「んちゅっ……んむっ、ちゅっ……んっ、んちゅっ、んっ、んむむっ……ちゅっ」␂【蕾娜】：「唔……啊，嗯……唔……」␂【蕾娜】：「唔……啊，嗯……唔……」
+bustshot0 レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/髪かぶせ>-78,1287.5 Z:0 Y:-2000 X:62 TIME:300
+voice0 ０４・レナ/len426_046
+␂【Lena】：Masaomi... Masaomi... *kiss* *smack* Mmph...␂【レナ】：「はうっ、マサオミ……マサオミ……ちゅっ、んちゅっ、んんんぅ～」␂【蕾娜】：「哈啊，将臣……将臣……唔……嗯～」␂【蕾娜】：「哈啊，將臣……將臣……唔……嗯～」
+␂Lena shoves her tongue into my mouth.␂思い切り、舌を入れられていた。␂她直接把舌头伸了进来。␂她直接把舌頭伸了進來。
+␂Hell, I'm not complaining.␂けどまあいいか。␂也罢。␂也罷。
+␂There isn't anyone else around.␂もう他の生徒は見当たらない。␂反正现在其他学生都回去了。␂反正現在其他學生都回去了。
+␂In fact, we might be the only two students left in school.␂ひょっとしたら、この校舎には二人っきりなのかもしれない。␂说不定，现在学校里面只剩我们俩了。␂說不定，現在學校裡面只剩我們倆了。
+@SetBackgroundMoan loop/レナ/lena_loop_405
+sprite0 ev403a/Ba+ev403a/Bb>83.5,39.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_047
+␂【Lena】：Mmph, mm... Masaomi... You stick your tongue out too. Mm, mmwah...␂【レナ】：「んむむっ……むふぅ、マサオミも……舌を入れてきましたね、んむっ！　ちゅっ」␂【蕾娜】：「唔……嗯……将臣，你也把舌头伸进来了呀，唔！嗯……」␂【蕾娜】：「唔……嗯……將臣，你也把舌頭伸進來了呀，唔！嗯……」
+␂【Masaomi】：Sure. Lena... I love you. Mmph...␂【将臣】：「ああ、レナ……レナ、愛してるよ、ちゅっ」␂【将臣】：「嗯，蕾娜……蕾娜，我爱你，嗯……」␂【將臣】：「嗯，蕾娜……蕾娜，我愛你，嗯……」
+bustshot0 Z:0 Y:-2000 X:62 TIME:300
+@StopBackgroundMoan
+voice0 ０４・レナ/len426_048
+␂【Lena】：*kiss* *smack* Let's make love... Right here.␂【レナ】：「ちゅぱっ、ちゅっ……ちゅちゅっ、はい……いっぱい、愛して……いっぱい、イチャイチャしましょう」␂【蕾娜】：「啊……唔……现在，我们可以尽情地……亲热了」␂【蕾娜】：「啊……唔……現在，我們可以盡情地……親熱了」
+␂【Masaomi】：Of course, that's what... Hm?␂【将臣】：「もちろん、いっぱい愛し…………ん？」␂【将臣】：「当然了，尽情亲热吧……嗯？」␂【將臣】：「當然了，盡情親熱吧……嗯？」
+.sprite0 ev403a/Ba X:0 Y:0 Z:0 ORDER:100 TIME:1000 TP:0
+execute
+␂Wait, what did she just say?␂一瞬、その言葉に引っかかりを覚える。␂突然，我感觉哪里不对劲。␂突然，我感覺哪裡不對勁。
+.sprite0 erase ORDER:100 TIME:1000 TP:0
+@CloseArchive ev403a
+@DisableWindow
+execute
+␂Before I can process her words, Lena pushes me back down into my seat.␂けど直後に、肩を押され椅子の上へ座らされていた。␂但下一秒，蕾娜就按着我的肩膀，让我坐在了椅子上。␂但下一秒，蕾娜就按著我的肩膀，讓我坐在了椅子上。
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情/通常2>-81,1292.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情/照れる2>-85.5,1289+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_049
+␂【Lena】：U-Umm... Masaomi? Can we... go even further?␂【レナ】：「え、えっと……マサオミ？　マサオミのこと……もっと、愛してもいいですか？」␂【蕾娜】：「呃、那个……将臣，我们可以进入下一步吗？」␂【蕾娜】：「呃、那個……將臣，我們可以進入下一步嗎？」
+␂【Masaomi】：H-Hang on. Are you suggesting we...?␂【将臣】：「ちょ、ちょっと待って？　それって、まさか？」␂【将臣】：「等、等等，你的意思是……」␂【將臣】：「等、等等，你的意思是……」
+bustshot0 レナB/制服>0,0+レナB/表情/照れる2>-85.5,1289+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情/困り笑い>-87.5,1286.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_050
+␂【Lena】：It's exactly what you're thinking.␂【レナ】：「…………たぶん、想像してる通りですね」␂【蕾娜】：「…………大概就是你想的那样」␂【蕾娜】：「…………大概就是你想的那樣」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/困ったb通常2e通常2m>-81,1294+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナA/制服腕差分>0,0+レナA/表情/しょんぼり>-100,1293+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1eきょとんm>-98,1293.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 レナA/制服腕差分>0,0+レナA/表情/しょんぼり>-100,1293+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5
+voice0 ０４・レナ/len426_051
+␂【Lena】：I-I mean, Yoshino's house is full of people, and... I wanted...␂【レナ】：「だ、だって、ヨシノのウチでは、みんながいますし……今夜は、わたしも……」␂【蕾娜】：「你、你想呀，在芳乃家，大家都在……而且今晚我还有别的事……」␂【蕾娜】：「你、你想呀，在芳乃家，大家都在……而且今晚我還有別的事……」
+bustshot0 レナA/制服>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-98,1295.5+レナA/前髪かぶせ>-184.5,1377+レナA/頬>-71.5,1237.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/照れる1b笑顔e通常2m>-85.5,1295.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_052
+␂【Lena】：To feel your warmth tonight.␂【レナ】：「マサオミの、ぬくもりを……分けて欲しかったです」␂【蕾娜】：「所以，我想趁现在……补充一下你的温暖」␂【蕾娜】：「所以，我想趁現在……補充一下你的溫暖」
+␂【Masaomi】：O-Oh, I... see.␂【将臣】：「あ、ああ、それは……うん」␂【将臣】：「啊，这个……好吧」␂【將臣】：「啊，這個……好吧」
+␂Considering what Lena's gonna have to do tomorrow, I can understand her desire.␂明日のことを思えば、気持ちはわかる。␂一想到明天的事，我也能理解她的心情。␂一想到明天的事，我也能理解她的心情。
+␂And to be honest, I'm down to have sex.␂いや、本当のことを言えば、俺もそうしたいと思っていた。␂说实话，我其实也很渴望她的温暖。␂說實話，我其實也很渴望她的溫暖。
+␂I just don't know if we should do it here.␂ただ少し、状況に対して遠慮していたのだ。␂我就是觉得现在这个情况下，可能有点不合适。␂我就是覺得現在這個情況下，可能有點不合適。
+␂Then again, it's not polite to refuse a lady's advances.␂けどだからって、これ以上、女の子にばかり言わせちゃいけないよな？␂但既然她都这么主动了，那我身为男人肯定也该表示下才行。␂但既然她都這麼主動了，那我身為男人應該也要表示一下才行。
+␂【Masaomi】：Come here, Lena. I want to feel your warmth too.␂【将臣】：「おいで、レナ？　俺にもレナのぬくもりを分けて欲しいな」␂【将臣】：「来吧，蕾娜。我也想补充一下你的温暖」␂【將臣】：「來吧，蕾娜。我也想補充一下你的溫暖」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-81,1289+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-80,1294+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_053
+␂【Lena】：Okay, Masaomi.␂【レナ】：「…………はい、マサオミ」␂【蕾娜】：「…………好的，将臣」␂【蕾娜】：「…………好的，將臣」
+bustshot0 レナB/制服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-81,1277+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 Z:0 Y:2364 X:62 TIME:300
+bustshot0 change レナB/制服>0,0+レナB/表情/笑顔>-77.5,1277+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5 レナB/制服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-80.5,1292.5+レナB/頬>-80.5,1307+レナB/髪かぶせ>-78,1287.5
+voice0 ０４・レナ/len426_054
+␂【Lena】：We're going to have a whole lot of fun tonight!␂【レナ】：「今日も、たくさん……たくさん、感じさせてあげますねっ！」␂【蕾娜】：「今天……我也会让你尽情感受的」␂【蕾娜】：「今天……我也會讓你盡情感受的」
+chapterH3len:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+.bustshot0 erase TIME:300
+execute
+.sprite0 ev415a/Aa>0,0 X:0 Y:0 Z:0 ORDER:100 TIME:500 TP:0
+execute
+voice0 ０４・レナ/len426_055
+␂【Lena】：Hehehe... Your dick's already so hard... *kiss*␂【レナ】：「んふふっ……マサオミのおち●ちん、もう……こんなに、固くなってますよ、ちゅっ」␂【蕾娜】：「嗯……将臣的大●鸡，已经变得这么硬了……」␂【蕾娜】：「嗯……將臣的小雞雞，已經變得這麼硬了……」
+␂【Masaomi】：Whoa!? L-Lena?␂【将臣】：「うあッ！？　……れ、レナ？」␂【将臣】：「呜啊！？……蕾娜？」␂【將臣】：「嗚啊！？……蕾娜？」
+␂Lena crouches down and envelops my dick with her massive melons.␂またも、レナのはち切れんばかりのバストに左右から挟まれてしまう。␂蕾娜再次用她的爆乳夹住了我的阴茎。␂蕾娜再次用她的爆乳夾住了我的陰莖。
+@OpenArchive ev415a
+␂She then leans forward and kisses the tip.␂しかも谷間から顔を出した亀頭へ、いきなりキスされてしまったのだ。␂龟头从双峰之间探出头来，蕾娜上去就是一阵热吻。␂龜頭從雙峰之間探出頭來，蕾娜劈頭就是一陣熱吻。
+voice0 ０４・レナ/len426_056
+␂【Lena】：Hyah!? M-Masaomi, hehe... I can't believe it twitched from just a kiss... Ah, ahh... Mmph...␂【レナ】：「ひゃうっ！？　マサオミ、んぅ……軽くキスしただけで、あっ、あふっ……んっ、んっ」␂【蕾娜】：「呀！？将臣……我只是轻轻地吻了一下而已，啊、啊……嗯」␂【蕾娜】：「呀！？將臣……我只是輕輕地吻了一下而已，啊、啊……嗯」
+@DisableWindow
+.sprite0 erase ORDER:100 TIME:300 TP:0
+execute
+.sprite0 ev415a/Aa+ev415a/Af>-142.5,215.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_057
+␂【Lena】：It looks so energetic, sandwiched between my boobs... That means you like it, right? *kiss*␂【レナ】：「おっぱいの、間で、ビクンビクンとさせて、ふふふ……これが、気持ちいいのですね？　ちゅっ、んぅ」␂【蕾娜】：「你的大●鸡在我的山谷之间蠢蠢欲动……嘿嘿，是不是很舒服？」␂【蕾娜】：「你的小雞雞在我的胸部間蠢蠢欲動……嘿嘿，是不是很舒服？」
+␂Lena leans down and kisses my tip again.␂調子に乗ったレナに、再びペニスにキスされてしまう。␂蕾娜愈发来劲，再一次冲着我的阴茎吻了上去。␂蕾娜越弄來越起勁，再一次朝著我的陰莖吻了上去。
+␂She then opens her mouth and wraps her lips around it.␂そのまま敏感な亀頭が、ぬるりと濡れた唇に包まれる。␂我那敏感的龟头，就这样被她的湿润双唇包裹在内。␂我那敏感的龜頭，就這樣被她的濕潤雙唇包裹在內。
+voice0 ０４・レナ/len426_058
+␂【Lena】：*slurp* Mmm... Masaomi... Hehe, it's twitching again. *kiss*␂【レナ】：「ちゅっ……んぅ～！　ちゅぱっ……あっ、はうっ、マサオミの……んふふっ、またビクビクしましたよ？　んちゅっ」␂【蕾娜】：「唔……嗯！哈啊……啊啊……将臣，你的大●鸡又开始跳动了」␂【蕾娜】：「唔……嗯！哈啊……啊啊……將臣，你的小雞雞又開始跳動了」
+␂【Masaomi】：Ngh! Lena... I can't hold back like this. Ah!␂【将臣】：「くっ、レナ……これ、まずいよっ、う！」␂【将臣】：「蕾娜……我、我快不行了……！」␂【將臣】：「蕾娜……我、我快不行了……！」
+voice0 ０４・レナ/len426_059
+␂【Lena】：*kiss* *slurp* You don't need to. Let yourself feel good. *kiss* *smack*␂【レナ】：「んちゅっ……んちゅっ、遠慮……しないで、いっぱい……感じて欲しいですね、マサオミ、ちゅっ、ちゅちゅっ」␂【蕾娜】：「啊……啊……想射就射吧……我希望你能尽情感受我的爱意……将臣，唔……嗯……」␂【蕾娜】：「啊……啊……想射就射吧……我希望你能盡情感受我的愛意……將臣，唔……嗯……」
+␂Lena squeezes her boobs together, holding my dick in place.␂おっぱいをむぎゅっと押しつけて肉茎を固定する。␂她的双乳紧紧地顶住了我的阴茎。␂她的雙乳緊緊地頂住了我的陰莖。
+␂God, it feels awesome being engulfed in her soft cleavage.␂柔らかな肉で根本からカリ首まで、みっちり包まれる感触だけでも、ヤバイのだ。␂从根部到冠状沟，全都被那一对酥胸紧紧包裹着，我已经快要不能自已了。␂從根部到冠狀溝，全都被那一對酥胸緊緊包裹著，我已經快要不能自已了。
+voice0 ０４・レナ/len426_060
+␂【Lena】：Haah, haah... *kiss* Mmph... Your dick's so hot... Mmwah!␂【レナ】：「はあっ、はあ……んちゅっ、ちゅっ、ん！　んふっ……マサオミの、とっても熱くて……んちゅっ！」␂【蕾娜】：「哈啊、哈啊……嗯……嗯！将臣……你的大●鸡，好热……」␂【蕾娜】：「哈啊、哈啊……嗯……嗯！將臣……你的小雞雞，好熱……」
+voice0 ０４・レナ/len426_061
+␂【Lena】：Mm, mmph... It feels like my boobs and tongue are burning... *lick* Mm, mmm...␂【レナ】：「んっ、んっ……おっぱいと、舌が、火傷……しちゃいそうですねっ、んちゅっ！　んちゅちゅ～っ！」␂【蕾娜】：「啊、嗯……我的胸，还有舌头……热得都快烧起来了……嗯！唔……！」␂【蕾娜】：「啊、嗯……我的胸，還有舌頭……熱得都快燒起來了……嗯！唔……！」
+␂【Masaomi】：L-Lena, if you're too loud here, someone might hear. Ngh!␂【将臣】：「れ、レナ……学院の中なのに、そんなに音立てたら、くっ」␂【将臣】：「蕾娜……这可是学校，你的声音太大了」␂【將臣】：「蕾娜……這可是學校，你的聲音太大了」
+voice0 ０４・レナ/len426_062
+␂【Lena】：That's true. *kiss* I guess, *slurp*, I'll just lick it quietly then. *lick*␂【レナ】：「そうですね、ちゅっ……では、れろれろ……んっ、静かに……ぺろぺろしますね？　ちゅっ、ちゅっ」␂【蕾娜】：「确实……那么……嗯……我就安静一点吧」␂【蕾娜】：「是啊……那麼……嗯……我就安靜一點吧」
+␂Lena starts gently licking my tip.␂舌先で亀頭をくすぐるように愛撫される。␂她用舌尖来回把玩着我的龟头。␂她用舌尖來回把玩著我的龜頭。
+␂At the same time, she starts moving her tits up and down, stimulating my shaft.␂同時に身体ごと上下に動いて、パイズリも加速させてきた。␂同时，还上下挺动身体，用双乳摩挲着我的下体。␂同時，還上下動著身體，用雙乳摩挲著我的下體。
+voice0 ０４・レナ/len426_063
+␂【Lena】：Mmph, mm, mmm... Mmph, mm.... *kiss* Mmph... *lick* Mmph!␂【レナ】：「んっ……んっ、んぅ～……はうっ、んむっ……ちゅっ！　ちゅっ、んむむっ、ちゅっ……あんっ」␂【蕾娜】：「嗯……嗯……唔……哈啊……啊……！唔……啊……嗯……！」␂【蕾娜】：「嗯……嗯……唔……哈啊……啊……！唔……啊……嗯……！」
+␂Lena's tits are so huge that I feel like I'm about to cum just having them pressed against me.␂レナのビッグバストは擦りつけるだけで、充分過ぎるくらい気持ちいいのはもうわかっている。␂我十分清楚，蕾娜的巨乳仅仅只是摩擦几下，就能给我带来无上的快感。␂我十分清楚，蕾娜的巨乳僅僅只是摩擦幾下，就能給我帶來無上的快感。
+␂Add the fellatio she's giving my tip, and there's no way I'm gonna last. In fact, precum's already leaking out.␂なのに、早くも先走りを滲ませた先端部を、舌先だけでもどかしく責め立てられているのだ。␂她明知道我的龟头已经被前列腺液濡湿，却紧接着又发动了舌尖之刑。␂她明知道我的龜頭已經被先走汁濡濕，卻緊接著又發動了舌尖之刑。
+voice0 ０４・レナ/len426_064
+␂【Lena】：*slurp* Ahh, mmph, mm... Hehe... There's already so much precum. Mm... *lick*␂【レナ】：「れろれろ……はうっ、んっ、ん！　んふふっ……もう、透明の……先走りが、出て、んちゅっ、ちゅっ」␂【蕾娜】：「滋溜滋溜……啊……嗯……！唔……有好多……透明的前列腺液……流了出来……唔……」␂【蕾娜】：「滋溜滋溜……啊……嗯……！唔……有好多……先走汁……流了出來……唔……」
+sprite0 change ev415a/Aa+ev415a/Ah>-125.0,163.0 TIME:300
+execute
+voice0 ０４・レナ/len426_065
+␂【Lena】：Ahh... It tastes kinda bitter, and naughty... It's a weird taste. Mmph...␂【レナ】：「あんっ……ちょっぴり苦くて、エッチな味……ちゅっ、ちゅっ……変な味、してますね、んふっ」␂【蕾娜】：「啊……稍微有点苦……有一股色色的味道……啊，嗯……这味道有点奇怪呀」␂【蕾娜】：「啊……稍微有點苦……有一股色色的味道……啊，嗯……這味道有點奇怪呀」
+␂【Masaomi】：Sorry... You don't have to lick it if you don't like it.␂【将臣】：「くっ、ごめん……変な味なら舐めなくても、いいからっ」␂【将臣】：「呃，抱歉……你不用全部舔掉的」␂【將臣】：「呃，抱歉……你不用全部舔掉的」
+sprite0 change ev415a/Aa+ev415a/Ac>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_066
+␂【Lena】：Hehehe... Sorry, Masaomi, but... *kiss* *slurp*␂【レナ】：「んふふっ……ダメです、マサオミの……んちゅっ、んちゅっ……」␂【蕾娜】：「嗯……那可不行……这都是你的……嗯……」␂【蕾娜】：「嗯……那可不行……這都是你的……嗯……」
+voice0 ０４・レナ/len426_067
+␂【Lena】：This is proof that you're feeling good... *slurp* So I won't stop.␂【レナ】：「マサオミの、気持ちよく……なっへる、証拠ですから、ちゅっちゅッ、やめて……あげません、ちゅぱっ！」␂【蕾娜】：「这说明……你现在非常舒服……所以，我才不会停下来呢……」␂【蕾娜】：「這說明……你現在非常舒服……所以，我才不會停下來呢……」
+␂【Masaomi】：L-Lena―Waaah!?␂【将臣】：「れ、レナ……うあっ！？」␂【将臣】：「蕾、蕾娜……啊！？」␂【將臣】：「蕾、蕾娜……啊！？」
+␂Lena starts sucking the precum out of my urethra, leaving not a drop behind.␂肉茎を覆うバストで尿道内の透明液を搾り出し、キスで一滴残らず吸い上げられる。␂她那榨汁机一般的双乳继续摩挲着我的下体，透明的前列腺液也被她吮吸殆尽。␂她那榨汁機一般的雙乳繼續摩擦著我的下體，透明的先走汁也被她吸乾抹淨。
+␂My mind goes blank, the pleasure so strong that I have to hold myself back from letting her suck the cum out of me too.␂頭の芯がじーんとして、そのまま精液まで吸い出されてしまいそうだった。␂我的大脑已经彻底放空，再这么下去恐怕精液都要被直接吸出来。␂我的大腦已經徹底放空，再這麼下去恐怕精液都會被直接吸出來。
+sprite0 change ev415a/Aa+ev415a/Af>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_068
+␂【Lena】：*kiss* *kiss* Masaomi? If you want to cum... you can just go ahead and let it out. *smack*␂【レナ】：「ンちゅっ、ンちゅっ……マサオミ？　出ひたくなったら、ちゅぱっ、ちゅっ……我慢ひないで、いいれすからね、ちゅっ、あっ！」␂【蕾娜】：「唔……唔……将臣，你要是想射了……嗯……啊……就不要忍耐，尽情射出来就行，啊！」␂【蕾娜】：「唔……唔……將臣，你要是想射了……嗯……啊……就不要忍耐，盡情射出來就行，啊！」
+␂I tense my hips, doing my best to stop my orgasm.␂なんとか我慢しようと、俺はペニスの根本へ力を込めていた。␂我下体发力，想尽量抵住精门。␂我下體出力，想儘量抵住精門。
+␂But Lena doesn't relent.␂なのに、レナは容赦なく俺を追い詰めてくる。␂但蕾娜却丝毫没有手下留情的意思。␂但蕾娜卻絲毫沒有手下留情的意思。
+sprite0 change ev415a/Aa+ev415a/Ad>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_069
+␂【Lena】：Ahh, mmph! Mmm... You're leaking again, you know? *lick* *slurp*␂【レナ】：「はあっ、あむっ！　んんぅッ……またっ、苦ひのが、出へますよ？　ちゅっ、あふっ……ちゅっ！」␂【蕾娜】：「啊啊、啊！嗯……又流出了一些，很苦的东西……啊，唔……！」␂【蕾娜】：「啊啊、啊！嗯……又流出了一些，很苦的東西……啊，唔……！」
+voice0 ０４・レナ/len426_070
+␂【Lena】：Masaomi... Mashaomi. Mmpah, mmph... This isn't enough... I want your cum too. Mmph!␂【レナ】：「マサオミ……ましゃおみっ、ちゅっ、あむっ！　もっと……濃ひのも、ちゅっ、出して……欲しひですよ、んぅ！」␂【蕾娜】：「将臣……将臣……啊、啊！我想要更多……更浓……再来一点，再来一点吧……嗯！」␂【蕾娜】：「將臣……將臣……啊、啊！我想要更多……更濃……再來一點，再來一點吧……嗯！」
+␂【Masaomi】：I-I know, but at least let me enjoy this a bit longer...!␂【将臣】：「い、いくらなんでも、もうちょっと……！」␂【将臣】：「再、再等我一会儿……！」␂【將臣】：「再、再等我一會……！」
+sprite0 change ev415a/Aa+ev415a/Af>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_071
+␂【Lena】：*kiss* *slurp* Nope! Mm... We're in school... so we have to finish up quickly.␂【レナ】：「んちゅっ、ちゅちゅ！　ダメでふよっ、んむっ……学院、なんれすから……早く、済まさないと、ちゅっ！」␂【蕾娜】：「嗯……唔！那可不行……这里可是学校……我们得……速战速决才行……唔！」␂【蕾娜】：「嗯……唔！那可不行……這裡可是學校……我們得……速戰速決才行……唔！」
+␂She does have a point.␂それもそうだ、と納得しそうになる。␂我差点就觉得她说的有道理了。␂我差點就覺得她說的有道理了。
+␂But if it's wrong to do this in school, then we shouldn't have started in the first place...␂でも学院だから、学院の中だから、射精なんかしちゃいけないはずで……␂但正因为这里是学校，所以在这里射精是不对的……␂但正因為這裡是學校，所以在這裡射精是不對的……
+voice0 ０４・レナ/len426_072
+␂【Lena】：It's fine. Go ahead and do it... Mashaomi, Mashaomi... *kiss* Mm, mmph!␂【レナ】：「いいでふからっ、いいでふからね？　ましゃおみ……ましゃおみっ、ちゅっ、ちゅぱぱっ、はむ！　んんんぅ～！」␂【蕾娜】：「没事的，没事的……将臣……将臣……唔……啊啊、啊啊！」␂【蕾娜】：「沒事的，沒事的……將臣……將臣……唔……啊啊、啊啊！」
+␂Jolts of pleasure shoot down my spine.␂背筋をビリビリと快感が駆け上がる。␂一股快感从我的脊椎窜入大脑。␂一股快感從我的脊椎竄入大腦。
+␂I won't be able to hold out for much longer.␂理性を打ち消していく。␂直接击垮了我的理性。␂直接擊垮了我的理性。
+sprite0 change ev415a/Aa+ev415a/Ad>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_073
+␂【Lena】：Haah! Mmph, mmgh... Let it all out. I want you to cum all over my boobs!␂【レナ】：「はあっ！　はむっ、んちゅっ……んぅ～、出ひてっ、おっぱいと……お口れっ、いっぱひ出ひて、欲しいれすっ！」␂【蕾娜】：「哈啊！啊、啊啊……嗯……快射出来……射在我的奶子上……射在我的嘴里……」␂【蕾娜】：「哈啊！啊、啊啊……嗯……快射出來……射在我的奶子上……射在我的嘴裡……」
+voice0 ０４・レナ/len426_074
+␂【Lena】：Mashaomi! Mmph, mmgh... Mmph!␂【レナ】：「ましゃおみっ、んちゅちゅっ、ちゅぱっ！　はむむっ、ちゅ！」␂【蕾娜】：「将臣……唔……啊！哈啊……嗯……」␂【蕾娜】：「將臣……唔……啊！哈啊……嗯……」
+␂【Masaomi】：Ngh! I-I can't... Lena!␂【将臣】：「くっ、そ、そんな……レナっ、もう！」␂【将臣】：「可、可是……蕾娜……啊啊！」␂【將臣】：「可、可是……蕾娜……啊啊！」
+␂I wanna cum! I wanna cum so bad! But I have to hold it in.␂出したい、出したい！　我慢しなきゃ、我慢しなきゃ！␂我想射，我想射！我必须忍耐，必须忍耐！␂我想射，我想射！我必須忍耐，必須忍耐！
+␂Waves of pleasure wash over me, making it harder and harder to resist.␂血液が沸騰するような快感の中で、衝動だけが噴き上がってくる。␂这快感让我的血液都为之沸腾，我的大脑几乎已经被冲动所占据。␂這快感讓我的血液都為之沸騰，我的大腦幾乎已經被衝動所占據。
+sprite0 change ev415a/Aa+ev415a/Af>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_075
+␂【Lena】：Mmmgh!? Mashaomi, your dick's getting bigger! *kiss* Mmm!␂【レナ】：「んむむッ！？　ましゃおみの、おち●ちん……亀頭がっ、膨らんで……ちゅぱっ、はううッ！？」␂【蕾娜】：「唔！？将臣，你的大●鸡……你的龟头，越胀越大……嗯……啊啊！？」␂【蕾娜】：「唔！？將臣，你的小雞雞……你的龜頭，越脹越大……嗯……啊啊！？」
+␂【Masaomi】：L-Lena... I'm gonna cum! G-Get your face clear!␂【将臣】：「れ、レナ……出るから、は、離れッ、うあ！？」␂【将臣】：「蕾、蕾娜……我、我要射了，你快让开，啊啊！？」␂【將臣】：「蕾、蕾娜……我、我要射了，你快讓開，啊啊！？」
+sprite0 change ev415a/Aa+ev415a/Ad>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_076
+␂【Lena】：Mmgh, mm, mmph! It'sh fine! You can cum on my fashe! *kiss*␂【レナ】：「んちゅっ！　んちゅっ……ましゃおみっ、いいれすから！　……いいれふからっ、このまま……このままっ、んちゅっ！」␂【蕾娜】：「唔……！啊啊……将臣，你不要管我，就这样……就这样，射出来吧……啊！」␂【蕾娜】：「唔……！啊啊……將臣，你不要管我，就這樣……就這樣，射出來吧……啊！」
+sprite0 change ev415a/Aa+ev415a/Af>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_077
+␂【Lena】：Mmph, mm! Haah, aah... Mmph, fwahh! Mashaomi! Ahh! *kiss*␂【レナ】：「んっ、んっ！　はっ、あう……んッ、ふああっ！　ましゃおみ、マサオミっ……あああっ、ちゅっ！」␂【蕾娜】：「嗯、嗯！哈、啊啊……唔……啊啊！将臣，将臣……啊……唔！」␂【蕾娜】：「嗯、嗯！哈、啊啊……唔……啊啊！將臣，將臣……啊……唔！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev415a/Ba+ev415a/Be>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_078
+␂【Lena】：Haaahh! Kyah!? You're... Fwaaah!?␂【レナ】：「はううッ……きゃッ！？　あっ、出て……ふああ！？」␂【蕾娜】：「哈啊……啊啊！？要……要射出来了……！？」␂【蕾娜】：「哈啊……啊啊！？要……要射出來了……！？」
+␂Unable to resist, I blow my load all over Lena's face.␂我慢できず、レナの顔へ向かって噴水のように射精してしまう。␂我终于忍不住了。喷涌而出的精液向蕾娜射了过去。␂我終於忍不住了。噴湧而出的精液向蕾娜射了過去。
+␂My dick throbs inside Lena's cleavage.␂乳房にみっちりと包まれて締め付けられながら、ペニスが激しく暴れ回っていた。␂被乳房紧紧包裹住的阴茎，开始了疯狂的咆哮。␂被乳房緊緊包裹住的陰莖，開始了瘋狂的咆哮。
+sprite0 change ev415a/Ba+ev415a/Bd>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_079
+␂【Lena】：Ahh! Aahh... It's so sticky... Fwaah, ahh...␂【レナ】：「ああッ……はあ、あふっ、んんぅ～！　べったりと……たくさん、ふあっ……あっ」␂【蕾娜】：「啊啊……哈啊、啊啊，嗯……！好多，好粘……哈啊……啊」␂【蕾娜】：「啊啊……哈啊、啊啊，嗯……！好多，好黏……哈啊……啊」
+sprite0 change ev415a/Ba+ev415a/Bh>-125.0,163.0 TIME:300
+execute
+voice0 ０４・レナ/len426_080
+␂【Lena】：Hehehe. You came a lot today too. Mmwah♪␂【レナ】：「んふふっ、マサオミの精液……今日も、いっぱいですね、\nちゅっ♪」␂【蕾娜】：「唔……将臣的精液，今天也是这么多……我舔」␂【蕾娜】：「唔……將臣的精液，今天也是這麼多……我舔」
+␂【Masaomi】：Gwah! L-Lena... I just came, so I'm still sensitive.␂【将臣】：「うっ！　れ、レナ……出したばっかりだから、刺激しないで」␂【将臣】：「唔！蕾、蕾娜……我才刚射出来呢，你不要刺激我」␂【將臣】：「唔！蕾、蕾娜……我才剛射出來呢，你不要刺激我」
+sprite0 change ev415a/Ba>0,0 TIME:300
+execute
+voice0 ０４・レナ/len426_081
+␂【Lena】：Hmm? Really? Nn, nngh...␂【レナ】：「んぅ～？　そうなのですか、んっ……んっ……」␂【蕾娜】：「嗯？是嘛，唔……嗯……」␂【蕾娜】：「嗯？是嗎，唔……嗯……」
+␂After hearing that, Lena starts rubbing her tits together again.␂射精直後で敏感になったペニスを挟んだまま、レナが上下に軽く身体を揺すってくる。␂蕾娜的身体上下抽动着，她的双乳依旧紧紧夹着我刚射完精的阴茎。␂蕾娜的身體上下抽動著，她的雙乳依舊緊緊夾著我剛射完精的陰莖。
+␂They move a lot more smoothly now that they're coated in drool and semen.␂たちまち唾液と精液でおっぱいが、ぬるぬると吸い付いてきた。␂被精液和唾液濡湿的双乳再一次贴了上来。␂被精液和唾液濡濕的雙乳再一次貼了過來。
+voice0 ０４・レナ/len426_082
+␂【Lena】：See? I knew it. Hehe... You're still hard, Masaomi. Hehe.␂【レナ】：「ほら……やっぱり、ですね？　んんぅ～……マサオミの、まだ……固いままですよ？　んふっ」␂【蕾娜】：「你看……果然不出我所料。嘿嘿……你的大●鸡，还是这么硬……嗯……」␂【蕾娜】：「你看……果然不出我所料。嘿嘿……你的小雞雞，還是這麼硬……嗯……」
+␂【Masaomi】：I thought you wanted to get this over with quickly since we're at.␂【将臣】：「学院だから、すぐ終わらせるんじゃ？」␂【将臣】：「这里是学校，不是说要速战速决的吗？」␂【將臣】：「這裡是學校，不是說要速戰速決的嗎？」
+voice0 ０４・レナ/len426_083
+␂【Lena】：I do, but... Heh, didn't you say you wanted to feel my warmth? Mmph...␂【レナ】：「はい、でも……んふっ、いっぱい……わたしのぬくもりを、感じてくれるのでは、なかったですか？　んっ、んぅ～」␂【蕾娜】：「是的，不过……刚才不是说好了嘛……你要尽情地感受我的温暖才行……嗯……嗯～」␂【蕾娜】：「是的，不過……剛才不是說好了嘛……你要盡情地感受我的溫暖才行……嗯……嗯～」
+sprite0 change ev415a/Ba+ev415a/Bf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_084
+␂【Lena】：Masaomi... Masaomi... *kiss* Mmgh, mm, mmph... Ahh, haah...␂【レナ】：「マサオミ……マサオミっ、んちゅっ、んっ……んふっ！　はっ、あぁ～ん！」␂【蕾娜】：「将臣……将臣……唔、嗯……嗯……！啊、啊啊！」␂【蕾娜】：「將臣……將臣……唔、嗯……嗯……！啊、啊啊！」
+␂Lena puts my dick in her mouth again.␂再びレナがペニスへ口付けしてきた。␂蕾娜再一次亲吻我的阴茎。␂蕾娜再一次親吻我的陰莖。
+␂Even though it's coated in semen, she happily licks it.␂精液で汚れ、ドロドロになっているのもかまわず、熱心にしゃぶりついてくるのだ。␂尽管它沾满了精液，看上去很不雅观，但蕾娜依旧舔得津津有味。␂儘管它沾滿了精液，看起來很不雅觀，但蕾娜依舊舔得津津有味。
+voice0 ０４・レナ/len426_085
+␂【Lena】：*kiss* Ahh... I'll make your dick all clean again... with my mouth. *lick* *slurp* Ahh!␂【レナ】：「ちゅっ、あふっ……ましゃおみの、綺麗に、んちゅっ！　んちゅっ、綺麗に……お掃除ひまふね？　ちゅちゅ～っ、あ！」␂【蕾娜】：「唔……嗯……让我来……帮你舔干净吧……嗯！唔……包在我身上吧……嗯……嗯……啊！」␂【蕾娜】：「唔……嗯……讓我來……幫你舔乾淨吧……嗯！唔……包在我身上吧……嗯……嗯……啊！」
+␂She then closes her lips around my shaft and sucks out all the semen remaining in my urethra.␂そのまま、尿道の中に残った精液まで吸い出されてしまう。␂就这样，她把我残留在尿道中的精液也全部吸了出来。␂就這樣，她把我殘留在尿道中的精液也全部吸了出來。
+␂I involuntarily buck my hips.␂俺は、たまらずビクリと腰を跳ねさせていた。␂在她的舌尖攻势下，我的腰身不禁为之一颤。␂在她的舌尖攻勢下，我的腰身不禁為之一顫。
+voice0 ０４・レナ/len426_086
+␂【Lena】：Mmph!? Your shemen's sho thick. Mmph, ahh, mmm!␂【レナ】：「んむむっ！？　ましゃおみの……精液、ほっても濃ふて、んちゅっ……あふっ！　んっ、んんぅ～」␂【蕾娜】：「唔……！？将臣……你的精液实在是太浓厚……嗯……舔得我满嘴都是……嗯～」␂【蕾娜】：「唔……！？將臣……你的精液實在是太濃厚……嗯……舔得我滿嘴都是……嗯～」
+sprite0 change ev415a/Ba+ev415a/Bd>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_087
+␂【Lena】：It's clinging to my, mm, tongue... Ah... *kiss*␂【レナ】：「お口の中れっ、んんっ！　んっ！　とろとろ……ひてますよ、あむっ……ん！　んちゅちゅっ！」␂【蕾娜】：「我的嘴里……嗯嗯！嗯！全都是……你的精液……啊呜……嗯！唔……！」␂【蕾娜】：「我的嘴裡……嗯嗯！嗯！全都是……你的精液……啊嗚……嗯！唔……！」
+␂【Masaomi】：L-Lena... Didn't you say it tasted weird?␂【将臣】：「れ、レナ、それ……変な味、するんじゃないの？」␂【将臣】：「蕾、蕾娜……这味道应该不太好吧？」␂【將臣】：「蕾、蕾娜……這味道應該不太好吧？」
+sprite0 change ev415a/Ba+ev415a/Bf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_088
+␂【Lena】：Ehehe. It's fine, since this is your semen... *kiss* *smack* Mm, mmph!␂【レナ】：「んふふっ、らから……平気れすよ？　ましゃおみの、マサオミの……赤ちゃんの素、んちゅっ、ちゅぱっ、あ！」␂【蕾娜】：「唔……没事的啦。这些……都是你的子孙……啊啊……啊呜……啊！」␂【蕾娜】：「唔……沒事的啦。這些……都是你的孩子……啊啊……啊嗚……啊！」
+␂Lena sucks on my dick with only one purpose in mind.␂熱にうかされたように、激しく亀頭へしゃぶりつく。␂她就像是上瘾了一样，尽情地吮吸着我的龟头。␂她就像是上癮了一樣，盡情地吮吸著我的龜頭。
+␂At the same time, she massages my shaft with her massive tits.␂ゴリゴリに固くなった陰茎を柔らかいバストでこね回すのだ。␂并且用她那柔软的双乳反复搋和着我的阴茎。␂並且用她那柔軟的雙乳反覆逗弄著我的陰莖。
+voice0 ０４・レナ/len426_089
+␂【Lena】：Haah! Ah... It's so slippery! Ah! I'm starting to feel good too! Fwah, mmwah, mmmph!␂【レナ】：「はう、んふっ！　ぬるぬる……滑って、あん！　わたしも、気持ち……よくっ、ふあっ！？　んちゅっ、んんんぅ～！」␂【蕾娜】：「啊、嗯！这触感，滑滑的……啊啊！我也越来越舒服了……啊呜！？嗯……嗯嗯～！」␂【蕾娜】：「啊、嗯！這觸感，滑滑的……啊啊！我也越來越舒服了……啊嗚！？嗯……嗯嗯～！」
+␂【Masaomi】：Y-You too, Lena?␂【将臣】：「くっ、レナも……感じて？」␂【将臣】：「蕾娜……你也兴奋起来了吗？」␂【將臣】：「蕾娜……你也興奮起來了嗎？」
+sprite0 change ev415a/Ba+ev415a/Bc>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_090
+␂【Lena】：Yes... So... *kiss* Don't hold back. Go ahead and... *lick*␂【レナ】：「はいっ、はい、ですから……んちゅっ、はう！　マサオミも、我慢しないで、また……またっ、ちゅちゅっ」␂【蕾娜】：「是的、是的……所以……唔……你也不要忍耐……再来……再来一次……」␂【蕾娜】：「是的、是的……所以……唔……你也不要忍耐……再來……再來一次……」
+sprite0 change ev415a/Ba+ev415a/Bf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_091
+␂【Lena】：Cum all over me again! *kiss* *smack* *slurp*␂【レナ】：「また、たくさん……出ひて、欲ひいです、ちゅっ、ちゅぱっ、ちゅちゅちゅ～！」␂【蕾娜】：「再多多射出来吧……唔……啊啊……」␂【蕾娜】：「再多多射出來吧……唔……啊啊……」
+␂I...␂俺は……␂我……␂我……
+@CloseArchive ev415a
+len_part_12_sel:
+@OpenArchive ev415a
+@OpenArchive ev416a
+␅select 0:"Cum inside" 1:"Cum outside"␅select 0:"このまま口へ" 1:"もう一度、顔に"␅select 0:"直接射嘴里" 1:"再一次射脸上"␅select 0:"直接射嘴裡" 1:"再一次射臉上"
+if lwrk[0] == 0
+	jump :426_01A
+endif
+if lwrk[0] == 1
+	jump :426_01B
+endif
+426_01A:
+.sprite0 ev415a/Ba+ev415a/Bd>-140.5,215.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_092
+␂【Lena】：Mmph!? Mashaomi... Mmph... *slurp* *suck* Mmgh, ahh!?␂【レナ】：「んむむッ！？　ましゃおみ……はむっ、ちゅっ……んッ、んちゅちゅっ！　はうっ……あ！？」␂【蕾娜】：「嗯？将臣……哈啊……啊啊……嗯……唔！哈啊……啊！？」␂【蕾娜】：「嗯？將臣……哈啊……啊啊……嗯……唔！哈啊……啊！？」
+␂I thrust my hips forward and push my dick deeper into Lena's mouth.␂たまらず腰を浮かせ、レナの口へ亀頭をさらにねじ込んでしまう。␂我微微坐起，直接将龟头塞进了蕾娜口中。␂我微微坐起，直接將龜頭塞進了蕾娜口中。
+␂Though she coughs a little, Lena doesn't stop sucking.␂苦しげな声が上がっても、止まれなかった。␂尽管蕾娜的声音听上去有些难受，我也没有停下来。␂儘管蕾娜的聲音聽起來有些難受，我也沒有停下來。
+execute
+voice0 ０４・レナ/len426_093
+␂【Lena】：Mmph, mm! Ahh! You're getting bigger again. Masaomi... Mmph... Does that feel good?␂【レナ】：「んちゅっ、んちゅ！　はうっ……また、亀頭がっ、膨らんれ、ちゅっ、ましゃおみ、また……んんっ、気持ちよふ？」␂【蕾娜】：「唔……唔！哈啊……你的龟头，又开始胀起来了……将臣……你又开始有感觉了吗？」␂【蕾娜】：「唔……唔！哈啊……你的龜頭，又開始脹起來了……將臣……你又開始有感覺了嗎？」
+␂【Masaomi】：Yeah. I won't hold back this time. I don't think I could if I wanted! I'm gonna cum again, Lena!␂【将臣】：「ああ、我慢しな……いや、我慢できないから！　このまま、このまま、また！」␂【将臣】：「是的……我不忍了……不，我是根本忍不住了！我要就这样……就这样……再来一次！」␂【將臣】：「是的……我不忍了……不，我是根本忍不住了！我要就這樣……就這樣……再來一次！」
+sprite0 change ev415a/Ba+ev415a/Be>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_094
+␂【Lena】：Mashaomi! Mashaomi! Go ahead. I want more of your cum! Nhaah!?␂【レナ】：「ましゃおみっ、ましゃおみ……いいれすよ？　またっ、また……たくさん、出ひて欲しいれすねっ、んああッ！？」␂【蕾娜】：「将臣、将臣……没问题的。你就尽情射吧……我想让你……多多射出来……啊啊！？」␂【蕾娜】：「將臣、將臣……沒問題的。你就盡情射吧……我想讓你……多多射出來……啊啊！？」
+␂Lena pulls her head back so only my tip's inside her mouth.␂乳房に包まれたペニスが、先端部だけ唇の中に呑み込まれている。␂被乳房包裹的阴茎，仅仅只有前端插入了她的嘴里。␂被乳房包裹的陰莖，僅僅只有前端插入了她的嘴裡。
+␂God, this feels so good! I can't stop myself for even a second this time!␂気持ちいい！　気持ちいいっ、気持ちよすぎて、\n我慢できないッ！！␂好舒服！太舒服、太舒服了，我已经忍不住了！␂好舒服！太舒服、太舒服了，我已經忍不住了！
+sprite0 change ev415a/Ba+ev415a/Bf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_095
+␂【Lena】：Mmpah, mmwah, mmwah! Mashaomi... Do it. Cum on me! Mmph!␂【レナ】：「ちゅぱっ、ちゅぱっ！　はむっ、ちゅっ……ましゃおみっ、出ひて……出して、ましゃおみ！　んちゅちゅっ！」␂【蕾娜】：「啊呜、唔……！哈啊、唔……将臣，快射……快射出来……将臣！唔啊……！」␂【蕾娜】：「啊嗚、唔……！哈啊、唔……將臣，快射……快射出來……將臣！唔啊……！」
+␂【Masaomi】：Ngh! I'm gonna cum! Lena, can I cum in your mouth?␂【将臣】：「くっ、出る！　レナ、このまま……口に出しても？」␂【将臣】：「我、我要射了、蕾娜，我可以……就这样射在你嘴里吗……？」␂【將臣】：「我、我要射了、蕾娜，我可以……就這樣射在你嘴裡嗎……？」
+sprite0 change ev415a/Ba+ev415a/Bd>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_096
+␂【Lena】：Yes. Go ahead... Let it all out... *kiss* *slurp*␂【レナ】：「はいっ……このままっ、このまま……わたしのお口っ、感じながら、んちゅっ、んちゅ！」␂【蕾娜】：「可以的……你就这样……就这样……射在我嘴里吧……唔！」␂【蕾娜】：「可以的……你就這樣……就這樣……射在我嘴裡吧……唔！」
+sprite0 change ev415a/Ba+ev415a/Bf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_097
+␂【Lena】：Go ahead and cum in my mouth! Mmph! Fwaaah!?␂【レナ】：「射精、してください……ましゃおみ！　いっぱいっ、いっぱい出ひて、はむッ！？　ふああッ！？」␂【蕾娜】：「一边享受快感，一边射吧……将臣！射很多很多出来……唔！？」␂【蕾娜】：「一邊享受快感，一邊射吧……將臣！射很多很多出來……唔！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev415a/Ca+ev415a/Ce>-140.5,215.0 TIME:300
+execute
+voice0 ０４・レナ/len426_098
+␂【Lena】：Mmgh, mmmmmmph!?␂【レナ】：「んむむむむむむぅ～～～～っ！！？」␂【蕾娜】：「唔～～～～～～～～～！！？」␂【蕾娜】：「唔～～～～～～～～～！！？」
+␂At the very last moment, I thrust my hips forward again to push my dick deeper into Lena's mouth.␂最後の瞬間、自ら腰を浮かせ、レナの口内へ亀頭を押し込んでいた。␂最后的那一瞬间，我微微抬起身子，将龟头塞进了蕾娜嘴里。␂最後的那一瞬間，我微微抬起身子，將龜頭塞進了蕾娜嘴裡。
+sprite0 change ev415a/Ca+ev415a/Cf>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_099
+␂【Lena】：Mmgh, mm, mmph... Ahn! You're still going... Mm, mmph... There's so much. Mmmph!␂【レナ】：「んぐっ、んちゅっ……はっ、あん！　まだ出へ、んむっ、ちゅっ……お口の中、たくさん……どんろんっ、んぅ！」␂【蕾娜】：「唔……啊啊……哈啊、啊啊！又射了……射了好多……嘴里全都是……啊啊……！」␂【蕾娜】：「唔……啊啊……哈啊、啊啊！又射了……射了好多……嘴裡全都是……啊啊……！」
+voice0 ０４・レナ/len426_100
+␂【Lena】：You sure saved up a lot... Mm, mmgh, mmm...␂【レナ】：「いっぱひに……溜まって、いひますね、んちゅっ、んんんぅ～」␂【蕾娜】：「看来……你真的是忍耐了很久啊……唔……嗯嗯～」␂【蕾娜】：「看來……你真的是忍耐了很久啊……唔……嗯嗯～」
+␂My dick throbs over and over inside Lena's warm mouth, pouring out bucketloads of cum.␂唇の内側で亀頭を人肌に温められながら、何度も何度もペニスを脈動させてしまう。␂我的龟头在她嘴里一边感受着她的体温，一边持续喷射着精液。␂我的龜頭在她嘴裡一邊感受著她的體溫，一邊持續噴射著精液。
+␂There's so much that some of it spills out of her mouth in thick white globs.␂口の端からこぼれた白濁が、ねっとりと糸を引いて垂れ落ちていった。␂精液渐渐从她嘴边溢出，拉成一条粘稠的白丝，落在地面。␂精液漸漸從她嘴邊溢出，拉成一條黏稠的白絲，落在地面。
+voice0 ０４・レナ/len426_101
+␂【Lena】：Haah, mmgh... *lick*! The smell's even stronger... when it's in my mouth. Mmgh!␂【レナ】：「はあっ、むぐっ……ちゅっ！　直接、お口に出しゃれると、んんっ……さすがに、凄ひ匂ひでふね、んむっ！」␂【蕾娜】：「哈啊、唔……嗯！直接射在嘴里……这味道，确实有点冲人，唔！」␂【蕾娜】：「哈啊、唔……嗯！直接射在嘴裡……這味道，實在有點刺激，唔！」
+␂【Masaomi】：You can spit it out if you want. You don't have to force yourself.␂【将臣】：「レナ、無理しないで吐き出して？」␂【将臣】：「蕾娜，你不要勉强自己，全部吐出来吧」␂【將臣】：「蕾娜，你不要勉強自己，全部吐出來吧」
+␂Lena resolutely shakes her head.␂だがレナは、頑なに首を横へ振った。␂但是蕾娜却摇了摇头。␂但是蕾娜卻搖了搖頭。
+voice0 ０４・レナ/len426_102
+␂【Lena】：I'm fine... Mm, mmph... *lick* Mm, mmgh... *gulp*␂【レナ】：「大丈夫れす……んっ、んむっ、ちゅっ……んちゅ……んっ、んッ……こくんっ」␂【蕾娜】：「没事的……嗯……唔……啊啊……唔……咕咚」␂【蕾娜】：「沒事的……嗯……唔……啊啊……唔……咕咚」
+␂To my utter surprise, she gulps it all down.␂なんと、そのまま精液を飲み下してしまったのだ。␂她竟然直接把精液吞了下去。␂她竟然直接把精液吞了下去。
+sprite0 change ev415a/Ca+ev415a/Ch>-125.0,163.0 TIME:300
+execute
+voice0 ０４・レナ/len426_103
+␂【Lena】：Haah... Haah... Ehehe. I drank your baby juice, Masaomi.␂【レナ】：「はあ……はあ……えへへ、マサオミの赤ちゃんの素……飲んじゃい、ました」␂【蕾娜】：「哈啊……哈啊……嘿嘿，我把你的子孙全部吞下去了……」␂【蕾娜】：「哈啊……哈啊……嘿嘿，我把你的孩子全部吞下去了……」
+	.sprite0 ev415a/Ca+ev415a/Ch>-125.0,163.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Lena... Lena!␂【将臣】：「レナ……レナっ！」␂【将臣】：「蕾娜……蕾娜！」␂【將臣】：「蕾娜……蕾娜！」
+␂I can't take it anymore.␂俺はもう堪らなくなっていた。␂我已经忍不住了。␂我已經忍不住了。
+␂I grab Lena by the shoulders and push her onto the floor.␂肩を抱き、ほとんど押し倒さんばかりに、ペニスを突きつけてしまう。␂我抱着蕾娜的肩膀，挺起下体，几乎快要把她按倒在地。␂我抱著蕾娜的肩膀，挺起下體，幾乎快要把她按倒在地。
+voice0 ０４・レナ/len426_117
+␂【Lena】：Ah, ahh! Calm down. I don't want to do it on the floor.␂【レナ】：「あ、あんっ、落ち着いてください。床の上は嫌ですよ」␂【蕾娜】：「啊、啊啊，你别慌，我可不想躺在地上」␂【蕾娜】：「啊、啊啊，你別慌，我可不想躺在地上」
+␂【Masaomi】：O-Oh yeah, good point. In that case...␂【将臣】：「そ、そうか、じゃあ……」␂【将臣】：「是、是吗，那就……」␂【將臣】：「是、是嗎，那就……」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+␂I line two desks up together to make an impromptu bed, then stick my dick into Lena.␂俺は机を並べてベッド代わりにすると、一気にレナへ挿入していた。␂我将桌子并在一起，让蕾娜躺在上面，然后一口气插了进去。␂我將桌子併在一起，讓蕾娜躺在上面，然後一口氣插了進去。
+execute
+voice0 ０４・レナ/len426_118
+␂【Lena】：Nngh, hwaaahh! You went all the way in so easily... Nhaah!␂【レナ】：「んくっ、ふあああぁあぁ～～～っ！　ま、マサオミのが、こんなにあっさり……一番奥まで、んああッ！」␂【蕾娜】：「唔、啊啊啊～～！你的大●鸡……一下子就进来了……而且进得这么深……」␂【蕾娜】：「唔、啊啊啊～～！你的小雞雞……一下子就進來了……而且插得這麼深……」
+␂【Masaomi】：Ahh... And yet you're still as tight as ever. Nngh!␂【将臣】：「あ、ああ……なのにレナの中、相変わらずきつくて、くっ！」␂【将臣】：「啊、啊啊……但你的小穴还是这么紧！」␂【將臣】：「啊、啊啊……但你的小穴還是這麼緊！」
+␂I guess Lena's pussy is just used to my dick now.␂早くも俺の形に馴染んできたのか？␂她的小穴已经开始适应我的下体了吗？␂她的小穴已經開始適應我的下體了嗎？
+␂Despite how tight she is, I can move pretty easily inside her.␂初めてのときと変わらぬ締め付けを維持したまま、レナの膣肉は容易くペニスを受け入れてしまう。␂这紧致的触感和初体验时完全一样，她的小穴就这样轻易地接受了我的阴茎。␂這緊緻的觸感和初體驗時完全一樣，她的小穴就這樣輕易地接受了我的陰莖。
+sprite0 change ev416a/Aa>0,0 TIME:300
+execute
+voice0 ０４・レナ/len426_119
+␂【Lena】：Ehehe, I-I can feel your dick... inside me, Masaomi.␂【レナ】：「えへへ、お……おなかの、中で、はあ、あふっ……マサオミの、おち●ちんの形、はっきり……感じちゃいます」␂【蕾娜】：「嘿嘿……我能感觉到……你的大●鸡，在我的肚子里……」␂【蕾娜】：「嘿嘿……我能感覺到……你的小雞雞，在我的肚子裡……」
+␂【Masaomi】：Yeah, your pussy's clinging to every inch of my cock.␂【将臣】：「うん、きついのに、レナのがぴったり……隙間なく吸い付いてきてっ」␂【将臣】：「嗯，明明这么紧……你的小穴也毫不退缩……」␂【將臣】：「嗯，明明這麼緊……你的小穴也毫不退縮……」
+␂【Masaomi】：This feels even better than my first time.␂【将臣】：「初めての時よりっ、気持ちいいかも」␂【将臣】：「这比初体验的时候，还要舒服」␂【將臣】：「這比初體驗的時候，還要舒服」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_120
+␂【Lena】：That's because it's your dick. Nngh, ah... My pussy remembers your shape. Aahn!␂【レナ】：「マサオミの……だからですよ？　んっ、ふあっ……マサオミの形、早く……覚えたかったですから、あん！」␂【蕾娜】：「因为……这是你的大●鸡吗……嗯……我的小穴，早就记住它的形状了……啊啊！」␂【蕾娜】：「因為……這是你的小雞雞嗎……嗯……我的小穴，早就記住它的形狀了……啊啊！」
+sprite0 change ev416a/Aa+ev416a/Ac>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_121
+␂【Lena】：My pussy belongs to you and only you, Masaomi.␂【レナ】：「……わたしの、おま●こは……マサオミの、マサオミだけのっ、ものですからね？」␂【蕾娜】：「……我的小穴……是只属于你的东西」␂【蕾娜】：「……我的小穴……是只屬於你的東西」
+␂【Masaomi】：Ah... I love you, Lena.␂【将臣】：「ああ、レナ……愛してるよ？」␂【将臣】：「啊、蕾娜……我爱你」␂【將臣】：「啊、蕾娜……我愛你」
+voice0 ０４・レナ/len426_122
+␂【Lena】：I love you too, Masaomi! Haah, ahh! So, so much... Nngh, ahh!␂【レナ】：「はい、わたしも……マサオミを愛してますよ？　はあっ、あふ……いっぱい、いっぱいっ、んっ、あッ！」␂【蕾娜】：「嗯，我也爱你……我也爱你……啊啊……啊啊……我还要更多……更多……」␂【蕾娜】：「嗯，我也愛你……我也愛你……啊啊……啊啊……我還要更多……更多……」
+sprite0 change ev416a/Aa+ev416a/Ad>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_123
+␂【Lena】：Make sure you love me good... Masaomi! Masaomi! Haah, aaahh!␂【レナ】：「身体の芯まで、愛して……くださいね？　マサオミ……マサオミっ、はっ、あああッ！？」␂【蕾娜】：「你就尽情地……更加彻底地……爱我吧……将臣、将臣……哈啊、啊啊啊！？」␂【蕾娜】：「你就盡情地……更加徹底地……愛我吧……將臣、將臣……哈啊、啊啊啊！？」
+␂I couldn't tell you when I started thrusting, but I'm shaking my hips before I know it.␂いつ、自分がピストンを始めたのかもわからない。␂我不记得自己是什么时候开始抽动的。␂我不記得自己是什麼時候開始抽動的。
+␂I guess I just want Lena on an instinctual level.␂本能と愛情に突き動かされ、レナを激しく求めてしまう。␂本能和爱意已经完全支配了我的大脑，让我激烈地渴求着蕾娜。␂本能和愛意已經完全支配了我的大腦，讓我激烈地渴求著蕾娜。
+voice0 ０４・レナ/len426_124
+␂【Lena】：Ah, ahh... You're being so rough, right from the start! Ah, haah! Ah, ahhn!␂【レナ】：「あッ、あッ！　初めっ、から……激しっ、ですよ！　あっ、あっ、ふあッ！　あぁん！？」␂【蕾娜】：「啊、啊啊！一上来……就这么激烈啊……啊、啊啊！哈啊……啊啊！？」␂【蕾娜】：「啊、啊啊！才開始……就這麼激烈啊……啊、啊啊！哈啊……啊啊！？」
+␂The desks creak underneath Lena as I smack my hips against hers.␂ガタガタと机がきしみ、パンパンと腰をぶつけ合う。␂桌子发出了吧嗒吧嗒的响声，我的腰身一次又一次撞击着她的臀部。␂桌子發出了吧嗒吧嗒的響聲，我的腰身一次又一次撞擊著她的臀部。
+␂I don't care about how much sound we're making anymore.␂音を立てることも気にならなくなっていた。␂这些声音我已经完全不在意了。␂這些聲音我已經完全不在意了。
+␂I just want Lena!␂それよりも……ただ、ただレナが欲しい！␂这些都不重要了……我只想渴求蕾娜！␂這些都不重要了……我只想渴求蕾娜！
+sprite0 change ev416a/Aa+ev416a/Ab>-367.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_125
+␂【Lena】：Nngh! Ah, haah! M-Masaomi, kiss me! Ahh! Mmph, mm!␂【レナ】：「んんッ！　ふあっ、ま……マサオミ、き……キス、して欲しいです、んッふああっ……ちゅっ、あん♪」␂【蕾娜】：「嗯！啊啊……将臣……将臣……吻我……吻我……啊啊……啊♪」␂【蕾娜】：「嗯！啊啊……將臣……將臣……吻我……吻我……啊啊……啊♪」
+␂【Masaomi】：Lena! Lena! I'll kiss you all you want!␂【将臣】：「レナっ、レナ！　キスも……キスもたくさんしようっ」␂【将臣】：「蕾娜，蕾娜！我会尽情吻你的……」␂【將臣】：「蕾娜，蕾娜！我會盡情吻你的……」
+voice0 ０４・レナ/len426_126
+␂【Lena】：Thank you, Masaomi... *kiss* *smack* *kiss* Haahh! Ah, ahh... Mm, mmph!␂【レナ】：「はい、マサオミ、んちゅっ……ちゅちゅちゅっ、はぁん！　ふあっ、あっ……ちゅっ、んむむッ！」␂【蕾娜】：「好的、将臣、唔……嗯……啊啊！哈啊、啊……唔……！」␂【蕾娜】：「好的、將臣、唔……嗯……啊啊！哈啊、啊……唔……！」
+␂We twine our tongues together.␂貪るように舌を吸い合う。␂我们的舌尖贪婪地交融在一起。␂我們的舌尖貪婪地交融在一起。
+␂At the same time, my dick kisses the entrance to Lena's womb.␂子宮口に亀頭をねじ込み、下半身でも大人のキスをしていた。␂下半身也不甘示弱，龟头和子宫也开始了激烈的深吻。␂下半身也不甘示弱，龜頭和子宮也開始了激烈的深吻。
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_127
+␂【Lena】：Haah! Mmph... Mmpah, mm... You're so deep inside me! Ah, ahh!␂【レナ】：「はうッ！　んああッ、ちゅっ……ちゅぱッ、ふあっ……ふっ、深い、マサオミ……深いですよぉ、あっ、あぁ～ん！」␂【蕾娜】：「啊！啊啊、啊……唔……啊……啊……好深，将臣，好深……啊啊、啊啊！」␂【蕾娜】：「啊！啊啊、啊……唔……啊……啊……好深，將臣，好深……啊啊、啊啊！」
+␂Lena's so goddamn adorable.␂レナのすべてが愛しかった。␂蕾娜的一切都是这么动人。␂蕾娜的一切都是這麼動人。
+␂I wanna ravish her all day long.␂すべてを愛でたかった。␂我渴望爱她的一切。␂我渴望愛她的一切。
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_128
+␂【Lena】：Fwaah!? M-Masaomi? Ah! You're even fondling my boobs! Aaahn!␂【レナ】：「ふああっ！？　ま……マサオミ？　あんっ、お……おっぱいまでっ、揉んではっ、あ、あん！」␂【蕾娜】：「啊啊！？将……将臣？啊、连奶子你也不放过……啊啊！」␂【蕾娜】：「啊啊！？將……將臣？啊、連胸部你也不放過……啊啊！」
+␂【Masaomi】：For such big tits, these sure are sensitive.␂【将臣】：「レナは……大きいのに、敏感だよね」␂【将臣】：「蕾娜，你的胸这么大，也这么敏感……」␂【將臣】：「蕾娜，你的胸這麼大，也這麼敏感……」
+voice0 ０４・レナ/len426_129
+␂【Lena】：That's because... Ah, ahn! Haah, haahnn... It's you who's touching them.␂【レナ】：「それは、だって……あっ、あん！　はっ、ふぅ～ん！　マサオミに……触れられてるから、です」␂【蕾娜】：「那当然了……啊啊、啊！这都是因为……你在揉啊……」␂【蕾娜】：「那當然了……啊啊、啊！這都是因為……你在揉啊……」
+␂It looks like Lena's content to let me take the lead today.␂どうやら、レナは俺の好きにさせてくれるつもりらしい。␂蕾娜似乎打算任我摆布。␂蕾娜似乎打算任我擺布。
+␂She doesn't try to hide her boobs when I grope them either. In fact, she puffs her chest out to make it easier for me. Not one to turn down an invitation, I lean over and start sucking on her nipples.␂乳房を隠そうともせず、むしろ差し出すように胸を張る。だから俺も、遠慮無く乳首へ吸い付いていた。␂她毫不遮挡自己的乳房，反而挺起了胸膛，就像是在鼓励我继续发力一样。所以，我也毫不客气地吸了上去。␂她毫不遮擋自己的乳房，反而挺起了胸膛，就像是在鼓勵我繼續出招一樣。所以，我也毫不客氣地吸了上去。
+voice0 ０４・レナ/len426_130
+␂【Lena】：Hah, hwaaahh! Y-You're, ah, ahaha, sucking on them like a baby again! Aah!␂【レナ】：「はっ、ふぁぁ～ん！　ま、またっ、あっ、あっ……んふふっ、マサオミが……赤ちゃんみたいに、吸い付いてます、あ！」␂【蕾娜】：「啊、啊啊！将臣……啊、啊……你又像小宝宝一样……吸了上来……啊！」␂【蕾娜】：「啊、啊啊！將臣……啊、啊……你又像小寶寶一樣……吸了起來……啊！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_131
+␂【Lena】：It-It's okay... Suck on them all you want. Masaomi! Masaomi! Ah, ahhnn, ahh!␂【レナ】：「いっぱいっ、いっぱい……吸っていいですからね、マサオミっ、マサオミ！　あん……あんッ、あ！」␂【蕾娜】：「你就使劲吸……尽情地吸吧……将臣、将臣！啊啊……啊啊！」␂【蕾娜】：「你就用力吸……盡情地吸吧……將臣、將臣！啊啊……啊啊！」
+␂Lena wraps her arms around my neck and hugs me close.␂首の後ろへ腕が回され、ぎゅっと抱き締められる。␂蕾娜抱住了我的脖子。␂蕾娜抱住了我的脖子。
+␂I bury my face into her twin mounds and savor the bliss.␂天然のクッションへ顔が埋められ、窒息してしまいそうな幸福に包まれていた。␂我的脸埋进了那一对天然缓冲物之中……这份幸福，几乎快要让我窒息。␂我的臉埋進了那一對天然緩衝物之中……這份幸福，幾乎快要讓我窒息。
+sprite0 change ev416a/Aa+ev416a/Ac>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_132
+␂【Lena】：Haah, haah! Maybe it's because you're acting like a baby right now, but... Ah, ahh...␂【レナ】：「はあっ、はあ……赤ちゃんを、意識するせいっ、でしょうか？　あっ、あぁ～ん……なんだかっ」␂【蕾娜】：「哈啊、啊啊……一想到你像个小宝宝……我就……啊啊……」␂【蕾娜】：「哈啊、啊啊……一想到你像個小寶寶……我就……啊啊……」
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_133
+␂【Lena】：I feel really, really turned on right now! Ah, aah, ahh! Fwahh!␂【レナ】：「すごくっ、すごく……興奮しちゃいますね、あっ、あん！　あああっ、ふあッ！？」␂【蕾娜】：「我就非常……非常……兴奋……啊啊、啊啊！啊啊啊！？」␂【蕾娜】：「我就非常……非常……興奮……啊啊、啊啊！啊啊啊！？」
+␂【Masaomi】：S-So do I! Lena!␂【将臣】：「ああ、俺も……俺もレナをっ、全身で感じて、くっ！」␂【将臣】：「啊啊、我也是……我浑身都是……你带来的快感……！」␂【將臣】：「啊啊、我也是……我渾身都是……你帶來的快感……！」
+voice0 ０４・レナ/len426_134
+␂【Lena】：Aaahh! I can tell! Ah... Your dick's... Nn, ahh, aahh!␂【レナ】：「あぁ～ん！　わ、わかりますよ？　あっ……マサオミのおち●ちんが、んっ、んあっ！　あんっ」␂【蕾娜】：「啊啊！我、我懂……啊……你的大●鸡……啊啊、啊啊！」␂【蕾娜】：「啊啊！我、我懂……啊……你的小雞雞……啊啊、啊啊！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_135
+␂【Lena】：Your dick's so hard. Ahnn! I can feel it getting bigger in my pussy! Ahh!␂【レナ】：「おま●この、中で……すっごく固く、んんんッ、亀頭を……ぱんぱんにっ膨らませてるの、ふあっ、あん！」␂【蕾娜】：「在我的小穴里……越来越硬……龟头……也胀得越来越大……啊啊！……」␂【蕾娜】：「在我的小穴裡……越來越硬……龜頭……也脹得越來越大……啊啊！……」
+␂I'm... I'm already about to cum.␂その通り、もう……もう限界だった。␂没错……我已经快到极限了。␂沒錯……我已經快到極限了。
+␂No matter how many times I cum before, it seems I can never last more than a few minutes in Lena's pussy.␂何回出した後でも、レナの中に入っていると、いつでもすぐに射精衝動を抑えられなくなる。␂虽然已经射了好几次，但只要进入了蕾娜体内，我就再也无法克制自己的射精冲动。␂雖然已經射了好幾次，但只要進入了蕾娜體內，我就再也無法克制自己的射精衝動。
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_136
+␂【Lena】：Masaomi! Masaomi! It feels so good! So good! Masaomi! Masaomi!␂【レナ】：「マサオミっ、マサオミ！　気持ちいいっ、わたしも……わたしも気持ちいいですよっ、マサオミ！　マサオミッ！」␂【蕾娜】：「将臣、将臣！好舒服……我也好舒服啊，将臣、将臣！」␂【蕾娜】：「將臣、將臣！好舒服……我也好舒服啊，將臣、將臣！」
+␂A burning sensation runs down my hips.␂腰の奥がじーんと熱くなる、熱くなるまま逆らわない！␂小腹内部就像燃起了一团火一样，让我无法抗拒。␂小腹內部就像燃起了一團火一樣，讓我無法抗拒。
+␂I can't stop my orgasm anymore.␂もう逆らえなかった。␂我已经无法克制自己了。␂我已經無法克制自己了。
+voice0 ０４・レナ/len426_137
+␂【Lena】：Ah, ah! Haah, haah! I-I'm going to cum! Haah, ahh!␂【レナ】：「あんっ、あん！　ふあッ、ふあっ……わたしもっ、わたしもう……イキそうです、はっ、あぁん！」␂【蕾娜】：「啊、啊！哈啊、哈啊……我也、我也快……高潮了……啊啊！」␂【蕾娜】：「啊、啊！哈啊、哈啊……我也、我也快……高潮了……啊啊！」
+␂【Masaomi】：Me too, Lena!␂【将臣】：「俺も、俺もまた、レナ！　レナ！」␂【将臣】：「我也是……蕾娜！蕾娜！」␂【將臣】：「我也是……蕾娜！蕾娜！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_138
+␂【Lena】：Go ahead. Let's... Let's cum together! I want to become one with you!␂【レナ】：「はい、いいですよ？　このまま……このまま一緒にっ、マサオミと一緒に！　もっ……溶け合いそうですっ」␂【蕾娜】：「嗯、没事的……就这样……就这样一起……一起高潮吧……我感觉快要和你融为一体了」␂【蕾娜】：「嗯、沒事的……就這樣……就這樣一起……一起高潮吧……我感覺快要和你融為一體了」
+␂So do I!␂二人で１つに！␂融为一体！␂融為一體！
+␂I give in to that impulse and bring myself as close to Lena as I can.␂１つになったまま、とろけるような快感に身を委ねる。␂我们就这样紧紧地连接在一起，放任快感支配着我们的全身。␂我們就這樣緊緊地連接在一起，放任快感支配著我們的全身。
+sprite0 change ev416a/Aa+ev416a/Ad>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_139
+␂【Lena】：I love you! I love you so much, Masaomi! Masaomi! Ah, fwaah! Ah, aahh!␂【レナ】：「好きっ、好き……マサオミっ、好きですよっ、マサオミ！　あんっ、ふあっ！　あっ、あぁ～ん！」␂【蕾娜】：「我爱你、我爱你……将臣，我爱你……将臣！啊、啊啊！啊啊啊！」␂【蕾娜】：「我愛你、我愛你……將臣，我愛你……將臣！啊、啊啊！啊啊啊！」
+␂【Masaomi】：I love you too, Lena!␂【将臣】：「俺も、俺もだよ、レナ！　好きだ、好きだ！」␂【将臣】：「我也爱你，我也爱你，蕾娜，我爱你！」␂【將臣】：「我也愛你，我也愛你，蕾娜，我愛你！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_140
+␂【Lena】：Ehehe. I love you so, so much, Masaomi! Masaomi! Fwahh, ah, ahh!␂【レナ】：「えへへ……大好き、大好きですよっ、マサオミ！　マサオミっ、ふあっ、あんっ、あっあっ！」␂【蕾娜】：「嘿嘿……我最喜欢你了……最喜欢你了……将臣！将臣，啊啊、啊啊啊！」␂【蕾娜】：「嘿嘿……我最喜歡你了……最喜歡你了……將臣！將臣，啊啊、啊啊啊！」
+voice0 ０４・レナ/len426_141
+␂【Lena】：Let's... Let's cum together! Together! Ah, ah, ahh! Ah, aaahh!␂【レナ】：「一緒にっ、一緒にイキましょうねっ、一緒に！　一緒に！　あっ、あぁん！　ふあっ、ふあっ、あ……あううッ！」␂【蕾娜】：「让我们一起、一起高潮吧！一起、一起高潮！啊啊、啊啊！啊啊……啊啊啊！」␂【蕾娜】：「讓我們一起、一起高潮吧！一起、一起高潮！啊啊、啊啊！啊啊……啊啊啊！」
+voice0 ０４・レナ/len426_142
+␂【Lena】：Ah, ahh! Cum inside me Masaomi! Fwaah, ah, aaahh!␂【レナ】：「あっ、あっ！　来てっ、来てッ、マサオミも来てください！　ふあっ、ふぁう……あああッ！？」␂【蕾娜】：「啊、啊啊！快来，快来……将臣也快来吧！啊啊、啊啊……啊啊啊！？」␂【蕾娜】：「啊、啊啊！快來，快來……將臣也快來吧！啊啊、啊啊……啊啊啊！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_143
+␂【Lena】：Aaaaaahhhh!␂【レナ】：「あぁああぁぁあぁああぁぁ～～～～ッ！！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊～～～！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊～～～！！」
+␂I thrust my dick in as deep as it'll go the moment I climax.␂腰を振る勢いのまま、子宮口へズンとペニスを押しつける。␂我就着抽动腰身的势头，用阴茎紧紧地抵住了子宫的大门口。␂我就著抽動腰身的勢頭，用陰莖緊緊地抵住了子宮的大門口。
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_144
+␂【Lena】：Ah, aah! I can feel... your cum inside my womb!␂【レナ】：「あっ、あん！　マサオミ？　出てる……ふあッ、子宮のっ、中に……射精してますっ」␂【蕾娜】：「啊、啊啊！将臣、你、射出来了……啊啊、在我的子宫里、射出来了……」␂【蕾娜】：「啊、啊啊！將臣、你、射出來了……啊啊、在我的子宮裡、射出來了……」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_145
+␂【Lena】：Ah, ahh... You're so deep inside me... Hwaah!␂【レナ】：「ふあっ！　あっ、まだ……まだ、奥ッ突かれてますよぉ、ふああッ！？」␂【蕾娜】：「哈啊！啊啊……你的大●鸡，还在继续……啊啊！」␂【蕾娜】：「哈啊！啊啊……你的小雞雞，還在繼續……啊啊！」
+␂But I don't stop thrusting even when I cum.␂そう、俺は射精しながらも、腰を振り続けていた。␂没错，我一边射精，一边抽动着腰身。␂沒錯，我一邊射精，一邊抽動著腰身。
+␂Neither I nor Lena is satisfied with a single orgasm.␂まだまだ、まだまだこんなものでは、俺もレナも満足できないはずだ。␂还不够，还远远不够。我和蕾娜还完全没有满足。␂還不夠，還遠遠不夠。我和蕾娜還完全沒有滿足。
+sprite0 change ev416a/Ba+ev416a/Bc>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_146
+␂【Lena】：Ahh, ah, aahh... Even though you just came, y-you're still so rough. Hehe...␂【レナ】：「ふあっ、あん！　あっ、あっ……イッ、イッたばかりなのに、も、もうっ、乱暴ですね？　んふふッ」␂【蕾娜】：「哈啊、啊啊！啊、啊……才、才刚射完呢，你还是这么凶猛……哈哈……」␂【蕾娜】：「哈啊、啊啊！啊、啊……才、才剛射完呢，你還是這麼兇猛……哈哈……」
+␂【Masaomi】：Normally, you're not satisfied with just one orgasm either, right?␂【将臣】：「レナだって、いつも……もう１回してるよね？」␂【将臣】：「你还说我呢……仅仅这一次你肯定是不够的吧」␂【將臣】：「你還說我呢……只有一次你一定是不夠的吧」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_147
+␂【Lena】：That's... fwaah, ahh... Because you... Nn, nngh! Always... Nnngh!␂【レナ】：「それは、ふあっ……ふあっ、マサオミが……んっ、んんぅ～！　なかなか、あっあっ……んんぅ～」␂【蕾娜】：「这个嘛……哈啊……啊啊……将臣……嗯嗯！这还不是因为……啊啊！」␂【蕾娜】：「這個嘛……哈啊……啊啊……將臣……嗯嗯！這還不是因為……啊啊！」
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_148
+␂【Lena】：Make me feel so good! Fwah, ah, aahh!␂【レナ】：「いっぱいっ、いっぱい……してくれるせいですよっ、んふっ、あっ、ふああッ！」␂【蕾娜】：「你每次……每次……都这么满足我……啊啊……啊！」␂【蕾娜】：「你每次……每次……都這麼滿足我……啊啊……啊！」
+␂Lena gently caresses my chest.␂甘えるように、指先で俺の胸元を撫で回してくる。␂她就像是在撒娇一样，用指尖拨弄着我的胸膛。␂她就像是在撒嬌一樣，用指尖撥弄著我的胸膛。
+␂I lean down and kiss her in return.␂だから俺もレナを抱き締め、甘いキスで答えていた。␂我也紧紧地抱住了她，用甜蜜的亲吻作为回应。␂我也緊緊地抱住了她，用甜蜜的親吻作為回應。
+sprite0 change ev416a/Ba+ev416a/Bb>-367.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_149
+␂【Lena】：Mmph... Mm, mmgh... You're hopeless. Ah, ah!␂【レナ】：「はむっ……ちゅっ、んぅ！　あんっ、んふふっ……仕方が、ないですね？　あっ、あっ」␂【蕾娜】：「哈啊……啊啊……嗯！啊、啊啊……真是拿你没办法……啊、啊」␂【蕾娜】：「哈啊……啊啊……嗯！啊、啊啊……真是拿你沒辦法……啊、啊」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_150
+␂【Lena】：You really don't want to... mm, nn... let me go, do you? Fwaahn!␂【レナ】：「……マサオミは、んっ、んふっ……わたしのこと、離したく……ないですものね？　ふやぁんっ」␂【蕾娜】：「……谁让你……啊啊……不愿意放开我呢……啊、啊啊……」␂【蕾娜】：「……誰叫你……啊啊……不願意放開我呢……啊、啊啊……」
+␂Hell no, I don't! But instead of saying that, I reply by thrusting my dick deep into Lena's pussy.␂もちろん！　そう答えるように、強めに子宮を突き上げてやる。␂当然放不开了！我再一次用力顶开了子宫的大门。␂當然放不開了！我再一次用力頂開了子宮的大門。
+␂As I do so, semen and love juices spill out of her pussy.␂すると結合部から、ぐちゅりと愛液と精液の混合液が溢れ出してきた。␂紧接着，精液和爱液的混合物从小穴里流了出来。␂緊接著，精液和愛液的混合物從小穴裡流了出來。
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_151
+␂【Lena】：Ah, aahh!! I'm still... sensitive down there! Ah, fwaahh, ahh!␂【レナ】：「あっ、あん！　もう……まだ、敏感っ、なんですからね？　あっ、ふぁ～ん……ああっ！」␂【蕾娜】：「啊、啊啊！真是的……我现在还很敏感的啦……啊、啊啊～啊啊！」␂【蕾娜】：「啊、啊啊！真是的……我現在還很敏感的啦……啊、啊啊～啊啊！」
+␂【Masaomi】：Sorry, but I can't stop myself!␂【将臣】：「ごめんっ、けど……もう止まれそうに、ないから」␂【将臣】：「抱歉，不过……我已经停不下来了」␂【將臣】：「抱歉，不過……我已經停不下來了」
+voice0 ０４・レナ/len426_152
+␂【Lena】：Hehehe, I know... Ah, ahh! I also... Nn, ahh!␂【レナ】：「んふふっ、わかってますよ……あっ、あ！　わたしも……わたしもっ、んッ……あああっ！？」␂【蕾娜】：「嘿嘿……我明白的……啊、啊！我也……停不下来了……啊啊啊！？」␂【蕾娜】：「嘿嘿……我明白的……啊、啊！我也……停不下來了……啊啊啊！？」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_153
+␂【Lena】：I also don't want to let you go, Masaomi! Masaomi! Ah, ahh!␂【レナ】：「マサオミをっ、マサオミを！　離したくっ、ありませんから、あん！　あんっ、あぅん！」␂【蕾娜】：「将臣、将臣！我不想放开你、啊啊！啊啊，啊啊！」␂【蕾娜】：「將臣、將臣！我不想放開你、啊啊！啊啊，啊啊！」
+␂I speed up my thrusts.␂腰が勝手に加速していく。␂我的腰身进一步加速。␂我的腰身進一步加速。
+␂I'm dying to cum again.␂レナで、レナで射精したがっている。␂我的精液正渴求着蕾娜。␂我的精液正渴求著蕾娜。
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_154
+␂【Lena】：Ah, hahh! Ah, ahhnn!? Masaomi! Masaomi! Ah, ahhn! Hwaah, aahh!␂【レナ】：「はあっ、あん！　ふあッ、あぁん！？　マサオミっ、マサオミ……あっ、あんっ！　ふあっ、ああ！」␂【蕾娜】：「哈啊、啊啊！啊、啊啊！将臣、将臣……啊、啊啊！啊、啊啊！」␂【蕾娜】：「哈啊、啊啊！啊、啊啊！將臣、將臣……啊、啊啊！啊、啊啊！」
+␂My lust and my love for Lena mix together into a jumbled mess.␂熱く煮立ったスープのように、欲望と理性と、愛情が、一緒くたになっていく。␂我的大脑似乎已经煮成了一锅浓汤，欲望、理性，还有爱意，全部都混杂在了一起。␂我的大腦似乎已經煮成了一鍋濃湯，慾望、理性，還有愛意，全部都混雜在了一起。
+␂All I know is that I crave her. Badly.␂熱く、熱く、俺はレナを欲していた！␂我只是一味地渴求着蕾娜！␂我只是一味地渴求著蕾娜！
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_155
+␂【Lena】：Nnnngh! I'm g-going to cum again! I'm cumming! Haah!␂【レナ】：「んんんぅ～！　わたしっ、また……またイキそぉですっ、また！　イク、イクっ、はううッ！？」␂【蕾娜】：「嗯嗯嗯！我、我好像……又要高潮了……要去了、要去了……啊啊！？」␂【蕾娜】：「嗯嗯嗯！我、我好像……又要高潮了……要去了、要去了……啊啊！？」
+␂【Masaomi】：I-I'm about to cum too, Lena! Let's cum together again!␂【将臣】：「俺も、俺もだよ、レナ！　また一緒にイこうっ」␂【将臣】：「我也是……蕾娜，我们一起高潮吧」␂【將臣】：「我也是……蕾娜，我們一起高潮吧」
+voice0 ０４・レナ/len426_156
+␂【Lena】：Yes... Yes! Let's cum together! Ah, haahhnn, nnngh! Ah!␂【レナ】：「はいっ……はい！　マサオミもっ、マサオミも一緒に……あっ、はぁ～ん！　んんんッ……あっ！」␂【蕾娜】：「嗯……嗯！我要、我要跟将臣一起……啊、啊啊！嗯……啊啊！」␂【蕾娜】：「嗯……嗯！我要、我要跟將臣一起……啊、啊啊！嗯……啊啊！」
+␂I...␂俺は……␂我……␂我……
+jump :426_01com
+426_01B:
+.sprite0 ev415a/Ba+ev415a/Bd>-140.5,215.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_104
+␂【Lena】：Ah, ahh! Masaomi, i-if you keep shaking your hips like that, I won't be able to kiss the tip! Aahn!␂【レナ】：「あっ、あん！　マサオミっ、そ……そんなにっ、腰を振っては、あふっ！　上手く、キスできない、ですよっ、んあッ！」␂【蕾娜】：「啊、啊啊！将臣、你……你动得太激烈了，我、我都吻不到了……啊啊……！」␂【蕾娜】：「啊、啊啊！將臣、你……你動得太激烈了，我、我都吻不到了……啊啊……！」
+␂I get what Lena's saying, but I can't help it.␂もう堪らず、乳房の中へ縦横無尽にペニスを突き込んでしまう。␂我终于忍不了。我将阴茎直接插入了蕾娜的双乳之中。␂我終於忍不了。我將陰莖直接插入了蕾娜的雙乳之中。
+␂I start grinding my dick against Lena's tits, hoping to share the pleasure a little.␂できるだけ乳首に擦りつけるように、レナにも、レナにも感じて欲しかったから。␂抽动腰身的同时，我尽量在她的山谷间摩擦。因为我也想给她带来快感。␂抽動腰身的同時，我儘量在她的山谷間摩擦。因為我也想給她帶來快感。
+voice0 ０４・レナ/len426_105
+␂【Lena】：Fwaah, aahn! Masaomi, Masaomi! You're treating my boobs like a pussy! D-Don't be so... Ah, fwaah!?␂【レナ】：「ふあッ、あん！　マサオミっ、マサオミっ……そんなっ、おま●こにしてるみたいにっ、は、激しく、あ、ふああッ！？」␂【蕾娜】：「啊啊、啊！将臣、将臣……你这样……就好像把我的奶子当小穴用……好激烈……啊啊啊！？」␂【蕾娜】：「啊啊、啊！將臣、將臣……你這樣……就好像把我的胸部當小穴用……好激烈……啊啊啊！？」
+␂【Masaomi】：I'm gonna cum, Lena! Cum with me!␂【将臣】：「出すっ、出すから！　レナも感じてくれっ」␂【将臣】：「我要射了，要射了！蕾娜，你也尽情享受吧」␂【將臣】：「我要射了，要射了！蕾娜，你也盡情享受吧」
+voice0 ０４・レナ/len426_106
+␂【Lena】：Ah, aah! Wait, are you doing that to make me feel good? Haah, ahh, fwaah!?␂【レナ】：「あっ、あッ！　そんなっ、わたしがっ……感じさせようと、はっ、あうう！？　ふぁぁんッ！」␂【蕾娜】：「啊啊、啊！明明是我，是我要让你享受的……啊啊、啊啊！」␂【蕾娜】：「啊啊、啊！明明是我，是我要讓你享受的……啊啊、啊啊！」
+␂I slap my hips against Lena's boobs over and over.␂下腹部が下乳にぶつかり、パンパンと音を立てる。␂我的小腹撞击着她的乳房，不停地发出啪啪啪的声响。␂我的小腹撞擊著她的乳房，不停地發出啪啪啪的聲響。
+␂Each thrust brings me closer to my limit.␂ぐちゅぐちゅと乳房の谷間で体液を掻き混ぜる。もう、もう、すべてが限界だった。␂我的阴茎在她的山谷之中搅动着各种体液。我已经快到极限了。␂我的陰莖在她的山谷之中攪動著各種體液。我已經快到極限了。
+voice0 ０４・レナ/len426_107
+␂【Lena】：Aahn, ahh! Nn, haah! Even though you're just rubbing against my boobs, e-every time you hit my nipples, I... Ahh!␂【レナ】：「あんっ、あん！　んっ、ふああッ、おっぱい……おっぱいっ、だけなのにッ、ち……乳首っ、すごく感じて、あぁん！」␂【蕾娜】：「啊啊、啊啊！嗯……啊啊……明明只是在晃动双乳而已……没想到……乳头却这么舒服……啊啊！」␂【蕾娜】：「啊啊、啊啊！嗯……啊啊……明明只是在晃動雙乳而已……沒想到……乳頭卻這麼舒服……啊啊！」
+␂【Masaomi】：This is the best boobjob of my life, Lena!␂【将臣】：「俺も、俺も最高だよ、レナ！　レナ！」␂【将臣】：「我也是，我也非常舒服，蕾娜！蕾娜！」␂【將臣】：「我也是，我也非常舒服，蕾娜！蕾娜！」
+voice0 ０４・レナ/len426_108
+␂【Lena】：Masaomi! Masaomi! This feels good for you, right? Ah, ahh!␂【レナ】：「マサオミっ、マサオミ！　わたしの、おっぱいっ、いっぱい感じて……くれてるんですねっ、あっ、ふああっ！」␂【蕾娜】：「将臣，将臣！你也很有感觉嘛……啊啊啊」␂【蕾娜】：「將臣，將臣！你也很有感覺嘛……啊啊啊」
+voice0 ０４・レナ/len426_109
+␂【Lena】：B-Because, it feels good for me! Ah, ahh, haahh!␂【レナ】：「わたしも、わたしも……マサオミをっ、マサオミを感じてっ、あっ、あっ、ふあっ、あうう！？」␂【蕾娜】：「我也……我也非常有感觉……啊啊、啊啊！？」␂【蕾娜】：「我也……我也非常有感覺……啊啊、啊啊！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+execute
+sprite0 change ev415a/Da+ev415a/De>-140.5,215 TIME:300
+execute
+voice0 ０４・レナ/len426_110
+␂【Lena】：Aahh! Hyaah!? Nhaah, ahh!␂【レナ】：「あああッ、ひゃ！？　ンあッ……あっ、ふぁぁぁんッ！！？」␂【蕾娜】：「啊啊啊、啊啊！？啊……啊啊啊啊啊！！？」␂【蕾娜】：「啊啊啊、啊啊！？啊……啊啊啊啊啊！！？」
+␂I cum again, this time with my dick buried deep inside Lena's tits.␂再び谷間にペニスを埋もれさせたまま、精液を噴火させる。␂我的精液再一次喷涌而出，将蕾娜的山谷染成了白色。␂我的精液再一次噴湧而出，將蕾娜的山谷染成了白色。
+sprite0 change ev415a/Da+ev415a/Df>-142.5,215.5 TIME:300
+execute
+voice0 ０４・レナ/len426_111
+␂【Lena】：Ah, aahnn! Y-You came so much again... Ah, ahn... Masaomi... Masaomi... Nnn...␂【レナ】：「あっ、あん！　まっ、また……たくさんっ、あっ、あん……マサオミ……マサオミがっ、んんぅ～」␂【蕾娜】：「啊啊、啊啊！你又、又射了好多出来……将臣，将臣……啊啊～」␂【蕾娜】：「啊啊、啊啊！你又、又射了好多出來……將臣，將臣……啊啊～」
+voice0 ０４・レナ/len426_112
+␂【Lena】：Ah... My face is covered in warm semen... Nn...␂【レナ】：「あ、あああ……わたしの顔、あったかいので……いっぱいに、なっちゃいましたよ、あうう……」␂【蕾娜】：「啊、啊啊啊……我的脸好热……脸上……全都是……啊啊……」␂【蕾娜】：「啊、啊啊啊……我的臉好熱……臉上……全都是……啊啊……」
+␂My dick throbs a few more times, coating Lena's face in more cum.␂断続的に噴き出した白濁の塊が、次々にレナの顔へ着弾していく。␂断断续续射出的白浊液，一股接一股击中了蕾娜的脸颊。␂斷斷續續射出的白濁液，一股接一股擊中了蕾娜的臉頰。
+␂Drops of white semen trail down her chin.␂白い粘液が、どろりと顔の形をなぞって垂れ落ちていった。␂白色的粘液沿着她的脸颊滴了下来。␂白色的黏液沿著她的臉頰滴了下來。
+sprite0 change ev415a/Da+ev415a/Dh>-127,163 TIME:300
+execute
+voice0 ０４・レナ/len426_113
+␂【Lena】：Haah, haah... Hehehe. Even though it's your second time, you still came just as much.␂【レナ】：「はあ……はあ……んふふっ、二回目なのに、さっきと変わらないくらい……んふっ、たくさんたくさんですね」␂【蕾娜】：「哈啊……啊啊……嗯……这都是第二次了，可是这量……跟刚才比丝毫不逊色……」␂【蕾娜】：「哈啊……啊啊……嗯……這都是第二次了，可是這量……跟剛才比絲毫不遜色……」
+␂【Masaomi】：Sorry, I didn't mean to cum that much.␂【将臣】：「ごめん、こんなに顔へかけちゃうなんて、うっ」␂【将臣】：「抱歉，竟然全部射在了你的脸上」␂【將臣】：「抱歉，竟然全部射在了你的臉上」
+voice0 ０４・レナ/len426_114
+␂【Lena】：Ehehe. Don't worry about it. As long as it's you, Masaomi, I don't mind. Besides...␂【レナ】：「えへへ、気にしないでくださいね……マサオミのなら、平気ですから、それに」␂【蕾娜】：「嘿嘿，不用在意啦……你的精液，我一点都不讨厌。而且……」␂【蕾娜】：「嘿嘿，不用在意啦……你的精液，我一點都不討厭。而且……」
+␂Lena squeezes her tits together.␂レナが乳房を捧げ持つ手に力を込め、ぎゅっと谷間を深くしてくる。␂蕾娜用力捧起乳房，将山谷挤得越来越深。␂蕾娜用力捧起乳房，將山谷擠得越來越深。
+␂【Masaomi】：L-Lena?␂【将臣】：「……ッ、れ、レナ？」␂【将臣】：「……蕾、蕾娜？」␂【將臣】：「……蕾、蕾娜？」
+voice0 ０４・レナ/len426_115
+␂【Lena】：You can... still keep going, right? Nn, nngh... Look, you're harder than before. Nngh...␂【レナ】：「まだ……いけますよね？　んっ……んっ、ほら、さっきより固いくらいで、んんッ」␂【蕾娜】：「你应该……还能继续吧？嗯……嗯……快看，现在比刚才还要硬呢」␂【蕾娜】：「你應該……還能繼續吧？嗯……嗯……快看，現在比剛才還要硬呢」
+voice0 ０４・レナ/len426_116
+␂【Lena】：You can see your dick poking out of my boobs. Nn, nngh...␂【レナ】：「おっぱいの中で、マサオミのおち●ちん……まだ、カチカチのままですね、んっ……んっ、んふっ」␂【蕾娜】：「你的大●鸡，在我的山谷里……又硬起来了……嗯……嗯嗯……」␂【蕾娜】：「你的小雞雞，在我的山谷裡……又硬起來了……嗯……嗯嗯……」
+	.sprite0 ev415a/Da+ev415a/Dh>-127,163 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+␂【Masaomi】：Lena... Lena!␂【将臣】：「レナ……レナっ！」␂【将臣】：「蕾娜……蕾娜！」␂【將臣】：「蕾娜……蕾娜！」
+␂I can't take it anymore.␂俺はもう堪らなくなっていた。␂我已经忍不住了。␂我已經忍不住了。
+␂I grab Lena by the shoulders and push her onto the floor.␂肩を抱き、ほとんど押し倒さんばかりに、ペニスを突きつけてしまう。␂我抱着蕾娜的肩膀，挺起下体，几乎快要把她按倒在地。␂我抱著蕾娜的肩膀，挺起下體，幾乎快要把她按倒在地。
+voice0 ０４・レナ/len426_117
+␂【Lena】：Ah, ahh! Calm down. I don't want to do it on the floor.␂【レナ】：「あ、あんっ、落ち着いてください。床の上は嫌ですよ」␂【蕾娜】：「啊、啊啊，你别慌，我可不想躺在地上」␂【蕾娜】：「啊、啊啊，你別慌，我可不想躺在地上」
+␂【Masaomi】：O-Oh yeah, good point. In that case...␂【将臣】：「そ、そうか、じゃあ……」␂【将臣】：「是、是吗，那就……」␂【將臣】：「是、是嗎，那就……」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+␂I line two desks up together to make an impromptu bed, then stick my dick into Lena.␂俺は机を並べてベッド代わりにすると、一気にレナへ挿入していた。␂我将桌子并在一起，让蕾娜躺在上面，然后一口气插了进去。␂我將桌子併在一起，讓蕾娜躺在上面，然後一口氣插了進去。
+execute
+voice0 ０４・レナ/len426_118
+␂【Lena】：Nngh, hwaaahh! You went all the way in so easily... Nhaah!␂【レナ】：「んくっ、ふあああぁあぁ～～～っ！　ま、マサオミのが、こんなにあっさり……一番奥まで、んああッ！」␂【蕾娜】：「唔、啊啊啊～～！你的大●鸡……一下子就进来了……而且进得这么深……」␂【蕾娜】：「唔、啊啊啊～～！你的小雞雞……一下子就進來了……而且插得這麼深……」
+␂【Masaomi】：Ahh... And yet you're still as tight as ever. Nngh!␂【将臣】：「あ、ああ……なのにレナの中、相変わらずきつくて、くっ！」␂【将臣】：「啊、啊啊……但你的小穴还是这么紧！」␂【將臣】：「啊、啊啊……但你的小穴還是這麼緊！」
+␂I guess Lena's pussy is just used to my dick now.␂早くも俺の形に馴染んできたのか？␂她的小穴已经开始适应我的下体了吗？␂她的小穴已經開始適應我的下體了嗎？
+␂Despite how tight she is, I can move pretty easily inside her.␂初めてのときと変わらぬ締め付けを維持したまま、レナの膣肉は容易くペニスを受け入れてしまう。␂这紧致的触感和初体验时完全一样，她的小穴就这样轻易地接受了我的阴茎。␂這緊緻的觸感和初體驗時完全一樣，她的小穴就這樣輕易地接受了我的陰莖。
+sprite0 change ev416a/Aa>0,0 TIME:300
+execute
+voice0 ０４・レナ/len426_119
+␂【Lena】：Ehehe, I-I can feel your dick... inside me, Masaomi.␂【レナ】：「えへへ、お……おなかの、中で、はあ、あふっ……マサオミの、おち●ちんの形、はっきり……感じちゃいます」␂【蕾娜】：「嘿嘿……我能感觉到……你的大●鸡，在我的肚子里……」␂【蕾娜】：「嘿嘿……我能感覺到……你的小雞雞，在我的肚子裡……」
+␂【Masaomi】：Yeah, your pussy's clinging to every inch of my cock.␂【将臣】：「うん、きついのに、レナのがぴったり……隙間なく吸い付いてきてっ」␂【将臣】：「嗯，明明这么紧……你的小穴也毫不退缩……」␂【將臣】：「嗯，明明這麼緊……你的小穴也毫不退縮……」
+␂【Masaomi】：This feels even better than my first time.␂【将臣】：「初めての時よりっ、気持ちいいかも」␂【将臣】：「这比初体验的时候，还要舒服」␂【將臣】：「這比初體驗的時候，還要舒服」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_120
+␂【Lena】：That's because it's your dick. Nngh, ah... My pussy remembers your shape. Aahn!␂【レナ】：「マサオミの……だからですよ？　んっ、ふあっ……マサオミの形、早く……覚えたかったですから、あん！」␂【蕾娜】：「因为……这是你的大●鸡吗……嗯……我的小穴，早就记住它的形状了……啊啊！」␂【蕾娜】：「因為……這是你的小雞雞嗎……嗯……我的小穴，早就記住它的形狀了……啊啊！」
+sprite0 change ev416a/Aa+ev416a/Ac>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_121
+␂【Lena】：My pussy belongs to you and only you, Masaomi.␂【レナ】：「……わたしの、おま●こは……マサオミの、マサオミだけのっ、ものですからね？」␂【蕾娜】：「……我的小穴……是只属于你的东西」␂【蕾娜】：「……我的小穴……是只屬於你的東西」
+␂【Masaomi】：Ah... I love you, Lena.␂【将臣】：「ああ、レナ……愛してるよ？」␂【将臣】：「啊、蕾娜……我爱你」␂【將臣】：「啊、蕾娜……我愛你」
+voice0 ０４・レナ/len426_122
+␂【Lena】：I love you too, Masaomi! Haah, ahh! So, so much... Nngh, ahh!␂【レナ】：「はい、わたしも……マサオミを愛してますよ？　はあっ、あふ……いっぱい、いっぱいっ、んっ、あッ！」␂【蕾娜】：「嗯，我也爱你……我也爱你……啊啊……啊啊……我还要更多……更多……」␂【蕾娜】：「嗯，我也愛你……我也愛你……啊啊……啊啊……我還要更多……更多……」
+sprite0 change ev416a/Aa+ev416a/Ad>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_123
+␂【Lena】：Make sure you love me good... Masaomi! Masaomi! Haah, aaahh!␂【レナ】：「身体の芯まで、愛して……くださいね？　マサオミ……マサオミっ、はっ、あああッ！？」␂【蕾娜】：「你就尽情地……更加彻底地……爱我吧……将臣、将臣……哈啊、啊啊啊！？」␂【蕾娜】：「你就盡情地……更加徹底地……愛我吧……將臣、將臣……哈啊、啊啊啊！？」
+␂I couldn't tell you when I started thrusting, but I'm shaking my hips before I know it.␂いつ、自分がピストンを始めたのかもわからない。␂我不记得自己是什么时候开始抽动的。␂我不記得自己是什麼時候開始抽動的。
+␂I guess I just want Lena on an instinctual level.␂本能と愛情に突き動かされ、レナを激しく求めてしまう。␂本能和爱意已经完全支配了我的大脑，让我激烈地渴求着蕾娜。␂本能和愛意已經完全支配了我的大腦，讓我激烈地渴求著蕾娜。
+voice0 ０４・レナ/len426_124
+␂【Lena】：Ah, ahh... You're being so rough, right from the start! Ah, haah! Ah, ahhn!␂【レナ】：「あッ、あッ！　初めっ、から……激しっ、ですよ！　あっ、あっ、ふあッ！　あぁん！？」␂【蕾娜】：「啊、啊啊！一上来……就这么激烈啊……啊、啊啊！哈啊……啊啊！？」␂【蕾娜】：「啊、啊啊！才開始……就這麼激烈啊……啊、啊啊！哈啊……啊啊！？」
+␂The desks creak underneath Lena as I smack my hips against hers.␂ガタガタと机がきしみ、パンパンと腰をぶつけ合う。␂桌子发出了吧嗒吧嗒的响声，我的腰身一次又一次撞击着她的臀部。␂桌子發出了吧嗒吧嗒的響聲，我的腰身一次又一次撞擊著她的臀部。
+␂I don't care about how much sound we're making anymore.␂音を立てることも気にならなくなっていた。␂这些声音我已经完全不在意了。␂這些聲音我已經完全不在意了。
+␂I just want Lena!␂それよりも……ただ、ただレナが欲しい！␂这些都不重要了……我只想渴求蕾娜！␂這些都不重要了……我只想渴求蕾娜！
+sprite0 change ev416a/Aa+ev416a/Ab>-367.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_125
+␂【Lena】：Nngh! Ah, haah! M-Masaomi, kiss me! Ahh! Mmph, mm!␂【レナ】：「んんッ！　ふあっ、ま……マサオミ、き……キス、して欲しいです、んッふああっ……ちゅっ、あん♪」␂【蕾娜】：「嗯！啊啊……将臣……将臣……吻我……吻我……啊啊……啊♪」␂【蕾娜】：「嗯！啊啊……將臣……將臣……吻我……吻我……啊啊……啊♪」
+␂【Masaomi】：Lena! Lena! I'll kiss you all you want!␂【将臣】：「レナっ、レナ！　キスも……キスもたくさんしようっ」␂【将臣】：「蕾娜，蕾娜！我会尽情吻你的……」␂【將臣】：「蕾娜，蕾娜！我會盡情吻你的……」
+voice0 ０４・レナ/len426_126
+␂【Lena】：Thank you, Masaomi... *kiss* *smack* *kiss* Haahh! Ah, ahh... Mm, mmph!␂【レナ】：「はい、マサオミ、んちゅっ……ちゅちゅちゅっ、はぁん！　ふあっ、あっ……ちゅっ、んむむッ！」␂【蕾娜】：「好的、将臣、唔……嗯……啊啊！哈啊、啊……唔……！」␂【蕾娜】：「好的、將臣、唔……嗯……啊啊！哈啊、啊……唔……！」
+␂We twine our tongues together.␂貪るように舌を吸い合う。␂我们的舌尖贪婪地交融在一起。␂我們的舌尖貪婪地交融在一起。
+␂At the same time, my dick kisses the entrance to Lena's womb.␂子宮口に亀頭をねじ込み、下半身でも大人のキスをしていた。␂下半身也不甘示弱，龟头和子宫也开始了激烈的深吻。␂下半身也不甘示弱，龜頭和子宮也開始了激烈的深吻。
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_127
+␂【Lena】：Haah! Mmph... Mmpah, mm... You're so deep inside me! Ah, ahh!␂【レナ】：「はうッ！　んああッ、ちゅっ……ちゅぱッ、ふあっ……ふっ、深い、マサオミ……深いですよぉ、あっ、あぁ～ん！」␂【蕾娜】：「啊！啊啊、啊……唔……啊……啊……好深，将臣，好深……啊啊、啊啊！」␂【蕾娜】：「啊！啊啊、啊……唔……啊……啊……好深，將臣，好深……啊啊、啊啊！」
+␂Lena's so goddamn adorable.␂レナのすべてが愛しかった。␂蕾娜的一切都是这么动人。␂蕾娜的一切都是這麼動人。
+␂I wanna ravish her all day long.␂すべてを愛でたかった。␂我渴望爱她的一切。␂我渴望愛她的一切。
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_128
+␂【Lena】：Fwaah!? M-Masaomi? Ah! You're even fondling my boobs! Aaahn!␂【レナ】：「ふああっ！？　ま……マサオミ？　あんっ、お……おっぱいまでっ、揉んではっ、あ、あん！」␂【蕾娜】：「啊啊！？将……将臣？啊、连奶子你也不放过……啊啊！」␂【蕾娜】：「啊啊！？將……將臣？啊、連胸部你也不放過……啊啊！」
+␂【Masaomi】：For such big tits, these sure are sensitive.␂【将臣】：「レナは……大きいのに、敏感だよね」␂【将臣】：「蕾娜，你的胸这么大，也这么敏感……」␂【將臣】：「蕾娜，你的胸這麼大，也這麼敏感……」
+voice0 ０４・レナ/len426_129
+␂【Lena】：That's because... Ah, ahn! Haah, haahnn... It's you who's touching them.␂【レナ】：「それは、だって……あっ、あん！　はっ、ふぅ～ん！　マサオミに……触れられてるから、です」␂【蕾娜】：「那当然了……啊啊、啊！这都是因为……你在揉啊……」␂【蕾娜】：「那當然了……啊啊、啊！這都是因為……你在揉啊……」
+␂It looks like Lena's content to let me take the lead today.␂どうやら、レナは俺の好きにさせてくれるつもりらしい。␂蕾娜似乎打算任我摆布。␂蕾娜似乎打算任我擺布。
+␂She doesn't try to hide her boobs when I grope them either. In fact, she puffs her chest out to make it easier for me. Not one to turn down an invitation, I lean over and start sucking on her nipples.␂乳房を隠そうともせず、むしろ差し出すように胸を張る。だから俺も、遠慮無く乳首へ吸い付いていた。␂她毫不遮挡自己的乳房，反而挺起了胸膛，就像是在鼓励我继续发力一样。所以，我也毫不客气地吸了上去。␂她毫不遮擋自己的乳房，反而挺起了胸膛，就像是在鼓勵我繼續出招一樣。所以，我也毫不客氣地吸了上去。
+voice0 ０４・レナ/len426_130
+␂【Lena】：Hah, hwaaahh! Y-You're, ah, ahaha, sucking on them like a baby again! Aah!␂【レナ】：「はっ、ふぁぁ～ん！　ま、またっ、あっ、あっ……んふふっ、マサオミが……赤ちゃんみたいに、吸い付いてます、あ！」␂【蕾娜】：「啊、啊啊！将臣……啊、啊……你又像小宝宝一样……吸了上来……啊！」␂【蕾娜】：「啊、啊啊！將臣……啊、啊……你又像小寶寶一樣……吸了起來……啊！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_131
+␂【Lena】：It-It's okay... Suck on them all you want. Masaomi! Masaomi! Ah, ahhnn, ahh!␂【レナ】：「いっぱいっ、いっぱい……吸っていいですからね、マサオミっ、マサオミ！　あん……あんッ、あ！」␂【蕾娜】：「你就使劲吸……尽情地吸吧……将臣、将臣！啊啊……啊啊！」␂【蕾娜】：「你就用力吸……盡情地吸吧……將臣、將臣！啊啊……啊啊！」
+␂Lena wraps her arms around my neck and hugs me close.␂首の後ろへ腕が回され、ぎゅっと抱き締められる。␂蕾娜抱住了我的脖子。␂蕾娜抱住了我的脖子。
+␂I bury my face into her twin mounds and savor the bliss.␂天然のクッションへ顔が埋められ、窒息してしまいそうな幸福に包まれていた。␂我的脸埋进了那一对天然缓冲物之中……这份幸福，几乎快要让我窒息。␂我的臉埋進了那一對天然緩衝物之中……這份幸福，幾乎快要讓我窒息。
+sprite0 change ev416a/Aa+ev416a/Ac>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_132
+␂【Lena】：Haah, haah! Maybe it's because you're acting like a baby right now, but... Ah, ahh...␂【レナ】：「はあっ、はあ……赤ちゃんを、意識するせいっ、でしょうか？　あっ、あぁ～ん……なんだかっ」␂【蕾娜】：「哈啊、啊啊……一想到你像个小宝宝……我就……啊啊……」␂【蕾娜】：「哈啊、啊啊……一想到你像個小寶寶……我就……啊啊……」
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_133
+␂【Lena】：I feel really, really turned on right now! Ah, aah, ahh! Fwahh!␂【レナ】：「すごくっ、すごく……興奮しちゃいますね、あっ、あん！　あああっ、ふあッ！？」␂【蕾娜】：「我就非常……非常……兴奋……啊啊、啊啊！啊啊啊！？」␂【蕾娜】：「我就非常……非常……興奮……啊啊、啊啊！啊啊啊！？」
+␂【Masaomi】：S-So do I! Lena!␂【将臣】：「ああ、俺も……俺もレナをっ、全身で感じて、くっ！」␂【将臣】：「啊啊、我也是……我浑身都是……你带来的快感……！」␂【將臣】：「啊啊、我也是……我渾身都是……你帶來的快感……！」
+voice0 ０４・レナ/len426_134
+␂【Lena】：Aaahh! I can tell! Ah... Your dick's... Nn, ahh, aahh!␂【レナ】：「あぁ～ん！　わ、わかりますよ？　あっ……マサオミのおち●ちんが、んっ、んあっ！　あんっ」␂【蕾娜】：「啊啊！我、我懂……啊……你的大●鸡……啊啊、啊啊！」␂【蕾娜】：「啊啊！我、我懂……啊……你的小雞雞……啊啊、啊啊！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_135
+␂【Lena】：Your dick's so hard. Ahnn! I can feel it getting bigger in my pussy! Ahh!␂【レナ】：「おま●この、中で……すっごく固く、んんんッ、亀頭を……ぱんぱんにっ膨らませてるの、ふあっ、あん！」␂【蕾娜】：「在我的小穴里……越来越硬……龟头……也胀得越来越大……啊啊！……」␂【蕾娜】：「在我的小穴裡……越來越硬……龜頭……也脹得越來越大……啊啊！……」
+␂I'm... I'm already about to cum.␂その通り、もう……もう限界だった。␂没错……我已经快到极限了。␂沒錯……我已經快到極限了。
+␂No matter how many times I cum before, it seems I can never last more than a few minutes in Lena's pussy.␂何回出した後でも、レナの中に入っていると、いつでもすぐに射精衝動を抑えられなくなる。␂虽然已经射了好几次，但只要进入了蕾娜体内，我就再也无法克制自己的射精冲动。␂雖然已經射了好幾次，但只要進入了蕾娜體內，我就再也無法克制自己的射精衝動。
+sprite0 change ev416a/Aa+ev416a/Ae>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_136
+␂【Lena】：Masaomi! Masaomi! It feels so good! So good! Masaomi! Masaomi!␂【レナ】：「マサオミっ、マサオミ！　気持ちいいっ、わたしも……わたしも気持ちいいですよっ、マサオミ！　マサオミッ！」␂【蕾娜】：「将臣、将臣！好舒服……我也好舒服啊，将臣、将臣！」␂【蕾娜】：「將臣、將臣！好舒服……我也好舒服啊，將臣、將臣！」
+␂A burning sensation runs down my hips.␂腰の奥がじーんと熱くなる、熱くなるまま逆らわない！␂小腹内部就像燃起了一团火一样，让我无法抗拒。␂小腹內部就像燃起了一團火一樣，讓我無法抗拒。
+␂I can't stop my orgasm anymore.␂もう逆らえなかった。␂我已经无法克制自己了。␂我已經無法克制自己了。
+voice0 ０４・レナ/len426_137
+␂【Lena】：Ah, ah! Haah, haah! I-I'm going to cum! Haah, ahh!␂【レナ】：「あんっ、あん！　ふあッ、ふあっ……わたしもっ、わたしもう……イキそうです、はっ、あぁん！」␂【蕾娜】：「啊、啊！哈啊、哈啊……我也、我也快……高潮了……啊啊！」␂【蕾娜】：「啊、啊！哈啊、哈啊……我也、我也快……高潮了……啊啊！」
+␂【Masaomi】：Me too, Lena!␂【将臣】：「俺も、俺もまた、レナ！　レナ！」␂【将臣】：「我也是……蕾娜！蕾娜！」␂【將臣】：「我也是……蕾娜！蕾娜！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_138
+␂【Lena】：Go ahead. Let's... Let's cum together! I want to become one with you!␂【レナ】：「はい、いいですよ？　このまま……このまま一緒にっ、マサオミと一緒に！　もっ……溶け合いそうですっ」␂【蕾娜】：「嗯、没事的……就这样……就这样一起……一起高潮吧……我感觉快要和你融为一体了」␂【蕾娜】：「嗯、沒事的……就這樣……就這樣一起……一起高潮吧……我感覺快要和你融為一體了」
+␂So do I!␂二人で１つに！␂融为一体！␂融為一體！
+␂I give in to that impulse and bring myself as close to Lena as I can.␂１つになったまま、とろけるような快感に身を委ねる。␂我们就这样紧紧地连接在一起，放任快感支配着我们的全身。␂我們就這樣緊緊地連接在一起，放任快感支配著我們的全身。
+sprite0 change ev416a/Aa+ev416a/Ad>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_139
+␂【Lena】：I love you! I love you so much, Masaomi! Masaomi! Ah, fwaah! Ah, aahh!␂【レナ】：「好きっ、好き……マサオミっ、好きですよっ、マサオミ！　あんっ、ふあっ！　あっ、あぁ～ん！」␂【蕾娜】：「我爱你、我爱你……将臣，我爱你……将臣！啊、啊啊！啊啊啊！」␂【蕾娜】：「我愛你、我愛你……將臣，我愛你……將臣！啊、啊啊！啊啊啊！」
+␂【Masaomi】：I love you too, Lena!␂【将臣】：「俺も、俺もだよ、レナ！　好きだ、好きだ！」␂【将臣】：「我也爱你，我也爱你，蕾娜，我爱你！」␂【將臣】：「我也愛你，我也愛你，蕾娜，我愛你！」
+sprite0 change ev416a/Aa+ev416a/Af>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_140
+␂【Lena】：Ehehe. I love you so, so much, Masaomi! Masaomi! Fwahh, ah, ahh!␂【レナ】：「えへへ……大好き、大好きですよっ、マサオミ！　マサオミっ、ふあっ、あんっ、あっあっ！」␂【蕾娜】：「嘿嘿……我最喜欢你了……最喜欢你了……将臣！将臣，啊啊、啊啊啊！」␂【蕾娜】：「嘿嘿……我最喜歡你了……最喜歡你了……將臣！將臣，啊啊、啊啊啊！」
+voice0 ０４・レナ/len426_141
+␂【Lena】：Let's... Let's cum together! Together! Ah, ah, ahh! Ah, aaahh!␂【レナ】：「一緒にっ、一緒にイキましょうねっ、一緒に！　一緒に！　あっ、あぁん！　ふあっ、ふあっ、あ……あううッ！」␂【蕾娜】：「让我们一起、一起高潮吧！一起、一起高潮！啊啊、啊啊！啊啊……啊啊啊！」␂【蕾娜】：「讓我們一起、一起高潮吧！一起、一起高潮！啊啊、啊啊！啊啊……啊啊啊！」
+voice0 ０４・レナ/len426_142
+␂【Lena】：Ah, ahh! Cum inside me Masaomi! Fwaah, ah, aaahh!␂【レナ】：「あっ、あっ！　来てっ、来てッ、マサオミも来てください！　ふあっ、ふぁう……あああッ！？」␂【蕾娜】：「啊、啊啊！快来，快来……将臣也快来吧！啊啊、啊啊……啊啊啊！？」␂【蕾娜】：「啊、啊啊！快來，快來……將臣也快來吧！啊啊、啊啊……啊啊啊！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_143
+␂【Lena】：Aaaaaahhhh!␂【レナ】：「あぁああぁぁあぁああぁぁ～～～～ッ！！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊～～～！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊～～～！！」
+␂I thrust my dick in as deep as it'll go the moment I climax.␂腰を振る勢いのまま、子宮口へズンとペニスを押しつける。␂我就着抽动腰身的势头，用阴茎紧紧地抵住了子宫的大门口。␂我就著抽動腰身的勢頭，用陰莖緊緊地抵住了子宮的大門口。
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_144
+␂【Lena】：Ah, aah! I can feel... your cum inside my womb!␂【レナ】：「あっ、あん！　マサオミ？　出てる……ふあッ、子宮のっ、中に……射精してますっ」␂【蕾娜】：「啊、啊啊！将臣、你、射出来了……啊啊、在我的子宫里、射出来了……」␂【蕾娜】：「啊、啊啊！將臣、你、射出來了……啊啊、在我的子宮裡、射出來了……」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_145
+␂【Lena】：Ah, ahh... You're so deep inside me... Hwaah!␂【レナ】：「ふあっ！　あっ、まだ……まだ、奥ッ突かれてますよぉ、ふああッ！？」␂【蕾娜】：「哈啊！啊啊……你的大●鸡，还在继续……啊啊！」␂【蕾娜】：「哈啊！啊啊……你的小雞雞，還在繼續……啊啊！」
+␂But I don't stop thrusting even when I cum.␂そう、俺は射精しながらも、腰を振り続けていた。␂没错，我一边射精，一边抽动着腰身。␂沒錯，我一邊射精，一邊抽動著腰身。
+␂Neither I nor Lena is satisfied with a single orgasm.␂まだまだ、まだまだこんなものでは、俺もレナも満足できないはずだ。␂还不够，还远远不够。我和蕾娜还完全没有满足。␂還不夠，還遠遠不夠。我和蕾娜還完全沒有滿足。
+sprite0 change ev416a/Ba+ev416a/Bc>-365.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_146
+␂【Lena】：Ahh, ah, aahh... Even though you just came, y-you're still so rough. Hehe...␂【レナ】：「ふあっ、あん！　あっ、あっ……イッ、イッたばかりなのに、も、もうっ、乱暴ですね？　んふふッ」␂【蕾娜】：「哈啊、啊啊！啊、啊……才、才刚射完呢，你还是这么凶猛……哈哈……」␂【蕾娜】：「哈啊、啊啊！啊、啊……才、才剛射完呢，你還是這麼兇猛……哈哈……」
+␂【Masaomi】：Normally, you're not satisfied with just one orgasm either, right?␂【将臣】：「レナだって、いつも……もう１回してるよね？」␂【将臣】：「你还说我呢……仅仅这一次你肯定是不够的吧」␂【將臣】：「你還說我呢……只有一次你一定是不夠的吧」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_147
+␂【Lena】：That's... fwaah, ahh... Because you... Nn, nngh! Always... Nnngh!␂【レナ】：「それは、ふあっ……ふあっ、マサオミが……んっ、んんぅ～！　なかなか、あっあっ……んんぅ～」␂【蕾娜】：「这个嘛……哈啊……啊啊……将臣……嗯嗯！这还不是因为……啊啊！」␂【蕾娜】：「這個嘛……哈啊……啊啊……將臣……嗯嗯！這還不是因為……啊啊！」
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_148
+␂【Lena】：Make me feel so good! Fwah, ah, aahh!␂【レナ】：「いっぱいっ、いっぱい……してくれるせいですよっ、んふっ、あっ、ふああッ！」␂【蕾娜】：「你每次……每次……都这么满足我……啊啊……啊！」␂【蕾娜】：「你每次……每次……都這麼滿足我……啊啊……啊！」
+␂Lena gently caresses my chest.␂甘えるように、指先で俺の胸元を撫で回してくる。␂她就像是在撒娇一样，用指尖拨弄着我的胸膛。␂她就像是在撒嬌一樣，用指尖撥弄著我的胸膛。
+␂I lean down and kiss her in return.␂だから俺もレナを抱き締め、甘いキスで答えていた。␂我也紧紧地抱住了她，用甜蜜的亲吻作为回应。␂我也緊緊地抱住了她，用甜蜜的親吻作為回應。
+sprite0 change ev416a/Ba+ev416a/Bb>-367.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_149
+␂【Lena】：Mmph... Mm, mmgh... You're hopeless. Ah, ah!␂【レナ】：「はむっ……ちゅっ、んぅ！　あんっ、んふふっ……仕方が、ないですね？　あっ、あっ」␂【蕾娜】：「哈啊……啊啊……嗯！啊、啊啊……真是拿你没办法……啊、啊」␂【蕾娜】：「哈啊……啊啊……嗯！啊、啊啊……真是拿你沒辦法……啊、啊」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_150
+␂【Lena】：You really don't want to... mm, nn... let me go, do you? Fwaahn!␂【レナ】：「……マサオミは、んっ、んふっ……わたしのこと、離したく……ないですものね？　ふやぁんっ」␂【蕾娜】：「……谁让你……啊啊……不愿意放开我呢……啊、啊啊……」␂【蕾娜】：「……誰叫你……啊啊……不願意放開我呢……啊、啊啊……」
+␂Hell no, I don't! But instead of saying that, I reply by thrusting my dick deep into Lena's pussy.␂もちろん！　そう答えるように、強めに子宮を突き上げてやる。␂当然放不开了！我再一次用力顶开了子宫的大门。␂當然放不開了！我再一次用力頂開了子宮的大門。
+␂As I do so, semen and love juices spill out of her pussy.␂すると結合部から、ぐちゅりと愛液と精液の混合液が溢れ出してきた。␂紧接着，精液和爱液的混合物从小穴里流了出来。␂緊接著，精液和愛液的混合物從小穴裡流了出來。
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_151
+␂【Lena】：Ah, aahh!! I'm still... sensitive down there! Ah, fwaahh, ahh!␂【レナ】：「あっ、あん！　もう……まだ、敏感っ、なんですからね？　あっ、ふぁ～ん……ああっ！」␂【蕾娜】：「啊、啊啊！真是的……我现在还很敏感的啦……啊、啊啊～啊啊！」␂【蕾娜】：「啊、啊啊！真是的……我現在還很敏感的啦……啊、啊啊～啊啊！」
+␂【Masaomi】：Sorry, but I can't stop myself!␂【将臣】：「ごめんっ、けど……もう止まれそうに、ないから」␂【将臣】：「抱歉，不过……我已经停不下来了」␂【將臣】：「抱歉，不過……我已經停不下來了」
+voice0 ０４・レナ/len426_152
+␂【Lena】：Hehehe, I know... Ah, ahh! I also... Nn, ahh!␂【レナ】：「んふふっ、わかってますよ……あっ、あ！　わたしも……わたしもっ、んッ……あああっ！？」␂【蕾娜】：「嘿嘿……我明白的……啊、啊！我也……停不下来了……啊啊啊！？」␂【蕾娜】：「嘿嘿……我明白的……啊、啊！我也……停不下來了……啊啊啊！？」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_153
+␂【Lena】：I also don't want to let you go, Masaomi! Masaomi! Ah, ahh!␂【レナ】：「マサオミをっ、マサオミを！　離したくっ、ありませんから、あん！　あんっ、あぅん！」␂【蕾娜】：「将臣、将臣！我不想放开你、啊啊！啊啊，啊啊！」␂【蕾娜】：「將臣、將臣！我不想放開你、啊啊！啊啊，啊啊！」
+␂I speed up my thrusts.␂腰が勝手に加速していく。␂我的腰身进一步加速。␂我的腰身進一步加速。
+␂I'm dying to cum again.␂レナで、レナで射精したがっている。␂我的精液正渴求着蕾娜。␂我的精液正渴求著蕾娜。
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_154
+␂【Lena】：Ah, hahh! Ah, ahhnn!? Masaomi! Masaomi! Ah, ahhn! Hwaah, aahh!␂【レナ】：「はあっ、あん！　ふあッ、あぁん！？　マサオミっ、マサオミ……あっ、あんっ！　ふあっ、ああ！」␂【蕾娜】：「哈啊、啊啊！啊、啊啊！将臣、将臣……啊、啊啊！啊、啊啊！」␂【蕾娜】：「哈啊、啊啊！啊、啊啊！將臣、將臣……啊、啊啊！啊、啊啊！」
+␂My lust and my love for Lena mix together into a jumbled mess.␂熱く煮立ったスープのように、欲望と理性と、愛情が、一緒くたになっていく。␂我的大脑似乎已经煮成了一锅浓汤，欲望、理性，还有爱意，全部都混杂在了一起。␂我的大腦似乎已經煮成了一鍋濃湯，慾望、理性，還有愛意，全部都混雜在了一起。
+␂All I know is that I crave her. Badly.␂熱く、熱く、俺はレナを欲していた！␂我只是一味地渴求着蕾娜！␂我只是一味地渴求著蕾娜！
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_155
+␂【Lena】：Nnnngh! I'm g-going to cum again! I'm cumming! Haah!␂【レナ】：「んんんぅ～！　わたしっ、また……またイキそぉですっ、また！　イク、イクっ、はううッ！？」␂【蕾娜】：「嗯嗯嗯！我、我好像……又要高潮了……要去了、要去了……啊啊！？」␂【蕾娜】：「嗯嗯嗯！我、我好像……又要高潮了……要去了、要去了……啊啊！？」
+␂【Masaomi】：I-I'm about to cum too, Lena! Let's cum together again!␂【将臣】：「俺も、俺もだよ、レナ！　また一緒にイこうっ」␂【将臣】：「我也是……蕾娜，我们一起高潮吧」␂【將臣】：「我也是……蕾娜，我們一起高潮吧」
+voice0 ０４・レナ/len426_156
+␂【Lena】：Yes... Yes! Let's cum together! Ah, haahhnn, nnngh! Ah!␂【レナ】：「はいっ……はい！　マサオミもっ、マサオミも一緒に……あっ、はぁ～ん！　んんんッ……あっ！」␂【蕾娜】：「嗯……嗯！我要、我要跟将臣一起……啊、啊啊！嗯……啊啊！」␂【蕾娜】：「嗯……嗯！我要、我要跟將臣一起……啊、啊啊！嗯……啊啊！」
+␂I...␂俺は……␂我……␂我……
+jump :426_01com
+426_01com:
+@CloseArchive ev416a
+@CloseArchive ev415a
+len_part_12_sel2:
+@OpenArchive ev416a
+␅select 0:"Cum inside" 1:"Cum outside"␅select 0:"さらに中出し" 1:"今度は外へ"␅select 0:"再一次射里面" 1:"这次射外面"␅select 0:"再一次射裡面" 1:"這次射外面"
+if lwrk[0] == 0
+	jump :426_02A
+endif
+if lwrk[0] == 1
+	jump :426_02B
+endif
+426_02A:
+.sprite0 ev416a/Ba+ev416a/Bf>-377.5,122.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_157
+␂【Lena】：Aaahhh! Masaomi, y-you're going even faster! Ahh! Th-This is amazing! Masaomi! Masaomi!␂【レナ】：「ふあああッ！？　マサオミ、ま、まだ……激しくなって、あああッ！　すごいっ、すごいです、マサオミ！　マサオミ！」␂【蕾娜】：「哈啊！？将臣、你又激烈起来了……啊啊！好厉害、好厉害，将臣！将臣！」␂【蕾娜】：「哈啊！？將臣、你又激烈起來了……啊啊！好厲害、好厲害，將臣！將臣！」
+␂I can't think straight anymore!␂もう、もうなにも考えられない！␂我已经无法思考了。␂我已經無法思考了。
+␂I keep thrusting mindlessly, eager to cum inside again.␂ただ、ただただ、レナに……レナの赤ちゃんの部屋へ向かって、腰を振る。␂我只是一个劲地抽动着腰身，只想冲向蕾娜体内的婴儿房……␂我只是一個勁地抽動著腰身，只想衝向蕾娜體內的嬰兒房……
+execute
+voice0 ０４・レナ/len426_158
+␂【Lena】：I'm cumming! I'm cumming, Masaomi! I'm cumming from your diiick! Haah!␂【レナ】：「イクっ、イクイク！　イッちゃいますっ、マサオミ！　マサオミのおち●ちんでっ、イッちゃいますよぉ～、はああ！」␂【蕾娜】：「要去了，要去了！我要去了，将臣！用你的大●鸡，让我升天吧！啊啊啊！」␂【蕾娜】：「要去了，要去了！我要去了，將臣！用你的小雞雞，讓我升天吧！啊啊啊！」
+␂【Masaomi】：Ahh! Ahh! I'm gonna cum inside you again!␂【将臣】：「ああっ、ああ！　このまま、このまま、また！」␂【将臣】：「啊啊、啊啊！就这样、就这样，再一次！」␂【將臣】：「啊啊、啊啊！就這樣、就這樣，再一次！」
+voice0 ０４・レナ/len426_159
+␂【Lena】：Fwaah! Go ahead! I want you to pour all your cum inside my pussy, Masaomi!␂【レナ】：「ふああッ！　はい……出して、出して欲しいですっ、マサオミのっ、赤ちゃんの素……おま●こに出してぇ！」␂【蕾娜】：「啊啊！嗯……射出来吧……射出来吧……把你的子孙，全部灌进我的小穴里……！」␂【蕾娜】：「啊啊！嗯……射出來吧……射出來吧……把你的孩子，全部灌進我的小穴裡……！」
+␂My entire body heats up as semen rushes up my urethra.␂ビリビリと背筋を走る快感に、身体の奥が熱くなる。␂脊背传来一股触电般的快感，体内燃起了欲望的火焰。␂脊背傳來一股觸電般的快感，體內燃起了慾望的火焰。
+␂I want to leave my DNA inside Lena!␂自分自身の分身を産み出そうとする本能を……レナの中で、爆発させる！␂传宗接代的本能……即将在蕾娜体内爆发！␂傳宗接代的本能……即將在蕾娜體內爆發！
+voice0 ０４・レナ/len426_160
+␂【Lena】：Masaomi! Masaomi! Let all out! Let your hot stuff out inside me! Masaomi! Haahn!␂【レナ】：「マサオミっ、マサオミ！　熱いっ、熱いですっ……出してっ、早く出して！　マサオミぃ、はん！」␂【蕾娜】：「将臣、将臣！好热、好热……快射出来、射出来！将臣，啊啊！」␂【蕾娜】：「將臣、將臣！好熱、好熱……快射出來、射出來！將臣，啊啊！」
+␂【Masaomi】：I'm gonna cum! Are you ready, Lena!?␂【将臣】：「もうすぐっ、もうすぐだから！　受け止めて、受け止めてっ、レナ！」␂【将臣】：「马上、马上就射了！你做好准备，做好准备，蕾娜！」␂【將臣】：「馬上、馬上就射了！你做好準備，做好準備，蕾娜！」
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_161
+␂【Lena】：Mmmnnn! Your dick's gotten so big! It wants to cum so bad! Ah, aah!␂【レナ】：「んんんぅ～！　おち●ちんがっ、おち●ちんが……わたしの中で、射精しようと膨らんでっ、あっ、あっ！」␂【蕾娜】：「嗯嗯嗯嗯～你的大●鸡，大●鸡……在我的身体里，膨胀起来了……啊啊啊！」␂【蕾娜】：「嗯嗯嗯嗯～你的小雞雞，小雞雞……在我的身體裡，膨脹起來了……啊啊啊！」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_162
+␂【Lena】：Masaomi! Give me all of your cum, Masaomi! Aaahn!␂【レナ】：「マサオミのっ、マサオミの精子っ……またっ、またおま●こでッ、受け止めちゃいます、あん！」␂【蕾娜】：「你的精子……我会好好接住的……用我的小穴……啊啊！」␂【蕾娜】：「你的精子……我會好好接住的……用我的小穴……啊啊！」
+voice0 ０４・レナ/len426_163
+␂【Lena】：Ahh, ah, ah! I'm cumming, I'm cumming, I'm cumming! Masaomi!␂【レナ】：「あんっ、あッあッ！　イクっ、イク！　イクイクイク、イッちゃいますッ、マサオミぃ！？」␂【蕾娜】：「啊啊、啊啊！要去了，要去了！要去了要去了，我要去了，将臣！」␂【蕾娜】：「啊啊、啊啊！要去了，要去了！要去了要去了，我要去了，將臣！」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev416a/Ca+ev416a/Cf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_164
+␂【Lena】：Hwwaaaaaaaahhh!␂【レナ】：「ふあっ、あああぁあああぁぁぁぁあぁぁ～～～ッ！！！」␂【蕾娜】：「哈啊、啊啊啊啊啊啊啊啊啊啊啊～～～！！！」␂【蕾娜】：「哈啊、啊啊啊啊啊啊啊啊啊啊啊～～～！！！」
+␂I blow my load inside Lena again.␂レナの膣奥で、思いっきり中出しする。␂我在蕾娜的体内尽情地射了出来。␂我在蕾娜的體內盡情地射了出來。
+sprite0 change ev416a/Ca+ev416a/Ce>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_165
+␂【Lena】：Ahh! Ah... You're twitching so much inside my pussy... Ah, ahh...␂【レナ】：「あっ……あっ、中で、おま●この中で……びくびくっ、震えながら……あっ、あふっ」␂【蕾娜】：「啊……啊，你的大●鸡，在我小穴里……一跳一跳的……啊啊」␂【蕾娜】：「啊……啊，你的小雞雞，在我小穴裡……一跳一跳的……啊啊」
+sprite0 change ev416a/Ca+ev416a/Cg>-367.0,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_166
+␂【Lena】：Your semen's... nn, nngh... filling up my womb.␂【レナ】：「マサオミの精液……んっ、んんぅ～、いっぱい、いっぱい……子宮の奥まで、入って来てますよぉ」␂【蕾娜】：「你的精液……嗯、嗯嗯……好多、好多……全部都注入了子宫的深处」␂【蕾娜】：「你的精液……嗯、嗯嗯……好多、好多……全部都注入了子宮的深處」
+␂As my dick throbs, Lena's pussy contracts around it, squeezing every last drop of cum out.␂ペニスの脈動に合わせて、レナの膣道も蠕動し、やさしく……でも一滴残らず搾り出されてしまう。␂伴随着阴茎的脉动，蕾娜的阴道也随之蠕动，温柔地……榨干了我最后一滴精液。␂伴隨著陰莖的脈動，蕾娜的陰道也隨之蠕動，溫柔地……榨乾了我最後一滴精液。
+␂I stay inside her, letting her pussy finish the job.␂俺も逆らわず、最後の最後まで、レナの中に入ったままでいた。␂我静静地将阴茎放在她体内，玩味着最后的快感。␂我靜靜地將陰莖放在她體內，玩味著最後的快感。
+	.sprite0 ev416a/Ca+ev416a/Cg>-367.0,122.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :426_02com
+426_02B:
+.scene 画面_黒 TIME:1000
+bgm0 bgm14
+execute
+.sprite0 ev416a/Ba+ev416a/Be>-371.0,122.0 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+execute
+voice0 ０４・レナ/len426_167
+␂【Lena】：Haah, ahh! Masaomi! Masaomi! P-Put your face in my boobs again! Ahh!␂【レナ】：「はうっ、ふああっ！　……マサオミっ、マサオミ！　ま、また……おっぱいに、顔っ、埋めて、あうう！」␂【蕾娜】：「哈啊、啊啊啊！……将臣、将臣！」␂【蕾娜】：「哈啊、啊啊啊！……將臣、將臣！」
+␂Seeing no reason to refuse, I bury my face in Lena's tits.␂本能の赴くまま、レナのバストへ顔を埋める。␂我放任着自己的本能，将脸埋进了她的胸部。␂我放任著自己的本能，將臉埋進了她的胸部。
+␂At the same time, I speed up my thrusting.␂そのまま、そのまま、最後のスパートを掛けていた！␂就这样，我开始了最后的总攻击。␂就這樣，我開始了最後的總攻擊。
+execute
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_168
+␂【Lena】：Ah, ah, aahh! If you keep sucking like that, I'm going to cum from my boobs!␂【レナ】：「あんっ、ああ！　ふあああッ、そんな……おっぱい吸われながら、イク……おっぱいで、イッちゃいますよぉ！」␂【蕾娜】：「啊啊、啊啊！啊啊啊啊，你这样……激烈地吮吸着我的奶子……我就要升天了……」␂【蕾娜】：「啊啊、啊啊！啊啊啊啊，你這樣……激烈地吮吸著我的胸部……我就要升天了……」
+␂【Masaomi】：Mmph... That's fine by me! Go ahead and cum, Lena!␂【将臣】：「ちゅっ……もっと、もっと感じてくれ、レナ！　レナ！」␂【将臣】：「唔……还不够，还要更激烈点，你就好好享受吧，蕾娜！蕾娜！」␂【將臣】：「唔……還不夠，還要更激烈點，你就好好享受吧，蕾娜！蕾娜！」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_169
+␂【Lena】：Haahh! Th-This feels so good that I might... cum before you! Aaah!␂【レナ】：「はああっ、こんなっ、こんなの！　気持ちよすぎて、はああッ！　先にっ、先にイッちゃいそっ、で、あうう！」␂【蕾娜】：「啊啊、这实在是、实在是……太舒服了，啊啊啊！我要提前高潮了，啊啊啊！」␂【蕾娜】：「啊啊、這實在是、實在是……太舒服了，啊啊啊！我要提前高潮了，啊啊啊！」
+␂Lena's pussy clamps down around my dick, edging me closer to climax.␂搾り取るように締め付けが強くなる。␂她的小穴越来越紧，就像是要榨干我的一切。␂她的小穴越來越緊，就像是要榨乾我的一切。
+␂I let the pleasure wash over me as I prepare for the last spurt.␂俺もまた、快感に、快感に溺れながら、加速していく！␂我也沉溺在快感之中，加快了腰身的抽动。␂我也沉溺在快感之中，加快了腰身的抽動。
+sprite0 change ev416a/Ba+ev416a/Bd>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_170
+␂【Lena】：Haah, haah! I' m cumming, I'm cumming, I'm cumming! Masaomi! Masaomi!␂【レナ】：「ふあっ、ふあッ！　イクっ、イクイクイクッ、イッちゃいますよぉ！　マサオミっ、マサオミ！」␂【蕾娜】：「啊啊、啊啊！要去了，要去了，要去了要去了！将臣、将臣！」␂【蕾娜】：「啊啊、啊啊！要去了，要去了，要去了要去了！將臣、將臣！」
+␂【Masaomi】：I'm... almost there!␂【将臣】：「もうすぐ……もうちょっとだから！」␂【将臣】：「还差一点……还差一点了！」␂【將臣】：「還差一點……還差一點了！」
+sprite0 change ev416a/Ba+ev416a/Be>-371.0,122.0 TIME:300
+execute
+voice0 ０４・レナ/len426_171
+␂【Lena】：Oh god... Aah, aahn! I want you to cum too, Masaomi!␂【レナ】：「そんなっ、そんな！　あっ、あん！　出してっ、早く……出して、マサオミ！」␂【蕾娜】：「好慢，太慢了！啊、啊啊！快点，快点射出来……射出来，将臣！」␂【蕾娜】：「好慢，太慢了！啊、啊啊！快點，快點射出來……射出來，將臣！」
+sprite0 change ev416a/Ba+ev416a/Bf>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_172
+␂【Lena】：Ah, ahh! Ah, ahhnn! I want us to cum together! I can't do it before you!␂【レナ】：「あん！　あんっ、ふあっあああ！　一緒っ、一緒がいいのに……わたしっ、わたし！？」␂【蕾娜】：「啊啊！啊啊！啊啊啊啊！一起、我想跟你一起高潮……我、我要……！？」␂【蕾娜】：「啊啊！啊啊！啊啊啊啊！一起、我想跟你一起高潮……我、我要……！？」
+voice0 ０４・レナ/len426_173
+␂【Lena】：Haah, ah, ahh, ahh! Masaomi! Aaah!␂【レナ】：「はうっ、あう！　あんっ、ふあっ……あああっ、マサオミ！？　ふああッ！？」␂【蕾娜】：「啊啊、啊啊！啊、哈啊……啊啊啊，将臣！？啊啊啊！？」␂【蕾娜】：「啊啊、啊啊！啊、哈啊……啊啊啊，將臣！？啊啊啊！？」
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+wait 50
+sprite2 画面_白 X:0 Y:0 Z:0 ORDER:100 TIME:0 TP:0
+wait 50
+.sprite2 erase
+sprite0 change ev416a/Da+ev416a/Df>-377.5,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_174
+␂【Lena】：Aaaaaaaahhhhh!␂【レナ】：「ふあぁああぁぁぁぁぁぁあぁ～～～～っ！！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊啊～～～～～！！！」␂【蕾娜】：「啊啊啊啊啊啊啊啊啊啊啊啊～～～～～！！！」
+␂At the very last moment, I go against my instincts and pull out.␂吸い付くように蠕動する膣襞に逆らって、最後の最後でペニスを抜き放っていた。␂在最后一刻，我挣脱了小穴的吸附，将阴茎拔了出来。␂在最後一刻，我掙脫了小穴的吸附，將陰莖拔了出來。
+sprite0 change ev416a/Da+ev416a/Dg>-367,122.5 TIME:300
+execute
+voice0 ０４・レナ/len426_175
+␂【Lena】：Ah! You pulled out, aaah, so fast... Ah, ah...␂【レナ】：「ああっ……抜けてっ、あっ、はぁ～ん！　あ、あんなに勢いよくっ、あっ……あっ」␂【蕾娜】：「啊啊……拔出来了……啊啊！这势头真是激烈……啊啊！」␂【蕾娜】：「啊啊……拔出來了……啊啊！這勢頭真是激烈……啊啊！」
+voice0 ０４・レナ/len426_176
+␂【Lena】：Masaomi... I can see your dick... spewing semen everywhere... Ahh...␂【レナ】：「マサオミ……マサオミのおち●ちんから、ふああ……たくさん、たくさん出てくるところ、見えちゃってますよぉ、あふっ」␂【蕾娜】：「将臣……你的大●鸡……势如泉涌……射了好多好多……我都看见了……啊啊」␂【蕾娜】：「將臣……你的小雞雞……勢如泉湧……射了好多好多……我都看見了……啊啊」
+␂My dick throbs over and over, spraying Lena with white liquid.␂下腹部から乳房へ向かって、何度も何度も、ペニスが脈動する度、白い射線が描かれていく。␂随着阴茎的脉动，一条条白色的抛物线从我的下腹部射向蕾娜的乳房。␂隨著陰莖的脈動，一條條白色的拋物線從我的下腹部射向蕾娜的乳房。
+␂In seconds, she's coated in sticky cum.␂愛しい人を大量の精液でべったりと汚してしまう。␂所爱之人，正在沐浴着我的精液。␂所愛之人，正在沐浴著我的精液。
+	.sprite0 ev416a/Da+ev416a/Dg>-367,122.5 X:0 Y:0 Z:0 ORDER:100 TIME:300 TP:0
+jump :426_02com
+426_02com:
+execute
+voice0 ０４・レナ/len426_177
+␂【Lena】：Ah, haah... Hehehe. You're always so full of energy when we do it, even in school.␂【レナ】：「はあっ、あふ……ふう、ふう……んふふっ、マサオミの、おち●ちんは……学院の中でも、暴れん坊なんですから」␂【蕾娜】：「哈啊、啊啊……呼、呼……哈……将臣，你的大●鸡，哪怕是在学校里，也是这么有精神」␂【蕾娜】：「哈啊、啊啊……呼、呼……哈……將臣，你的小雞雞，就算是在學校裡，也是這麼有精神」
+␂【Masaomi】：It's not like you were trying to be all that quiet, either.␂【将臣】：「レナこそ、途中からもう、あんまり意識してなかったんじゃない？」␂【将臣】：「你也是呀，做到一半的时候，你几乎都要失神了吧」␂【將臣】：「你也是呀，做到一半的時候，你幾乎都要失神了吧」
+voice0 ０４・レナ/len426_178
+␂【Lena】：That's because... you made it so I couldn't think about anything but you.␂【レナ】：「マサオミが……わたしを、夢中にさせちゃうからですよ……？」␂【蕾娜】：「那都是因为你的攻势太激烈，让我忘记了自我……」␂【蕾娜】：「那都是因為你的攻勢太激烈，讓我忘記了自我……」
+␂Well, you did the same to me.␂それは、俺も同じだ。␂其实我也一样。␂其實我也一樣。
+␂I tell her that with a kiss.␂キスでそう伝えてやる。␂我用亲吻传达了我的心意。␂我用親吻傳達了我的心意。
+voice0 ０４・レナ/len426_179
+␂【Lena】：Mmpah... Hehehe. I love you, Masaomi.␂【レナ】：「ちゅっ、ふふふ……愛してますよ、マサオミ？」␂【蕾娜】：「唔……嘻嘻，我爱你，将臣」␂【蕾娜】：「唔……嘻嘻，我愛你，將臣」
+␂【Masaomi】：I love you too, Lena.␂【将臣】：「俺も愛してるよ、レナ」␂【将臣】：「我也爱你，蕾娜」␂【將臣】：「我也愛你，蕾娜」
+␂We exchange another kiss.␂さらに、もう一度キスをして。␂我们再一次亲吻对方。␂我們再一次親吻對方。
+␂We then lie there in each other's arms for a few minutes.␂しばらく、そのまま……固く抱き合っていた。␂就这样，我们紧紧地抱在一起……␂就這樣，我們緊緊地抱在一起……
+@SetLight 265283ff,-32,226
+scene 朝武_自室C TIME:1000 MASK:rule_3
+bgm0 bgm40
+␂I suddenly wake up in the middle of the night.␂緊張で眠りが浅かったのだろうか？　それとも明日のため、早めに布団へ入り過ぎたせいだろうか？␂是因为太过紧张，导致睡眠太浅？还是因为明天事关重大，今晚睡得太早？␂是因為太過緊張，導致睡眠太淺？還是因為明天事關重大，今晚睡得太早？
+␂Why? Am I nervous because tomorrow's the big day, or did I go to bed too early?␂夜中に、ふと目が覚めてしまったのだ。␂半夜，我突然醒了过来。␂半夜，我突然醒了過來。
+@SuppressSpeakerThumbnail
+voice0 ０４・レナ/len426_180
+␂【Lena】：Mmnn... Zzz... Zzz...␂【レナ】：「んにゅにゅ～…………すーーっ、すーーっ」␂【蕾娜】：「呼……嗯……呼……」␂【蕾娜】：「呼……嗯……呼……」
+␂【Masaomi】：Looks like Lena's still asleep.␂【将臣】：「……レナは、よく寝てるみたいだな」␂【将臣】：「……蕾娜好像还睡得很香」␂【將臣】：「……蕾娜好像還睡得很香」
+␂She's probably exhausted after transcribing the important parts of that manuscript.␂頑張って原稿を書いていたから、その分、脳が疲れてたのかもしれない。␂她这几天一直在努力写稿子，大脑肯定很累了。␂她這幾天一直在努力寫稿子，大腦肯定很累了。
+␂But even so, I'm impressed she can sleep in this situation.␂いずれにせよ、やっぱりレナは大物だ。␂不管怎么说，蕾娜确实了不起。␂不管怎麼說，蕾娜確實了不起。
+␂I'm wide awake.␂俺なんか、目が冴えてしまっている。␂我就很不中用了，大晚上的一点睡意都没有。␂我就很不中用了，大晚上的一點睡意都沒有。
+␂And seeing how the lights are on in the shrine, everyone else is probably still working, too.␂境内の方も、まだ明かりがついてるらしい。みんな、まだ作業を続けてるのだろう。␂院子那边似乎还亮着灯。大家应该还在干活。␂院子那邊似乎還亮著燈。大家應該還在做事。
+␂Actually, should I go help?␂あっちを手伝いに行ってみようか？␂要不要去帮帮忙呢？␂要不要去幫幫忙呢？
+␂They probably wouldn't let me if I tried.␂けどまた、追い返されそうな気がする。␂感觉他们肯定会赶我走。␂感覺他們肯定會趕我走。
+␂【Masaomi】：Oh yeah.␂【将臣】：「あ、そうだ」␂【将臣】：「啊，对了」␂【將臣】：「啊，對了」
+␂I suddenly remember there's something I haven't done yet.␂ふと前からやろうと思って、やれてないことがあったのを思い出す。␂我突然想起了一件事。那是之前一直想做，却一直没做的事。␂我突然想起了一件事。那是之前一直想做，卻一直沒做的事。
+␂They're... probably still awake, right?␂時間も……たぶん、ギリギリ起きてるかな？␂这个时间……应该还醒着吧。␂這個時間……應該還醒著吧。
+␂Careful not to wake Lena, I quietly get out of the futon, grab my cell phone, and go to the living room.␂俺はレナを起こさないよう、そっと布団を抜け出すと、携帯を手にリビングへ向かった。␂我悄悄爬出了被窝，拿起了手机。为了不吵醒蕾娜，我尽量压低了一切声音。␂我悄悄爬出了被窩，拿起了手機。為了不吵醒蕾娜，我儘量壓低了一切聲音。
+@SuppressSpeakerThumbnail
+voice0 ０４・レナ/len426_181
+␂【Lena】：...?␂【レナ】：「…………？」␂【蕾娜】：「…………？」␂【蕾娜】：「…………？」
+scene 画面_黒 TIME:1000 MASK:rule_3
+@SetLight 265283ff,-32,226
+scene 朝武_リビングC TIME:1000 MASK:rule_3
+se0 ♪スマホ操作音
+␂I pull up my address book and dial the number labeled "home."␂携帯のアドレス帳から、『自宅』と書かれた番号を呼び出す。␂来到客厅后，我打开通讯录，找到了家里的座机号码。␂來到客廳後，我打開通訊錄，找到了家裡的座機號碼。
+␂Ever since Lena video chatted with her family, I've been meaning to call my parents.␂レナの家族とビデオチャットで話してから、俺もずっと実家へ連絡しようと思っていたのだ。␂跟蕾娜的家人视频通话过之后，我也一直都想给家里打个电话。␂跟蕾娜的家人視訊通話過之後，我也一直都想給家裡打個電話。
+␂But I don't normally call home, so I've kept finding excuses to put it off.␂けど普段わざわざ電話なんかしないせいか、今日までなんとなく伸ばし伸ばしにしてしまっていた。␂但由于我没事很少给家里打电话，所以不知不觉就拖到了今天。␂但由於我沒事很少給家裡打電話，所以不知不覺就拖到了今天。
+␂【Masaomi】：Well, now's as good a time as any.␂【将臣】：「……まあ、いい機会だよな」␂【将臣】：「……嗯，趁现在打一个吧」␂【將臣】：「……嗯，趁現在打一個吧」
+␂Come to think of it, I only got involved in all this supernatural stuff because my mom sent me here.␂思えば、始まりは母さんの言葉からだった。␂仔细想想，多亏了我妈那句话，我才会来到穗织。␂仔細想想，多虧了我媽那句話，我才會來到穗織。
+␂So it's only fitting that I talk to her before putting an end to everything.␂なら終わりを迎えようとしている今、声を聞いておくのも悪くない気がしたのだ。␂既然现在要迎来终结了，再一次听听她的声音也挺好的。␂既然現在要迎來終結了，再一次聽聽她的聲音也挺好的。
+streamse0 ♪携帯電話呼出中 TIME:0
+␂I press the call button.␂思い切って、通話ボタンを押す。␂我鼓起勇气，按下了通话键。␂我鼓起勇氣，按下了通話鍵。
+␂If everyone's asleep, I'll just call again tomorrow or something.␂寝てるようだったら、また今度、連絡すればいいだけさ。␂要是她已经睡了，那就下次再打吧。␂要是她已經睡了，那就下次再打吧。
+streamse0 fadeout TIME:100
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_001
+␂【Miyako's voice】："What are you calling in the middle of the night for?"␂【都子の声】：『アンタどうしたの、こんな夜中に？』␂【都子的声音】：『你这是怎么了，大半夜打电话过来』␂【都子的聲音】：『你這是怎麼了，大半夜打電話過來』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_002
+␂【Miyako's voice】："Did something happen? You're making me worried, calling this late."␂【都子の声】：『なんか不吉なことでもあった？　夜中の電話は心臓に悪いわー』␂【都子的声音】：『难不成是出什么事了？大半夜的你可别吓我啊』␂【都子的聲音】：『難不成是出什麼事了？大半夜的你可別嚇我啊』
+␂【Masaomi】：That's the first thing you have to say to me?␂【将臣】：「第一声がそれ？」␂【将臣】：「怎么一上来就说这个」␂【將臣】：「怎麼一上來就說這個」
+␂I regret those words the moment I say them.␂だが声を聞いた途端に、後悔してしまう。␂我刚听见我妈的声音，就有点后悔了。␂我剛聽見我媽的聲音，就有點後悔了。
+␂If Mom's worried, it's because I haven't told her how I've been doing recently.␂遠く離れてる母さんにこちらの状況などわからないのは当然だけど、あまりにノーテンキだったせいだ。␂她离这里很远，不清楚这里的状况是理所当然的。但这声音未免也太悠闲了吧。␂她離這裡很遠，不清楚這裡的狀況是理所當然的。但這聲音未免也太悠閒了吧。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_003
+␂【Miyako's voice】："You practically never call, so what else am I supposed to assume?"␂【都子の声】：『だってアンタ、滅多に連絡してこないでしょうに？』␂【都子的声音】：『没办法啊，你主动打电话过来，真的是太稀罕了』␂【都子的聲音】：『沒辦法啊，你主動打電話過來，真的是太稀罕了』
+␂【Masaomi】：Yeah, uhh... Sorry about that. That's actually why I'm calling now. I realized I haven't talked to you in a while.␂【将臣】：「ああうん、ごめん……だから、たまには連絡しとこうと思ってさ」␂【将臣】：「啊，嗯，抱歉……我就是想偶尔联系一下」␂【將臣】：「啊，嗯，抱歉……我就是想偶爾聯繫一下」
+␂【Masaomi】：How're you doing?␂【将臣】：「元気？」␂【将臣】：「最近还好吗？」␂【將臣】：「最近還好嗎？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_004
+␂【Miyako's voice】："I'm doing just fine. How about you?"␂【都子の声】：『こっちは心配ないわよ、アンタこそ元気にしてるの？』␂【都子的声音】：『我这边不用你担心，你在那儿过得怎么样啊？』␂【都子的聲音】：『我這邊不用你擔心，你在那裡過得怎麼樣啊？』
+␂【Masaomi】：Oh, I'm...␂【将臣】：「ああ、それは……」␂【将臣】：「啊，这个……」␂【將臣】：「啊，這個……」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_005
+␂【Miyako's voice】："Are you eating alright? You haven't been slacking off at school, have you?"␂【都子の声】：『ちゃんとご飯食べてる？　勉強は、疎かにしてないでしょうね？』␂【都子的声音】：『有没有好好吃饭？功课没落下吧？』␂【都子的聲音】：『有沒有好好吃飯？功課沒落下吧？』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_006
+␂【Miyako's voice】："Oh, and you better not be causing any trouble for Grandpa. You are still helping him, right?"␂【都子の声】：『お祖父ちゃんに迷惑かけてないわよね？　お手伝いは、ちゃんとしてるの？』␂【都子的声音】：『没给你外公添麻烦吧？有没有好好给他们帮忙？』␂【都子的聲音】：『沒給你外公添麻煩吧？有沒有好好給他們幫忙？』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_007
+␂【Miyako's voice】："Now I'm starting to get worried again."␂【都子の声】：『もう、母さん心配だわぁ』␂【都子的声音】：『真是的，越说我越担心』␂【都子的聲音】：『真是的，越說我越擔心』
+␂【Masaomi】：Don't worry, I'm doing fine... And yeah, I'm helping.␂【将臣】：「うん、大丈夫だから……うん」␂【将臣】：「嗯，没问题的……嗯」␂【將臣】：「嗯，沒問題的……嗯」
+␂I'm getting a bit fed up with this barrage of questions.␂矢継ぎ早に質問されて、正直、ちょっと鬱陶しくなってくる。␂她连珠炮弹似的抛来这么多问题，说实话，搞得我有点心烦。␂她連珠炮彈似的拋來這麼多問題，說實話，搞得我有點心煩。
+␂It's funny how I can be moved by watching other people's families.␂これでもよその家族愛には、感動することもあるんだけどな。␂每当看到别人家父母对孩子的关爱，我还是会很感动的。␂每當看到別人家父母對孩子的關愛，我還是會很感動的。
+␂But when it comes to my own parents, I just find them annoying. In fact, I feel like hanging up already.␂自分の親だと、どうしてこう面倒に感じるんだろう？　もうさっさと切りたくなってくる。␂可为什么面对自己的爹妈时，就会感觉很麻烦呢？我都有点想马上挂断了。␂但為什麼面對自己的爹媽時，就會感覺很麻煩呢？我都有點想馬上掛斷了。
+␂【Masaomi】：Anyway, I was just calling to let you know how I'm doing.␂【将臣】：「とにかく、連絡しときたかっただけだから」␂【将臣】：「没什么大不了的，就是偶尔打个电话联系下」␂【將臣】：「沒什麼大不了的，就是偶爾打個電話聯繫下」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_008
+␂【Miyako's voice】："What do you sound so annoyed for?"␂【都子の声】：『なによ、面倒そうに』␂【都子的声音】：『呵，自己打来还嫌麻烦』␂【都子的聲音】：『呵，自己打來還嫌麻煩』
+␂Damn, she saw through me.␂バレたか。␂这都被听出来了。␂這都被聽出來了。
+␂But in all fairness, she's just asking questions without listening to anything I have to say.␂けどそっちだって、俺の話なんか聞いてないじゃん。␂但我刚才说话的时候你不是也没仔细听吗。␂但我剛才說話的時候你不是也沒仔細聽嗎。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_009
+␂【Miyako's voice】："Well, whatever. But if you're gonna call again, do it in the afternoon next time."␂【都子の声】：『まあいいけど。でもどうせ掛けてくるなら、次は昼間にしなさい』␂【都子的声音】：『行吧，不说这个了。下次要是再打，就挑白天打』␂【都子的聲音】：『行吧，不說這個了。下次要是再打，就挑白天打』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_010
+␂【Miyako's voice】："When I saw your name on my phone in the middle of the night, I almost had a heart attack."␂【都子の声】：『なんかアンタの名前が表示されてるし、夜中の電話は本当心臓に悪いわー』␂【都子的声音】：『刚才看到来电人是你，大半夜的真是吓死我了』␂【都子的聲音】：『剛才看到來電人是你，大半夜的真是嚇死我了』
+␂【Masaomi】：Yeah, yeah. Anyway, good―␂【将臣】：「わかったわかった、それじゃ……」␂【将臣】：「我知道了我知道了，那我就……」␂【將臣】：「我知道了我知道了，那我就……」
+␂Just as I'm saying goodbye, I suddenly remember something.␂ボタンへ指が伸びかけて、ふと思い直す。␂我刚把手指伸出去，又突然改变了主意。␂我剛把手指伸出去，又突然改變了主意。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_011
+␂【Miyako's voice】："What? Did you need anything else?"␂【都子の声】：『なに？　まだなにかあるの？』␂【都子的声音】：『怎么了？还有什么事吗？』␂【都子的聲音】：『怎麼了？還有什麼事嗎？』
+␂【Masaomi】：No, it's just, umm...␂【将臣】：「いや、まあ……その」␂【将臣】：「不是，呃，那个……」␂【將臣】：「不是，呃，那個……」
+␂【Masaomi】：Thank you.␂【将臣】：「ありがとう」␂【将臣】：「妈，谢谢你」␂【將臣】：「媽，謝謝你」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_012
+␂【Miyako's voice】："What's come over you? Did you eat some funny mushrooms or something?"␂【都子の声】：『……どうしたの？　なにか地面に落ちてる物でも食べた？』␂【都子的声音】：『……你怎么了？吃坏肚子了还是吃坏脑子了？』␂【都子的聲音】：『……你怎麼了？吃壞肚子了還是吃壞腦子了？』
+␂【Masaomi】：I'm serious. I know I've been a pain in the ass for you guys ever since I was a kid, so I figured I should at least thank you for looking after me.␂【将臣】：「いや、俺って子供の頃から色々と迷惑をかけてきたんじゃないかと思ってさ、だからそんだけ」␂【将臣】：「不是啊，我就是感觉，小时候天天惹你们心烦……也没什么别的意思」␂【將臣】：「不是啊，我就是感覺，小時候天天惹你們心煩……也沒什麼別的意思」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_013
+␂【Miyako's voice】："Huh? Where's all this coming from? Are you about to die or something?"␂【都子の声】：『は？　なにそれ急に？　死亡フラグ？』␂【都子的声音】：『啊？怎么突然说这个？这是死亡Ｆｌａｇ？』␂【都子的聲音】：『啊？怎麼突然說這個？這是死亡Ｆｌａｇ？』
+␂You don't have to sound so creeped out.␂せめて、気味悪そうに言わないで欲しい。␂至于说得这么恐怖吗。␂至於說得這麼恐怖嗎。
+␂Man, I shouldn't have said anything.␂やっぱり言うんじゃなかった。␂早知道就不说了。␂早知道就不說了。
+␂【Masaomi】：Forget I said anything. Bye!␂【将臣】：「悪かったよ、じゃ！」␂【将臣】：「是我错了行吧，那先挂了！」␂【將臣】：「是我錯了行吧，那先掛了！」
+␂This time I bring my finger up to the end call button.␂今度こそ、通話を切ろうとボタンへ指を重ねる。␂这次我终于将手指伸向了挂断按钮。␂這次我終於將手指伸向了掛斷按鈕。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_014
+␂【Miyako's voice】："We..."␂【都子の声】：『そんなの……』␂【都子的声音】：『瞧你说得……』␂【都子的聲音】：『瞧你說得……』
+␂But before I can press it, my mom starts talking again.␂けどまだ声が聞こえるのに気付き、タイミングを逸してしまう。␂挂断之前又听见了我妈的声音，我到底还是没能按下去。␂掛斷之前又聽見了我媽的聲音，我到底還是沒能按下去。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_015
+␂【Miyako's voice】："We've never thought you were a burden."␂【都子の声】：『そんなの、迷惑なわけないじゃないの』␂【都子的声音】：『瞧你说得，我们怎么可能心烦呢』␂【都子的聲音】：『瞧你說得，我們怎麼可能心煩呢』
+␂【Masaomi】：...Huh?␂【将臣】：「……え？」␂【将臣】：「……哎？」␂【將臣】：「……哎？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_016
+␂【Miyako's voice】："I mean, sure, you're always worrying us half to death, but we've never thought you were a burden."␂【都子の声】：『そりゃアンタには、いっつも心配ばっかりかけられたけど、迷惑なはずないでしょう？』␂【都子的声音】：『确实，你小时候总是让我们担心，但嫌你烦是不可能的』␂【都子的聲音】：『確實，你小時候總是讓我們擔心，但嫌你煩是不可能的』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_017
+␂【Miyako's voice】："I guess you've finally grown up. We're not going to panic if we don't hear from you in a few weeks."␂【都子の声】：『ま、今は連絡がなくても、慌てないで済むくらいにはもう安心してるけどね』␂【都子的声音】：『不过，现在你也长大了，就算不打电话过来，我们也不至于整天忧心忡忡的』␂【都子的聲音】：『不過，現在你也長大了，就算不打電話過來，我們也不至於整天憂心忡忡的』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_018
+␂【Miyako's voice】："In fact, it's pretty relaxing with you gone."␂【都子の声】：『アンタがいなくても、のんびりかまえられてるわ』␂【都子的声音】：『你不在身边，我们倒也过得悠闲自在』␂【都子的聲音】：『你不在身邊，我們倒也過得悠閒自在』
+␂【Masaomi】：Why, because you can flirt with dad now?␂【将臣】：「俺がいない方が、父さんとイチャイチャできるから？」␂【将臣】：「我不在，你跟我爸就能尽情做各种爱做的事了？」␂【將臣】：「我不在，你跟我爸就能盡情做各種愛做的事了？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_019
+␂【Miyako's voice】："Ahahahahaha!"␂【都子の声】：『アハハハハハハハッ！！』␂【都子的声音】：『哈哈哈哈哈哈哈哈！！』␂【都子的聲音】：『哈哈哈哈哈哈哈哈！！』
+␂Mom starts laughing so loudly I have to move the phone away from my ear.␂いきなり爆笑されて、携帯から耳を離す。␂她突然爆笑了起来，吓得我赶紧把手机拿开。␂她突然爆笑了起來，嚇得我趕緊把手機拿開。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_020
+␂【Miyako's voice】："Maybe that's part of it."␂【都子の声】：『確かに、それもあるわ』␂【都子的声音】：『确实，也有这方面的原因』␂【都子的聲音】：『確實，也有這方面的原因』
+␂【Masaomi】：What kind of parent admits that to their own kid?␂【将臣】：「普通、親が自分で認める？」␂【将臣】：「天下还有这么诚实的爹妈啊」␂【將臣】：「天下還有這麼誠實的爹媽啊」
+␂Sheesh. This is why I don't talk to my parents.␂まったく、これがうちの親なんだよな。␂服了，我爸妈的脑回路就是不一般。␂服了，我爸媽的腦迴路就是不一般。
+␂But now that I think about it, it makes sense.␂けど俺にも、今さら気付くところがあった。␂不过，事到如今我也想明白了一些事情。␂不過，事到如今我也想明白了一些事情。
+␂After all, newlyweds probably want to spend all their time in each other's company. But once they have a kid together, they have to prioritize the baby.␂やっぱり子供がいると、一番イチャイチャしたいはずの新婚時代でも、子供が優先になってしまうのだろう。␂新婚时的夫妻一旦当了父母，哪怕再怎么想过二人时光，也不得不优先自己的孩子。␂新婚時的夫妻一旦當了父母，哪怕再怎麼想過二人時光，也不得不優先自己的孩子。
+␂So, as their son, I should be happy my parents have an opportunity to make up for all that lost time.␂今になって、その時間を埋めてくれているのなら、息子としてありがたいことだと思う。␂现在我不在，若是能让他们找回年轻时的感觉，倒也不失为一件好事。␂現在我不在，若是能讓他們找回年輕時的感覺，倒也不失為一件好事。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_021
+␂【Miyako's voice】："So, what's up? Something must have happened, right?"␂【都子の声】：『やっぱり、なにかあったんでしょ？』␂【都子的声音】：『我猜你那边肯定是有了什么事吧』␂【都子的聲音】：『我猜你那邊肯定是有了什麼事吧』
+␂【Masaomi】：Huh? What makes you say that?␂【将臣】：「え？　なんで？」␂【将臣】：「哎？为什么这么说？」␂【將臣】：「哎？為什麼這麼說？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_022
+␂【Miyako's voice】："You called me in the middle of the night and started getting all serious. Who wouldn't get suspicious after that?"␂【都子の声】：『突然電話してきて、急に真面目な話されたら、そりゃ怪しむでしょうに』␂【都子的声音】：『你突然打电话过来，突然说这么严肃的事，那我肯定会这么想啊』␂【都子的聲音】：『你突然打電話過來，突然說這麼嚴肅的事，那我肯定會這麼想啊』
+␂【Masaomi】：Ahh...␂【将臣】：「あ、あー」␂【将臣】：「啊、啊……」␂【將臣】：「啊、啊……」
+␂I underestimated my mom.␂そりゃそうか、ちょっと甘く見ていたかも。␂说的也是。我有点太小看我妈了。␂說的也是。我有點太小看我媽了。
+␂【Masaomi】：Well, the truth is, I got a girlfriend.␂【将臣】：「実はこっちで、彼女ができた」␂【将臣】：「其实，我交到女朋友了」␂【將臣】：「其實，我交到女朋友了」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_023
+␂【Miyako's voice】："HFWASHFASFG!?"␂【都子の声】：『くぁｗせｄｒｆｔｇｙふじこｌｐッ！！？』␂【都子的声音】：『ｙｕｋｊｇｎｖｊｎｙｌｉｌｍｏｐ！！？』␂【都子的聲音】：『ｙｕｋｊｇｎｖｊｎｙｌｉｌｍｏｐ！！？』
+␂【Masaomi】：Whoa!?␂【将臣】：「どわッ！？」␂【将臣】：「哇啊！？」␂【將臣】：「哇啊！？」
+␂I once again pull the phone away from my ear.␂またも、携帯から耳を離す羽目になる。␂我赶忙把手机从耳边拿开。␂我趕忙把手機從耳邊拿開。
+␂Seriously, Mom, it's not that big a deal.␂いきなり親のテンションがおかしくなったのだ。␂都喊出乱码来了，这情绪变化也太诡异了吧。␂都喊出亂碼來了，這情緒變化也太詭異了吧。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_024
+␂【Miyako's voice】："Dear! Deaaar! Masaomi... Masaomi said he got a girlfriend! Hahaha... What?"␂【都子の声】：『お父さん！　お父さーーーーんっ！！　将臣にっ将臣に彼女ができたって……え？』␂【都子的声音】：『孩子他爸！孩子他爸～～～！将臣说他有女朋友了！……什么？』␂【都子的聲音】：『孩子他爸！孩子他爸～～～！將臣說他有女朋友了！……什麼？』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_025
+␂【Miyako's voice】："This isn't the time to be drinking beer! A toast? Of course, why didn't I think of that!? Go buy us a few packs!"␂【都子の声】：『ビールなんて飲んでる場合じゃないの！　……祝杯？　そうよ、何言ってるの！？　ビール買ってきて、１ダースくらい買ってきていいから！！』␂【都子的声音】：『你现在喝什么酒啊！……喝酒庆祝？对哦，我怎么没想到！？你赶快去买啤酒，买一打回来！』␂【都子的聲音】：『你現在喝什麼酒啊！……喝酒慶祝？對哦，我怎麼沒想到！？你趕快去買啤酒，買一打回來！』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_026
+␂【Miyako's voice】："Take the car! Huh? What do you mean, 'Where should you get them'!? How would I know! Make sure you take the car, though! You won't be able to fit them all in your arms!"␂【都子の声】：『そう、車に積んで！　……え？　どこにって、そんなの知らないわよ！　とにかく車じゃないと運べないから、車に積んで！　車に積んでって！！』␂【都子的声音】：『对，放车后备箱里！……哎？你问我去哪买，我怎么知道！反正不开车肯定搬不了，放后备箱里！全放后备箱里！！』␂【都子的聲音】：『對，放車後車廂裡！……哎？你問我去哪買，我怎麼知道！反正不開車肯定搬不了，放後車廂裡！全放後車廂裡！！』
+␂I guess it's not just Lena's parents who get overly excited.␂どうも、こういうのはレナの家だけじゃないらしい。␂看来，并不只有蕾娜的家人会那样。␂看來，並不只有蕾娜的家人會那樣。
+␂Maybe Japanese families aren't too different from western ones after all.␂日本の家庭も大差ないようだ。␂日本的家庭也差不多。␂日本的家庭也差不多。
+␂【Masaomi】：Calm down! You'll wake the neighbors. Hey, are you listening to me?␂【将臣】：「ちょっと落ち着いてくれ！　夜中にうるさいから……聞いてるか？」␂【将臣】：「你别这么激动行吗！大半夜的也不嫌吵……你在听吗？」␂【將臣】：「你別這麼激動行嗎！大半夜的也不嫌吵……你在聽嗎？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_027
+␂【Miyako's voice】："So, what kind of girl is she? Should I make an appointment with the hairdresser tomorrow?"␂【都子の声】：『それで？　どういう子なの？　明日、美容院予約入れたほうがいい！？』␂【都子的声音】：『你快说说，你女朋友是个什么样的女孩？话说明天我要不要去趟发廊！？』␂【都子的聲音】：『你快說說，你女朋友是個什麼樣的女孩？話說明天我要不要去趟髮廊！？』
+␂【Masaomi】：Huh, why? Hang on, I never said I'm bringing her over!␂【将臣】：「明日？　いや、連れてくなんて一言も言ってないよね？」␂【将臣】：「明天？等等，我可没说明天要带她去见你们啊」␂【將臣】：「明天？等等，我可沒說明天要帶她去見你們啊」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_028
+␂【Miyako's voice】："Huh!? You're not bringing her here? Seriously!? Dear, never mind."␂【都子の声】：『え！　来ないの？　え！？　……お父さん、やっぱりいいって』␂【都子的声音】：『哎？不来啊？哎？……孩子他爸，不用去了』␂【都子的聲音】：『哎？不來啊？哎？……孩子他爸，不用去了』
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_029
+␂【Miyako's voice】："The car keys? Don't bother looking for them. Just drink your beer."␂【都子の声】：『車のキー？　そんなの探さなくていいから、ビールでも飲んでて』␂【都子的声音】：『车钥匙？不用找了，你就继续喝你的啤酒吧』␂【都子的聲音】：『車鑰匙？不用找了，你就繼續喝你的啤酒吧』
+␂【Masaomi】：For the love of... Anyway, she cares a lot about her family, so...␂【将臣】：「あーもう、とにかく、その子が家族を大事にする子だったから」␂【将臣】：「啊，真是的，反正，她是个很重视家人的女孩」␂【將臣】：「啊，真是的，反正，她是個很重視家人的女孩」
+␂【Masaomi】：It just reminded me that I should appreciate mine, too. That's all.␂【将臣】：「それで俺も……親孝行とかしたほうがいいかと思ったんだよ、本当にそれだけ」␂【将臣】：「所以，受她影响……我觉得我也该好好孝敬下父母才行，就是这样」␂【將臣】：「所以，受她影響……我覺得我也該好好孝敬下父母才行，就是這樣」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_030
+␂【Miyako's voice】："Why are you so determined to put up all these death flags?"␂【都子の声】：『なんでそんなに、死亡フラグ立ててくるの？』␂【都子的声音】：『你怎么这么喜欢立死亡Ｆｌａｇ啊』␂【都子的聲音】：『你怎麼這麼喜歡立死亡Ｆｌａｇ啊』
+␂【Masaomi】：That's what you have to say? You're ruining the mood here, Mom.␂【将臣】：「はあ？　もー引くわー、台無しだわー」␂【将臣】：「啊？唉，哪有你这样当妈的，亏我一片好心」␂【將臣】：「啊？唉，哪有你這樣當媽的，虧我一片好心」
+␂My parents are beyond help.␂どう足掻いても、うちの親なんてこんなものなんだろう。␂无论我再怎么努力，我家爹妈估计也就这样了。␂無論我再怎麼努力，我家爹媽大概也就這樣了。
+␂I should have known better than to think they'd give me some encouragement the night before the final battle.␂最終決戦を前に、俺を奮い立たせてくれたりはしないのだ。␂哪怕即将面临最终决战，他们也并不会给我加油鼓劲什么的。␂哪怕即將面臨最終決戰，他們也並不會給我加油打氣什麼的。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_031
+␂【Miyako's voice】："Anyway, you don't have to worry about thanking us."␂【都子の声】：『だいたいアンタはね、親孝行なんて考えなくていいから』␂【都子的声音】：『我说啊，你不用考虑什么孝敬父母之类的问题』␂【都子的聲音】：『我說啊，你不用考慮什麼孝敬父母之類的問題』
+␂【Masaomi】：Isn't that kinda rude, though?␂【将臣】：「いや、さすがにそれはなくない？」␂【将臣】：「不，这不行的吧」␂【將臣】：「不，這不行的吧」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_032
+␂【Miyako's voice】："It's fine. We're grateful just knowing you grew up to be a good kid."␂【都子の声】：『いいのよ、無事に育ってくれただけで、もう充分感謝してるから』␂【都子的声音】：『没事，你能健康长大，我们就已经感恩戴德了』␂【都子的聲音】：『沒事，你能健康長大，我們就已經感恩戴德了』
+␂【Masaomi】：Grateful? Grateful to who? God?␂【将臣】：「感謝？　感謝って、神様とかに？」␂【将臣】：「感恩戴德？对谁，对神仙？」␂【將臣】：「感恩戴德？對誰，對神仙？」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_033
+␂【Miyako's voice】："Grateful to you, dummy."␂【都子の声】：『バカね、アンタによ』␂【都子的声音】：『傻孩子，肯定是对你啊』␂【都子的聲音】：『傻孩子，肯定是對你啊』
+␂Oh.␂あっ。␂啊。␂啊。
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_034
+␂【Miyako's voice】："You better bring your girlfriend over someday, though, you hear?"␂【都子の声】：『その彼女、今度、本当に紹介しなさいよ？　うちに連れて来てもいいから』␂【都子的声音】：『下次有空了，记得把女朋友带来介绍下啊。可以直接带家里来』␂【都子的聲音】：『下次有空了，記得把女朋友帶來介紹一下啊。可以直接帶家裡來』
+␂【Masaomi】：Ahh... Yeah, I will.␂【将臣】：「あー……うん、聞いてみる」␂【将臣】：「啊……嗯，我到时候问下她」␂【將臣】：「啊……嗯，我到時候問一下她」
+␂【Masaomi】：To be honest, I wanted to introduce you to her, anyway.␂【将臣】：「俺もちゃんと、紹介したいと思ってたから」␂【将臣】：「我也想给你们好好介绍下」␂【將臣】：「我也想給你們好好介紹一下」
+@SuppressSpeakerThumbnail
+voice0 モブ女/myk426_035
+␂【Miyako's voice】："I'm looking forward to it."␂【都子の声】：『楽しみにしてるわ』␂【都子的声音】：『那我就好好期待那一天了』␂【都子的聲音】：『那我就好好期待那一天了』
+␂【Masaomi】：Alright, bye for real this time.␂【将臣】：「それじゃ、今度こそ」␂【将臣】：「嗯，那我先挂了」␂【將臣】：「嗯，那我先掛了」
+wait 500 CLICK:True
+se0 ♪携帯電話ノイズ
+␂My parents went crazy just from hearing that I have a girlfriend.␂とはいえ、彼女ができたとわかっただけで、あの発狂ぶりだもんな。␂话说回来，仅仅只是知道儿子有女朋友了，就兴奋成那样。␂話說回來，僅僅只是知道兒子有女朋友了，就興奮成那樣。
+␂I wonder how they'll react when they learn she's a foreigner.␂外国人だとわかったら、どうなってしまうんだろう？␂等他们知道女朋友是外国人，那岂不是要上天了？␂等他們知道女朋友是外國人，那豈不是要上天了？
+bustshot0 レナA/私服>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-86,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:229.12201 Y:2350 X:54 IZ:229.12201 IY:2350 IX:354 TIME:300
+voice0 ０４・レナ/len426_182
+␂【Lena】：...Masaomi.␂【レナ】：「……マサオミ」␂【蕾娜】：「……将臣」␂【蕾娜】：「……將臣」
+␂【Masaomi】：Lena! Did I wake you up?␂【将臣】：「レナ！　ひょっとして、起こしちゃった？」␂【将臣】：「蕾娜！是我把你吵醒了吗？」␂【將臣】：「蕾娜！是我把你吵醒了嗎？」
+bustshot0 レナA/私服腕差分>0,0+レナA/表情（追加）/日本語むずかしい1b通常1e笑顔1m>-87,1321.5+レナA/前髪かぶせ>-173.5,1403 Z:229.12201 Y:2350 X:54 TIME:300
+bustshot0 change レナA/私服腕差分>0,0+レナA/表情（追加）/恥ずかしいb日本語むずかしい1e笑顔1m>-106,1327+レナA/前髪かぶせ>-173.5,1403 レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-86,1334.5+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_183
+␂【Lena】：No. I just wanted to see if you were okay since you were gone for a while.␂【レナ】：「いいえ、なかなか戻ってこなかったので、様子を見に来ただけです」␂【蕾娜】：「不是，你一直没回来，我就过来看下是怎么回事」␂【蕾娜】：「不是，你一直沒回來，我就過來看一下是怎麼回事」
+␂【Masaomi】：Sorry, I'll head back now... Hm?␂【将臣】：「ごめん、もう戻るから……ん？」␂【将臣】：「抱歉，我马上就回去……嗯？」␂【將臣】：「抱歉，我馬上就回去……嗯？」
+␂Lena tugs on my sleeve.␂レナが、ちょんと袖の先を摘んでくる。␂蕾娜轻轻地抓着我的袖子。␂蕾娜輕輕地抓著我的袖子。
+bustshot0 レナB/私服>0,0+レナB/表情（追加）/慌てるb訝しむe照れる2m>-72,1314+レナB/髪かぶせ>-67,1313.5 Z:229.12201 Y:2350 X:54 TIME:300
+bustshot0 change レナB/私服>0,0+レナB/表情（追加）/驚きb通常2e真面目な顔m>-70,1318+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情/真面目な顔>-69.5,1303.5+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情/通常2>-70,1318.5+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-70,1315+レナB/髪かぶせ>-67,1313.5
+voice0 ０４・レナ/len426_184
+␂【Lena】：Masaomi? Are you going to introduce me to your mom and dad?␂【レナ】：「マサオミ？　マサオミも、マサオミのお父さんとお母さんに……わたしのこと、紹介してくれるつもりですか？」␂【蕾娜】：「将臣，你也打算……带我去见你父母吗？」␂【蕾娜】：「將臣，你也打算……帶我去見你父母嗎？」
+␂【Masaomi】：Yeah, of course.␂【将臣】：「ああ……もちろん」␂【将臣】：「嗯……那当然了」␂【將臣】：「嗯……那當然了」
+␂【Masaomi】：As long as you're okay with it, anyway.␂【将臣】：「レナさえよければだけど」␂【将臣】：「只要你愿意的话」␂【將臣】：「只要你願意的話」
+se0 ☆抱く２
+.bg enlarge MAG:512 TIME:500 BGOX:0 BGOY:-350 BLUR:2
+.bustshot0 レナA/私服>0,0+レナA/表情/笑顔1>-93,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:500
+execute
+bustshot0 change レナA/私服>0,0+レナA/表情/通常1>-89,1316+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_185
+␂【Lena】：Of course I am!␂【レナ】：「わたしこそ、もちろんです！」␂【蕾娜】：「我当然愿意啦！」␂【蕾娜】：「我當然願意啦！」
+␂Lena hugs me with all her might.␂またもレナが、力一杯ハグしてくる。␂蕾娜紧紧地抱了上来。␂蕾娜緊緊地抱了上來。
+bustshot0 レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-86,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナA/私服腕差分>0,0+レナA/表情/肩目閉じで笑顔>-90.5,1331.5+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_186
+␂【Lena】：Now I really have to make sure I do everything right tomorrow.␂【レナ】：「ますます明日は、頑張らないといけませんねっ」␂【蕾娜】：「明天我必须得加油了呀」␂【蕾娜】：「明天我必須得加油了呀」
+␂【Masaomi】：Yeah, we've gotta make sure this story has a happy ending.␂【将臣】：「それには、ベストエンドを迎えないといけないもんな」␂【将臣】：「见父母之前，得先给诅咒画上一个完美的句号才行」␂【將臣】：「見父母之前，得先給詛咒畫上一個完美的句號才行」
+bustshot0 レナA/私服>0,0+レナA/表情/笑顔1>-93,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 _54 TIME:300 WAIT:False
+bustshot0 change レナB/私服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-69,1320+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情/通常2>-70,1318.5+レナB/髪かぶせ>-67,1313.5
+voice0 ０４・レナ/len426_187
+␂【Lena】：Yep... Hey, Masaomi?␂【レナ】：「はい…………ねえ、マサオミ？」␂【蕾娜】：「嗯…………我说，将臣」␂【蕾娜】：「嗯…………我說，將臣」
+␂【Masaomi】：What's up, Lena?␂【将臣】：「なんだい、レナ？」␂【将臣】：「怎么了，蕾娜？」␂【將臣】：「怎麼了，蕾娜？」
+bustshot0 レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-104,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-86,1334.5+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_188
+␂【Lena】：I was thinking...␂【レナ】：「わたし……思ったのですよ」␂【蕾娜】：「那个……我在想……」␂【蕾娜】：「那個……我在想……」
+bustshot0 レナA/私服腕差分>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-87,1329.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-104,1334.5+レナA/前髪かぶせ>-173.5,1403 レナA/私服腕差分>0,0+レナA/表情/微笑み>-89,1327+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_189
+␂【Lena】：Since I'm your girlfriend, you're going to introduce me to your parents...␂【レナ】：「マサオミと恋人になれたから、マサオミのお父さんとお母さんにも、紹介してもらえるのですよね？」␂【蕾娜】：「你之所以会把我介绍给你父母，都是因为我们成为了恋人，是吧？」␂【蕾娜】：「你之所以會把我介紹給你父母，都是因為我們成為了戀人，是吧？」
+␂【Masaomi】：Yeah, just like how you introduced me to yours. What about it?␂【将臣】：「うん、俺もレナと恋人になれたから、レナの家族にも紹介してもらえたんだよな？」␂【将臣】：「嗯，你把我介绍给你父母，也是因为这个吧？」␂【將臣】：「嗯，你把我介紹給你父母，也是因為這個吧？」
+bustshot0 レナA/私服>0,0+レナA/表情/笑顔1>-93,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナB/私服>0,0+レナB/表情/通常2>-70,1318.5+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情（追加）/笑顔b照れる1e通常2m>-69,1320+レナB/髪かぶせ>-67,1313.5
+voice0 ０４・レナ/len426_190
+␂【Lena】：I was just thinking about how my bond with you will lead to new bonds with new people.␂【レナ】：「はい、マサオミとの繋がりから、また新しい繋がりが生まれて」␂【蕾娜】：「是的。我们相识之后，也会进一步认识各自的家人」␂【蕾娜】：「是的。我們相識之後，也會進一步認識各自的家人」
+bustshot0 レナB/私服>0,0+レナB/表情（追加）/笑顔2b通常2e困り笑いm>-70,1315+レナB/髪かぶせ>-67,1313.5 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナB/私服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-69.5,1318.5+レナB/髪かぶせ>-67,1313.5
+voice0 ０４・レナ/len426_191
+␂【Lena】：And with those new bonds, my family will grow.␂【レナ】：「新しく、家族が増えていくのですね」␂【蕾娜】：「就这样，我们又构成了一个更大的家庭」␂【蕾娜】：「就這樣，我們又構成了一個更大的家庭」
+␂【Masaomi】：...Yeah, I guess so.␂【将臣】：「……ああ、そうかも」␂【将臣】：「……嗯，说的也是」␂【將臣】：「……嗯，說的也是」
+bustshot0 レナA/私服>0,0+レナA/表情（追加）/笑顔1b日本語むずかしい1e笑顔1m>-104,1334.5+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナA/私服>0,0+レナA/表情（追加）/きょとんb通常ｅきょとんm>-87,1329.5+レナA/前髪かぶせ>-173.5,1403 レナA/私服腕差分>0,0+レナA/表情/微笑み>-89,1327+レナA/前髪かぶせ>-173.5,1403 レナA/私服腕差分>0,0+レナA/表情（追加）/笑顔1b通常1e笑顔1m>-86,1334.5+レナA/前髪かぶせ>-173.5,1403
+voice0 ０４・レナ/len426_192
+␂【Lena】：Me and my family... You and your family...␂【レナ】：「わたしも、わたしの家族も……マサオミも、マサオミの家族も」␂【蕾娜】：「虽然，我和我的家人……还有你和你的家人」␂【蕾娜】：「雖然，我和我的家人……還有你和你的家人」
+bustshot0 レナA/私服>0,0+レナA/表情/微笑み>-89,1327+レナA/前髪かぶせ>-173.5,1403 Z:0 Y:2358 X:54 TIME:300
+voice0 ０４・レナ/len426_193
+␂【Lena】：We're all living in different places.␂【レナ】：「みんな一緒に暮らしてるわけではないですが」␂【蕾娜】：「大家并不是生活在一起」␂【蕾娜】：「大家並不是生活在一起」
+bustshot0 レナB/私服>0,0+レナB/表情（追加）/通常2b笑顔2e通常2m>-69.5,1318.5+レナB/髪かぶせ>-67,1313.5 Z:0 Y:2358 X:54 TIME:300
+bustshot0 change レナB/私服>0,0+レナB/表情/通常2>-70,1318.5+レナB/髪かぶせ>-67,1313.5 レナB/私服>0,0+レナB/表情（追加）/笑顔2b通常2ｅ笑顔2m>-70,1303+レナB/髪かぶせ>-67,1313.5
+voice0 ０４・レナ/len426_194
+␂【Lena】：But even so, we're all connected by the same bonds.␂【レナ】：「それでも……みんなバラバラのまま、１つに繋がっていけるものなのですね」␂【蕾娜】：「但是……尽管住在不同的地方，也依然有一条纽带连接着我们」␂【蕾娜】：「但是……儘管住在不同的地方，也依然有一條紐帶連接著我們」
+.bustshot0 erase TIME:500
+.bg enlarge MAG:256 TIME:500 BGOX:0 BGOY:0 BLUR:0
+execute
+␂Lena might be onto something here.␂レナの言う通りかもしれない。␂或许正如蕾娜所说。␂或許正如蕾娜所說。
+␂If our two families start to interact, we might really all become connected.␂いずれ交際が順調に進むなら、そうなれる可能性は充分高いだろう。␂只要我们的交往顺利进行下去，就很有可能建立起那样的关系。␂只要我們的交往順利進行下去，就很有可能建立起那樣的關係。
+␂People think nothing anymore of how easy it is to stay in touch with other people living halfway across the world.␂地球の反対側に暮らしていたって、人と人が１つに繋がっていける。␂哪怕各自住在地球的两端，那条纽带也不会被切断。␂哪怕各自住在地球的兩端，那條紐帶也不會被切斷。
+␂But I know now it's a way bigger miracle than people realize.␂それは本当に１つになってしまうより、奇跡に近いんじゃないだろうか？␂比起真正意义上的结合，这样的精神纽带或许才更接近奇迹吧。␂比起真正意義上的結合，這樣的精神紐帶或許才更接近奇蹟吧。
+.scene 朝武_自室C TIME:1000
+bgm0 bgm40
+execute
+@DisableWindow
+@CloseArchive ev416a
+jump 427レナ・古の祝詞.ks
